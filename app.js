@@ -4,7 +4,7 @@ const departments = [
     descAr: 'مسؤولة عن بناء المنتجات والأنظمة وتشغيلها تقنيًا.', descEn: 'Builds and operates the products, platforms, and systems behind the company.',
     career: 'Engineering Manager → Head of Engineering → VP of Engineering → CTO',
     groups: [
-      { en: 'Software Development & Engineering', ar: 'تطوير وهندسة البرمجيات', roles: ['Frontend Developer', 'Backend Developer', 'Full Stack Developer', 'Laravel Developer', 'WordPress Developer', 'CMS Developer', 'Shopify Developer', 'Flutter Developer', 'Mobile App Developer'] },
+      { en: 'Software Development & Engineering', ar: 'تطوير وهندسة البرمجيات', roles: ['Frontend Developer', '3D Interactive Website developer','React Developer', 'Backend Developer', 'Full Stack Developer', 'Laravel Developer', 'WordPress Developer', 'CMS Developer', 'Shopify Developer', 'Salla Developer', 'Flutter Developer', 'Mobile App Developer'] },
       { en: 'Software Architecture', ar: 'معمارية البرمجيات', roles: ['Software Architect', 'Solution Architect', 'Enterprise Architect', 'System Analyst'] },
       { en: 'DevOps & Cloud', ar: 'ديف أوبس والحوسبة السحابية', roles: ['DevOps Engineer', 'Cloud Engineer', 'Mobile DevOps Engineer', 'Release Engineer'] },
       { en: 'Quality Assurance', ar: 'ضمان الجودة', roles: ['QA Engineer', 'Software Tester', 'SDET'] },
@@ -140,7 +140,104 @@ const departments = [
       { en: 'Internal Cybersecurity', ar: 'الأمن السيبراني الداخلي', roles: ['Cybersecurity Specialist', 'SOC Analyst', 'Penetration Tester', 'Security Engineer', 'Security Architect'] },
       { en: 'IT Governance', ar: 'حوكمة تقنية المعلومات', roles: ['IT Governance Specialist', 'IT Manager'] }
     ]
+  },
+  {
+    id: '13', icon: 'commercial', en: 'Commercial & Merchandising', ar: 'التجارية وإدارة المنتجات',
+    descAr: 'تدير المنتجات المخصصة للبيع، وتحدد التشكيلة والأسعار والعروض والشروط التجارية لتحقيق المبيعات والربحية.',
+    descEn: 'Manages products for resale, assortment, pricing, promotions, and commercial terms to drive sales and profitability.',
+    career: 'Category Manager → Head of Commercial → Commercial Director → CCO',
+    groups: [
+      {
+        en: 'Buying & Merchandising', ar: 'الشراء وإدارة البضائع',
+        roles: ['Buyer', 'Senior Buyer', 'Buying Manager', 'Merchandiser', 'Merchandising Manager']
+      },
+      {
+        en: 'Category Management', ar: 'إدارة فئات المنتجات',
+        roles: ['Category Specialist', 'Category Analyst', 'Category Manager', 'Head of Category']
+      },
+      {
+        en: 'Product Assortment & Planning', ar: 'تخطيط وتشكيلة المنتجات',
+        roles: ['Assortment Planner', 'Merchandise Planner', 'Range Planner', 'Merchandise Planning Manager']
+      },
+      {
+        en: 'Pricing & Promotions', ar: 'التسعير والعروض التجارية',
+        roles: ['Pricing Analyst', 'Pricing Specialist', 'Pricing Manager', 'Promotions Specialist', 'Promotions Manager']
+      },
+      {
+        en: 'Supplier Commercial Management', ar: 'الإدارة التجارية للموردين',
+        roles: ['Supplier Relationship Manager', 'Commercial Negotiator', 'Vendor Commercial Manager']
+      },
+      {
+        en: 'Commercial Analysis & Planning', ar: 'التحليل والتخطيط التجاري',
+        roles: ['Commercial Analyst', 'Sales & Margin Analyst', 'Commercial Planning Specialist', 'Commercial Manager']
+      }
+    ]
+  },
+  {
+    id: '14', icon: 'procurement', en: 'Procurement & Purchasing', ar: 'المشتريات والتوريدات',
+    descAr: 'توفر احتياجات الشركة التشغيلية والتقنية والخدمية من خلال اختيار الموردين وتنفيذ عمليات الشراء ومتابعتها.',
+    descEn: 'Sources and purchases the goods and services the business needs to operate, excluding merchandise bought for resale.',
+    career: 'Procurement Specialist → Procurement Manager → Head of Procurement → CPO',
+    groups: [
+      {
+        en: 'Indirect Procurement', ar: 'المشتريات غير المباشرة',
+        roles: ['Procurement Specialist', 'Indirect Procurement Specialist', 'Purchasing Officer', 'Purchasing Manager']
+      },
+      {
+        en: 'IT & Technology Procurement', ar: 'مشتريات تقنية المعلومات والتكنولوجيا',
+        roles: ['IT Procurement Specialist', 'Technology Procurement Manager', 'Software & License Procurement Specialist']
+      },
+      {
+        en: 'Facilities & Services Procurement', ar: 'مشتريات المرافق والخدمات',
+        roles: ['Facilities Procurement Specialist', 'Services Procurement Specialist', 'Maintenance Procurement Specialist']
+      },
+      {
+        en: 'Strategic Sourcing', ar: 'التوريد الاستراتيجي',
+        roles: ['Sourcing Specialist', 'Strategic Sourcing Specialist', 'Sourcing Manager']
+      },
+      {
+        en: 'Supplier & Contract Administration', ar: 'إدارة الموردين وإجراءات التعاقد',
+        roles: ['Procurement Coordinator', 'Supplier Management Specialist', 'Procurement Contracts Specialist']
+      },
+      {
+        en: 'Purchasing Operations', ar: 'عمليات الشراء',
+        roles: ['Purchase Order Specialist', 'Purchasing Coordinator', 'Procurement Operations Analyst']
+      }
+    ]
+  },
+  {
+    id: '15', icon: 'supplyChain', en: 'Supply Chain & Logistics', ar: 'سلاسل الإمداد واللوجستيات',
+    descAr: 'تخطط وتدير تدفق المنتجات والمخزون من الموردين إلى المخازن والفروع والعملاء، مع ضمان التوافر وكفاءة التوزيع.',
+    descEn: 'Plans and manages the flow of products and inventory from suppliers to warehouses, stores, and customers.',
+    career: 'Supply Chain Manager → Head of Supply Chain → Supply Chain Director → CSCO',
+    groups: [
+      {
+        en: 'Supply Chain Planning', ar: 'تخطيط سلاسل الإمداد',
+        roles: ['Supply Chain Analyst', 'Supply Chain Planner', 'Supply Chain Planning Manager']
+      },
+      {
+        en: 'Demand & Inventory Planning', ar: 'تخطيط الطلب والمخزون',
+        roles: ['Demand Planner', 'Inventory Analyst', 'Inventory Planner', 'Inventory Manager']
+      },
+      {
+        en: 'Warehouse Management', ar: 'إدارة المخازن والمستودعات',
+        roles: ['Warehouse Supervisor', 'Warehouse Manager', 'Warehouse Operations Manager']
+      },
+      {
+        en: 'Logistics & Transportation', ar: 'اللوجستيات والنقل',
+        roles: ['Logistics Coordinator', 'Logistics Specialist', 'Transportation Manager', 'Logistics Manager']
+      },
+      {
+        en: 'Distribution & Replenishment', ar: 'التوزيع وإعادة تزويد الفروع',
+        roles: ['Distribution Specialist', 'Distribution Manager', 'Replenishment Planner', 'Replenishment Manager']
+      },
+      {
+        en: 'Supply Chain Operations', ar: 'عمليات سلاسل الإمداد',
+        roles: ['Supply Chain Operations Specialist', 'Supply Chain Operations Manager', 'Supply Chain Director']
+      }
+    ]
   }
+
 ];
 
 const entrepreneurshipRoles = [
@@ -162,7 +259,11 @@ const iconMarkup = {
   scales: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17M7 21h10M5 7h14M12 4 5 7l-3 7h6l-3-7M12 4l7 3 3 7h-6l3-7M7 7v1M17 7v1"/></svg>',
   heart: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 8.7c0 5.1-8.5 10-8.5 10s-8.5-4.9-8.5-10A4.7 4.7 0 0 1 12 6.2a4.7 4.7 0 0 1 8.5 2.5Z"/><path d="M5 12h4l2-3 2.3 6 1.8-3H19"/></svg>',
   chess: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21h12M7 18h10l-1-3H8l-1 3ZM8 15l2-3-2-2 3-6 4 1-1 4 3 3-2 3M10 6l4 2M4 21h16"/></svg>',
-  shield: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 3v5c0 5.1-3.5 8.3-8 10-4.5-1.7-8-4.9-8-10V6l8-3Z"/><path d="m8.5 12 2.2 2.2 4.8-5M17.5 16.5v4M16 18h3"/></svg>'
+  shield: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 3v5c0 5.1-3.5 8.3-8 10-4.5-1.7-8-4.9-8-10V6l8-3Z"/><path d="m8.5 12 2.2 2.2 4.8-5M17.5 16.5v4M16 18h3"/></svg>',
+  commercial: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h18l-2-5H5L3 9Z"/><path d="M4 9v11h16V9M9 20v-6h6v6M3 9c0 2 3 2 3 0 0 2 3 2 3 0 0 2 3 2 3 0 0 2 3 2 3 0 0 2 3 2 3 0"/></svg>',
+  procurement: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11h10.9l2-8H6"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/><path d="M10 9h6M13 6v6"/></svg>',
+  supplyChain: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v11H3zM14 11h4l3 3v4h-7z"/><circle cx="7.5" cy="19" r="1.5"/><circle cx="18" cy="19" r="1.5"/><path d="M6 10h5M6 13h5"/></svg>'
+
 };
 
 const copy = {
@@ -178,7 +279,7 @@ const copy = {
     roleLabel: 'مسمى وظيفي', rolesLabel: 'مسميات وظيفية', noRoles: 'تختلف المسميات التفصيلية حسب حجم الشركة وطبيعة الفريق.', careerLabel: 'مسار قيادي محتمل', noPanelResults: 'لا توجد تخصصات تطابق بحثك داخل هذه الإدارة.',
     ventureLabel: 'مسار مستقل', ventureDescription: 'مسار لأصحاب الأفكار والمشروعات؛ من أول خطوة إلى بناء مجموعة شركات.', ventureRolesTitle: 'الأدوار في هذا المسار',
     venturePathTag: 'من الفكرة إلى المشروع', ventureCta: 'اكتشفي المسار', ventureCtaClose: 'إخفاء الأدوار', ventureCount: '19 دورًا',
-    flexibilityNote: 'هذا نموذج هيكلي مقترح، وليس شرطًا أن تضم كل شركة 12 مديرًا أو 12 إدارة منفصلة. في الشركات الناشئة قد يجمع شخص واحد عدة وظائف، وقد تندمج بعض الإدارات.',
+    flexibilityNote: 'هذا نموذج هيكلي مقترح، وليس شرطًا أن تضم كل شركة 15 مديرًا أو 15 إدارة منفصلة. في الشركات الناشئة قد يجمع شخص واحد عدة وظائف، وقد تندمج بعض الإدارات.',
     footerNote: 'خريطة أوضح لبناء شركات أكثر توازنًا.', backTop: 'العودة للأعلى', searchAll: 'ابحثي في الإدارات والتخصصات والمسميات'
   },
   en: {
@@ -193,7 +294,7 @@ const copy = {
     roleLabel: 'role', rolesLabel: 'roles', noRoles: 'Detailed titles vary by company size and team structure.', careerLabel: 'A possible leadership path', noPanelResults: 'No specialties in this department match your search.',
     ventureLabel: 'Independent pathway', ventureDescription: 'A path for builders and founders—from the first step to a portfolio of ventures.', ventureRolesTitle: 'Roles in this pathway',
     venturePathTag: 'From idea to enterprise', ventureCta: 'Explore pathway', ventureCtaClose: 'Hide roles', ventureCount: '19 roles',
-    flexibilityNote: 'This is a suggested organizational model, not a requirement for every company to have 12 managers or 12 separate departments. In a startup, one person may hold several functions and some departments may be combined.',
+    flexibilityNote: 'This is a suggested organizational model, not a requirement for every company to have 15 managers or 15 separate departments. In a startup, one person may hold several functions and some departments may be combined.',
     footerNote: 'A clearer map for building more balanced companies.', backTop: 'Back to top', searchAll: 'Search departments, specialties and roles'
   }
 };
