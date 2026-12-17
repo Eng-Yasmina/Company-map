@@ -342,196 +342,358 @@
      * الأدوات والمنصات التقنية
      * ----------------------------------------------------- */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "Google Search Console",
-        url: "https://search.google.com/search-console/",
-        note: "متابعة الفهرسة والزحف والنقرات والظهور وأخطاء تجربة الصفحة.",
-      },
+    tools: {
+      beforeSoftware: [
+        {
+          id: "before-1",
+          title: "Technical SEO Audit",
+          year: null,
+          url: "",
+          note: "تنفيذ مراجعة تقنية شاملة للموقع لاكتشاف مشكلات الزحف والفهرسة والسرعة والروابط والبنية التقنية، ثم ترتيب المشكلات حسب تأثيرها وأولويتها.",
+        },
+        {
+          id: "before-2",
+          title: "Website Architecture & URL Structure",
+          year: null,
+          url: "",
+          note: "تصميم هيكل واضح للموقع يحدد الأقسام والتصنيفات والعلاقة بين الصفحات، وإنشاء URLs منطقية وقابلة للفهم للزوار ومحركات البحث.",
+        },
+        {
+          id: "before-3",
+          title: "Crawlability Analysis",
+          year: null,
+          url: "",
+          note: "التأكد من قدرة محركات البحث على اكتشاف صفحات الموقع والوصول إليها من خلال الروابط الداخلية وملفات Sitemap، ومراجعة العوائق التي تمنع الزحف.",
+        },
+        {
+          id: "before-4",
+          title: "Indexability Analysis",
+          year: null,
+          url: "",
+          note: "التأكد من قابلية الصفحات المهمة للفهرسة، ومراجعة Meta Robots وX-Robots-Tag وCanonical وأكواد HTTP وأسباب استبعاد الصفحات.",
+        },
+        {
+          id: "before-5",
+          title: "Robots.txt Configuration",
+          year: null,
+          url: "",
+          note: "كتابة ومراجعة قواعد Robots.txt للتحكم في وصول برامج الزحف إلى أجزاء الموقع، مع تجنب منع الصفحات أو الموارد الضرورية للزحف والعرض.",
+        },
+        {
+          id: "before-6",
+          title: "XML Sitemap Management",
+          year: null,
+          url: "",
+          note: "إنشاء ومراجعة XML Sitemaps للتأكد من احتوائها على عناوين الصفحات الأساسية والقابلة للفهرسة، وتحديثها عند إضافة الصفحات أو حذفها.",
+        },
+        {
+          id: "before-7",
+          title: "Canonicalization",
+          year: null,
+          url: "",
+          note: "تحديد النسخة الأساسية من الصفحات المتشابهة أو المكررة باستخدام Canonical Tags، ومعالجة اختلافات URLs الناتجة عن Parameters أو HTTP وHTTPS.",
+        },
+        {
+          id: "before-8",
+          title: "HTTP Status Code Analysis",
+          year: null,
+          url: "",
+          note: "فهم وتحليل أكواد HTTP مثل 200 و301 و302 و404 و410 و500 و503، وتحديد تأثير كل حالة على تجربة المستخدم والزحف والفهرسة.",
+        },
+        {
+          id: "before-9",
+          title: "Redirect Management",
+          year: null,
+          url: "",
+          note: "إدارة تحويلات 301 و302، ومعالجة Redirect Chains وRedirect Loops، وتحديث الروابط الداخلية لتشير إلى الوجهة النهائية.",
+        },
+        {
+          id: "before-10",
+          title: "Internal Linking Optimization",
+          year: null,
+          url: "",
+          note: "تحسين الروابط الداخلية لتسهيل اكتشاف الصفحات وتوزيع أهمية الروابط داخل الموقع، ومعالجة الصفحات اليتيمة والروابط المكسورة.",
+        },
+        {
+          id: "before-11",
+          title: "Structured Data & Schema Markup",
+          year: null,
+          url: "",
+          note: "اختيار أنواع Schema المناسبة مثل Organization وProduct وArticle وBreadcrumbList، وتنفيذها بصيغة JSON-LD والتحقق من صحتها وأهليتها للنتائج المحسنة.",
+        },
+        {
+          id: "before-12",
+          title: "International SEO & Hreflang",
+          year: null,
+          url: "",
+          note: "إعداد Hreflang للصفحات متعددة اللغات أو المناطق الجغرافية، ومراجعة قيم اللغة والمنطقة والروابط المتبادلة والنسخ الافتراضية.",
+        },
+        {
+          id: "before-13",
+          title: "Mobile SEO & Responsive Testing",
+          year: null,
+          url: "",
+          note: "مراجعة تجربة الموقع على أحجام الشاشات المختلفة، والتأكد من وضوح المحتوى وسهولة التنقل وتوافر المحتوى الأساسي على الموبايل والديسكتوب.",
+        },
+        {
+          id: "before-14",
+          title: "Page Speed Optimization",
+          year: null,
+          url: "",
+          note: "تحليل أسباب بطء الصفحات وتحسين الصور والخطوط وملفات CSS وJavaScript وCaching وCompression وتقليل الموارد التي تعطل العرض.",
+        },
+        {
+          id: "before-15",
+          title: "Core Web Vitals Optimization",
+          year: null,
+          url: "",
+          note: "تحسين تجربة تحميل الصفحة والتفاعل والاستقرار البصري باستخدام مؤشرات LCP وINP وCLS، والتعاون مع المطورين لمعالجة أسباب ضعف الأداء.",
+        },
+        {
+          id: "before-16",
+          title: "JavaScript SEO",
+          year: null,
+          url: "",
+          note: "فحص طريقة عرض المحتوى المعتمد على JavaScript، والتأكد من إمكانية اكتشاف المحتوى والروابط بعد Rendering، ومراجعة مشكلات Client-Side Rendering.",
+        },
+        {
+          id: "before-17",
+          title: "Log File Analysis",
+          year: null,
+          url: "",
+          note: "تحليل Server Logs لمعرفة الصفحات التي تزحف إليها محركات البحث، وأكواد الاستجابة وتكرار الزيارات والصفحات التي لا تحصل على اهتمام كافٍ من Googlebot.",
+        },
+        {
+          id: "before-18",
+          title: "HTTPS & Website Security",
+          year: null,
+          url: "",
+          note: "مراجعة شهادة SSL وإعداد HTTPS والتحويلات الآمنة، والتأكد من عدم وجود Mixed Content أو مشكلات تؤثر على أمان الموقع وإمكانية الوصول إليه.",
+        },
+        {
+          id: "before-19",
+          title: "Technical SEO Migration",
+          year: null,
+          url: "",
+          note: "تخطيط ومتابعة نقل الموقع أو تغيير الدومين أو إعادة هيكلة URLs، مع إعداد Redirect Mapping ومراجعة Canonicals وSitemaps والفهرسة بعد الإطلاق.",
+        },
+        {
+          id: "before-20",
+          title: "SEO Issue Prioritization",
+          year: null,
+          url: "",
+          note: "تصنيف المشكلات التقنية حسب تأثيرها على الزحف والفهرسة والأداء وعدد الصفحات المتأثرة، وتحديد الأولوية والجهد المطلوب بالتنسيق مع فريق التطوير.",
+        },
+        {
+          id: "before-21",
+          title: "Technical SEO Monitoring",
+          year: null,
+          url: "",
+          note: "متابعة تغيرات الفهرسة والزحف وأخطاء الخادم وسرعة الموقع ومؤشرات Core Web Vitals، ومقارنة النتائج قبل وبعد تنفيذ الإصلاحات.",
+        },
+        {
+          id: "before-22",
+          title: "Technical SEO Documentation",
+          year: null,
+          url: "",
+          note: "توثيق المشكلات التقنية وأسبابها والحلول المقترحة والملفات أو القوالب المتأثرة، وتسجيل التعديلات ونتائج إعادة الفحص بعد التنفيذ.",
+        },
+      ],
 
-      {
-        id: "tool-2",
-        title: "Google Analytics 4",
-        url: "https://analytics.google.com/",
-        note: "تحليل سلوك المستخدمين والزيارات العضوية والتحويلات.",
-      },
+      beforeAI: [
+        {
+          id: "tool-1",
+          title: "W3C Validator",
+          year: 1994,
+          url: "https://validator.w3.org/",
+          note: "فحص صحة بنية HTML واكتشاف أخطاء الترميز ومشكلات توافق المستند مع معايير HTML. اجتياز الفحص لا يضمن وحده تحسن ترتيب الصفحة في نتائج البحث.",
+        },
+        {
+          id: "tool-2",
+          title: "Chrome DevTools",
+          year: 2008,
+          url: "https://developer.chrome.com/docs/devtools/",
+          note: "فحص أداء الصفحات وطلبات الشبكة وJavaScript وCSS وDOM، واكتشاف أخطاء Console ومشكلات Rendering.",
+        },
+        {
+          id: "tool-3",
+          title: "Chrome DevTools Network",
+          year: 2008,
+          url: "https://developer.chrome.com/docs/devtools/network/",
+          note: "استخدام تبويب Network لفحص طلبات الشبكة وأحجام الملفات وأوقات الاستجابة وStatus Codes والموارد التي تفشل في التحميل. وهو جزء من Chrome DevTools وليس برنامجًا مستقلًا.",
+        },
+        {
+          id: "tool-4",
+          title: "GitHub",
+          year: 2008,
+          url: "https://github.com/",
+          note: "إدارة الأكواد والتعاون مع فرق التطوير ومراجعة التغييرات التقنية وتتبع إصدارات الملفات المستخدمة في إصلاح مشكلات الموقع.",
+        },
+        {
+          id: "tool-5",
+          title: "WebPageTest",
+          year: 2008,
+          url: "https://www.webpagetest.org/",
+          note: "تحليل أداء الموقع من مواقع وأجهزة واتصالات مختلفة، ومراجعة Waterfall ووقت تحميل الموارد وسلوك الصفحة أثناء التحميل.",
+        },
+        {
+          id: "tool-6",
+          title: "Semrush",
+          year: 2008,
+          url: "https://www.semrush.com/",
+          note: "فحص الموقع باستخدام Site Audit ومتابعة المشكلات التقنية ومراقبة الكلمات وتحليل المنافسين والروابط الخلفية.",
+        },
+        {
+          id: "tool-7",
+          title: "GTmetrix",
+          year: 2009,
+          url: "https://gtmetrix.com/",
+          note: "تحليل سرعة تحميل الصفحات وأسباب البطء، ومراجعة مؤشرات الأداء وتفاصيل الموارد التي تؤثر على زمن التحميل.",
+        },
+        {
+          id: "tool-8",
+          title: "Screaming Frog SEO Spider",
+          year: 2010,
+          url: "https://www.screamingfrog.co.uk/seo-spider/",
+          note: "فحص الروابط والصفحات والـ Metadata والـ Canonical والـ Redirects وأكواد HTTP، واكتشاف المشكلات التقنية على مستوى الموقع.",
+        },
+        {
+          id: "tool-9",
+          title: "Ahrefs",
+          year: 2010,
+          url: "https://ahrefs.com/",
+          note: "تحليل الروابط الخلفية والصفحات والكلمات والمنافسين، والاستفادة من Site Audit لاكتشاف عدد من مشكلات SEO التقنية.",
+        },
+        {
+          id: "tool-10",
+          title: "Cloudflare",
+          year: 2010,
+          url: "https://www.cloudflare.com/",
+          note: "إدارة CDN وDNS وCaching وتحسين توصيل الملفات وأداء الموقع وأمانه، مع أدوات لمراجعة إعدادات الشبكة والخادم.",
+        },
+        {
+          id: "tool-11",
+          title: "Google BigQuery",
+          year: 2010,
+          url: "https://cloud.google.com/bigquery",
+          note: "تحليل مجموعات بيانات SEO الكبيرة باستخدام SQL، وربط بيانات Search Console وGA4 ومصادر البيانات الأخرى لإجراء تحليلات متقدمة.",
+        },
+        {
+          id: "tool-12",
+          title: "Screaming Frog Log File Analyser",
+          year: 2012,
+          url: "https://www.screamingfrog.co.uk/log-file-analyser/",
+          note: "تحليل ملفات سجلات الخادم ومراجعة نشاط برامج الزحف مثل Googlebot، ومعرفة الصفحات التي تتم زيارتها وأكواد الاستجابة وتكرار الزحف.",
+        },
+        {
+          id: "tool-13",
+          title: "Google Tag Manager",
+          year: 2012,
+          url: "https://tagmanager.google.com/",
+          note: "إدارة أكواد التتبع وأحداث القياس دون تعديل الكود في كل مرة، مع استخدامه بالتنسيق مع المطورين لتطبيق Tracking Tags بصورة صحيحة.",
+        },
+        {
+          id: "tool-14",
+          title: "Google PageSpeed Insights",
+          year: 2013,
+          url: "https://pagespeed.web.dev/",
+          note: "تحليل سرعة الصفحات ومؤشرات Core Web Vitals، وعرض بيانات المستخدمين الفعلية عند توافرها بجانب نتائج الاختبارات المعملية وتوصيات التحسين.",
+        },
+        {
+          id: "tool-15",
+          title: "Google Search Console",
+          year: 2015,
+          url: "https://search.google.com/search-console/",
+          note: "متابعة أداء الموقع في نتائج البحث، وحالة الفهرسة والزحف وتقارير الصفحات وSitemaps ومشكلات تجربة الصفحة وإشعارات Google.",
+        },
+        {
+          id: "tool-16",
+          title: "Google Looker Studio",
+          year: 2016,
+          url: "https://lookerstudio.google.com/",
+          note: "إنشاء تقارير ولوحات لمتابعة مؤشرات Technical SEO وربط بيانات Search Console وGA4 ومصادر أخرى.",
+        },
+        {
+          id: "tool-17",
+          title: "Google Lighthouse",
+          year: 2016,
+          url: "https://developer.chrome.com/docs/lighthouse/",
+          note: "تدقيق الأداء وإمكانية الوصول وأفضل ممارسات المواقع وSEO، مع تقارير تساعد على تحديد المشكلات التقنية التي تحتاج إلى تحسين.",
+        },
+        {
+          id: "tool-18",
+          title: "Sitebulb",
+          year: 2017,
+          url: "https://sitebulb.com/",
+          note: "تنفيذ Technical SEO Audits واكتشاف المشكلات التقنية وعرضها في تقارير مرئية تساعد على فهم بنية الموقع وتحديد الأولويات.",
+        },
+        {
+          id: "tool-19",
+          title: "Google Rich Results Test",
+          year: 2017,
+          url: "https://search.google.com/test/rich-results",
+          note: "التحقق من البيانات المنظمة واكتشاف الأخطاء التي قد تؤثر على أهلية الصفحة لبعض أنواع النتائج المحسنة في Google.",
+        },
+        {
+          id: "tool-20",
+          title: "Google URL Inspection",
+          year: 2018,
+          url: "https://search.google.com/search-console/",
+          note: "فحص عنوان URL داخل Search Console لمعرفة حالة الفهرسة وآخر عملية زحف ومعلومات النسخة التي تعرف عليها Google، وطلب إعادة الفهرسة عند الحاجة.",
+        },
+        {
+          id: "tool-21",
+          title: "Google Analytics 4",
+          year: 2020,
+          url: "https://analytics.google.com/",
+          note: "تحليل سلوك المستخدمين والزيارات العضوية والتحويلات، وربط الأداء التقني بتفاعل الزوار ونتائج الموقع.",
+        },
+        {
+          id: "tool-22",
+          title: "Google Search Status Dashboard",
+          year: 2020,
+          url: "https://status.search.google.com/",
+          note: "متابعة حالة خدمات Google Search والتحديثات والأعطال المعلنة، للمساعدة في التمييز بين مشكلات الموقع والمشكلات العامة في خدمات البحث.",
+        },
+        {
+          id: "tool-23",
+          title: "Schema Markup Validator",
+          year: 2021,
+          url: "https://validator.schema.org/",
+          note: "التحقق من صحة Schema Markup واكتشاف أخطاء البيانات المنظمة المدعومة من Schema.org. يختلف عن Rich Results Test الذي يركز على أهلية بعض النتائج المحسنة في Google.",
+        },
+        {
+          id: "tool-24",
+          title: "Robots.txt Tester",
+          year: null,
+          url: "https://technicalseo.com/tools/robots-txt/",
+          note: "اختبار قواعد Robots.txt ومعرفة ما إذا كانت عناوين URL مسموحًا أو ممنوعًا زحفها وفق القواعد المكتوبة.",
+        },
+        {
+          id: "tool-25",
+          title: "Redirect Checker",
+          year: null,
+          url: "https://httpstatus.io/",
+          note: "فحص أكواد HTTP وسلاسل التحويلات والوجهة النهائية، واكتشاف Redirect Chains وLoops ومشكلات الاستجابة.",
+        },
+        {
+          id: "tool-26",
+          title: "XML Sitemap Validator",
+          year: null,
+          url: "https://www.xml-sitemaps.com/validate-xml-sitemap.html",
+          note: "فحص صحة ملفات XML Sitemap وبنيتها، واكتشاف مشكلات التنسيق والروابط التي قد تمنع قراءة الملف بصورة صحيحة.",
+        },
+        {
+          id: "tool-27",
+          title: "Mobile-Friendly Testing Alternatives",
+          year: null,
+          url: "https://search.google.com/test/mobile-friendly",
+          note: "رابط أداة Mobile-Friendly Test القديمة التي أوقفتها Google. لمراجعة تجربة الموبايل حاليًا يمكن استخدام Lighthouse وChrome DevTools وفحص Responsive Design. لا تعتمد على الرابط القديم كأداة اختبار نشطة.",
+        },
+      ],
 
-      {
-        id: "tool-3",
-        title: "Screaming Frog SEO Spider",
-        url: "https://www.screamingfrog.co.uk/seo-spider/",
-        note: "فحص الروابط والصفحات والـ Metadata والـ Canonical والـ Redirects.",
-      },
-
-      {
-        id: "tool-4",
-        title: "Sitebulb",
-        url: "https://sitebulb.com/",
-        note: "تنفيذ Technical SEO Audits واكتشاف المشكلات التقنية.",
-      },
-
-      {
-        id: "tool-5",
-        title: "Ahrefs",
-        url: "https://ahrefs.com/",
-        note: "تحليل الروابط الخلفية والصفحات والكلمات والمنافسين.",
-      },
-
-      {
-        id: "tool-6",
-        title: "Semrush",
-        url: "https://www.semrush.com/",
-        note: "فحص الموقع ومراقبة الكلمات وتحليل المنافسين.",
-      },
-
-      {
-        id: "tool-7",
-        title: "Google PageSpeed Insights",
-        url: "https://pagespeed.web.dev/",
-        note: "تحليل سرعة الصفحات ومؤشرات Core Web Vitals.",
-      },
-
-      {
-        id: "tool-8",
-        title: "Chrome DevTools",
-        url: "https://developer.chrome.com/docs/devtools/",
-        note: "فحص أداء الصفحات وطلبات الشبكة وJavaScript وCSS.",
-      },
-
-      {
-        id: "tool-9",
-        title: "Rich Results Test",
-        url: "https://search.google.com/test/rich-results",
-        note: "التحقق من أهلية البيانات المنظمة لبعض نتائج البحث المحسنة.",
-      },
-
-      {
-        id: "tool-10",
-        title: "Schema Markup Validator",
-        url: "https://validator.schema.org/",
-        note: "التحقق من صحة Schema Markup.",
-      },
-
-      {
-        id: "tool-11",
-        title: "GTmetrix",
-        url: "https://gtmetrix.com/",
-        note: "تحليل سرعة تحميل الصفحات وأسباب البطء.",
-      },
-
-      {
-        id: "tool-12",
-        title: "WebPageTest",
-        url: "https://www.webpagetest.org/",
-        note: "تحليل أداء الموقع من مواقع وأجهزة واتصالات مختلفة.",
-      },
-
-      {
-        id: "tool-13",
-        title: "Google Lighthouse",
-        url: "https://developer.chrome.com/docs/lighthouse/",
-        note: "تدقيق الأداء وإمكانية الوصول وأفضل ممارسات المواقع وSEO.",
-      },
-
-      {
-        id: "tool-14",
-        title: "Robots.txt Tester",
-        url: "https://technicalseo.com/tools/robots-txt/",
-        note: "اختبار قواعد Robots.txt ومدى السماح بالزحف.",
-      },
-
-      {
-        id: "tool-15",
-        title: "Redirect Checker",
-        url: "https://httpstatus.io/",
-        note: "فحص أكواد HTTP وسلاسل التحويلات.",
-      },
-
-      {
-        id: "tool-16",
-        title: "Mobile-Friendly Testing Alternatives",
-        url: "https://search.google.com/test/mobile-friendly",
-        note: "يمكن استخدام Lighthouse وChrome DevTools لمراجعة تجربة الموبايل، مع ملاحظة إيقاف أداة Mobile-Friendly Test القديمة.",
-      },
-
-      {
-        id: "tool-17",
-        title: "Cloudflare",
-        url: "https://www.cloudflare.com/",
-        note: "إدارة CDN وDNS وCaching وأداء الموقع وأمانه.",
-      },
-
-      {
-        id: "tool-18",
-        title: "Log File Analyzer",
-        url: "https://www.screamingfrog.co.uk/log-file-analyser/",
-        note: "تحليل ملفات سجلات الخادم ومراجعة نشاط برامج الزحف.",
-      },
-
-      {
-        id: "tool-19",
-        title: "Google URL Inspection",
-        url: "https://search.google.com/search-console/",
-        note: "فحص عنوان URL ومعرفة حالة الفهرسة وآخر عملية زحف.",
-      },
-
-      {
-        id: "tool-20",
-        title: "Google Search Status Dashboard",
-        url: "https://status.search.google.com/",
-        note: "متابعة حالة خدمات Google Search والتحديثات المعلنة.",
-      },
-
-      {
-        id: "tool-21",
-        title: "Chrome DevTools Network",
-        url: "https://developer.chrome.com/docs/devtools/network/",
-        note: "فحص طلبات الشبكة وأحجام الملفات وأوقات الاستجابة.",
-      },
-
-      {
-        id: "tool-22",
-        title: "W3C Validator",
-        url: "https://validator.w3.org/",
-        note: "فحص صحة بنية HTML واكتشاف أخطاء الترميز.",
-      },
-
-      {
-        id: "tool-23",
-        title: "XML Sitemap Validator",
-        url: "https://www.xml-sitemaps.com/validate-xml-sitemap.html",
-        note: "فحص صحة ملفات Sitemap وبنيتها.",
-      },
-
-      {
-        id: "tool-24",
-        title: "Google Tag Manager",
-        url: "https://tagmanager.google.com/",
-        note: "إدارة أكواد التتبع وأحداث القياس.",
-      },
-
-      {
-        id: "tool-25",
-        title: "Looker Studio",
-        url: "https://lookerstudio.google.com/",
-        note: "إنشاء تقارير ولوحات لمتابعة مؤشرات Technical SEO.",
-      },
-
-      {
-        id: "tool-26",
-        title: "GitHub",
-        url: "https://github.com/",
-        note: "إدارة الأكواد والتعاون مع فرق التطوير ومراجعة التغييرات التقنية.",
-      },
-
-      {
-        id: "tool-27",
-        title: "Google BigQuery",
-        url: "https://cloud.google.com/bigquery",
-        note: "تحليل مجموعات بيانات SEO الكبيرة وربط مصادر البيانات.",
-      },
-    ],
+      ai: [],
+    },
     /* -------------------------------------------------------
      * PRACTICE
      * التطبيق العملي والمشاريع
@@ -1169,6 +1331,559 @@
           note: "مقارنة الأداء التقني لمواقع أو نطاقات متعددة وتحديد المخاطر والفرص وأولويات العمل.",
         },
       ],
+
+      aiAssisted: {
+        research: {
+          title: "AI-Assisted Technical SEO Research",
+          description:
+            "استخدام AI في البحث عن المشكلات التقنية وفهم توثيق محركات البحث وتحليل بنية المواقع واكتشاف فرص التحسين.",
+          days: [
+            {
+              id: "tseo-ai-research-1",
+              title: "Technical SEO Documentation Research",
+              url: "https://developers.google.com/search/docs",
+              note: "استخدام AI لفهم توثيق Google Search Central والبحث عن أفضل الممارسات المتعلقة بالزحف والفهرسة وRendering وStructured Data.",
+            },
+            {
+              id: "tseo-ai-research-2",
+              title: "Competitor Technical Benchmarking",
+              url: "https://www.screamingfrog.co.uk/seo-spider/",
+              note: "مقارنة بنية المواقع المنافسة من حيث URL Structure وInternal Linking وMetadata وStatus Codes وSitemap لاكتشاف الفروق التقنية.",
+            },
+            {
+              id: "tseo-ai-research-3",
+              title: "Technical Issue Investigation",
+              url: "https://chatgpt.com/",
+              note: "تجهيز وصف المشكلة والأعراض والبيانات المتاحة، واستخدام AI لاقتراح الأسباب المحتملة وخطوات التحقق منها.",
+            },
+            {
+              id: "tseo-ai-research-4",
+              title: "JavaScript Rendering Research",
+              url: "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+              note: "البحث عن مشكلات JavaScript SEO المتعلقة بالمحتوى الذي يظهر بعد Rendering والروابط التي لا يمكن اكتشافها والاختلاف بين HTML الأولي والنهائي.",
+            },
+            {
+              id: "tseo-ai-research-5",
+              title: "Structured Data Documentation Research",
+              url: "https://schema.org/",
+              note: "البحث عن أنواع Schema المناسبة لكل صفحة وفهم Properties المطلوبة والعلاقات بين الكيانات قبل تنفيذ Structured Data.",
+            },
+            {
+              id: "tseo-ai-research-6",
+              title: "Technical SEO Change & Update Research",
+              url: "https://developers.google.com/search/updates",
+              note: "متابعة تحديثات توثيق Google Search والتغييرات المؤثرة على الزحف والفهرسة والبيانات المنظمة وتجربة الصفحة.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "AI-Assisted Technical SEO Analysis",
+          description:
+            "استخدام AI لتحليل نتائج Crawls وSearch Console وLogs وPerformance Data، واكتشاف الأنماط وتحديد أولويات الإصلاح.",
+          days: [
+            {
+              id: "tseo-ai-analysis-1",
+              title: "Crawl Data Analysis",
+              url: "https://www.screamingfrog.co.uk/seo-spider/",
+              note: "تحليل ملفات Crawl Export لاكتشاف الصفحات ذات Status Codes غير الطبيعية ومشكلات Metadata والروابط الداخلية والصفحات القابلة للفهرسة.",
+            },
+            {
+              id: "tseo-ai-analysis-2",
+              title: "Indexing Coverage Analysis",
+              url: "https://search.google.com/search-console/",
+              note: "تحليل بيانات Indexing وتقارير URL Inspection لاكتشاف أنماط الصفحات غير المفهرسة وربطها بإعدادات الموقع.",
+            },
+            {
+              id: "tseo-ai-analysis-3",
+              title: "Log File Analysis",
+              url: "https://www.screamingfrog.co.uk/log-file-analyser/",
+              note: "تحليل سجلات وصول Bots وتصنيف Googlebot Requests حسب URL وResponse Code وتكرار الزحف، واكتشاف الصفحات التي تستحوذ على Crawl Activity دون قيمة واضحة.",
+            },
+            {
+              id: "tseo-ai-analysis-4",
+              title: "Core Web Vitals Diagnosis",
+              url: "https://pagespeed.web.dev/",
+              note: "تحليل تقارير LCP وINP وCLS وبيانات Lighthouse لتحديد العناصر المسببة للمشكلة واقتراح اتجاهات التحسين.",
+            },
+            {
+              id: "tseo-ai-analysis-5",
+              title: "JavaScript SEO Diagnostics",
+              url: "https://developer.chrome.com/docs/devtools/",
+              note: "مقارنة HTML الأولي مع DOM بعد Rendering وفحص Console Errors والطلبات الفاشلة والمحتوى الذي لا يظهر لمحركات البحث.",
+            },
+            {
+              id: "tseo-ai-analysis-6",
+              title: "Redirect & Canonical Conflict Analysis",
+              url: "https://www.screamingfrog.co.uk/seo-spider/",
+              note: "تحليل سلاسل التحويلات والـ Redirect Loops وتعارضات Canonical ووجود روابط تشير إلى نسخ غير أساسية من الصفحات.",
+            },
+            {
+              id: "tseo-ai-analysis-7",
+              title: "Structured Data Validation Analysis",
+              url: "https://search.google.com/test/rich-results",
+              note: "تحليل أخطاء Structured Data والحقول الناقصة والاختلاف بين البيانات المنظمة والمحتوى الظاهر للمستخدم.",
+            },
+            {
+              id: "tseo-ai-analysis-8",
+              title: "Technical SEO Root Cause Analysis",
+              url: "https://chatgpt.com/",
+              note: "ربط نتائج Crawl وGSC وLogs وPerformance Metrics لتكوين فرضيات عن أسباب المشكلة، ثم تحديد الاختبارات اللازمة لإثبات السبب.",
+            },
+            {
+              id: "tseo-ai-analysis-9",
+              title: "Technical Issue Prioritization",
+              url: "https://www.atlassian.com/agile/project-management",
+              note: "تصنيف المشكلات حسب عدد الصفحات المتأثرة وتأثيرها المحتمل على الزحف والفهرسة وتجربة المستخدم وصعوبة الإصلاح.",
+            },
+          ],
+        },
+
+        production: {
+          title: "AI-Assisted Technical SEO Production",
+          description:
+            "استخدام AI في تجهيز مخرجات العمل التقني مثل Audit Reports وDeveloper Tickets وScripts وTest Cases ووثائق التنفيذ.",
+          days: [
+            {
+              id: "tseo-ai-production-1",
+              title: "Technical SEO Audit Report",
+              url: "https://chatgpt.com/",
+              note: "تحويل نتائج الفحص إلى تقرير منظم يحتوي على وصف المشكلة والأدلة والصفحات المتأثرة والأولوية والتوصية.",
+            },
+            {
+              id: "tseo-ai-production-2",
+              title: "Developer Ticket Writing",
+              url: "https://www.atlassian.com/software/jira",
+              note: "تحويل الملاحظات التقنية إلى Tickets واضحة تتضمن Problem Description وAffected URLs وExpected Behavior وAcceptance Criteria.",
+            },
+            {
+              id: "tseo-ai-production-3",
+              title: "Technical SEO Python Scripts",
+              url: "https://docs.python.org/3/",
+              note: "استخدام AI للمساعدة في كتابة Python Scripts لفحص Status Codes وRedirect Chains وCanonical URLs وXML Sitemaps.",
+            },
+            {
+              id: "tseo-ai-production-4",
+              title: "Technical SEO JavaScript Utilities",
+              url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+              note: "إنشاء Scripts مساعدة لمعالجة ملفات Crawl Exports واستخراج البيانات ومقارنة نتائج الفحص.",
+            },
+            {
+              id: "tseo-ai-production-5",
+              title: "Structured Data Generation",
+              url: "https://schema.org/",
+              note: "تجهيز مسودات JSON-LD بناءً على بيانات حقيقية من الصفحة، ثم التحقق من صحة Schema وعدم إضافة معلومات غير موجودة.",
+            },
+            {
+              id: "tseo-ai-production-6",
+              title: "XML Sitemap Quality Checks",
+              url: "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+              note: "إنشاء قواعد فحص تساعد على اكتشاف الروابط غير الصحيحة والصفحات غير القابلة للفهرسة والتكرارات داخل Sitemap.",
+            },
+            {
+              id: "tseo-ai-production-7",
+              title: "Technical SEO Testing Checklist",
+              url: "https://developer.chrome.com/docs/devtools/",
+              note: "إعداد Checklists لاختبار الإصلاحات قبل وبعد Deployment، تشمل Indexability وCanonical وRedirects وRendering وMobile Experience.",
+            },
+            {
+              id: "tseo-ai-production-8",
+              title: "Technical SEO Documentation",
+              url: "https://www.notion.so/",
+              note: "توثيق المشكلات والحلول والإعدادات التقنية ومتطلبات المطورين ونتائج الاختبارات لضمان سهولة المتابعة.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "AI-Assisted Technical SEO Automation",
+          description:
+            "إنشاء Workflows وScripts لمراقبة الحالة التقنية للموقع واكتشاف المشكلات وإرسال التنبيهات وتجهيز تقارير دورية.",
+          days: [
+            {
+              id: "tseo-ai-automation-1",
+              title: "Automated Website Crawl Monitoring",
+              url: "https://www.screamingfrog.co.uk/seo-spider/",
+              note: "جدولة عمليات Crawl دورية ومقارنة النتائج لاكتشاف ظهور أخطاء جديدة أو زيادة عدد الصفحات المتأثرة.",
+            },
+            {
+              id: "tseo-ai-automation-2",
+              title: "Broken Links Monitoring",
+              url: "https://n8n.io/",
+              note: "إنشاء Workflow يفحص الروابط بصورة دورية ويجمع الروابط المعطلة ويحدد الصفحات التي تحتوي عليها ويرسل تقريرًا للفريق.",
+            },
+            {
+              id: "tseo-ai-automation-3",
+              title: "Sitemap Validation Workflow",
+              url: "https://www.make.com/",
+              note: "فحص XML Sitemap دوريًا لاكتشاف الروابط غير المتاحة والتكرارات والصفحات التي لا ينبغي إدراجها.",
+            },
+            {
+              id: "tseo-ai-automation-4",
+              title: "Indexing Anomaly Alerts",
+              url: "https://developers.google.com/webmaster-tools",
+              note: "استخدام بيانات Search Console المتاحة لاكتشاف التغيرات غير المعتادة في مؤشرات الفهرسة والنقرات وإرسال تنبيه للفريق.",
+            },
+            {
+              id: "tseo-ai-automation-5",
+              title: "Core Web Vitals Monitoring",
+              url: "https://pagespeed.web.dev/",
+              note: "تنظيم متابعة بيانات الأداء للصفحات المهمة وتسجيل التغيرات التي تستدعي التحقيق، مع التمييز بين بيانات المستخدمين الفعلية ونتائج الاختبارات المعملية.",
+            },
+            {
+              id: "tseo-ai-automation-6",
+              title: "Technical SEO Deployment Monitoring",
+              url: "https://github.com/",
+              note: "ربط عمليات Deployment بفحوصات آلية للتأكد من عدم حدوث تغييرات غير مقصودة في Robots وCanonical وStatus Codes وSitemap.",
+            },
+            {
+              id: "tseo-ai-automation-7",
+              title: "Automated Technical SEO Reporting",
+              url: "https://lookerstudio.google.com/",
+              note: "تجميع المؤشرات والنتائج من مصادر البيانات المتاحة وعرضها في Dashboard لمتابعة المشكلات وحالة الإصلاح.",
+            },
+            {
+              id: "tseo-ai-automation-8",
+              title: "Developer Issue Workflow",
+              url: "https://www.atlassian.com/software/jira",
+              note: "إنشاء Tickets تلقائيًا من نتائج الفحص وفق قواعد محددة، وإرفاق الأدلة والروابط ومتابعة حالة التنفيذ.",
+            },
+          ],
+        },
+
+        appBuilder: {
+          title: "AI Technical SEO App Building",
+          description:
+            "استخدام AI App Builders لإنشاء أدوات داخلية تساعد Technical SEO Specialist في الفحص والتحليل وإدارة المشكلات.",
+          days: [
+            {
+              id: "tseo-ai-app-1",
+              title: "Technical SEO Audit Dashboard",
+              url: "https://lovable.dev/",
+              note: "بناء Dashboard يستقبل Crawl Exports ويعرض المشكلات حسب النوع والأولوية وعدد الصفحات المتأثرة.",
+            },
+            {
+              id: "tseo-ai-app-2",
+              title: "URL Inspection Analyzer",
+              url: "https://bolt.new/",
+              note: "إنشاء أداة لتنظيم بيانات URLs ومقارنة حالة الفهرسة وCanonical وHTTP Status والصفحات التي تحتاج إلى مراجعة.",
+            },
+            {
+              id: "tseo-ai-app-3",
+              title: "Redirect Chain Checker",
+              url: "https://replit.com/",
+              note: "بناء أداة تفحص قائمة URLs وتعرض مسار التحويلات والـ Redirect Loops والوجهة النهائية.",
+            },
+            {
+              id: "tseo-ai-app-4",
+              title: "XML Sitemap Validator",
+              url: "https://lovable.dev/",
+              note: "إنشاء أداة تستقبل Sitemap وتفحص الروابط وحالة الاستجابة والتكرارات ومشكلات الإدراج.",
+            },
+            {
+              id: "tseo-ai-app-5",
+              title: "Technical SEO Ticket Generator",
+              url: "https://bolt.new/",
+              note: "تطوير أداة تحول نتائج Audit إلى Developer Tickets تشمل وصف المشكلة والأدلة والأولوية ومعايير قبول الإصلاح.",
+            },
+            {
+              id: "tseo-ai-app-6",
+              title: "Technical SEO Monitoring Center",
+              url: "https://replit.com/",
+              note: "إنشاء واجهة تجمع نتائج الفحوصات الدورية والتنبيهات وسجل التغييرات وحالة المشكلات التقنية.",
+            },
+            {
+              id: "tseo-ai-app-7",
+              title: "Core Web Vitals Issue Tracker",
+              url: "https://lovable.dev/",
+              note: "بناء أداة لمتابعة الصفحات المتأثرة ومؤشرات LCP وINP وCLS وتسجيل الإصلاحات ونتائج إعادة الاختبار.",
+            },
+          ],
+        },
+      },
+
+      aiAgent: {
+        singleAgent: {
+          title: "AI Technical SEO Specialist Agent",
+          description:
+            "وكيل متخصص ينفذ مهام الفحص والتحليل والتوثيق التقني، ويستطيع اقتراح الإصلاحات وتجهيز تقارير المطورين بناءً على البيانات والصلاحيات المتاحة.",
+          days: [
+            {
+              id: "tseo-agent-single-1",
+              title: "Technical SEO Audit Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "يحلل نتائج Crawl Export ويكتشف المشكلات التقنية ويصنفها حسب النوع والأولوية والصفحات المتأثرة.",
+            },
+            {
+              id: "tseo-agent-single-2",
+              title: "Indexing Investigation Agent",
+              url: "https://search.google.com/search-console/",
+              note: "يحلل بيانات Search Console وURL Inspection المتاحة ويبحث عن الأنماط المرتبطة بمشكلات الفهرسة.",
+            },
+            {
+              id: "tseo-agent-single-3",
+              title: "Crawl & Log Analysis Agent",
+              url: "https://www.screamingfrog.co.uk/log-file-analyser/",
+              note: "يفحص Crawl Data وLog Files ويحدد سلوك Bots والصفحات التي تتلقى طلبات زحف غير ضرورية.",
+            },
+            {
+              id: "tseo-agent-single-4",
+              title: "Core Web Vitals Diagnosis Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "يحلل تقارير الأداء ويشرح المشكلات المحتملة وراء LCP وINP وCLS ويجهز توصيات قابلة للتحقق.",
+            },
+            {
+              id: "tseo-agent-single-5",
+              title: "JavaScript SEO Investigation Agent",
+              url: "https://developer.chrome.com/docs/devtools/",
+              note: "يساعد في مقارنة HTML وRendered DOM وتحليل Console Errors ومشكلات Rendering والروابط والمحتوى.",
+            },
+            {
+              id: "tseo-agent-single-6",
+              title: "Schema Validation Agent",
+              url: "https://validator.schema.org/",
+              note: "يراجع Structured Data ويصنف الأخطاء والحقول الناقصة ويقارن البيانات المنظمة بالمعلومات الظاهرة على الصفحة.",
+            },
+            {
+              id: "tseo-agent-single-7",
+              title: "Technical SEO Developer Assistant",
+              url: "https://github.com/",
+              note: "يحول المشكلات إلى Developer Tickets ويقترح Test Cases وAcceptance Criteria تساعد فريق التطوير على تنفيذ الإصلاح.",
+            },
+            {
+              id: "tseo-agent-single-8",
+              title: "Technical SEO Monitoring Agent",
+              url: "https://n8n.io/",
+              note: "يتابع نتائج الفحوصات الدورية ويرصد التغيرات غير الطبيعية ويرسل تنبيهات عند اكتشاف مشكلات جديدة.",
+            },
+            {
+              id: "tseo-agent-single-9",
+              title: "Technical SEO Reporting Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "يجمع نتائج الفحص والتحليل والإصلاحات في تقرير يوضح المشكلات المفتوحة والمغلقة والمخاطر والتوصيات.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "Multi-Agent Technical SEO Engineering Team",
+          description:
+            "مجموعة وكلاء متخصصين يتعاونون لتنفيذ دورة Technical SEO من الفحص والتشخيص إلى تجهيز الإصلاحات واختبارها ومراقبتها. يحتاج كل وكيل إلى مصادر بيانات وتكاملات وصلاحيات محددة.",
+          agents: {
+            crawlAudit: {
+              title: "Technical Crawl Audit Agent",
+              description:
+                "مسؤول عن تحليل نتائج الزحف واكتشاف مشكلات بنية الموقع والروابط.",
+              days: [
+                {
+                  id: "tseo-agent-multi-crawl-1",
+                  title: "Website Crawl Analysis",
+                  url: "https://www.screamingfrog.co.uk/seo-spider/",
+                  note: "تحليل نتائج Crawl واستخراج Status Codes وMetadata وCanonical وInternal Links والصفحات غير القابلة للفهرسة.",
+                },
+                {
+                  id: "tseo-agent-multi-crawl-2",
+                  title: "Technical Issue Classification",
+                  url: "https://platform.openai.com/docs/",
+                  note: "تصنيف المشكلات حسب النوع والتكرار والصفحات المتأثرة وتأثيرها المحتمل على أداء البحث.",
+                },
+              ],
+            },
+
+            indexing: {
+              title: "Indexing & Crawlability Agent",
+              description:
+                "مسؤول عن فحص قابلية الزحف والفهرسة وتحليل بيانات Google Search Console.",
+              days: [
+                {
+                  id: "tseo-agent-multi-indexing-1",
+                  title: "Indexing Status Investigation",
+                  url: "https://search.google.com/search-console/",
+                  note: "تحليل حالات الفهرسة وبيانات URL Inspection واكتشاف الأنماط التي تحتاج إلى مراجعة.",
+                },
+                {
+                  id: "tseo-agent-multi-indexing-2",
+                  title: "Robots & Sitemap Validation",
+                  url: "https://developers.google.com/search/docs/crawling-indexing",
+                  note: "فحص Robots.txt وXML Sitemap ومقارنة قواعد الزحف مع الصفحات التي ينبغي أن تكون متاحة لمحركات البحث.",
+                },
+              ],
+            },
+
+            performance: {
+              title: "Core Web Vitals Agent",
+              description:
+                "مسؤول عن تحليل أداء الصفحات وتجربة المستخدم ومؤشرات Core Web Vitals.",
+              days: [
+                {
+                  id: "tseo-agent-multi-performance-1",
+                  title: "Performance Data Analysis",
+                  url: "https://pagespeed.web.dev/",
+                  note: "تحليل نتائج PageSpeed Insights وتقارير Lighthouse وتحديد العناصر التي تؤثر على الأداء.",
+                },
+                {
+                  id: "tseo-agent-multi-performance-2",
+                  title: "Performance Optimization Recommendations",
+                  url: "https://web.dev/articles/vitals",
+                  note: "تجهيز توصيات تحسين LCP وINP وCLS وتحديد الاختبارات المطلوبة للتحقق من نتائج الإصلاح.",
+                },
+              ],
+            },
+
+            javascript: {
+              title: "JavaScript SEO Agent",
+              description:
+                "مسؤول عن فحص Rendering ومشكلات JavaScript التي قد تؤثر على اكتشاف المحتوى والروابط.",
+              days: [
+                {
+                  id: "tseo-agent-multi-js-1",
+                  title: "Rendered HTML Inspection",
+                  url: "https://developer.chrome.com/docs/devtools/",
+                  note: "مقارنة HTML الأولي مع DOM بعد Rendering واكتشاف المحتوى والروابط التي لا تظهر بالشكل المتوقع.",
+                },
+                {
+                  id: "tseo-agent-multi-js-2",
+                  title: "JavaScript SEO Issue Reporting",
+                  url: "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+                  note: "تجهيز تقرير بالمشكلات المتعلقة بالRendering والروابط والبيانات المطلوبة من فريق Frontend.",
+                },
+              ],
+            },
+
+            structuredData: {
+              title: "Structured Data Agent",
+              description:
+                "مسؤول عن مراجعة Schema وJSON-LD والتحقق من توافق البيانات المنظمة مع محتوى الصفحات.",
+              days: [
+                {
+                  id: "tseo-agent-multi-schema-1",
+                  title: "Schema Markup Inspection",
+                  url: "https://validator.schema.org/",
+                  note: "فحص أنواع Schema والخصائص والعلاقات واكتشاف الأخطاء والحقول الناقصة.",
+                },
+                {
+                  id: "tseo-agent-multi-schema-2",
+                  title: "Structured Data Quality Review",
+                  url: "https://search.google.com/test/rich-results",
+                  note: "مراجعة أهلية البيانات المنظمة لنتائج البحث المدعومة ومطابقة المعلومات مع محتوى الصفحة.",
+                },
+              ],
+            },
+
+            logAnalysis: {
+              title: "Log File Analysis Agent",
+              description:
+                "مسؤول عن تحليل سجلات الخادم وفهم سلوك محركات البحث أثناء الزحف.",
+              days: [
+                {
+                  id: "tseo-agent-multi-logs-1",
+                  title: "Googlebot Log Analysis",
+                  url: "https://www.screamingfrog.co.uk/log-file-analyser/",
+                  note: "تحليل طلبات Googlebot والصفحات التي يزحف إليها وأكواد الاستجابة وتكرار الطلبات.",
+                },
+                {
+                  id: "tseo-agent-multi-logs-2",
+                  title: "Crawl Behavior Insights",
+                  url: "https://platform.openai.com/docs/",
+                  note: "استخراج الأنماط من Log Data وتحديد الصفحات التي تستحق المراجعة ومواطن الهدر المحتملة في الزحف.",
+                },
+              ],
+            },
+
+            migration: {
+              title: "Website Migration Agent",
+              description:
+                "مسؤول عن تجهيز ومراجعة بيانات وخطط Website Migration قبل وبعد النقل.",
+              days: [
+                {
+                  id: "tseo-agent-multi-migration-1",
+                  title: "URL Mapping Preparation",
+                  url: "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+                  note: "مقارنة الروابط القديمة والجديدة وتجهيز URL Mapping واقتراح وجهات التحويل المناسبة.",
+                },
+                {
+                  id: "tseo-agent-multi-migration-2",
+                  title: "Migration Validation",
+                  url: "https://www.screamingfrog.co.uk/seo-spider/",
+                  note: "فحص Redirects وCanonical وSitemap وStatus Codes بعد النقل ومقارنة النتائج بخطة Migration.",
+                },
+              ],
+            },
+
+            developerSupport: {
+              title: "Technical SEO Developer Support Agent",
+              description:
+                "مسؤول عن تحويل نتائج الفحص إلى متطلبات واضحة واختبارات لفريق التطوير.",
+              days: [
+                {
+                  id: "tseo-agent-multi-dev-1",
+                  title: "Developer Requirements Generation",
+                  url: "https://www.atlassian.com/software/jira",
+                  note: "إنشاء Technical Tickets تتضمن المشكلة والأدلة والصفحات المتأثرة والسلوك المتوقع.",
+                },
+                {
+                  id: "tseo-agent-multi-dev-2",
+                  title: "Technical SEO Test Case Preparation",
+                  url: "https://github.com/",
+                  note: "إعداد Test Cases للتحقق من الإصلاحات قبل وبعد Deployment، مع تحديد النتائج المتوقعة.",
+                },
+              ],
+            },
+
+            monitoring: {
+              title: "Technical SEO Monitoring Agent",
+              description:
+                "مسؤول عن متابعة الحالة التقنية واكتشاف التغيرات والمشكلات الجديدة.",
+              days: [
+                {
+                  id: "tseo-agent-multi-monitoring-1",
+                  title: "Technical Health Monitoring",
+                  url: "https://n8n.io/",
+                  note: "متابعة نتائج الفحوصات المجدولة واكتشاف التغيرات في الأخطاء والروابط وحالة الصفحات.",
+                },
+                {
+                  id: "tseo-agent-multi-monitoring-2",
+                  title: "Deployment Change Detection",
+                  url: "https://github.com/",
+                  note: "مقارنة نتائج الفحص قبل وبعد Deployment والتنبيه عند ظهور تغييرات تقنية غير متوقعة.",
+                },
+              ],
+            },
+
+            supervisor: {
+              title: "Technical SEO Supervisor Agent",
+              description:
+                "الوكيل المنسق الذي يجمع مخرجات الوكلاء ويجهز صورة موحدة عن الحالة التقنية للموقع.",
+              days: [
+                {
+                  id: "tseo-agent-multi-supervisor-1",
+                  title: "Technical Agent Coordination",
+                  url: "https://n8n.io/",
+                  note: "توزيع مهام الفحص والتحليل على الوكلاء المتخصصين ومتابعة اكتمال التقارير والأدلة.",
+                },
+                {
+                  id: "tseo-agent-multi-supervisor-2",
+                  title: "Technical Findings Consolidation",
+                  url: "https://platform.openai.com/docs/",
+                  note: "دمج نتائج الزحف والفهرسة والأداء والـ Logs في تقرير موحد وإزالة التكرار بين المشكلات.",
+                },
+                {
+                  id: "tseo-agent-multi-supervisor-3",
+                  title: "Technical SEO Priority & Roadmap",
+                  url: "https://www.atlassian.com/agile/project-management",
+                  note: "ترتيب المشكلات حسب التأثير والمخاطر والجهد المطلوب وتجهيز Roadmap بالتنسيق مع فريق التطوير.",
+                },
+                {
+                  id: "tseo-agent-multi-supervisor-4",
+                  title: "Technical SEO Final Review",
+                  url: "https://chatgpt.com/",
+                  note: "مراجعة الأدلة والتوصيات والتأكد من عدم تحويل فرضية غير مثبتة إلى مشكلة مؤكدة قبل عرض التقرير على المسؤول.",
+                },
+              ],
+            },
+          },
+        },
+      },
     },
 
     /* -------------------------------------------------------

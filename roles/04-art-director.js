@@ -452,287 +452,366 @@
      * الأدوات والمنصات التقنية والإبداعية
      * ----------------------------------------------------- */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "Adobe Photoshop",
-        url: "https://www.adobe.com/products/photoshop.html",
-        note: "معالجة الصور والتصميم الإعلاني والـ Compositing وتعديل الألوان وإنشاء Key Visuals.",
-      },
+    tools: {
+      beforeSoftware: [
+        {
+          id: "before-1",
+          title: "Hand-Drawn Sketches",
+          year: "قبل انتشار التصميم الرقمي",
+          url: "",
+          note: "رسم الأفكار الأولية للشعارات والإعلانات وتكوينات الصور وتوزيع العناصر على الورق، قبل تحويل الفكرة إلى تصميم نهائي.",
+        },
+        {
+          id: "before-2",
+          title: "Paste-Up and Manual Layout",
+          year: "منتصف القرن العشرين",
+          url: "",
+          note: "ترتيب الصور والعناوين والنصوص يدويًا باستخدام القص واللصق على لوحات التصميم، لتجهيز صفحات المجلات والإعلانات والمطبوعات قبل الطباعة.",
+        },
+        {
+          id: "before-3",
+          title: "Physical Moodboards",
+          year: "منتصف القرن العشرين",
+          url: "",
+          note: "تجميع الصور والخامات والألوان والخطوط والمراجع المطبوعة في لوحة مادية لتحديد الاتجاه البصري للمشروع وتوحيد رؤيته مع فريق العمل والعميل.",
+        },
+        {
+          id: "before-4",
+          title: "Color Swatches and Pantone Guides",
+          year: "منذ منتصف القرن العشرين",
+          url: "",
+          note: "استخدام عينات الألوان المطبوعة وأدلة الألوان لمقارنة الدرجات اللونية وتحديد الألوان المناسبة للهوية البصرية وضمان اتساقها أثناء الطباعة.",
+        },
+        {
+          id: "before-5",
+          title: "Storyboard and Shot Planning",
+          year: "القرن العشرين",
+          url: "",
+          note: "رسم المشاهد وتسلسل اللقطات وتحديد زوايا التصوير والإضاءة وحركة العناصر قبل تنفيذ الإعلان أو الفيديو مع فريق التصوير والإنتاج.",
+        },
+        {
+          id: "before-6",
+          title: "Art Direction Photography",
+          year: "القرن العشرين",
+          url: "",
+          note: "توجيه جلسات التصوير من خلال تحديد الـ Composition والـ Lighting والـ Props والخلفيات ووضع المنتجات وتعبيرات الأشخاص بما يخدم الفكرة الإعلانية.",
+        },
+      ],
 
-      {
-        id: "tool-2",
-        title: "Adobe Illustrator",
-        url: "https://www.adobe.com/products/illustrator.html",
-        note: "تصميم الشعارات والرسوم المتجهة والأيقونات والعناصر البصرية والهوية التجارية.",
-      },
+      beforeAI: [
+        {
+          id: "tool-1",
+          title: "Adobe Illustrator",
+          year: 1987,
+          url: "https://www.adobe.com/products/illustrator.html",
+          note: "تصميم الشعارات والرسوم المتجهة والأيقونات والعناصر البصرية والهوية التجارية، وتجهيز الملفات القابلة للتكبير والطباعة.",
+        },
+        {
+          id: "tool-2",
+          title: "Adobe Photoshop",
+          year: 1990,
+          url: "https://www.adobe.com/products/photoshop.html",
+          note: "معالجة الصور والتصميم الإعلاني والـ Compositing وتعديل الألوان وإنشاء Key Visuals وتنفيذ Photo Manipulation.",
+        },
+        {
+          id: "tool-3",
+          title: "Cinema 4D",
+          year: 1990,
+          url: "https://www.maxon.net/en/cinema-4d",
+          note: "إنشاء مشاهد وتصميمات ثلاثية الأبعاد وإعلانات المنتجات والـ Motion Graphics والـ 3D Visuals.",
+        },
+        {
+          id: "tool-4",
+          title: "Adobe Premiere Pro",
+          year: 1991,
+          url: "https://www.adobe.com/products/premiere.html",
+          note: "مونتاج الفيديوهات الإعلانية وتحرير المشاهد وتنظيم اللقطات والصوت وإنتاج النسخ النهائية للحملات المرئية.",
+        },
+        {
+          id: "tool-5",
+          title: "Adobe After Effects",
+          year: 1993,
+          url: "https://www.adobe.com/products/aftereffects.html",
+          note: "إنشاء Motion Graphics والأنيميشن والمؤثرات البصرية وتحريك العناصر وتنفيذ الإعلانات المتحركة.",
+        },
+        {
+          id: "tool-6",
+          title: "Blender",
+          year: 1994,
+          url: "https://www.blender.org/",
+          note: "إنشاء المشاهد ثلاثية الأبعاد وتصميم المنتجات والخامات والإضاءة والأنيميشن والرندرة للإعلانات والمشروعات البصرية.",
+        },
+        {
+          id: "tool-7",
+          title: "SketchUp",
+          year: 2000,
+          url: "https://www.sketchup.com/",
+          note: "إنشاء النماذج ثلاثية الأبعاد والتصورات المكانية والديكورات والبيئات المستخدمة في تخطيط المشاهد والتصوير.",
+        },
+        {
+          id: "tool-8",
+          title: "Shutterstock",
+          year: 2003,
+          url: "https://www.shutterstock.com/",
+          note: "البحث عن الصور والفيديوهات والرسوم التوضيحية والموارد المرئية المرخصة لاستخدامها في الحملات والمشروعات الإبداعية.",
+        },
+        {
+          id: "tool-9",
+          title: "Behance",
+          year: 2006,
+          url: "https://www.behance.net/",
+          note: "استعراض الأعمال الاحترافية ودراسة Creative Projects وبناء Portfolio وعرض المشروعات الإبداعية والهوية البصرية.",
+        },
+        {
+          id: "tool-10",
+          title: "Adobe Color",
+          year: 2006,
+          url: "https://color.adobe.com/",
+          note: "إنشاء لوحات الألوان واكتشاف التناسقات اللونية واستخراج الألوان من الصور وتحديد Color Palettes للمشروعات.",
+        },
+        {
+          id: "tool-11",
+          title: "Adobe Lightroom",
+          year: 2007,
+          url: "https://www.adobe.com/products/photoshop-lightroom.html",
+          note: "معالجة الصور وتعديل الإضاءة والألوان وتوحيد المعالجة البصرية للصور المستخدمة في الحملات والهوية الإعلانية.",
+        },
+        {
+          id: "tool-12",
+          title: "Dropbox",
+          year: 2007,
+          url: "https://www.dropbox.com/",
+          note: "تخزين ومشاركة ملفات التصميم والصور والفيديوهات وتنظيم أصول المشروعات بين أعضاء فريق الإبداع والإنتاج.",
+        },
+        {
+          id: "tool-13",
+          title: "Asana",
+          year: 2008,
+          url: "https://asana.com/",
+          note: "إدارة المشروعات الإبداعية وتوزيع المهام ومتابعة مراحل التنفيذ والمراجعة والاعتماد ومواعيد التسليم.",
+        },
+        {
+          id: "tool-14",
+          title: "Dribbble",
+          year: 2009,
+          url: "https://dribbble.com/",
+          note: "اكتشاف اتجاهات التصميم والعناصر البصرية والأعمال الإبداعية ومراجعة أساليب تنفيذ التصميمات والواجهات.",
+        },
+        {
+          id: "tool-15",
+          title: "Google Fonts",
+          year: 2010,
+          url: "https://fonts.google.com/",
+          note: "البحث عن الخطوط العربية والإنجليزية واختيار Typography مناسب لشخصية العلامة التجارية والحملات الإعلانية.",
+        },
+        {
+          id: "tool-16",
+          title: "Pinterest",
+          year: 2010,
+          url: "https://www.pinterest.com/",
+          note: "البحث عن الإلهام البصري وتجميع المراجع والصور وإنشاء Moodboards لتحديد الاتجاه الفني للمشروعات.",
+        },
+        {
+          id: "tool-17",
+          title: "Freepik",
+          year: 2010,
+          url: "https://www.freepik.com/",
+          note: "الوصول إلى الصور والرسوم المتجهة والموكابس والموارد البصرية، مع مراجعة تراخيص الاستخدام قبل إدراجها في المشروعات التجارية.",
+        },
+        {
+          id: "tool-18",
+          title: "Procreate",
+          year: 2011,
+          url: "https://procreate.com/",
+          note: "الرسم الرقمي وإنشاء الاسكتشات والرسوم التوضيحية والمفاهيم الإبداعية باستخدام أدوات الرسم على الأجهزة اللوحية.",
+        },
+        {
+          id: "tool-19",
+          title: "Miro",
+          year: 2011,
+          url: "https://miro.com/",
+          note: "العصف الذهني وتنظيم الأفكار وتطوير المفاهيم الإبداعية والتعاون مع الفريق من خلال لوحات العمل المرئية.",
+        },
+        {
+          id: "tool-20",
+          title: "Trello",
+          year: 2011,
+          url: "https://trello.com/",
+          note: "تنظيم مهام فريق التصميم ومتابعة مراحل الإنتاج والمراجعة والاعتماد باستخدام Boards وCards.",
+        },
+        {
+          id: "tool-21",
+          title: "Placeit",
+          year: 2012,
+          url: "https://placeit.net/",
+          note: "إنشاء Mockups للمنتجات والملابس والتصميمات والعروض المرئية لعرض الهوية البصرية في تطبيقات واقعية.",
+        },
+        {
+          id: "tool-22",
+          title: "Google Drive",
+          year: 2012,
+          url: "https://drive.google.com/",
+          note: "إدارة ومشاركة ملفات المشروعات الإبداعية والعروض التقديمية والمستندات وتنظيم الوصول إلى ملفات الفريق.",
+        },
+        {
+          id: "tool-23",
+          title: "Canva",
+          year: 2013,
+          url: "https://www.canva.com/",
+          note: "إنشاء التصميمات والعروض التقديمية والمواد التسويقية ومحتوى السوشيال ميديا، ومراجعة الأفكار والتصميمات بسرعة.",
+        },
+        {
+          id: "tool-24",
+          title: "Unsplash",
+          year: 2013,
+          url: "https://unsplash.com/",
+          note: "اكتشاف الصور الفوتوغرافية عالية الجودة لاستخدامها في المراجع البصرية والـ Moodboards والمشروعات وفق شروط الترخيص.",
+        },
+        {
+          id: "tool-25",
+          title: "Pexels",
+          year: 2014,
+          url: "https://www.pexels.com/",
+          note: "الوصول إلى الصور والفيديوهات المجانية للاستخدام في المراجع والمشروعات الإبداعية وفق شروط المنصة.",
+        },
+        {
+          id: "tool-26",
+          title: "Coolors",
+          year: 2014,
+          url: "https://coolors.co/",
+          note: "توليد لوحات ألوان متناسقة واختبار تركيبات لونية للمشروعات والهويات البصرية والحملات الإعلانية.",
+        },
+        {
+          id: "tool-27",
+          title: "Frame.io",
+          year: 2014,
+          url: "https://frame.io/",
+          note: "مراجعة الفيديوهات والمشروعات المرئية ومشاركة الملاحظات والتعليقات على اللقطات مع فرق الإنتاج والمونتاج.",
+        },
+        {
+          id: "tool-28",
+          title: "ArtStation",
+          year: 2014,
+          url: "https://www.artstation.com/",
+          note: "اكتشاف أعمال الفنانين ومصممي الشخصيات والبيئات ثلاثية الأبعاد والفنون الرقمية ودراسة أساليب الإنتاج البصري.",
+        },
+        {
+          id: "tool-29",
+          title: "Mockup World",
+          year: 2015,
+          url: "https://www.mockupworld.co/",
+          note: "الحصول على Mockups لعرض الشعارات والهويات البصرية والتصميمات على تطبيقات ومنتجات وبيئات واقعية.",
+        },
+        {
+          id: "tool-30",
+          title: "Figma",
+          year: 2016,
+          url: "https://www.figma.com/",
+          note: "تصميم الواجهات والأنظمة البصرية والعروض التقديمية والتعاون مع فرق التصميم والتسويق ومراجعة النماذج.",
+        },
+        {
+          id: "tool-31",
+          title: "Envato Elements",
+          year: 2016,
+          url: "https://elements.envato.com/",
+          note: "الحصول على قوالب التصميم والفيديو والصور والخطوط والموارد الإبداعية لتسريع مراحل الإنتاج.",
+        },
+        {
+          id: "tool-32",
+          title: "Notion",
+          year: 2016,
+          url: "https://www.notion.com/",
+          note: "إدارة Creative Briefs وتوثيق الأفكار والمراجع وخطط العمل ومتابعة المشروعات والمهام الإبداعية.",
+        },
+        {
+          id: "tool-33",
+          title: "Milanote",
+          year: 2017,
+          url: "https://milanote.com/",
+          note: "تنظيم الأفكار والمراجع والصور والـ Moodboards والتخطيط للمشروعات الإبداعية في لوحات مرئية.",
+        },
+        {
+          id: "tool-34",
+          title: "LottieFiles",
+          year: 2017,
+          url: "https://lottiefiles.com/",
+          note: "استكشاف وإدارة ملفات الأنيميشن واستخدام الرسوم المتحركة في المشروعات الرقمية والإعلانات والواجهات.",
+        },
+        {
+          id: "tool-35",
+          title: "Eagle",
+          year: 2017,
+          url: "https://eagle.cool/",
+          note: "تنظيم مكتبات الصور والمراجع البصرية والخطوط والملفات الإبداعية، وتصنيفها لتسهيل الرجوع إليها أثناء تطوير الأفكار.",
+        },
+        {
+          id: "tool-36",
+          title: "Fontshare",
+          year: 2021,
+          url: "https://www.fontshare.com/",
+          note: "اكتشاف خطوط احترافية واستخدامها في التصميمات والهويات البصرية مع مراجعة شروط وتراخيص الاستخدام.",
+        },
+      ],
 
-      {
-        id: "tool-3",
-        title: "Adobe InDesign",
-        url: "https://www.adobe.com/products/indesign.html",
-        note: "تصميم المجلات والكتالوجات والبروشورات والمطبوعات والمواد التحريرية.",
-      },
-
-      {
-        id: "tool-4",
-        title: "Adobe After Effects",
-        url: "https://www.adobe.com/products/aftereffects.html",
-        note: "إنشاء Motion Graphics والأنيميشن والمؤثرات البصرية والإعلانات المتحركة.",
-      },
-
-      {
-        id: "tool-5",
-        title: "Adobe Premiere Pro",
-        url: "https://www.adobe.com/products/premiere.html",
-        note: "مونتاج الفيديوهات الإعلانية وتحرير المشاهد وتنفيذ المحتوى المرئي.",
-      },
-
-      {
-        id: "tool-6",
-        title: "Adobe Lightroom",
-        url: "https://www.adobe.com/products/photoshop-lightroom.html",
-        note: "معالجة الصور وتعديل الإضاءة والألوان وتوحيد المعالجة البصرية للصور.",
-      },
-
-      {
-        id: "tool-7",
-        title: "Adobe Firefly",
-        url: "https://www.adobe.com/products/firefly.html",
-        note: "توليد وتطوير الأفكار البصرية واستخدام أدوات الذكاء الاصطناعي في الإنتاج الإبداعي.",
-      },
-
-      {
-        id: "tool-8",
-        title: "Figma",
-        url: "https://www.figma.com/",
-        note: "تصميم الواجهات والعروض التقديمية والأنظمة البصرية والتعاون مع فرق التصميم.",
-      },
-
-      {
-        id: "tool-9",
-        title: "Canva",
-        url: "https://www.canva.com/",
-        note: "إنشاء التصميمات والعروض التقديمية والمواد التسويقية ومحتوى السوشيال ميديا.",
-      },
-
-      {
-        id: "tool-10",
-        title: "Blender",
-        url: "https://www.blender.org/",
-        note: "إنشاء المشاهد ثلاثية الأبعاد وتصميم المنتجات والخامات والإضاءة والرندرة.",
-      },
-
-      {
-        id: "tool-11",
-        title: "Cinema 4D",
-        url: "https://www.maxon.net/en/cinema-4d",
-        note: "تنفيذ تصميمات 3D وMotion Graphics والمشاهد الإعلانية ثلاثية الأبعاد.",
-      },
-
-      {
-        id: "tool-12",
-        title: "SketchUp",
-        url: "https://www.sketchup.com/",
-        note: "إنشاء النماذج ثلاثية الأبعاد والتصورات المكانية والديكورات والبيئات البصرية.",
-      },
-
-      {
-        id: "tool-13",
-        title: "Procreate",
-        url: "https://procreate.com/",
-        note: "الرسم الرقمي وإنشاء الرسوم التوضيحية والاسكتشات والمفاهيم الإبداعية.",
-      },
-
-      {
-        id: "tool-14",
-        title: "Midjourney",
-        url: "https://www.midjourney.com/",
-        note: "استكشاف المفاهيم البصرية وتوليد الصور المرجعية والأفكار الإبداعية.",
-      },
-
-      {
-        id: "tool-15",
-        title: "ChatGPT",
-        url: "https://chatgpt.com/",
-        note: "المساعدة في تطوير الأفكار الإبداعية وتحليل الـ Brief وبناء المفاهيم وكتابة Prompts.",
-      },
-
-      {
-        id: "tool-16",
-        title: "Pinterest",
-        url: "https://www.pinterest.com/",
-        note: "البحث عن الإلهام البصري وتجميع المراجع وإنشاء Moodboards للمشروعات.",
-      },
-
-      {
-        id: "tool-17",
-        title: "Behance",
-        url: "https://www.behance.net/",
-        note: "استعراض الأعمال الاحترافية وبناء Portfolio وعرض المشروعات الإبداعية.",
-      },
-
-      {
-        id: "tool-18",
-        title: "Dribbble",
-        url: "https://dribbble.com/",
-        note: "اكتشاف اتجاهات التصميم والواجهات والعناصر البصرية والأعمال الإبداعية.",
-      },
-
-      {
-        id: "tool-19",
-        title: "Adobe Color",
-        url: "https://color.adobe.com/",
-        note: "إنشاء لوحات الألوان واكتشاف التناسقات اللونية واستخراج الألوان من الصور.",
-      },
-
-      {
-        id: "tool-20",
-        title: "Coolors",
-        url: "https://coolors.co/",
-        note: "توليد لوحات ألوان متناسقة واختبار تركيبات لونية للمشروعات والهويات البصرية.",
-      },
-
-      {
-        id: "tool-21",
-        title: "Google Fonts",
-        url: "https://fonts.google.com/",
-        note: "البحث عن الخطوط العربية والإنجليزية واختيار الخطوط المناسبة للمشروعات.",
-      },
-
-      {
-        id: "tool-22",
-        title: "Fontshare",
-        url: "https://www.fontshare.com/",
-        note: "اكتشاف خطوط احترافية واستخدامها في التصميمات والهويات البصرية وفق تراخيصها.",
-      },
-
-      {
-        id: "tool-23",
-        title: "Freepik",
-        url: "https://www.freepik.com/",
-        note: "الوصول إلى الصور والرسوم المتجهة والموكابس والموارد البصرية مع مراجعة تراخيص الاستخدام.",
-      },
-
-      {
-        id: "tool-24",
-        title: "Envato Elements",
-        url: "https://elements.envato.com/",
-        note: "الحصول على قوالب التصميم والفيديو والصور والخطوط والموارد الإبداعية.",
-      },
-
-      {
-        id: "tool-25",
-        title: "Shutterstock",
-        url: "https://www.shutterstock.com/",
-        note: "البحث عن الصور والفيديوهات والرسوم التوضيحية والموارد المرئية المرخصة.",
-      },
-
-      {
-        id: "tool-26",
-        title: "Unsplash",
-        url: "https://unsplash.com/",
-        note: "اكتشاف الصور الفوتوغرافية عالية الجودة لاستخدامها في المراجع والمشروعات وفق شروط الترخيص.",
-      },
-
-      {
-        id: "tool-27",
-        title: "Pexels",
-        url: "https://www.pexels.com/",
-        note: "الوصول إلى الصور والفيديوهات المجانية للاستخدام في المشروعات الإبداعية وفق شروط المنصة.",
-      },
-
-      {
-        id: "tool-28",
-        title: "Mockup World",
-        url: "https://www.mockupworld.co/",
-        note: "الحصول على Mockups لعرض الشعارات والهويات البصرية والتصميمات على تطبيقات واقعية.",
-      },
-
-      {
-        id: "tool-29",
-        title: "Placeit",
-        url: "https://placeit.net/",
-        note: "إنشاء موكابس للمنتجات والملابس والتصميمات والعروض التقديمية للهوية.",
-      },
-
-      {
-        id: "tool-30",
-        title: "Frame.io",
-        url: "https://frame.io/",
-        note: "مراجعة الفيديوهات والمشروعات المرئية ومشاركة الملاحظات مع فرق الإنتاج والمونتاج.",
-      },
-
-      {
-        id: "tool-31",
-        title: "Milanote",
-        url: "https://milanote.com/",
-        note: "تنظيم الأفكار والمراجع والصور والـ Moodboards والتخطيط للمشروعات الإبداعية.",
-      },
-
-      {
-        id: "tool-32",
-        title: "Miro",
-        url: "https://miro.com/",
-        note: "العصف الذهني وتنظيم الأفكار وتطوير المفاهيم الإبداعية والتعاون مع الفريق.",
-      },
-
-      {
-        id: "tool-33",
-        title: "Notion",
-        url: "https://www.notion.com/",
-        note: "إدارة الـ Creative Briefs وتوثيق الأفكار والمراجع وخطط العمل ومتابعة المشروعات.",
-      },
-
-      {
-        id: "tool-34",
-        title: "Asana",
-        url: "https://asana.com/",
-        note: "إدارة المشروعات الإبداعية وتوزيع المهام ومتابعة مراحل التنفيذ ومواعيد التسليم.",
-      },
-
-      {
-        id: "tool-35",
-        title: "Trello",
-        url: "https://trello.com/",
-        note: "تنظيم مهام فريق التصميم ومتابعة مراحل الإنتاج والمراجعة والاعتماد.",
-      },
-
-      {
-        id: "tool-36",
-        title: "Dropbox",
-        url: "https://www.dropbox.com/",
-        note: "تخزين ومشاركة ملفات التصميم والصور والفيديوهات وتنظيم أصول المشروعات.",
-      },
-
-      {
-        id: "tool-37",
-        title: "Google Drive",
-        url: "https://drive.google.com/",
-        note: "إدارة ومشاركة ملفات المشروعات الإبداعية والعروض التقديمية والمستندات.",
-      },
-
-      {
-        id: "tool-38",
-        title: "LottieFiles",
-        url: "https://lottiefiles.com/",
-        note: "استكشاف وإدارة ملفات الأنيميشن واستخدام الرسوم المتحركة في المشروعات الرقمية.",
-      },
-
-      {
-        id: "tool-39",
-        title: "Eagle",
-        url: "https://eagle.cool/",
-        note: "تنظيم مكتبات الصور والمراجع البصرية والخطوط والملفات الإبداعية.",
-      },
-
-      {
-        id: "tool-40",
-        title: "ArtStation",
-        url: "https://www.artstation.com/",
-        note: "اكتشاف أعمال الفنانين ومصممي الشخصيات والبيئات ثلاثية الأبعاد والفنون الرقمية.",
-      },
-    ],
+      ai: [
+        {
+          id: "ai-1",
+          title: "Midjourney",
+          year: 2022,
+          url: "https://www.midjourney.com/",
+          note: "توليد الصور والمفاهيم البصرية من Prompts، واستكشاف اتجاهات فنية مختلفة وإنشاء مراجع أولية للـ Moodboards والـ Key Visuals.",
+        },
+        {
+          id: "ai-2",
+          title: "ChatGPT",
+          year: 2022,
+          url: "https://chatgpt.com/",
+          note: "تحليل Creative Briefs وتطوير الأفكار والحملات الإعلانية وكتابة Prompts وتوليد الاتجاهات الإبداعية ومراجعة المفاهيم البصرية.",
+        },
+        {
+          id: "ai-3",
+          title: "Adobe Firefly",
+          year: 2023,
+          url: "https://www.adobe.com/products/firefly.html",
+          note: "توليد الصور والخلفيات والعناصر البصرية وتوسيع الصور وتعديلها باستخدام Generative Fill وGenerative Expand ودمج النتائج في سير عمل Adobe.",
+        },
+        {
+          id: "ai-4",
+          title: "Runway",
+          year: 2023,
+          url: "https://runwayml.com/",
+          note: "توليد وتعديل الفيديو باستخدام AI، وإنشاء لقطات تجريبية وتحويل الصور إلى فيديو واستكشاف الأفكار الإعلانية قبل الإنتاج النهائي.",
+        },
+        {
+          id: "ai-5",
+          title: "Ideogram",
+          year: 2023,
+          url: "https://ideogram.ai/",
+          note: "توليد صور إعلانية ومفاهيم بصرية مع قدرات قوية في إنشاء النصوص داخل الصور، مفيد لاستكشاف تصميمات الحملات والـ Typography Concepts.",
+        },
+        {
+          id: "ai-6",
+          title: "Recraft",
+          year: 2023,
+          url: "https://www.recraft.ai/",
+          note: "إنشاء صور ورسوم متجهة وأيقونات وعناصر بصرية متناسقة، وتطوير اتجاهات تصميمية قابلة للاستخدام في مشروعات الهوية والعلامات التجارية.",
+        },
+        {
+          id: "ai-7",
+          title: "FLUX",
+          year: 2024,
+          url: "https://bfl.ai/",
+          note: "نماذج توليد صور من النصوص والمراجع البصرية، تُستخدم لإنتاج صور إعلانية ومفاهيم المنتجات واستكشاف أساليب فنية وتكوينات مختلفة.",
+        },
+        {
+          id: "ai-8",
+          title: "Kling AI",
+          year: 2024,
+          url: "https://klingai.com/",
+          note: "توليد الفيديو من النصوص والصور وإنشاء حركة للمشاهد والمنتجات، واختبار الأفكار البصرية للإعلانات والفيديوهات القصيرة.",
+        },
+      ],
+    },
 
     /* -------------------------------------------------------
      * PRACTICE
@@ -1265,6 +1344,500 @@
           note: "مراجعة نتائج الحملات الإبداعية وتحليل أداء الأصول البصرية وتحديد فرص التطوير والتحسين.",
         },
       ],
+      aiAssisted: {
+        research: {
+          title: "AI-Assisted Creative Research",
+          description:
+            "استخدام AI في البحث البصري وتحليل العلامات التجارية والمنافسين والاتجاهات الإبداعية، وتحويل الـ Creative Brief إلى اتجاهات فنية قابلة للتطوير.",
+          days: [
+            {
+              id: "ai-research-1",
+              title: "Analyzing Creative Briefs",
+              url: "https://chatgpt.com/",
+              note: "يستخدم AI لتحليل Creative Brief واستخراج أهداف الحملة والجمهور المستهدف والرسالة الأساسية وشخصية العلامة التجارية والقيود الإبداعية، ثم يحولها إلى مجموعة أسئلة واتجاهات فنية محتملة.",
+            },
+            {
+              id: "ai-research-2",
+              title: "Researching Visual References",
+              url: "https://www.pinterest.com/",
+              note: "يستخدم أدوات البحث والمساعدة بالذكاء الاصطناعي لاكتشاف Visual References مرتبطة بفكرة الحملة، مثل Composition وLighting وColor Treatment وPhotography Styles، ثم ينتقي المراجع المناسبة يدويًا.",
+            },
+            {
+              id: "ai-research-3",
+              title: "Analyzing Competitor Art Direction",
+              url: "https://www.perplexity.ai/",
+              note: "يحلل الحملات والمواد البصرية للمنافسين ويقارن أساليب التصوير والألوان والـ Typography والرسائل الإعلانية، بهدف اكتشاف فرص للتميّز البصري.",
+            },
+            {
+              id: "ai-research-4",
+              title: "Exploring Creative Trends",
+              url: "https://www.behance.net/",
+              note: "يستخدم AI للمساعدة في تجميع اتجاهات التصميم والإعلانات والتصوير والـ Motion Graphics، ويقيّم مدى مناسبتها لطبيعة البراند والجمهور بدلًا من تقليد كل Trend منتشر.",
+            },
+            {
+              id: "ai-research-5",
+              title: "Developing Visual Moodboard Directions",
+              url: "https://www.milanote.com/",
+              note: "يستخدم AI لتنظيم الأفكار والمراجع في مجموعات بصرية مختلفة، مثل Editorial وMinimal وCinematic وCommercial Photography، وتجهيز Moodboard يوضح الاختلاف بين كل Creative Direction.",
+            },
+            {
+              id: "ai-research-6",
+              title: "Researching Photography & Production Styles",
+              url: "https://www.adobe.com/products/firefly.html",
+              note: "يبحث عن أساليب التصوير والإضاءة والخلفيات والـ Styling المناسبة للحملة، ويستخدم توليد الصور لاستكشاف احتمالات بصرية أولية قبل إعداد Production Brief.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "AI-Assisted Creative Analysis",
+          description:
+            "استخدام AI لتحليل الأفكار والتصميمات والحملات والأصول البصرية، ومراجعة مدى اتساقها مع الرؤية الفنية والهوية التجارية.",
+          days: [
+            {
+              id: "ai-analysis-1",
+              title: "Analyzing Visual Composition",
+              url: "https://www.adobe.com/products/photoshop.html",
+              note: "يستخدم AI للمساعدة في مراجعة توزيع العناصر والتوازن البصري ونقاط التركيز والـ Negative Space والـ Visual Hierarchy، ويحدد المناطق التي تحتاج إلى تعديل.",
+            },
+            {
+              id: "ai-analysis-2",
+              title: "Evaluating Brand Visual Consistency",
+              url: "https://www.adobe.com/creativecloud.html",
+              note: "يقارن الأصول البصرية بالـ Brand Guidelines المعتمدة، ويراجع الألوان والخطوط وأسلوب الصور والـ Logo Usage، ويحدد الاختلافات التي تحتاج إلى مراجعة بشرية.",
+            },
+            {
+              id: "ai-analysis-3",
+              title: "Analyzing Campaign Creative Variations",
+              url: "https://www.facebook.com/business/",
+              note: "يحلل نسخ الإعلانات المختلفة ويجمع الفروق في الرسائل والتكوين والألوان والصور، ويربط الملاحظات الإبداعية بنتائج الحملات مثل CTR وConversion Rate بالتعاون مع فريق Performance Marketing.",
+            },
+            {
+              id: "ai-analysis-4",
+              title: "Reviewing AI-Generated Visual Quality",
+              url: "https://www.adobe.com/products/firefly.html",
+              note: "يستخدم AI للمساعدة في فحص الصور المولدة واكتشاف التشوهات البصرية ومشكلات الإضاءة والمنظور والتفاصيل غير المنطقية، مع مراجعة دقة المنتجات والشعارات والعناصر الأساسية يدويًا.",
+            },
+            {
+              id: "ai-analysis-5",
+              title: "Analyzing Photography References",
+              url: "https://chatgpt.com/",
+              note: "يحلل صور المراجع من حيث زاوية التصوير والإضاءة والـ Camera Framing والـ Styling والخلفية، ويحول الملاحظات إلى تعليمات واضحة لفريق التصوير.",
+            },
+            {
+              id: "ai-analysis-6",
+              title: "Evaluating Creative Concepts",
+              url: "https://www.notion.com/",
+              note: "يستخدم AI لمقارنة Creative Concepts وفق معايير محددة مثل ارتباط الفكرة بالـ Brief ووضوح الرسالة وتميزها وقابليتها للتنفيذ، ويجهز مقارنة تساعد الـ Art Director في اتخاذ القرار.",
+            },
+            {
+              id: "ai-analysis-7",
+              title: "Analyzing Campaign Performance Insights",
+              url: "https://business.facebook.com/",
+              note: "يستخدم AI لتلخيص نتائج الحملات وربط أداء الـ Creative Assets بالـ Audience وPlacement والرسالة الإعلانية، ويستخرج فرضيات لتحسين الاتجاه الفني في الحملات القادمة.",
+            },
+          ],
+        },
+
+        production: {
+          title: "AI-Assisted Creative Production",
+          description:
+            "استخدام أدوات Generative AI في تطوير الأفكار البصرية وإنتاج الصور والفيديو والـ Creative Assets، مع الحفاظ على الرؤية الفنية والهوية البصرية التي يحددها Art Director.",
+          days: [
+            {
+              id: "ai-production-1",
+              title: "Generating Creative Concepts",
+              url: "https://www.midjourney.com/",
+              note: "يستخدم Midjourney لاستكشاف أفكار بصرية متعددة انطلاقًا من Creative Brief، وتجربة أساليب فنية وتكوينات وألوان مختلفة لاختيار الاتجاه الأنسب للحملة.",
+            },
+            {
+              id: "ai-production-2",
+              title: "Creating Campaign Moodboards",
+              url: "https://www.adobe.com/products/firefly.html",
+              note: "يولد صورًا مرجعية توضح شكل الحملة المقترح من حيث الإضاءة والـ Styling والـ Composition والخلفيات، ثم يجمعها في Moodboard لعرض الرؤية الفنية على الفريق أو العميل.",
+            },
+            {
+              id: "ai-production-3",
+              title: "Developing Advertising Key Visuals",
+              url: "https://www.adobe.com/products/photoshop.html",
+              note: "يستخدم Generative Fill وGenerative Expand وأدوات المعالجة المدعومة بالذكاء الاصطناعي لتجربة خلفيات وتكوينات وعناصر بصرية مختلفة أثناء تطوير Key Visual.",
+            },
+            {
+              id: "ai-production-4",
+              title: "Creating Product Photography Concepts",
+              url: "https://www.adobe.com/products/firefly.html",
+              note: "يستكشف مشاهد Product Photography مختلفة من حيث الإضاءة والـ Props والخلفيات وزوايا التصوير، مع الحفاظ على شكل المنتج الحقيقي وعدم الاعتماد على صور مولدة قد تغير تفاصيله.",
+            },
+            {
+              id: "ai-production-5",
+              title: "Developing Campaign Visual Variations",
+              url: "https://www.krea.ai/",
+              note: "يستخدم أدوات توليد الصور والتحكم في المراجع البصرية لتطوير Variations متعددة لنفس الفكرة، وتجربة اختلافات في الألوان والتكوين والإضاءة مع الحفاظ على الاتجاه الفني.",
+            },
+            {
+              id: "ai-production-6",
+              title: "Producing AI-Assisted Video Concepts",
+              url: "https://runwayml.com/",
+              note: "يستخدم Runway لتطوير Video Concepts وتجربة حركة الكاميرا والانتقالات والمشاهد السينمائية، وتجهيز Animatics أو Visual Prototypes قبل الإنتاج الفعلي.",
+            },
+            {
+              id: "ai-production-7",
+              title: "Creating Motion & Animation References",
+              url: "https://www.adobe.com/products/aftereffects.html",
+              note: "يستخدم أدوات AI والمساعدة الإبداعية لتطوير أفكار Motion Graphics وتجربة الحركة والإيقاع البصري، ثم يوجه Motion Designer لتنفيذ النسخة النهائية.",
+            },
+            {
+              id: "ai-production-8",
+              title: "Developing Visual Presentation",
+              url: "https://gamma.app/",
+              note: "يستخدم Gamma لتنظيم Creative Concepts والمراجع البصرية والـ Moodboards وتطوير عرض تقديمي يشرح الفكرة والاتجاه الفني والتطبيقات المقترحة للحملة.",
+            },
+            {
+              id: "ai-production-9",
+              title: "Preparing Multi-Platform Creative Assets",
+              url: "https://www.canva.com/magic/",
+              note: "يستخدم أدوات AI لتجهيز Variations أولية من الأصول الإبداعية لمقاسات Social Media وDigital Ads والعروض التقديمية، ثم يراجع المصممون التكوين النهائي لكل منصة.",
+            },
+            {
+              id: "ai-production-10",
+              title: "Developing Creative Production Briefs",
+              url: "https://chatgpt.com/",
+              note: "يحول الرؤية الفنية إلى Production Brief يحتوي على وصف المشاهد والـ Shot List والإضاءة والـ Props والـ Styling والـ Camera Angles ومتطلبات تسليم الصور والفيديو.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "AI Creative Workflow Automation",
+          description:
+            "استخدام AI وWorkflow Automation لتنظيم مراحل العمل الإبداعي من استلام الـ Brief والبحث وتطوير الأفكار إلى مراجعة الأصول والتسليم النهائي.",
+          days: [
+            {
+              id: "ai-automation-1",
+              title: "Automating Creative Brief Processing",
+              url: "https://n8n.io/",
+              note: "يبني Workflow يستقبل Creative Brief من Forms أو Project Management Tools، ويستخدم LLM لاستخراج أهداف الحملة والجمهور والمخرجات والموعد النهائي، ثم ينشئ Project Task للمراجعة.",
+            },
+            {
+              id: "ai-automation-2",
+              title: "Automating Visual Research Collection",
+              url: "https://www.notion.com/",
+              note: "ينظم مراجع الحملات والروابط والصور والملاحظات داخل Creative Research Database، ويستخدم AI لتصنيف المراجع حسب نوعها مثل Photography وTypography وColor وComposition.",
+            },
+            {
+              id: "ai-automation-3",
+              title: "Automating Creative Concept Documentation",
+              url: "https://n8n.io/",
+              note: "يربط مخرجات جلسات Brainstorming بأداة LLM لتلخيص الأفكار وتجميعها حسب الاتجاه الفني، ثم يحول الأفكار المختارة إلى Concept Documents للمراجعة.",
+            },
+            {
+              id: "ai-automation-4",
+              title: "Automating Asset Organization",
+              url: "https://drive.google.com/",
+              note: "يبني Workflow يستقبل ملفات التصميم والصور والفيديو ويصنفها حسب Campaign وChannel وAsset Type وVersion، ويجهز أسماء ملفات موحدة لتسهيل الوصول إليها.",
+            },
+            {
+              id: "ai-automation-5",
+              title: "Automating Creative Approval Requests",
+              url: "https://slack.com/",
+              note: "يربط أدوات إدارة المشروعات وملفات التصميم بـ Slack لإرسال إشعارات عند جاهزية Creative Assets للمراجعة، وتسجيل ملاحظات الـ Art Director وحالة الاعتماد.",
+            },
+            {
+              id: "ai-automation-6",
+              title: "Automating Creative Versioning",
+              url: "https://n8n.io/",
+              note: "ينظم إنشاء ومتابعة نسخ التصميمات المختلفة حسب الحملة والمنصة والجمهور، ويربط كل نسخة بالـ Brief والملاحظات والاعتماد النهائي.",
+            },
+            {
+              id: "ai-automation-7",
+              title: "Automating Campaign Performance Reports",
+              url: "https://www.facebook.com/business/",
+              note: "يجمع تقارير أداء الإعلانات من مصادر البيانات المتاحة ويستخدم AI لتلخيص أداء الـ Creative Variations واستخراج ملاحظات إبداعية قابلة للاختبار.",
+            },
+            {
+              id: "ai-automation-8",
+              title: "Automating Creative Team Updates",
+              url: "https://n8n.io/",
+              note: "يربط أدوات إدارة المهام والتواصل لإرسال تحديثات دورية عن المشروعات المتأخرة والمهام المفتوحة والأصول التي تنتظر مراجعة أو اعتمادًا.",
+            },
+          ],
+        },
+
+        appBuilder: {
+          title: "AI Creative App Building",
+          description:
+            "استخدام أدوات AI لبناء تطبيقات ونماذج تفاعلية تساعد Art Director في تطوير الأفكار البصرية وعرض الاتجاهات الفنية وإدارة المراجع والأصول الإبداعية.",
+          days: [
+            {
+              id: "ai-app-1",
+              title: "Building Creative Concept Presentations",
+              url: "https://gamma.app/",
+              note: "يبني عروضًا تقديمية تشرح Creative Concepts وتعرض الـ Moodboards والمراجع البصرية والـ Key Visuals والتطبيقات المقترحة للحملة.",
+            },
+            {
+              id: "ai-app-2",
+              title: "Building Interactive Moodboards",
+              url: "https://www.milanote.com/",
+              note: "ينشئ مساحات بصرية تفاعلية لتنظيم الصور والألوان والخطوط والمراجع وملاحظات الفريق، مع تقسيم الاتجاهات الفنية إلى Concepts منفصلة.",
+            },
+            {
+              id: "ai-app-3",
+              title: "Building AI Visual Generation Interfaces",
+              url: "https://www.krea.ai/",
+              note: "يستخدم واجهات توليد الصور والتحكم في المراجع لتجربة Prompts وVisual Styles وCreative Variations بصورة تفاعلية أثناء تطوير الفكرة.",
+            },
+            {
+              id: "ai-app-4",
+              title: "Building Creative Review Dashboards",
+              url: "https://lovable.dev/",
+              note: "يبني Prototype لواجهة داخلية تعرض Creative Assets حسب الحملة والنسخة والحالة، وتسمح لأعضاء الفريق بإضافة الملاحظات ومتابعة الاعتمادات.",
+            },
+            {
+              id: "ai-app-5",
+              title: "Building Brand Asset Libraries",
+              url: "https://www.notion.com/",
+              note: "ينظم Brand Guidelines وLogos وTypography وColor Palettes وPhotography References داخل مكتبة رقمية يسهل على الفريق البحث فيها واستخدام الأصول المعتمدة.",
+            },
+            {
+              id: "ai-app-6",
+              title: "Building Campaign Visual Prototypes",
+              url: "https://runwayml.com/",
+              note: "يحول الأفكار البصرية إلى Video Prototypes وMotion Concepts لعرض شكل الحملة قبل الدخول في مرحلة التصوير والإنتاج النهائي.",
+            },
+          ],
+        },
+      },
+
+      aiAgent: {
+        singleAgent: {
+          title: "Art Direction Single Agent",
+          description:
+            "وكيل AI يساعد Art Director في تحليل الـ Brief والبحث البصري وتطوير الـ Concepts وتجهيز Production Briefs ومراجعة الأصول الإبداعية، مع ترك القرارات الفنية والاعتمادات النهائية للـ Art Director.",
+          days: [
+            {
+              id: "ai-agent-single-1",
+              title: "Creative Brief Analysis Agent",
+              url: "https://chatgpt.com/",
+              note: "يستقبل Creative Brief ويستخرج أهداف الحملة والجمهور والرسالة والـ Brand Personality والقيود الفنية، ثم يجهز ملخصًا بالمتطلبات والأسئلة التي تحتاج إلى توضيح.",
+            },
+            {
+              id: "ai-agent-single-2",
+              title: "Visual Research Agent",
+              url: "https://www.perplexity.ai/",
+              note: "يبحث عن مراجع وحملات وأساليب بصرية مرتبطة بالمشروع، ويجمع روابط المصادر ويصنف النتائج حسب Photography وDesign وTypography وArt Styles.",
+            },
+            {
+              id: "ai-agent-single-3",
+              title: "Creative Concept Agent",
+              url: "https://www.midjourney.com/",
+              note: "يحول الـ Brief إلى مجموعة Creative Concept Directions ويجهز Prompts ومراجع بصرية أولية تساعد Art Director في استكشاف الاحتمالات الإبداعية.",
+            },
+            {
+              id: "ai-agent-single-4",
+              title: "Moodboard Development Agent",
+              url: "https://www.milanote.com/",
+              note: "ينظم المراجع والألوان والصور والـ Typography والـ Composition في Moodboard يوضح هوية كل Creative Direction ويسهل مقارنتها.",
+            },
+            {
+              id: "ai-agent-single-5",
+              title: "Art Direction Review Agent",
+              url: "https://www.adobe.com/products/photoshop.html",
+              note: "يفحص الأصول البصرية المتاحة ويجهز ملاحظات عن Composition وVisual Hierarchy وColor Consistency وImage Quality ومدى ارتباط التصميم بالـ Brief.",
+            },
+            {
+              id: "ai-agent-single-6",
+              title: "Production Brief Agent",
+              url: "https://chatgpt.com/",
+              note: "يحول الـ Creative Direction المعتمد إلى Production Brief يتضمن المشاهد والـ Shot List والإضاءة والـ Styling والـ Props والـ Camera Angles ومتطلبات التسليم.",
+            },
+            {
+              id: "ai-agent-single-7",
+              title: "Creative Presentation Agent",
+              url: "https://gamma.app/",
+              note: "يجمع الأفكار والمراجع والـ Moodboards والـ Key Visuals في عرض تقديمي منظم يشرح الفكرة والاتجاه الفني وتطبيقاته المختلفة.",
+            },
+            {
+              id: "ai-agent-single-8",
+              title: "Creative Asset Organization Agent",
+              url: "https://www.notion.com/",
+              note: "يصنف الأصول الإبداعية حسب المشروع والحملة والمنصة والنسخة، ويجهز سجلًا يوضح الملفات المعتمدة والمرفوضة والملاحظات المرتبطة بكل أصل.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "Art Direction Multi-Agent System",
+          description:
+            "مجموعة Agents متخصصة تتعاون في تنفيذ دورة العمل الإبداعي؛ من فهم الـ Brief والبحث وتطوير الـ Concepts إلى إنتاج المراجع ومراجعة الجودة وتجهيز ملفات التسليم. الـ Art Director يظل صاحب الرؤية الفنية والمسؤول عن اعتماد الاتجاه الإبداعي.",
+          agents: {
+            creativeResearchAgent: {
+              title: "Creative Research Agent",
+              description:
+                "مسؤول عن البحث البصري وتحليل السوق والمنافسين وتجميع المراجع والاتجاهات الفنية المناسبة للمشروع.",
+              days: [
+                {
+                  id: "ai-agent-research-1",
+                  title: "Researching Campaign References",
+                  url: "https://www.behance.net/",
+                  note: "يجمع أمثلة لحملات إعلانية ومشروعات بصرية مرتبطة بالـ Brief، ويصنفها حسب المجال والأسلوب الفني ونوع التنفيذ.",
+                },
+                {
+                  id: "ai-agent-research-2",
+                  title: "Analyzing Competitor Visual Identity",
+                  url: "https://www.perplexity.ai/",
+                  note: "يحلل الهوية البصرية للمنافسين ويستخرج الأنماط المتكررة والفرص التي يمكن استغلالها لبناء اتجاه بصري مميز.",
+                },
+              ],
+            },
+
+            brandAnalysisAgent: {
+              title: "Brand Analysis Agent",
+              description:
+                "مسؤول عن تحليل شخصية العلامة التجارية والـ Brand Guidelines والتأكد من ارتباط الاتجاهات الإبداعية بهوية البراند.",
+              days: [
+                {
+                  id: "ai-agent-brand-1",
+                  title: "Analyzing Brand Guidelines",
+                  url: "https://www.adobe.com/creativecloud.html",
+                  note: "يستخرج قواعد الهوية البصرية من الملفات المتاحة، مثل الألوان والخطوط والشعارات وأسلوب الصور والـ Graphic Elements.",
+                },
+                {
+                  id: "ai-agent-brand-2",
+                  title: "Evaluating Brand Consistency",
+                  url: "https://www.notion.com/",
+                  note: "يقارن الأصول الإبداعية بالمراجع المعتمدة ويحدد الاختلافات في استخدام الهوية، ويجهز قائمة بالملاحظات التي تحتاج إلى مراجعة.",
+                },
+              ],
+            },
+
+            artDirectionAgent: {
+              title: "Art Direction Agent",
+              description:
+                "يساعد في تحويل استراتيجية الحملة إلى Creative Concepts واتجاهات فنية واضحة ومترابطة.",
+              days: [
+                {
+                  id: "ai-agent-direction-1",
+                  title: "Developing Creative Directions",
+                  url: "https://chatgpt.com/",
+                  note: "يقترح اتجاهات فنية مختلفة بناءً على أهداف الحملة والجمهور وشخصية البراند، ويشرح الفكرة والرسالة والأسلوب البصري لكل اتجاه.",
+                },
+                {
+                  id: "ai-agent-direction-2",
+                  title: "Defining Visual Style",
+                  url: "https://www.midjourney.com/",
+                  note: "يجهز Visual References توضح الـ Color Palette وComposition وLighting وPhotography Style لكل اتجاه فني مقترح.",
+                },
+              ],
+            },
+
+            conceptGenerationAgent: {
+              title: "Creative Concept Generation Agent",
+              description:
+                "مسؤول عن استكشاف الأفكار الإبداعية وتحويلها إلى تصورات بصرية أولية قابلة للعرض والتطوير.",
+              days: [
+                {
+                  id: "ai-agent-concept-1",
+                  title: "Generating Campaign Concepts",
+                  url: "https://www.midjourney.com/",
+                  note: "يحول الأفكار المعتمدة مبدئيًا إلى صور Concept Art متعددة تساعد الفريق في استكشاف شكل الحملة قبل الإنتاج.",
+                },
+                {
+                  id: "ai-agent-concept-2",
+                  title: "Developing Key Visual Prototypes",
+                  url: "https://www.adobe.com/products/firefly.html",
+                  note: "ينشئ تصورات أولية للـ Key Visual ويجرب الخلفيات والتكوينات والإضاءة والعناصر البصرية، مع الالتزام بمواصفات المنتج والهوية.",
+                },
+              ],
+            },
+
+            productionAgent: {
+              title: "Creative Production Agent",
+              description:
+                "مسؤول عن المساعدة في تجهيز متطلبات الإنتاج البصري والتصوير والفيديو والـ Motion Graphics.",
+              days: [
+                {
+                  id: "ai-agent-production-1",
+                  title: "Preparing Photoshoot Requirements",
+                  url: "https://chatgpt.com/",
+                  note: "يحول الاتجاه الفني إلى Shot List ويحدد المشاهد وزوايا التصوير والـ Props والـ Styling والإضاءة المطلوبة لكل صورة.",
+                },
+                {
+                  id: "ai-agent-production-2",
+                  title: "Developing Video Production References",
+                  url: "https://runwayml.com/",
+                  note: "ينشئ Video References وMotion Prototypes توضح حركة الكاميرا وانتقالات المشاهد والإيقاع البصري قبل تنفيذ التصوير والمونتاج.",
+                },
+              ],
+            },
+
+            visualAssetAgent: {
+              title: "Visual Asset Generation Agent",
+              description:
+                "مسؤول عن إنتاج وتجهيز الأصول البصرية المساعدة باستخدام أدوات Generative AI وفق الاتجاه الفني المعتمد.",
+              days: [
+                {
+                  id: "ai-agent-assets-1",
+                  title: "Generating Visual Assets",
+                  url: "https://www.adobe.com/products/firefly.html",
+                  note: "ينتج خلفيات وعناصر بصرية وصورًا مرجعية تدعم التصميمات والحملات، مع مراجعة حقوق الاستخدام وجودة العناصر قبل تسليمها.",
+                },
+                {
+                  id: "ai-agent-assets-2",
+                  title: "Creating Creative Variations",
+                  url: "https://www.krea.ai/",
+                  note: "ينشئ Variations للأصول البصرية مع الحفاظ على الاتجاه الفني العام، ويجهز نسخًا للمقارنة والاختيار.",
+                },
+              ],
+            },
+
+            qualityControlAgent: {
+              title: "Creative Quality Control Agent",
+              description:
+                "مسؤول عن فحص الأصول الإبداعية ومراجعة الاتساق البصري وجودة الملفات قبل الاعتماد والتسليم.",
+              days: [
+                {
+                  id: "ai-agent-quality-1",
+                  title: "Reviewing Visual Quality",
+                  url: "https://www.adobe.com/products/photoshop.html",
+                  note: "يفحص الصور والتصميمات بحثًا عن التشوهات البصرية ومشكلات التكوين والألوان والتفاصيل غير المتناسقة، ويجهز تقريرًا بالملاحظات.",
+                },
+                {
+                  id: "ai-agent-quality-2",
+                  title: "Checking Creative Deliverables",
+                  url: "https://www.figma.com/",
+                  note: "يراجع مقاسات الملفات وصيغ التصدير والنسخ المختلفة ومدى مطابقتها لمتطلبات المنصات والـ Brand Guidelines.",
+                },
+              ],
+            },
+
+            supervisorAgent: {
+              title: "Creative Supervisor Agent",
+              description:
+                "ينسق العمل بين الوكلاء المتخصصين ويتابع انتقال المشروع من البحث إلى تطوير الفكرة والإنتاج والمراجعة والتسليم.",
+              days: [
+                {
+                  id: "ai-agent-supervisor-1",
+                  title: "Coordinating Creative Tasks",
+                  url: "https://n8n.io/",
+                  note: "يستقبل Creative Brief ويقسم المشروع إلى مهام بحث وتحليل وتطوير Concepts وإنتاج ومراجعة، ويوجه كل مهمة إلى Agent المتخصص.",
+                },
+                {
+                  id: "ai-agent-supervisor-2",
+                  title: "Reviewing Creative Deliverables",
+                  url: "https://www.notion.com/",
+                  note: "يجمع مخرجات الوكلاء ويقارنها بمتطلبات المشروع والاتجاه الفني المعتمد، ويحدد المهام الناقصة والملاحظات التي تحتاج قرار Art Director.",
+                },
+                {
+                  id: "ai-agent-supervisor-3",
+                  title: "Preparing Creative Project Reports",
+                  url: "https://gamma.app/",
+                  note: "يجهز تقريرًا عن تقدم المشروع والاتجاهات الفنية والمراجع والأصول المنتجة وحالة المراجعات والاعتمادات، ويعرضه على Art Director لاتخاذ القرارات النهائية.",
+                },
+              ],
+            },
+          },
+        },
+      },
     },
 
     /* -------------------------------------------------------

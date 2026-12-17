@@ -458,287 +458,515 @@
      * الأدوات والمنصات التقنية
      * ----------------------------------------------------- */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "Meta Business Suite",
-        url: "https://business.facebook.com/",
-        note: "إدارة صفحات Facebook وحسابات Instagram وجدولة المحتوى ومتابعة الرسائل والتعليقات وInsights.",
-      },
+    tools: {
+  beforeSoftware: [
+    {
+      id: "before-1",
+      title: "Social Media Strategy",
+      year: null,
+      url: "",
+      note: "وضع استراتيجية السوشيال ميديا بناءً على أهداف النشاط التجاري والجمهور المستهدف والمنصات المناسبة، وتحديد دور كل منصة في تحقيق أهداف التسويق.",
+    },
+    {
+      id: "before-2",
+      title: "Audience Research",
+      year: null,
+      url: "",
+      note: "دراسة الجمهور المستهدف واهتماماته وسلوكياته ومشكلاته والموضوعات التي يتفاعل معها، واستخدام النتائج في تطوير المحتوى.",
+    },
+    {
+      id: "before-3",
+      title: "Competitor Social Media Analysis",
+      year: null,
+      url: "",
+      note: "تحليل حسابات المنافسين من حيث أنواع المحتوى ومعدل النشر والتفاعل والرسائل التسويقية والحملات، واكتشاف فرص التميز.",
+    },
+    {
+      id: "before-4",
+      title: "Content Pillars",
+      year: null,
+      url: "",
+      note: "تحديد المحاور الرئيسية للمحتوى، مثل المحتوى التعليمي والترويجي والترفيهي ومحتوى بناء الثقة، لضمان تنوع المنشورات واتساقها مع أهداف العلامة التجارية.",
+    },
+    {
+      id: "before-5",
+      title: "Content Calendar",
+      year: null,
+      url: "",
+      note: "إعداد تقويم نشر يحدد المنصة والموعد ونوع المحتوى والموضوع والمسؤول عن التنفيذ وحالة الموافقة والنشر.",
+    },
+    {
+      id: "before-6",
+      title: "Social Media Copywriting",
+      year: null,
+      url: "",
+      note: "كتابة Captions وHooks وCalls to Action ورسائل المنشورات بما يتناسب مع شخصية العلامة التجارية وطبيعة كل منصة.",
+    },
+    {
+      id: "before-7",
+      title: "Creative Brief Development",
+      year: null,
+      url: "",
+      note: "إعداد Brief واضح للمصمم أو صانع المحتوى يحدد الهدف والجمهور والرسالة الأساسية والمقاس والاتجاه البصري والـ CTA.",
+    },
+    {
+      id: "before-8",
+      title: "Community Management",
+      year: null,
+      url: "",
+      note: "إدارة التعليقات والرسائل والتفاعل مع الجمهور، والرد على الاستفسارات وتحويل الشكاوى أو الحالات المعقدة إلى الفريق المسؤول.",
+    },
+    {
+      id: "before-9",
+      title: "Social Media Moderation",
+      year: null,
+      url: "",
+      note: "مراجعة التعليقات والمحتوى الذي ينشره المستخدمون، والتعامل مع Spam والإساءة والمعلومات المضللة وفق سياسة المجتمع والعلامة التجارية.",
+    },
+    {
+      id: "before-10",
+      title: "Social Listening",
+      year: null,
+      url: "",
+      note: "متابعة المحادثات والإشارات المتعلقة بالعلامة التجارية والمنافسين والقطاع، وفهم ما يقوله الجمهور حتى عندما لا يذكر الحساب الرسمي مباشرة.",
+    },
+    {
+      id: "before-11",
+      title: "Social Media Campaign Planning",
+      year: null,
+      url: "",
+      note: "تخطيط الحملات على منصات التواصل من حيث الهدف والجمهور والرسالة والمحتوى والجدول الزمني ومؤشرات النجاح.",
+    },
+    {
+      id: "before-12",
+      title: "Influencer Collaboration Management",
+      year: null,
+      url: "",
+      note: "اختيار المؤثرين المناسبين والتفاوض على التعاون وتحديد Deliverables ومواعيد النشر ومراجعة المحتوى وقياس نتائج التعاون.",
+    },
+    {
+      id: "before-13",
+      title: "Brand Voice & Communication Guidelines",
+      year: null,
+      url: "",
+      note: "تحديد أسلوب تواصل العلامة التجارية من حيث اللغة والنبرة والمصطلحات وطريقة الرد، وضمان اتساق الرسائل عبر المنصات.",
+    },
+    {
+      id: "before-14",
+      title: "Social Media Crisis Management",
+      year: null,
+      url: "",
+      note: "التعامل مع الشكاوى أو الأزمات الرقمية التي قد تؤثر على سمعة العلامة التجارية، من خلال التحقق من المعلومات والتنسيق مع الإدارة وتجهيز ردود مناسبة.",
+    },
+    {
+      id: "before-15",
+      title: "Organic Social Media Optimization",
+      year: null,
+      url: "",
+      note: "تحسين أداء المحتوى العضوي من خلال مراجعة توقيت النشر وأنواع المنشورات والـ Hooks والـ Captions والـ Hashtags وطريقة عرض المحتوى.",
+    },
+    {
+      id: "before-16",
+      title: "Social Media Performance Reporting",
+      year: null,
+      url: "",
+      note: "تحليل نتائج الحسابات والحملات ومقارنة الأداء بالأهداف والفترات السابقة، وتقديم توصيات قابلة للتنفيذ.",
+    },
+    {
+      id: "before-17",
+      title: "Reach",
+      year: null,
+      url: "",
+      note: "عدد الحسابات أو الأشخاص الفريدين الذين وصل إليهم المحتوى خلال فترة محددة. يختلف عن Impressions التي تقيس مرات الظهور.",
+    },
+    {
+      id: "before-18",
+      title: "Impressions",
+      year: null,
+      url: "",
+      note: "إجمالي مرات ظهور المحتوى على شاشات المستخدمين، وقد يشاهد الشخص نفسه المنشور أكثر من مرة.",
+    },
+    {
+      id: "before-19",
+      title: "Engagement",
+      year: null,
+      url: "",
+      note: "إجمالي التفاعلات التي حصل عليها المحتوى، مثل Likes وComments وShares وSaves، مع تحديد أنواع التفاعل التي تعتمدها المنصة أو التقرير.",
+    },
+    {
+      id: "before-20",
+      title: "Engagement Rate by Reach",
+      year: null,
+      url: "",
+      formula: "(Total Engagements / Reach) * 100",
+      note: "نسبة التفاعلات إلى عدد الأشخاص الذين وصل إليهم المحتوى. مثال: 500 تفاعل من Reach قدره 10000 يعني Engagement Rate يساوي 5%. يجب توحيد تعريف التفاعلات عند المقارنة.",
+    },
+    {
+      id: "before-21",
+      title: "Engagement Rate by Followers",
+      year: null,
+      url: "",
+      formula: "(Total Engagements / Total Followers) * 100",
+      note: "نسبة التفاعلات إلى عدد متابعي الحساب. يستخدم المؤشر للمقارنة بين المنشورات أو الحسابات، مع مراعاة اختلاف حجم الجمهور وطريقة احتساب التفاعل.",
+    },
+    {
+      id: "before-22",
+      title: "Follower Growth Rate",
+      year: null,
+      url: "",
+      formula: "((Current Followers - Previous Followers) / Previous Followers) * 100",
+      note: "معدل نمو عدد المتابعين مقارنة بفترة سابقة. مثال: الانتقال من 10000 إلى 11000 متابع يعني نموًا قدره 10%.",
+    },
+    {
+      id: "before-23",
+      title: "Profile Visit Rate",
+      year: null,
+      url: "",
+      formula: "(Profile Visits / Reach) * 100",
+      note: "نسبة زيارات الملف الشخصي إلى عدد الأشخاص الذين وصل إليهم المحتوى، عند توفر المؤشرين. تساعد على فهم مدى نجاح المحتوى في دفع الجمهور لاكتشاف الحساب.",
+    },
+    {
+      id: "before-24",
+      title: "Social Media CTR",
+      year: null,
+      url: "",
+      formula: "(Link Clicks / Impressions) * 100",
+      note: "نسبة النقرات على الروابط إلى مرات ظهور المحتوى أو الإعلان. مثال: 100 نقرة من 5000 Impression تعني CTR يساوي 2%. يجب تحديد نوع النقرات ومقام الحساب وفق تقرير المنصة.",
+    },
+    {
+      id: "before-25",
+      title: "Video Completion Rate",
+      year: null,
+      url: "",
+      formula: "(Completed Video Views / Video Starts) * 100",
+      note: "نسبة مشاهدات الفيديو التي وصلت إلى نهايته مقارنة بمرات بدء المشاهدة، إذا كانت المنصة توفر هذا التعريف. يساعد المؤشر على تقييم قدرة الفيديو على الاحتفاظ باهتمام الجمهور.",
+    },
+    {
+      id: "before-26",
+      title: "Average Watch Time",
+      year: null,
+      url: "",
+      note: "متوسط الوقت الذي يقضيه المستخدمون في مشاهدة الفيديو. يساعد على تقييم جودة المحتوى ومدى قدرته على الاحتفاظ بالمشاهدين.",
+    },
+    {
+      id: "before-27",
+      title: "Social Media Conversion Rate",
+      year: null,
+      url: "",
+      formula: "(Conversions / Social Media Sessions) * 100",
+      note: "نسبة الجلسات القادمة من السوشيال ميديا التي نتج عنها تحويل محدد. مثال: 40 تحويلًا من 1000 جلسة يعني Conversion Rate يساوي 4%. يعتمد القياس على إعدادات Analytics والإسناد.",
+    },
+    {
+      id: "before-28",
+      title: "Social Media Referral Traffic",
+      year: null,
+      url: "",
+      note: "عدد الزيارات القادمة إلى الموقع من منصات التواصل الاجتماعي، ويمكن تحليلها حسب المنصة والحملة والمحتوى باستخدام UTM Parameters وAnalytics.",
+    },
+    {
+      id: "before-29",
+      title: "Social Media Response Time",
+      year: null,
+      url: "",
+      note: "متوسط الوقت الذي يستغرقه فريق إدارة المجتمع للرد على الرسائل أو التعليقات التي تحتاج إلى إجابة، مع تحديد ساعات العمل والحالات المستثناة.",
+    },
+    {
+      id: "before-30",
+      title: "Social Media Sentiment",
+      year: null,
+      url: "",
+      note: "تحليل طبيعة المحادثات حول العلامة التجارية وتصنيفها إلى Positive وNegative وNeutral، مع مراجعة السياق لأن التصنيف الآلي قد يخطئ في فهم السخرية أو اللهجات.",
+    },
+    {
+      id: "before-31",
+      title: "Share of Voice",
+      year: null,
+      url: "",
+      formula: "(Brand Mentions / Total Category Mentions) * 100",
+      note: "نسبة الإشارات إلى العلامة التجارية مقارنة بإجمالي الإشارات للعلامات التجارية ضمن نطاق المنافسة المحدد. مثال: 200 إشارة للعلامة من أصل 1000 إشارة في القطاع تعني 20%.",
+    },
+    {
+      id: "before-32",
+      title: "Social Media ROI",
+      year: null,
+      url: "",
+      formula: "((Attributed Revenue - Campaign Investment) / Campaign Investment) * 100",
+      note: "العائد على الاستثمار في نشاط أو حملة سوشيال ميديا عندما يمكن إسناد الإيرادات إليها. يجب تحديد التكاليف والإيرادات ونموذج Attribution قبل حساب المؤشر.",
+    },
+  ],
 
-      {
-        id: "tool-2",
-        title: "Meta Ads Manager",
-        url: "https://adsmanager.facebook.com/",
-        note: "إدارة الحملات الإعلانية المدفوعة على Facebook وInstagram ومتابعة نتائجها.",
-      },
+  beforeAI: [
+    {
+      id: "tool-1",
+      title: "Adobe Illustrator",
+      year: 1987,
+      url: "https://www.adobe.com/products/illustrator.html",
+      note: "إنشاء الرسومات المتجهة والعناصر البصرية والهوية التصميمية والرسومات التي تحتاج إلى جودة عالية عند تغيير الحجم.",
+    },
+    {
+      id: "tool-2",
+      title: "Adobe Photoshop",
+      year: 1990,
+      url: "https://www.adobe.com/products/photoshop.html",
+      note: "تعديل الصور وإنشاء التصميمات الاحترافية ومعالجة الصور وإنتاج محتوى الحملات والمنشورات.",
+    },
+    {
+      id: "tool-3",
+      title: "Adobe Premiere Pro",
+      year: 1991,
+      url: "https://www.adobe.com/products/premiere.html",
+      note: "مونتاج الفيديوهات وإنتاج محتوى الفيديو للحملات ومنصات التواصل، مع التحكم في الصوت والانتقالات والألوان.",
+    },
+    {
+      id: "tool-4",
+      title: "Google Alerts",
+      year: 2003,
+      url: "https://www.google.com/alerts",
+      note: "متابعة الموضوعات والأخبار والإشارات المنشورة على الويب المرتبطة بالعلامة التجارية والمنافسين والقطاع.",
+    },
+    {
+      id: "tool-5",
+      title: "Google Analytics",
+      year: 2005,
+      url: "https://analytics.google.com/",
+      note: "تحليل الزيارات القادمة من منصات التواصل وسلوك المستخدمين والتحويلات. الإصدار المستخدم حاليًا هو Google Analytics 4.",
+    },
+    {
+      id: "tool-6",
+      title: "Google Trends",
+      year: 2006,
+      url: "https://trends.google.com/",
+      note: "اكتشاف الموضوعات الرائجة ومتابعة الاهتمامات الموسمية والبحثية للجمهور، والاستفادة منها في تطوير أفكار المحتوى.",
+    },
+    {
+      id: "tool-7",
+      title: "Google Sheets",
+      year: 2006,
+      url: "https://sheets.google.com/",
+      note: "إعداد Content Calendars وتتبع المنشورات وتنظيم الحملات وقياس مؤشرات الأداء وتجهيز تقارير الحسابات.",
+    },
+    {
+      id: "tool-8",
+      title: "YouTube Studio",
+      year: 2008,
+      url: "https://studio.youtube.com/",
+      note: "إدارة قنوات YouTube ونشر الفيديوهات وتحليل المشاهدات والجمهور وأداء المحتوى والتفاعل.",
+    },
+    {
+      id: "tool-9",
+      title: "Hootsuite",
+      year: 2008,
+      url: "https://www.hootsuite.com/",
+      note: "إدارة حسابات متعددة وجدولة المنشورات ومتابعة التفاعل وإعداد التقارير من لوحة واحدة.",
+    },
+    {
+      id: "tool-10",
+      title: "Bitly",
+      year: 2008,
+      url: "https://bitly.com/",
+      note: "اختصار الروابط ومتابعة النقرات وتحليل أداء الروابط المنشورة، واستخدام روابط مخصصة للحملات.",
+    },
+    {
+      id: "tool-11",
+      title: "Brandwatch",
+      year: 2007,
+      url: "https://www.brandwatch.com/",
+      note: "مراقبة المحادثات الرقمية وتحليل مشاعر الجمهور وقياس حضور العلامة التجارية ومتابعة الموضوعات المرتبطة بالسوق.",
+    },
+    {
+      id: "tool-12",
+      title: "Buffer",
+      year: 2010,
+      url: "https://buffer.com/",
+      note: "تخطيط وجدولة المنشورات وإدارة المحتوى عبر منصات التواصل الاجتماعي، ومتابعة أداء النشر.",
+    },
+    {
+      id: "tool-13",
+      title: "Sprout Social",
+      year: 2010,
+      url: "https://sproutsocial.com/",
+      note: "إدارة الحسابات والتفاعل مع الجمهور وتحليل الأداء والاستماع الاجتماعي وإعداد التقارير.",
+    },
+    {
+      id: "tool-14",
+      title: "Meta Ads Manager",
+      year: 2012,
+      url: "https://adsmanager.facebook.com/",
+      note: "إدارة الحملات الإعلانية المدفوعة على Facebook وInstagram، ومتابعة الميزانيات والنتائج والجمهور والإعلانات. يستخدمه Social Media Manager عند توليه مسؤولية الإعلانات أيضًا.",
+    },
+    {
+      id: "tool-15",
+      title: "Pinterest Business",
+      year: 2012,
+      url: "https://business.pinterest.com/",
+      note: "إدارة الحسابات التجارية ونشر المحتوى البصري وتحليل أداء Pins واكتشاف فرص الوصول إلى الجمهور.",
+    },
+    {
+      id: "tool-16",
+      title: "LinkedIn Campaign Manager",
+      year: 2012,
+      url: "https://www.linkedin.com/campaignmanager/",
+      note: "إدارة الحملات الإعلانية على LinkedIn وتحليل نتائجها واستهداف الجمهور المهني.",
+    },
+    {
+      id: "tool-17",
+      title: "Google Drive",
+      year: 2012,
+      url: "https://drive.google.com/",
+      note: "تنظيم ومشاركة ملفات التصميم والفيديوهات والمستندات والتقويمات مع فريق العمل، وإدارة ملفات المشاريع المشتركة.",
+    },
+    {
+      id: "tool-18",
+      title: "Asana",
+      year: 2008,
+      url: "https://asana.com/",
+      note: "إدارة المشروعات التسويقية وتوزيع المهام ومتابعة المواعيد النهائية ومسؤوليات أعضاء الفريق.",
+    },
+    {
+      id: "tool-19",
+      title: "Mention",
+      year: 2012,
+      url: "https://mention.com/",
+      note: "متابعة الإشارات إلى العلامة التجارية ومراقبة المنافسين والمحادثات عبر الإنترنت، واكتشاف ما يقوله الجمهور عن النشاط التجاري.",
+    },
+    {
+      id: "tool-20",
+      title: "Slack",
+      year: 2013,
+      url: "https://slack.com/",
+      note: "التواصل بين أعضاء فريق التسويق والتصميم والمحتوى ومتابعة المشروعات وتبادل الملفات والتحديثات.",
+    },
+    {
+      id: "tool-21",
+      title: "Canva",
+      year: 2013,
+      url: "https://www.canva.com/",
+      note: "تصميم المنشورات والقصص والعروض التقديمية والمواد البصرية للحملات باستخدام القوالب وأدوات التصميم.",
+    },
+    {
+      id: "tool-22",
+      title: "Trello",
+      year: 2011,
+      url: "https://trello.com/",
+      note: "تنظيم مهام فريق السوشيال ميديا ومتابعة مراحل إعداد المحتوى والموافقات والنشر باستخدام Boards وCards.",
+    },
+    {
+      id: "tool-23",
+      title: "Later",
+      year: 2014,
+      url: "https://later.com/",
+      note: "تخطيط المحتوى وجدولة المنشورات وإدارة Instagram وTikTok والمنصات الأخرى، مع متابعة أداء المحتوى.",
+    },
+    {
+      id: "tool-24",
+      title: "SocialPilot",
+      year: 2014,
+      url: "https://www.socialpilot.co/",
+      note: "إدارة وجدولة المنشورات والتعاون بين أعضاء فريق السوشيال ميديا ومتابعة سير العمل.",
+    },
+    {
+      id: "tool-25",
+      title: "BuzzSumo",
+      year: 2014,
+      url: "https://buzzsumo.com/",
+      note: "اكتشاف المحتوى الأكثر انتشارًا وتحليل الموضوعات والمنافسين والمؤثرين، واستخراج أفكار للمحتوى.",
+    },
+    {
+      id: "tool-26",
+      title: "AnswerThePublic",
+      year: 2014,
+      url: "https://answerthepublic.com/",
+      note: "اكتشاف أسئلة الجمهور واهتماماته واستخدامها في تطوير أفكار المحتوى والموضوعات التي يمكن تناولها.",
+    },
+    {
+      id: "tool-27",
+      title: "LinkedIn Page Admin",
+      year: 2010,
+      url: "https://www.linkedin.com/",
+      note: "إدارة صفحات الشركات ونشر المحتوى ومتابعة التفاعل وأداء المنشورات. يتم الوصول إلى صلاحيات الإدارة من صفحة الشركة على LinkedIn.",
+    },
+    {
+      id: "tool-28",
+      title: "Meta Ad Library",
+      year: 2018,
+      url: "https://www.facebook.com/ads/library/",
+      note: "البحث عن الإعلانات المتاحة في مكتبة إعلانات Meta وتحليل الرسائل والأفكار الإبداعية والمحتوى الإعلاني للمنافسين.",
+    },
+    {
+      id: "tool-29",
+      title: "Notion",
+      year: 2016,
+      url: "https://www.notion.com/",
+      note: "تنظيم استراتيجيات المحتوى وقواعد بيانات الأفكار والتقويمات وإجراءات العمل وتوثيق الحملات.",
+    },
+    {
+      id: "tool-30",
+      title: "Looker Studio",
+      year: 2016,
+      url: "https://lookerstudio.google.com/",
+      note: "إنشاء Dashboards وتقارير مرئية لمتابعة أداء حسابات السوشيال ميديا والحملات وربط مصادر البيانات المتاحة.",
+    },
+    {
+      id: "tool-31",
+      title: "Bitwarden",
+      year: 2016,
+      url: "https://bitwarden.com/",
+      note: "إدارة بيانات الدخول الخاصة بحسابات العمل بطريقة آمنة، ومشاركة بيانات الوصول مع أعضاء الفريق وفق الصلاحيات المناسبة.",
+    },
+    {
+      id: "tool-32",
+      title: "Adobe Express",
+      year: 2016,
+      url: "https://www.adobe.com/express/",
+      note: "إنشاء تصميمات ومحتوى بصري وفيديوهات قصيرة باستخدام قوالب وأدوات تحرير سريعة.",
+    },
+    {
+      id: "tool-33",
+      title: "CapCut",
+      year: 2020,
+      url: "https://www.capcut.com/",
+      note: "تحرير الفيديوهات القصيرة وإضافة النصوص والمؤثرات والترجمات المناسبة لـ Reels وTikTok ومحتوى المنصات.",
+    },
+    {
+      id: "tool-34",
+      title: "Meta Business Suite",
+      year: 2020,
+      url: "https://business.facebook.com/",
+      note: "إدارة صفحات Facebook وحسابات Instagram وجدولة المحتوى ومتابعة الرسائل والتعليقات وInsights من مكان واحد.",
+    },
+    {
+      id: "tool-35",
+      title: "TikTok Business Center",
+      year: 2020,
+      url: "https://business.tiktok.com/",
+      note: "إدارة الأصول والحسابات والصلاحيات والأنشطة التسويقية الخاصة بالأعمال على TikTok.",
+    },
+    {
+      id: "tool-36",
+      title: "TikTok Creative Center",
+      year: 2021,
+      url: "https://ads.tiktok.com/business/creativecenter/",
+      note: "اكتشاف الاتجاهات والأغاني والإعلانات والأفكار الإبداعية الرائجة على TikTok، ومتابعة أمثلة المحتوى الإعلاني.",
+    },
+    {
+      id: "tool-37",
+      title: "Metricool",
+      year: 2015,
+      url: "https://metricool.com/",
+      note: "جدولة المحتوى وتحليل أداء الحسابات ومتابعة المنافسين وإنشاء التقارير، ومقارنة النتائج عبر المنصات.",
+    },
+  ],
 
-      {
-        id: "tool-3",
-        title: "TikTok Business Center",
-        url: "https://business.tiktok.com/",
-        note: "إدارة الأصول والحسابات والصلاحيات والأنشطة التسويقية الخاصة بالأعمال على TikTok.",
-      },
-
-      {
-        id: "tool-4",
-        title: "TikTok Creative Center",
-        url: "https://ads.tiktok.com/business/creativecenter/",
-        note: "اكتشاف الاتجاهات والأغاني والإعلانات والأفكار الإبداعية الرائجة على TikTok.",
-      },
-
-      {
-        id: "tool-5",
-        title: "LinkedIn Page Admin",
-        url: "https://www.linkedin.com/",
-        note: "إدارة صفحات الشركات ونشر المحتوى ومتابعة التفاعل وأداء المنشورات.",
-      },
-
-      {
-        id: "tool-6",
-        title: "LinkedIn Campaign Manager",
-        url: "https://www.linkedin.com/campaignmanager/",
-        note: "إدارة الحملات الإعلانية على LinkedIn وتحليل نتائجها.",
-      },
-
-      {
-        id: "tool-7",
-        title: "YouTube Studio",
-        url: "https://studio.youtube.com/",
-        note: "إدارة قنوات YouTube ونشر الفيديوهات وتحليل المشاهدات والجمهور وأداء المحتوى.",
-      },
-
-      {
-        id: "tool-8",
-        title: "Pinterest Business",
-        url: "https://business.pinterest.com/",
-        note: "إدارة الحسابات التجارية ونشر المحتوى البصري وتحليل أداء Pins.",
-      },
-
-      {
-        id: "tool-9",
-        title: "Hootsuite",
-        url: "https://www.hootsuite.com/",
-        note: "إدارة حسابات متعددة وجدولة المنشورات ومتابعة التفاعل وإعداد التقارير.",
-      },
-
-      {
-        id: "tool-10",
-        title: "Buffer",
-        url: "https://buffer.com/",
-        note: "تخطيط وجدولة المنشورات وإدارة المحتوى عبر منصات التواصل الاجتماعي.",
-      },
-
-      {
-        id: "tool-11",
-        title: "Later",
-        url: "https://later.com/",
-        note: "تخطيط المحتوى وجدولة المنشورات وإدارة Instagram وTikTok والمنصات الأخرى.",
-      },
-
-      {
-        id: "tool-12",
-        title: "Sprout Social",
-        url: "https://sproutsocial.com/",
-        note: "إدارة الحسابات والتفاعل مع الجمهور وتحليل الأداء والاستماع الاجتماعي.",
-      },
-
-      {
-        id: "tool-13",
-        title: "Metricool",
-        url: "https://metricool.com/",
-        note: "جدولة المحتوى وتحليل أداء الحسابات ومتابعة المنافسين وإنشاء التقارير.",
-      },
-
-      {
-        id: "tool-14",
-        title: "SocialPilot",
-        url: "https://www.socialpilot.co/",
-        note: "إدارة وجدولة المنشورات والتعاون بين أعضاء فريق السوشيال ميديا.",
-      },
-
-      {
-        id: "tool-15",
-        title: "Canva",
-        url: "https://www.canva.com/",
-        note: "تصميم المنشورات والقصص والعروض التقديمية والمواد البصرية للحملات.",
-      },
-
-      {
-        id: "tool-16",
-        title: "Adobe Photoshop",
-        url: "https://www.adobe.com/products/photoshop.html",
-        note: "تعديل الصور وإنشاء التصميمات الاحترافية ومحتوى الحملات.",
-      },
-
-      {
-        id: "tool-17",
-        title: "Adobe Illustrator",
-        url: "https://www.adobe.com/products/illustrator.html",
-        note: "إنشاء الرسومات المتجهة والعناصر البصرية والهوية التصميمية.",
-      },
-
-      {
-        id: "tool-18",
-        title: "Adobe Premiere Pro",
-        url: "https://www.adobe.com/products/premiere.html",
-        note: "مونتاج الفيديوهات وإنتاج محتوى الفيديو للحملات ومنصات التواصل.",
-      },
-
-      {
-        id: "tool-19",
-        title: "CapCut",
-        url: "https://www.capcut.com/",
-        note: "تحرير الفيديوهات القصيرة وإضافة النصوص والمؤثرات والترجمات المناسبة لـ Reels وTikTok.",
-      },
-
-      {
-        id: "tool-20",
-        title: "Adobe Express",
-        url: "https://www.adobe.com/express/",
-        note: "إنشاء تصميمات ومحتوى بصري وفيديوهات قصيرة باستخدام قوالب جاهزة.",
-      },
-
-      {
-        id: "tool-21",
-        title: "Google Analytics 4",
-        url: "https://analytics.google.com/",
-        note: "تحليل الزيارات القادمة من منصات التواصل وقياس سلوك المستخدمين والتحويلات.",
-      },
-
-      {
-        id: "tool-22",
-        title: "Looker Studio",
-        url: "https://lookerstudio.google.com/",
-        note: "إنشاء Dashboards وتقارير مرئية لمتابعة أداء حسابات السوشيال ميديا والحملات.",
-      },
-
-      {
-        id: "tool-23",
-        title: "Google Trends",
-        url: "https://trends.google.com/",
-        note: "اكتشاف الموضوعات الرائجة ومتابعة الاهتمامات الموسمية والبحثية للجمهور.",
-      },
-
-      {
-        id: "tool-24",
-        title: "Google Sheets",
-        url: "https://sheets.google.com/",
-        note: "إعداد Content Calendars وتتبع المنشورات وتنظيم الحملات وقياس مؤشرات الأداء.",
-      },
-
-      {
-        id: "tool-25",
-        title: "Trello",
-        url: "https://trello.com/",
-        note: "تنظيم مهام فريق السوشيال ميديا ومتابعة مراحل إعداد المحتوى والموافقات والنشر.",
-      },
-
-      {
-        id: "tool-26",
-        title: "Asana",
-        url: "https://asana.com/",
-        note: "إدارة المشروعات التسويقية وتوزيع المهام ومتابعة المواعيد النهائية.",
-      },
-
-      {
-        id: "tool-27",
-        title: "Notion",
-        url: "https://www.notion.com/",
-        note: "تنظيم استراتيجيات المحتوى وقواعد بيانات الأفكار والتقويمات وإجراءات العمل.",
-      },
-
-      {
-        id: "tool-28",
-        title: "Slack",
-        url: "https://slack.com/",
-        note: "التواصل بين أعضاء فريق التسويق والتصميم والمحتوى ومتابعة المشروعات.",
-      },
-
-      {
-        id: "tool-29",
-        title: "Brandwatch",
-        url: "https://www.brandwatch.com/",
-        note: "مراقبة المحادثات الرقمية وتحليل مشاعر الجمهور وقياس حضور العلامة التجارية.",
-      },
-
-      {
-        id: "tool-30",
-        title: "Mention",
-        url: "https://mention.com/",
-        note: "متابعة الإشارات إلى العلامة التجارية ومراقبة المنافسين والمحادثات عبر الإنترنت.",
-      },
-
-      {
-        id: "tool-31",
-        title: "BuzzSumo",
-        url: "https://buzzsumo.com/",
-        note: "اكتشاف المحتوى الأكثر انتشارًا وتحليل الموضوعات والمنافسين والمؤثرين.",
-      },
-
-      {
-        id: "tool-32",
-        title: "AnswerThePublic",
-        url: "https://answerthepublic.com/",
-        note: "اكتشاف أسئلة الجمهور واهتماماته واستخدامها في تطوير أفكار المحتوى.",
-      },
-
-      {
-        id: "tool-33",
-        title: "Bitly",
-        url: "https://bitly.com/",
-        note: "اختصار الروابط ومتابعة النقرات وتحليل أداء الروابط المنشورة.",
-      },
-
-      {
-        id: "tool-34",
-        title: "Bitwarden",
-        url: "https://bitwarden.com/",
-        note: "إدارة بيانات الدخول والصلاحيات الخاصة بحسابات العمل بطريقة آمنة.",
-      },
-
-      {
-        id: "tool-35",
-        title: "Google Drive",
-        url: "https://drive.google.com/",
-        note: "تنظيم ومشاركة ملفات التصميم والفيديوهات والمستندات والتقويمات مع فريق العمل.",
-      },
-
-      {
-        id: "tool-36",
-        title: "Meta Ad Library",
-        url: "https://www.facebook.com/ads/library/",
-        note: "البحث عن الإعلانات النشطة وتحليل الرسائل والأفكار الإبداعية للمنافسين.",
-      },
-
-      {
-        id: "tool-37",
-        title: "Meta Creator Studio Resources",
-        url: "https://www.facebook.com/business/tools",
-        note: "الوصول إلى أدوات Meta الخاصة بصناع المحتوى وإدارة الأنشطة التجارية.",
-      },
-
-      {
-        id: "tool-38",
-        title: "ChatGPT",
-        url: "https://chatgpt.com/",
-        note: "المساعدة في توليد أفكار المحتوى وإعداد الخطط وتحليل البيانات وصياغة المسودات التسويقية.",
-      },
-
-      {
-        id: "tool-39",
-        title: "Grammarly",
-        url: "https://www.grammarly.com/",
-        note: "مراجعة اللغة الإنجليزية وتحسين وضوح النصوص والكابشن والرسائل التسويقية.",
-      },
-
-      {
-        id: "tool-40",
-        title: "Google Alerts",
-        url: "https://www.google.com/alerts",
-        note: "متابعة الموضوعات والإشارات والأخبار المرتبطة بالعلامة التجارية والمنافسين والقطاع.",
-      },
-    ],
+  ai: [
+    {
+      id: "ai-1",
+      title: "ChatGPT",
+      year: 2022,
+      url: "https://chatgpt.com/",
+      note: "توليد أفكار المحتوى وإعداد Content Calendars وصياغة Captions وCreative Briefs وتحليل تقارير الأداء واقتراح تحسينات. يجب مراجعة المعلومات والنبرة قبل النشر.",
+    },
+  ],
+},
 
     /* -------------------------------------------------------
      * PRACTICE
@@ -1307,6 +1535,594 @@
           note: "تحسين Workflows وأتمتة المهام المتكررة وتطوير آليات التقارير والموافقات وإدارة المحتوى.",
         },
       ],
+
+      /* -------------------------------------------------------
+       * AI-ASSISTED SOCIAL MEDIA MANAGEMENT
+       * ----------------------------------------------------- */
+
+      aiAssisted: {
+        research: {
+          title: "AI-Assisted Social Media Research",
+          description: "استخدام AI لفهم الجمهور والسوق والمنافسين والمنصات واكتشاف فرص المحتوى والنمو.",
+          days: [
+            {
+              id: "smm-ai-research-1",
+              title: "Audience Research & Persona Analysis",
+              url: "https://chatgpt.com/",
+              note: "تحليل تعليقات الجمهور والرسائل والاستبيانات ومراجعات العملاء لاكتشاف الاهتمامات والاحتياجات والمشكلات والاعتراضات، وبناء Audience Personas مدعومة بالبيانات.",
+            },
+            {
+              id: "smm-ai-research-2",
+              title: "Competitor Social Media Intelligence",
+              url: "https://www.brandwatch.com/",
+              note: "تحليل محتوى المنافسين وتفاعل الجمهور والموضوعات والـ Formats المستخدمة، واكتشاف نقاط القوة والضعف والفرص غير المستغلة.",
+            },
+            {
+              id: "smm-ai-research-3",
+              title: "Social Trends & Topic Discovery",
+              url: "https://trends.google.com/",
+              note: "اكتشاف الموضوعات الرائجة والاتجاهات الموسمية والأسئلة المتكررة، وتقييم مدى ملاءمتها للجمهور والبراند قبل المشاركة فيها.",
+            },
+            {
+              id: "smm-ai-research-4",
+              title: "Platform & Content Format Research",
+              url: "https://www.tiktok.com/business/",
+              note: "دراسة طبيعة المحتوى الناجح على TikTok وInstagram وFacebook وLinkedIn، ومقارنة الفيديوهات القصيرة والـ Carousels والـ Stories وغيرها.",
+            },
+            {
+              id: "smm-ai-research-5",
+              title: "Social Listening & Brand Sentiment Research",
+              url: "https://www.brandwatch.com/",
+              note: "تحليل المحادثات والإشارات المتعلقة بالعلامة التجارية والمنتجات والمنافسين، وتصنيف الموضوعات والمشاعر والاتجاهات المتكررة.",
+            },
+            {
+              id: "smm-ai-research-6",
+              title: "Influencer Discovery & Audience Research",
+              url: "https://www.modash.io/",
+              note: "البحث عن المؤثرين المناسبين وتحليل الجمهور ومعدلات التفاعل وتوافق المحتوى مع البراند، مع التحقق من جودة الجمهور قبل التعاون.",
+            },
+            {
+              id: "smm-ai-research-7",
+              title: "Customer Voice & Social Feedback Research",
+              url: "https://chatgpt.com/",
+              note: "تحليل التعليقات والتقييمات والرسائل لاستخراج لغة العملاء والاعتراضات والأسئلة التي يمكن تحويلها إلى أفكار محتوى ورسائل تسويقية.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "AI-Assisted Social Media Analysis",
+          description: "تحويل بيانات المنصات وتفاعلات الجمهور إلى Insights وتوصيات تساعد في تحسين الأداء.",
+          days: [
+            {
+              id: "smm-ai-analysis-1",
+              title: "Social Media Performance Analysis",
+              url: "https://lookerstudio.google.com/",
+              note: "تحليل Reach وImpressions وEngagement وVideo Views وProfile Visits وFollowers Growth ومقارنة أداء المنصات والفترات.",
+            },
+            {
+              id: "smm-ai-analysis-2",
+              title: "Content Performance & Format Analysis",
+              url: "https://business.facebook.com/",
+              note: "مقارنة أداء Reels وStories وCarousels وStatic Posts، واكتشاف أنواع المحتوى والموضوعات التي تحقق أفضل نتائج.",
+            },
+            {
+              id: "smm-ai-analysis-3",
+              title: "Engagement & Audience Behavior Analysis",
+              url: "https://business.instagram.com/",
+              note: "تحليل التعليقات والمشاركات والحفظ والرسائل ومعدلات التفاعل، وفهم نوع المحتوى الذي يحفز الجمهور على المشاركة.",
+            },
+            {
+              id: "smm-ai-analysis-4",
+              title: "Community Sentiment Analysis",
+              url: "https://www.brandwatch.com/",
+              note: "تصنيف تعليقات الجمهور إلى Positive وNegative وNeutral واكتشاف الشكاوى المتكررة ومؤشرات عدم الرضا.",
+            },
+            {
+              id: "smm-ai-analysis-5",
+              title: "Campaign Performance Analysis",
+              url: "https://adsmanager.facebook.com/",
+              note: "تحليل نتائج الحملات الإعلانية حسب الهدف والجمهور والـ Creative والنتائج والتكلفة، مع الفصل بين الأداء العضوي والمدفوع.",
+            },
+            {
+              id: "smm-ai-analysis-6",
+              title: "Social Media Conversion Analysis",
+              url: "https://analytics.google.com/",
+              note: "تحليل الزيارات القادمة من Social Media ومراجعة Leads وPurchases وConversion Rate والإيرادات وربطها بالحملات والمحتوى.",
+            },
+            {
+              id: "smm-ai-analysis-7",
+              title: "Influencer Campaign Performance Analysis",
+              url: "https://www.modash.io/",
+              note: "تحليل نتائج تعاونات المؤثرين من حيث Reach وEngagement وViews وClicks والتحويلات والتكلفة لكل نتيجة.",
+            },
+            {
+              id: "smm-ai-analysis-8",
+              title: "Social Media ROI & Growth Analysis",
+              url: "https://lookerstudio.google.com/",
+              note: "ربط تكاليف الإنتاج والإعلانات والمؤثرين بالنتائج التجارية، ومقارنة أداء المنصات والأنشطة المختلفة.",
+            },
+            {
+              id: "smm-ai-analysis-9",
+              title: "Social Media Crisis Signal Detection",
+              url: "https://www.brandwatch.com/",
+              note: "اكتشاف الارتفاع المفاجئ في الشكاوى أو الإشارات السلبية أو المحادثات غير المعتادة، وتجهيز ملخص يساعد الإدارة على تقييم الموقف.",
+            },
+          ],
+        },
+
+        production: {
+          title: "AI-Assisted Social Media Production",
+          description: "استخدام AI لإنتاج المحتوى المرئي والمكتوب والفيديو والوثائق التسويقية مع الحفاظ على Brand Identity.",
+          days: [
+            {
+              id: "smm-ai-production-1",
+              title: "Social Media Content Strategy",
+              url: "https://chatgpt.com/",
+              note: "إعداد مسودة Content Strategy تشمل الأهداف والجمهور وContent Pillars والرسائل الأساسية والمنصات وأنواع المحتوى ومؤشرات الأداء.",
+            },
+            {
+              id: "smm-ai-production-2",
+              title: "Content Calendar Generation",
+              url: "https://www.notion.so/",
+              note: "إنشاء مسودة Content Calendar تتضمن التاريخ والمنصة والموضوع والـ Format والهدف والـ CTA والمسؤول عن التنفيذ.",
+            },
+            {
+              id: "smm-ai-production-3",
+              title: "Social Media Copywriting",
+              url: "https://chatgpt.com/",
+              note: "إنشاء مسودات Captions وHooks وHeadlines وCTAs تناسب المنصة والجمهور ونبرة البراند، مع مراجعة المعلومات قبل النشر.",
+            },
+            {
+              id: "smm-ai-production-4",
+              title: "AI Visual Content Creation",
+              url: "https://www.adobe.com/products/firefly.html",
+              note: "توليد أفكار وصور وخلفيات وعناصر بصرية للحملات والمنشورات، مع مراجعة حقوق الاستخدام ودقة ظهور المنتجات والعلامة التجارية.",
+            },
+            {
+              id: "smm-ai-production-5",
+              title: "Short-Form Video Production",
+              url: "https://runwayml.com/",
+              note: "المساعدة في إعداد أفكار الفيديو والـ Storyboards واللقطات البديلة والمؤثرات البصرية، وتجهيز مواد أولية للفيديوهات القصيرة.",
+            },
+            {
+              id: "smm-ai-production-6",
+              title: "Video Editing & Repurposing",
+              url: "https://www.capcut.com/",
+              note: "تحرير الفيديوهات وإضافة Captions وإنتاج نسخ متعددة من الفيديو وتكييف المحتوى لمنصات مختلفة.",
+            },
+            {
+              id: "smm-ai-production-7",
+              title: "Brand Voice & Visual Consistency",
+              url: "https://www.canva.com/",
+              note: "مراجعة توافق النصوص والتصميمات مع Brand Guidelines ونبرة التواصل والألوان والخطوط والرسائل الأساسية.",
+            },
+            {
+              id: "smm-ai-production-8",
+              title: "Influencer Campaign Briefs",
+              url: "https://chatgpt.com/",
+              note: "إعداد Creator Brief يشمل أهداف التعاون والجمهور والرسائل المطلوبة والـ Deliverables والجدول الزمني وحقوق استخدام المحتوى.",
+            },
+            {
+              id: "smm-ai-production-9",
+              title: "Social Media Monthly Report",
+              url: "https://gamma.app/",
+              note: "تحويل بيانات الأداء إلى عرض شهري يوضح النتائج وأفضل المحتويات والتحديات والفرص والتوصيات للفترة القادمة.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "AI-Assisted Social Media Automation",
+          description: "أتمتة عمليات إدارة المحتوى والتقارير والرسائل والتنسيق بين أعضاء الفريق.",
+          days: [
+            {
+              id: "smm-ai-automation-1",
+              title: "Content Idea Collection Workflow",
+              url: "https://n8n.io/",
+              note: "إنشاء Workflow يجمع أفكار المحتوى من مصادر محددة والأسئلة المتكررة والاتجاهات، ثم يصنفها ويضيفها إلى Content Backlog.",
+            },
+            {
+              id: "smm-ai-automation-2",
+              title: "Content Calendar Automation",
+              url: "https://n8n.io/",
+              note: "ربط استقبال أفكار المحتوى بقاعدة بيانات Content Calendar وإنشاء مهام للمصممين والكتاب ومتابعة حالة كل منشور.",
+            },
+            {
+              id: "smm-ai-automation-3",
+              title: "Content Approval Workflow",
+              url: "https://zapier.com/",
+              note: "أتمتة إرسال المحتوى للمراجعة والموافقة، وتسجيل التعديلات وإشعار المسؤولين عند الاعتماد أو التأخير.",
+            },
+            {
+              id: "smm-ai-automation-4",
+              title: "Social Media Scheduling Automation",
+              url: "https://buffer.com/",
+              note: "تنظيم وجدولة المنشورات المعتمدة ومتابعة حالة النشر على المنصات المدعومة، مع مراجعة التوقيت والمنصة قبل الجدولة.",
+            },
+            {
+              id: "smm-ai-automation-5",
+              title: "Automated Social Media Reporting",
+              url: "https://n8n.io/",
+              note: "جمع بيانات الأداء من APIs المتاحة وإنشاء تقارير دورية وإرسال ملخصات لأعضاء الفريق والإدارة.",
+            },
+            {
+              id: "smm-ai-automation-6",
+              title: "Community Message Classification",
+              url: "https://n8n.io/",
+              note: "تصنيف الرسائل والتعليقات إلى استفسارات وشكاوى وطلبات شراء ومقترحات، وتوجيهها إلى القسم المسؤول.",
+            },
+            {
+              id: "smm-ai-automation-7",
+              title: "Social Listening Alerts",
+              url: "https://www.brandwatch.com/",
+              note: "متابعة الإشارات والكلمات المرتبطة بالبراند وإرسال تنبيهات عند ظهور زيادة غير معتادة في المحادثات أو الشكاوى.",
+            },
+            {
+              id: "smm-ai-automation-8",
+              title: "Influencer Campaign Workflow",
+              url: "https://n8n.io/",
+              note: "تنظيم بيانات المؤثرين والتواصل والموافقات والـ Deliverables ومواعيد النشر وجمع روابط المحتوى ونتائج الحملات.",
+            },
+            {
+              id: "smm-ai-automation-9",
+              title: "Customer Feedback to Content Workflow",
+              url: "https://n8n.io/",
+              note: "تحويل الأسئلة والتعليقات المتكررة إلى قائمة أفكار محتوى وإرسالها إلى مسؤول Content Strategy لمراجعتها.",
+            },
+          ],
+        },
+
+        appBuilder: {
+          title: "AI-Powered Social Media Management Apps",
+          description: "بناء أدوات داخلية تساعد Social Media Manager على تنظيم المحتوى وتحليل الأداء وإدارة الفريق.",
+          days: [
+            {
+              id: "smm-ai-app-1",
+              title: "Social Media Command Center",
+              url: "https://lovable.dev/",
+              note: "بناء Dashboard تجمع أداء الحسابات والمنصات والمحتوى والحملات والمهام في شاشة واحدة.",
+            },
+            {
+              id: "smm-ai-app-2",
+              title: "AI Content Calendar Builder",
+              url: "https://bolt.new/",
+              note: "إنشاء تطبيق يولد مسودة Content Calendar بناءً على أهداف البراند والمنصات والجمهور وContent Pillars.",
+            },
+            {
+              id: "smm-ai-app-3",
+              title: "Social Media Caption & Hook Generator",
+              url: "https://replit.com/",
+              note: "بناء أداة لإنشاء Captions وHooks وCTAs متعددة حسب المنصة ونبرة البراند وهدف المنشور.",
+            },
+            {
+              id: "smm-ai-app-4",
+              title: "Social Media Performance Analyzer",
+              url: "https://lovable.dev/",
+              note: "بناء أداة تستورد تقارير المنصات وتقارن أداء المحتوى وتكتشف أفضل Formats والموضوعات.",
+            },
+            {
+              id: "smm-ai-app-5",
+              title: "Community Insights Dashboard",
+              url: "https://bolt.new/",
+              note: "بناء لوحة لتحليل الرسائل والتعليقات وتصنيف الموضوعات والأسئلة والشكاوى والمشاعر المتكررة.",
+            },
+            {
+              id: "smm-ai-app-6",
+              title: "Influencer Campaign Tracker",
+              url: "https://lovable.dev/",
+              note: "بناء تطبيق لإدارة المؤثرين والتعاونات والميزانيات والمواعيد والـ Deliverables ونتائج كل حملة.",
+            },
+            {
+              id: "smm-ai-app-7",
+              title: "Social Media Team Workflow Manager",
+              url: "https://bolt.new/",
+              note: "بناء نظام لمتابعة المهام والموافقات والتعديلات ومواعيد التسليم وأداء فريق السوشيال ميديا.",
+            },
+            {
+              id: "smm-ai-app-8",
+              title: "Social Media ROI Calculator",
+              url: "https://replit.com/",
+              note: "بناء أداة لمقارنة تكاليف المحتوى والإعلانات والمؤثرين بالزيارات والعملاء والمبيعات والعائد التجاري.",
+            },
+          ],
+        },
+      },
+
+      /* -------------------------------------------------------
+       * AI AGENT-BASED SOCIAL MEDIA MANAGEMENT
+       * ----------------------------------------------------- */
+
+      aiAgent: {
+        singleAgent: {
+          title: "AI Social Media Manager Agent",
+          description: "وكيل AI يدير Workflow متكامل للسوشيال ميديا: يجمع بيانات الجمهور، يحلل الأداء، يقترح المحتوى، ينظم التقويم، ويتابع التنفيذ من خلال الأدوات المتصلة.",
+          days: [
+            {
+              id: "smm-agent-single-1",
+              title: "Audience Intelligence Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "يحلل بيانات الجمهور والتعليقات والرسائل المتاحة ويستخرج Personas وPain Points والأسئلة والاهتمامات.",
+            },
+            {
+              id: "smm-agent-single-2",
+              title: "Social Media Strategy Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "يحول أهداف البراند والجمهور وبيانات الأداء إلى مقترح استراتيجية ومنصات وContent Pillars ومؤشرات قياس.",
+            },
+            {
+              id: "smm-agent-single-3",
+              title: "Content Planning Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "ينشئ Content Calendar ويحدد موضوع كل منشور ومنصته وهدفه والـ Format والـ CTA والمسؤول عن تنفيذه.",
+            },
+            {
+              id: "smm-agent-single-4",
+              title: "Content Creation Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "يجهز مسودات Captions وScripts وHooks وأفكار التصميمات بما يتوافق مع Brand Voice Guidelines.",
+            },
+            {
+              id: "smm-agent-single-5",
+              title: "Creative Quality Review Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "يراجع النصوص والمحتوى المرئي المتاح مقابل Brand Guidelines وContent Brief ويكتشف الأخطاء والتناقضات قبل المراجعة البشرية.",
+            },
+            {
+              id: "smm-agent-single-6",
+              title: "Community Management Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "يصنف الرسائل والتعليقات ويقترح ردودًا مناسبة ويحول الشكاوى الحساسة والاستفسارات المعقدة إلى الموظف المختص.",
+            },
+            {
+              id: "smm-agent-single-7",
+              title: "Social Media Analytics Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "يحلل بيانات الحسابات ويقارن أداء المنشورات والمنصات ويحدد التغيرات وفرص التحسين.",
+            },
+            {
+              id: "smm-agent-single-8",
+              title: "Influencer Research Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "يبحث في بيانات المؤثرين المتاحة ويقارن الجمهور والتفاعل والتخصص والتكلفة ويجهز قائمة مرشحين.",
+            },
+            {
+              id: "smm-agent-single-9",
+              title: "Social Media Reporting Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "يجمع نتائج الأداء والمهام والحملات ويجهز تقريرًا تنفيذيًا بالتوصيات والقرارات المطلوبة.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "Multi-Agent Social Media Management System",
+          description: "فريق من وكلاء AI متخصصين يتعاونون لإدارة استراتيجية ومحتوى وتحليلات ومجتمع السوشيال ميديا تحت إشراف وكيل مركزي، مع بقاء الموافقات الحساسة لدى المدير.",
+          agents: {
+            audienceResearchAgent: {
+              title: "Audience Research Agent",
+              description: "مسؤول عن أبحاث الجمهور وسلوك العملاء وصوت العميل.",
+              days: [
+                {
+                  id: "smm-agent-audience-1",
+                  title: "Audience Persona Research",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يحلل بيانات الجمهور المتاحة ويجهز Personas حسب الاحتياجات والاهتمامات والسلوك.",
+                },
+                {
+                  id: "smm-agent-audience-2",
+                  title: "Customer Voice Analysis",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يستخرج الأسئلة والاعتراضات والشكاوى واللغة المتكررة من تعليقات الجمهور ومراجعات العملاء.",
+                },
+              ],
+            },
+
+            competitorResearchAgent: {
+              title: "Competitor & Trend Research Agent",
+              description: "مسؤول عن متابعة المنافسين واتجاهات المنصات والموضوعات الرائجة.",
+              days: [
+                {
+                  id: "smm-agent-competitor-1",
+                  title: "Competitor Content Monitoring",
+                  url: "https://www.brandwatch.com/",
+                  note: "يراقب محتوى المنافسين وتكرار النشر والـ Formats والرسائل والموضوعات المستخدمة.",
+                },
+                {
+                  id: "smm-agent-competitor-2",
+                  title: "Trend Discovery",
+                  url: "https://trends.google.com/",
+                  note: "يكتشف الاتجاهات والموضوعات الجديدة ويقيم مدى ملاءمتها للجمهور والبراند.",
+                },
+              ],
+            },
+
+            strategyAgent: {
+              title: "Social Media Strategy Agent",
+              description: "مسؤول عن تحويل أهداف البيزنس إلى استراتيجية للسوشيال ميديا.",
+              days: [
+                {
+                  id: "smm-agent-strategy-1",
+                  title: "Social Media Strategy Planning",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يجهز مقترح استراتيجية يتضمن الأهداف والمنصات والجمهور والرسائل وContent Pillars.",
+                },
+                {
+                  id: "smm-agent-strategy-2",
+                  title: "Platform Growth Opportunities",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يقارن فرص النمو بين المنصات ويقترح توزيع الجهد والموارد وفق الجمهور والنتائج.",
+                },
+              ],
+            },
+
+            contentPlanningAgent: {
+              title: "Content Planning Agent",
+              description: "مسؤول عن تخطيط المحتوى والتقويم التحريري.",
+              days: [
+                {
+                  id: "smm-agent-planning-1",
+                  title: "Content Calendar Management",
+                  url: "https://platform.openai.com/docs/",
+                  note: "ينشئ ويحدث Content Calendar بناءً على الاستراتيجية ومواعيد الحملات والمناسبات.",
+                },
+                {
+                  id: "smm-agent-planning-2",
+                  title: "Content Format Distribution",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يقترح توزيع الأفكار على Reels وStories وCarousels وPosts حسب هدف المحتوى والمنصة.",
+                },
+              ],
+            },
+
+            creativeProductionAgent: {
+              title: "Creative Production Agent",
+              description: "مسؤول عن تجهيز المسودات الإبداعية والنصوص والفيديوهات.",
+              days: [
+                {
+                  id: "smm-agent-creative-1",
+                  title: "Social Copywriting",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يجهز مسودات Captions وHooks وCTAs وVideo Scripts وفق نبرة البراند.",
+                },
+                {
+                  id: "smm-agent-creative-2",
+                  title: "Visual & Video Production Support",
+                  url: "https://www.adobe.com/products/firefly.html",
+                  note: "يساعد في إنتاج أفكار ومكونات بصرية ومقترحات فيديو ومواد إبداعية أولية للحملات.",
+                },
+              ],
+            },
+
+            communityManagementAgent: {
+              title: "Community Management Agent",
+              description: "مسؤول عن تصنيف تفاعلات الجمهور وتجهيز الردود والتصعيد.",
+              days: [
+                {
+                  id: "smm-agent-community-1",
+                  title: "Comment & Message Classification",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يصنف التعليقات والرسائل إلى استفسارات وشكاوى ومبيعات ومقترحات وSpam.",
+                },
+                {
+                  id: "smm-agent-community-2",
+                  title: "Response Drafting & Escalation",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يقترح ردودًا متوافقة مع سياسة البراند ويحول الحالات الحساسة أو الغاضبة أو القانونية إلى المسؤول.",
+                },
+              ],
+            },
+
+            socialListeningAgent: {
+              title: "Social Listening & Crisis Monitoring Agent",
+              description: "مسؤول عن مراقبة المحادثات والسمعة الرقمية والإشارات المبكرة للأزمات.",
+              days: [
+                {
+                  id: "smm-agent-listening-1",
+                  title: "Brand Mention Monitoring",
+                  url: "https://www.brandwatch.com/",
+                  note: "يتابع الإشارات المرتبطة بالبراند والمنتجات والمنافسين ويصنف المحادثات حسب الموضوع والمشاعر.",
+                },
+                {
+                  id: "smm-agent-listening-2",
+                  title: "Crisis Signal Detection",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يرصد الارتفاع غير المعتاد في الشكاوى أو التعليقات السلبية ويجهز تنبيهًا وملخصًا للأدلة دون إصدار رد رسمي تلقائي.",
+                },
+              ],
+            },
+
+            influencerAgent: {
+              title: "Influencer Marketing Agent",
+              description: "مسؤول عن البحث عن المؤثرين ومتابعة التعاونات وقياس النتائج.",
+              days: [
+                {
+                  id: "smm-agent-influencer-1",
+                  title: "Influencer Discovery & Vetting",
+                  url: "https://www.modash.io/",
+                  note: "يبحث عن المؤثرين ويقارن الجمهور والتفاعل والتخصص وجودة الحساب ومدى توافقه مع البراند.",
+                },
+                {
+                  id: "smm-agent-influencer-2",
+                  title: "Influencer Campaign Tracking",
+                  url: "https://www.modash.io/",
+                  note: "يتابع المحتوى المنشور والـ Deliverables والروابط والنتائج والتكلفة لكل تعاون.",
+                },
+              ],
+            },
+
+            analyticsAgent: {
+              title: "Social Media Analytics Agent",
+              description: "مسؤول عن تحليل الأداء واستخراج التوصيات.",
+              days: [
+                {
+                  id: "smm-agent-analytics-1",
+                  title: "Content & Platform Performance Analysis",
+                  url: "https://lookerstudio.google.com/",
+                  note: "يقارن أداء المنشورات والمنصات ويكتشف المحتوى الأعلى أداءً والأنماط المتكررة.",
+                },
+                {
+                  id: "smm-agent-analytics-2",
+                  title: "Conversion & ROI Analysis",
+                  url: "https://analytics.google.com/",
+                  note: "يربط نتائج السوشيال ميديا بالزيارات والتحويلات والمبيعات والتكاليف المتاحة.",
+                },
+              ],
+            },
+
+            operationsAgent: {
+              title: "Social Media Operations Agent",
+              description: "مسؤول عن متابعة المهام والموافقات والجدولة والتنسيق بين الفريق.",
+              days: [
+                {
+                  id: "smm-agent-operations-1",
+                  title: "Content Workflow Coordination",
+                  url: "https://trello.com/",
+                  note: "ينظم المهام بين الكتاب والمصممين والمراجعين ويتابع حالات التنفيذ والمواعيد.",
+                },
+                {
+                  id: "smm-agent-operations-2",
+                  title: "Publishing & Approval Coordination",
+                  url: "https://buffer.com/",
+                  note: "يتابع المحتوى المعتمد والجدولة وحالة النشر، ويرفع أي مشكلة تحتاج إلى تدخل بشري.",
+                },
+              ],
+            },
+
+            supervisorAgent: {
+              title: "Social Media Orchestrator Agent",
+              description: "الوكيل المركزي الذي يوزع المهام على الوكلاء ويجمع النتائج ويتحقق من اكتمال العمل.",
+              days: [
+                {
+                  id: "smm-agent-supervisor-1",
+                  title: "Task Planning & Agent Coordination",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يستقبل هدفًا أو حملة جديدة ويقسمها إلى أبحاث واستراتيجية وتخطيط وإنتاج ومتابعة وتحليل.",
+                },
+                {
+                  id: "smm-agent-supervisor-2",
+                  title: "Cross-Agent Quality Validation",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يراجع توافق نتائج الوكلاء مع أهداف الحملة وBrand Guidelines ويكشف التناقضات والمعلومات الناقصة.",
+                },
+                {
+                  id: "smm-agent-supervisor-3",
+                  title: "Approval & Publishing Control",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يرسل المحتوى والردود والحملات للمراجعة البشرية قبل النشر أو إرسال رسائل رسمية أو تنفيذ تغييرات مؤثرة.",
+                },
+                {
+                  id: "smm-agent-supervisor-4",
+                  title: "Performance Review & Improvement",
+                  url: "https://lookerstudio.google.com/",
+                  note: "يجمع تقارير الوكلاء ويقارن النتائج بالأهداف ويجهز توصيات لتحسين الاستراتيجية ودورة العمل التالية.",
+                },
+              ],
+            },
+          },
+        },
+      },
+
     },
 
     /* -------------------------------------------------------

@@ -166,104 +166,247 @@
      * الأدوات والمواقع المستخدمة في التخصص
      * ----------------------------------------------------- */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "Figma",
-        url: "https://www.figma.com/",
-        note: "تصميم واجهات وتجارب المستخدم، إنشاء Wireframes وInteractive Prototypes والتعاون مع فريق التصميم والتطوير.",
-      },
-      {
-        id: "tool-2",
-        title: "FigJam",
-        url: "https://www.figma.com/figjam/",
-        note: "تنظيم جلسات اكتشاف المشكلة وBrainstorming وUser Journey Mapping وAffinity Mapping وورش العمل.",
-      },
-      {
-        id: "tool-3",
-        title: "Miro",
-        url: "https://miro.com/",
-        note: "إنشاء User Journey Maps وService Blueprints وCustomer Experience Maps وتنظيم جلسات Design Thinking.",
-      },
-      {
-        id: "tool-4",
-        title: "Maze",
-        url: "https://maze.co/",
-        note: "اختبار النماذج الأولية مع المستخدمين، تنفيذ Usability Tests وجمع الملاحظات وتحليل سلوك المشاركين.",
-      },
-      {
-        id: "tool-5",
-        title: "Useberry",
-        url: "https://www.useberry.com/",
-        note: "اختبار Figma Prototypes وقياس نجاح المهام واكتشاف مشكلات التنقل وسهولة الاستخدام.",
-      },
-      {
-        id: "tool-6",
-        title: "Optimal Workshop",
-        url: "https://www.optimalworkshop.com/",
-        note: "أدوات Information Architecture مثل Card Sorting وTree Testing لفهم كيفية تنظيم المحتوى والتنقل.",
-      },
-      {
-        id: "tool-7",
-        title: "Dovetail",
-        url: "https://dovetail.com/",
-        note: "تجميع وتحليل مقابلات المستخدمين وملاحظات البحث واستخراج الأنماط والرؤى من البيانات النوعية.",
-      },
-      {
-        id: "tool-8",
-        title: "Hotjar",
-        url: "https://www.hotjar.com/",
-        note: "فهم سلوك المستخدم على المواقع من خلال Heatmaps وRecordings وFeedback وتحليل نقاط التعثر.",
-      },
-      {
-        id: "tool-9",
-        title: "Microsoft Clarity",
-        url: "https://clarity.microsoft.com/",
-        note: "تحليل تسجيلات الجلسات وHeatmaps واكتشاف مشكلات الاستخدام والتفاعل داخل صفحات الموقع.",
-      },
-      {
-        id: "tool-10",
-        title: "Google Analytics 4",
-        url: "https://analytics.google.com/",
-        note: "تحليل رحلة المستخدم والأحداث والتحويلات ومصادر الزيارات لفهم أداء التجربة الرقمية.",
-      },
-      {
-        id: "tool-11",
-        title: "Lookback",
-        url: "https://www.lookback.com/",
-        note: "إجراء مقابلات واختبارات استخدام مباشرة أو عن بُعد ومراقبة تفاعل المستخدمين مع المنتج.",
-      },
-      {
-        id: "tool-12",
-        title: "UserTesting",
-        url: "https://www.usertesting.com/",
-        note: "الحصول على ملاحظات حقيقية من مستخدمين أثناء تنفيذهم لمهام محددة داخل المنتجات الرقمية.",
-      },
-      {
-        id: "tool-13",
-        title: "Notion",
-        url: "https://www.notion.com/",
-        note: "توثيق نتائج UX Research وUser Personas وResearch Findings وDesign Decisions وتنظيم ملفات المشروع.",
-      },
-      {
-        id: "tool-14",
-        title: "Whimsical",
-        url: "https://whimsical.com/",
-        note: "رسم User Flows وSitemaps وWireframes وFlowcharts لتوضيح بنية المنتج ومسارات المستخدم.",
-      },
-      {
-        id: "tool-15",
-        title: "Stark",
-        url: "https://www.getstark.co/",
-        note: "فحص إمكانية الوصول داخل التصميمات واختبار تباين الألوان ومراجعة بعض متطلبات Accessibility.",
-      },
-      {
-        id: "tool-16",
-        title: "Lyssna",
-        url: "https://www.lyssna.com/",
-        note: "تنفيذ اختبارات Preference Testing وFirst Click Testing وFive Second Testing لجمع بيانات عن قرارات المستخدمين.",
-      },
-    ],
+    tools: {
+      beforeSoftware: [
+        {
+          id: "before-1",
+          title: "User Interviews and Observation",
+          year: "قبل 1980s",
+          url: "",
+          note: "إجراء مقابلات ومراقبة المستخدمين أثناء تنفيذ مهام حقيقية، وتدوين احتياجاتهم والصعوبات التي تواجههم لفهم المشكلة قبل تصميم الحل.",
+        },
+        {
+          id: "before-2",
+          title: "Paper Prototyping",
+          year: "1980s",
+          url: "",
+          note: "رسم الشاشات على الورق ومحاكاة التنقل بينها يدويًا، لاختبار الأفكار الأولية واكتشاف مشكلات الاستخدام قبل بناء المنتج.",
+        },
+        {
+          id: "before-3",
+          title: "Card Sorting",
+          year: "1980s",
+          url: "",
+          note: "استخدام بطاقات ورقية تحمل أسماء الصفحات أو المحتوى، وطلب تجميعها من المستخدمين لفهم طريقة تصنيفهم للمعلومات وبناء Information Architecture مناسبة.",
+        },
+        {
+          id: "before-4",
+          title: "Usability Testing Sessions",
+          year: "1980s",
+          url: "",
+          note: "مراقبة المستخدمين أثناء تنفيذ مهام محددة داخل نموذج أو منتج، وتسجيل الأخطاء والتردد والمهام التي لم يستطيعوا إكمالها.",
+        },
+        {
+          id: "before-5",
+          title: "Contextual Inquiry",
+          year: "1980s",
+          url: "",
+          note: "زيارة المستخدم في بيئة عمله أو استخدامه الفعلية، ومراقبة طريقة إنجاز المهام والعوامل المحيطة التي تؤثر في تجربته.",
+        },
+        {
+          id: "before-6",
+          title: "Affinity Diagramming",
+          year: "1990s",
+          url: "",
+          note: "تجميع ملاحظات المقابلات والبحث على بطاقات ورقية، ثم تصنيف الملاحظات المتشابهة لاكتشاف الأنماط والاحتياجات والمشكلات المتكررة.",
+        },
+        {
+          id: "before-7",
+          title: "User Journey Mapping",
+          year: "1990s",
+          url: "",
+          note: "رسم مراحل رحلة المستخدم من بداية احتياجه حتى إتمام هدفه، وتحديد نقاط التفاعل والمشاعر والمشكلات والفرص في كل مرحلة.",
+        },
+        {
+          id: "before-8",
+          title: "Service Blueprinting",
+          year: "1984",
+          url: "",
+          note: "رسم خريطة توضح تفاعل المستخدم مع الخدمة، والعمليات الداخلية والموظفين والأنظمة التي تدعم التجربة، لاكتشاف مشكلات الخدمة خلف الواجهة.",
+        },
+      ],
+
+      beforeAI: [
+        {
+          id: "tool-1",
+          title: "Adobe Photoshop",
+          year: 1990,
+          url: "https://www.adobe.com/products/photoshop.html",
+          note: "تعديل الصور وتجهيز الأصول البصرية المستخدمة في النماذج الأولية والعروض التوضيحية وأبحاث تجربة المستخدم.",
+        },
+        {
+          id: "tool-2",
+          title: "Google Analytics",
+          year: 2005,
+          url: "https://analytics.google.com/",
+          note: "تحليل مصادر الزيارات وسلوك المستخدمين داخل المواقع، وفهم الصفحات التي يزورها المستخدمون ومناطق التسرب في رحلة الاستخدام. تطور لاحقًا إلى Google Analytics 4.",
+        },
+        {
+          id: "tool-3",
+          title: "Optimal Workshop",
+          year: 2007,
+          url: "https://www.optimalworkshop.com/",
+          note: "أدوات Information Architecture مثل Card Sorting وTree Testing لفهم كيفية تنظيم المحتوى والتنقل واختبار وضوح بنية الموقع.",
+        },
+        {
+          id: "tool-4",
+          title: "UserTesting",
+          year: 2007,
+          url: "https://www.usertesting.com/",
+          note: "الحصول على ملاحظات حقيقية من مستخدمين أثناء تنفيذهم لمهام محددة داخل المنتجات الرقمية، ومراجعة تسجيلات جلسات الاختبار.",
+        },
+        {
+          id: "tool-5",
+          title: "Miro",
+          year: 2011,
+          url: "https://miro.com/",
+          note: "إنشاء User Journey Maps وService Blueprints وCustomer Experience Maps وتنظيم جلسات Design Thinking والتعاون مع الفريق.",
+        },
+        {
+          id: "tool-6",
+          title: "Lookback",
+          year: 2013,
+          url: "https://www.lookback.com/",
+          note: "إجراء مقابلات واختبارات استخدام مباشرة أو عن بُعد ومراقبة تفاعل المستخدمين مع المنتج وتسجيل ملاحظاتهم.",
+        },
+        {
+          id: "tool-7",
+          title: "Hotjar",
+          year: 2014,
+          url: "https://www.hotjar.com/",
+          note: "فهم سلوك المستخدم على المواقع من خلال Heatmaps وRecordings وFeedback وتحليل نقاط التعثر ومناطق التفاعل الضعيف.",
+        },
+        {
+          id: "tool-8",
+          title: "Dovetail",
+          year: 2017,
+          url: "https://dovetail.com/",
+          note: "تجميع وتحليل مقابلات المستخدمين وملاحظات البحث واستخراج الأنماط والرؤى من البيانات النوعية، وتنظيم Research Repository.",
+        },
+        {
+          id: "tool-9",
+          title: "Whimsical",
+          year: 2017,
+          url: "https://whimsical.com/",
+          note: "رسم User Flows وSitemaps وWireframes وFlowcharts لتوضيح بنية المنتج ومسارات المستخدم.",
+        },
+        {
+          id: "tool-10",
+          title: "Notion",
+          year: 2016,
+          url: "https://www.notion.com/",
+          note: "توثيق نتائج UX Research وUser Personas وResearch Findings وDesign Decisions وتنظيم ملفات المشروع ومشاركة المعرفة.",
+        },
+        {
+          id: "tool-11",
+          title: "Figma",
+          year: 2015,
+          url: "https://www.figma.com/",
+          note: "تصميم Wireframes وInteractive Prototypes وتجربة تدفقات الاستخدام والتعاون مع فريق التصميم والتطوير.",
+        },
+        {
+          id: "tool-12",
+          title: "Maze",
+          year: 2018,
+          url: "https://maze.co/",
+          note: "اختبار النماذج الأولية مع المستخدمين، وتنفيذ Usability Tests وجمع الملاحظات وتحليل Task Completion وطرق التنقل.",
+        },
+        {
+          id: "tool-13",
+          title: "Useberry",
+          year: 2018,
+          url: "https://www.useberry.com/",
+          note: "اختبار Figma Prototypes وقياس نجاح المهام واكتشاف مشكلات التنقل وسهولة الاستخدام من خلال First Click وTask Analysis.",
+        },
+        {
+          id: "tool-14",
+          title: "Microsoft Clarity",
+          year: 2020,
+          url: "https://clarity.microsoft.com/",
+          note: "تحليل تسجيلات الجلسات وHeatmaps واكتشاف مشكلات الاستخدام والتفاعل داخل صفحات الموقع، مثل Rage Clicks.",
+        },
+        {
+          id: "tool-15",
+          title: "Google Analytics 4",
+          year: 2020,
+          url: "https://analytics.google.com/",
+          note: "تحليل رحلة المستخدم والأحداث والتحويلات ومصادر الزيارات لفهم أداء التجربة الرقمية واكتشاف نقاط التسرب.",
+        },
+        {
+          id: "tool-16",
+          title: "Lyssna",
+          year: 2023,
+          url: "https://www.lyssna.com/",
+          note: "تنفيذ Preference Testing وFirst Click Testing وFive Second Testing لجمع بيانات عن فهم المستخدمين للتصميم وقراراتهم.",
+        },
+        {
+          id: "tool-17",
+          title: "FigJam",
+          year: 2021,
+          url: "https://www.figma.com/figjam/",
+          note: "تنظيم جلسات اكتشاف المشكلة وBrainstorming وUser Journey Mapping وAffinity Mapping وورش العمل مع الفريق.",
+        },
+        {
+          id: "tool-18",
+          title: "Stark",
+          year: 2017,
+          url: "https://www.getstark.co/",
+          note: "فحص إمكانية الوصول داخل التصميمات واختبار تباين الألوان ومراجعة بعض متطلبات Accessibility.",
+        },
+      ],
+
+      ai: [
+        {
+          id: "ai-1",
+          title: "ChatGPT",
+          year: 2022,
+          url: "https://chatgpt.com/",
+          note: "المساعدة في إعداد Research Plans وInterview Questions وUser Personas وتحليل الملاحظات الأولية واستخراج فرضيات بحثية. يجب مراجعة النتائج باستخدام بيانات المستخدمين الفعلية.",
+        },
+        {
+          id: "ai-2",
+          title: "Claude",
+          year: 2023,
+          url: "https://claude.ai/",
+          note: "تحليل نصوص المقابلات الطويلة وResearch Notes، وتجميع Themes وPain Points والمساعدة في إعداد Research Reports وتلخيص النتائج النوعية.",
+        },
+        {
+          id: "ai-3",
+          title: "Gemini",
+          year: 2023,
+          url: "https://gemini.google.com/",
+          note: "تحليل المستندات والمراجع ونتائج البحث، والمساعدة في تنظيم المعلومات وتوليد أسئلة مقابلات المستخدمين واقتراح فرضيات قابلة للاختبار.",
+        },
+        {
+          id: "ai-4",
+          title: "Dovetail AI",
+          year: 2023,
+          url: "https://dovetail.com/",
+          note: "استخدام AI في تلخيص المقابلات والبيانات النوعية وتصنيف الملاحظات واكتشاف Themes وInsights داخل Research Repository.",
+        },
+        {
+          id: "ai-5",
+          title: "Notion AI",
+          year: 2023,
+          url: "https://www.notion.com/product/ai",
+          note: "تلخيص Research Documents وتنظيم ملاحظات المقابلات وتحويل المعلومات إلى تقارير وقوائم مهام قابلة للمراجعة.",
+        },
+        {
+          id: "ai-6",
+          title: "Perplexity",
+          year: 2022,
+          url: "https://www.perplexity.ai/",
+          note: "البحث عن دراسات UX ومقالات وأبحاث منشورة ومقارنة المصادر، مع مراجعة المراجع الأصلية قبل استخدام أي معلومة في قرارات التصميم.",
+        },
+        {
+          id: "ai-7",
+          title: "Maze AI",
+          year: 2024,
+          url: "https://maze.co/",
+          note: "الاستفادة من إمكانيات AI في تحليل نتائج اختبارات المستخدمين واستخراج الأنماط وتلخيص الملاحظات لتسريع فهم مشكلات قابلية الاستخدام.",
+        },
+      ],
+    },
 
     /* -------------------------------------------------------
      * PRACTICE
@@ -591,71 +734,85 @@
         {
           id: "junior-day-1",
           title: "Review Product Requirements",
+          url: "https://www.atlassian.com/agile/product-management/requirements",
           note: "يبدأ يومه بمراجعة الـ Product Requirements والـ User Stories مع Product Manager أو UX Lead، لفهم المشكلة التي يحاول الفريق حلها والمستخدم المستهدف والمهام المطلوبة.",
         },
         {
           id: "junior-day-2",
           title: "Analyze Existing User Flows",
+          url: "https://www.nngroup.com/articles/task-analysis/",
           note: "يراجع مسارات الاستخدام الحالية داخل الموقع أو التطبيق، ويتتبع الخطوات التي ينفذها المستخدم للوصول إلى هدفه، ويسجل نقاط التعقيد والأسئلة التي تحتاج إلى بحث.",
         },
         {
           id: "junior-day-3",
           title: "Prepare User Research Materials",
+          url: "https://www.gov.uk/service-manual/user-research",
           note: "يساعد في إعداد أسئلة مقابلات المستخدمين وسيناريوهات الاختبار ونماذج الموافقة، ويتأكد من أن الأسئلة محايدة ولا توجه المشاركين إلى إجابات محددة.",
         },
         {
           id: "junior-day-4",
           title: "Conduct User Interviews",
+          url: "https://www.nngroup.com/articles/user-interviews/",
           note: "يشارك في مقابلات المستخدمين أو يدير مقابلات بسيطة تحت إشراف مصمم أكثر خبرة. يستمع إلى تجارب المستخدمين ويسجل الملاحظات والسلوكيات والاحتياجات المتكررة.",
         },
         {
           id: "junior-day-5",
           title: "Organize Research Findings",
+          url: "https://www.nngroup.com/articles/affinity-diagram/",
           note: "ينظم ملاحظات المقابلات في مجموعات باستخدام Affinity Mapping، ويستخرج الأنماط المتكررة والأسئلة المفتوحة، ثم يعرض النتائج على UX Lead لمراجعتها.",
         },
         {
           id: "junior-day-6",
           title: "Review Competitor Experiences",
+          url: "https://www.nngroup.com/articles/competitive-usability-evaluations/",
           note: "يفحص تجارب المنافسين في وظائف محددة مثل التسجيل والبحث والحجز والدفع، ويوثق الاختلافات والأنماط الجيدة ومشكلات الاستخدام التي يمكن للفريق الاستفادة منها.",
         },
         {
           id: "junior-day-7",
           title: "Create User Personas",
+          url: "https://www.nngroup.com/articles/persona/",
           note: "يساعد في إعداد User Personas اعتمادًا على نتائج البحث الفعلية، ويوثق الأهداف والاحتياجات والسلوكيات والإحباطات دون اختراع خصائص غير مدعومة بالأدلة.",
         },
         {
           id: "junior-day-8",
           title: "Map User Journeys",
+          url: "https://www.nngroup.com/articles/journey-mapping-101/",
           note: "يرسم User Journey Map لمهمة أو خدمة محددة، موضحًا مراحل التجربة ونقاط التفاعل ومشاعر المستخدم والمشكلات والفرص التي تحتاج إلى تحسين.",
         },
         {
           id: "junior-day-9",
           title: "Prepare Information Architecture",
+          url: "https://www.nngroup.com/articles/information-architecture-ia/",
           note: "يساعد في تنظيم صفحات المنتج وأقسامه وإنشاء Sitemap أو Content Hierarchy، ويراجع أسماء الأقسام والتصنيفات مع الفريق لضمان سهولة فهمها.",
         },
         {
           id: "junior-day-10",
           title: "Create User Flows",
+          url: "https://www.figma.com/resource-library/user-flow/",
           note: "يرسم User Flows للمهام التي يعمل عليها الفريق، ويوضح نقاط البداية والقرارات والمسارات البديلة وحالات الخطأ، ثم يراجعها مع UX Lead وProduct Manager.",
         },
         {
           id: "junior-day-11",
           title: "Build Low-Fidelity Wireframes",
+          url: "https://www.figma.com/resource-library/what-is-wireframing/",
           note: "ينشئ Wireframes للشاشات المطلوبة باستخدام Figma، مع التركيز على ترتيب المحتوى وتسلسل الإجراءات ومواقع العناصر الأساسية قبل الانتقال إلى التفاصيل البصرية.",
         },
         {
           id: "junior-day-12",
           title: "Develop Interactive Prototypes",
+          url: "https://help.figma.com/hc/en-us/articles/360040314193-Guide-to-prototyping-in-Figma",
           note: "يربط الشاشات داخل Figma لتكوين Prototype قابل للتجربة، ويتأكد من أن المسارات الأساسية والأزرار والتنقل تعكس السيناريو المطلوب.",
         },
         {
           id: "junior-day-13",
           title: "Assist in Usability Testing",
+          url: "https://www.nngroup.com/articles/usability-testing-101/",
           note: "يساعد في تجهيز جلسات Usability Testing ومراقبة المشاركين وتسجيل أماكن التردد والأخطاء، ثم ينظم النتائج ويرفع المشكلات إلى UX Lead.",
         },
         {
           id: "junior-day-14",
           title: "Document and Present Design Decisions",
+          url: "https://www.nngroup.com/articles/presenting-design-work/",
           note: "يوثق نتائج المهام التي أنجزها والتعديلات التي اقترحها وأسباب قراراته التصميمية، ويعرض عمله في Design Review ويستقبل الملاحظات من الفريق.",
         },
       ],
@@ -664,94 +821,556 @@
         {
           id: "senior-day-1",
           title: "Align UX Strategy with Product Goals",
+          url: "https://www.gov.uk/service-manual/user-research",
           note: "يبدأ اليوم بمراجعة أهداف المنتج مع Product Manager وProduct Lead، ويحدد المشكلات التي تستحق التركيز من منظور المستخدم وتأثيرها على نتائج العمل.",
         },
         {
           id: "senior-day-2",
           title: "Define Research Strategy",
+          url: "https://www.nngroup.com/articles/which-ux-research-methods/",
           note: "يحدد أسئلة البحث والمنهجية المناسبة، ويقرر متى يحتاج الفريق إلى Interviews أو Surveys أو Usability Testing أو Behavioral Analytics، مع مراعاة الوقت والموارد.",
         },
         {
           id: "senior-day-3",
           title: "Lead Discovery Workshops",
+          url: "https://www.nngroup.com/articles/design-thinking/",
           note: "يدير جلسات Discovery مع أصحاب المصلحة والمطورين وفريق المنتج لفهم المشكلة وتوحيد الرؤية واستكشاف الفرضيات والفرص قبل اعتماد الحل.",
         },
         {
           id: "senior-day-4",
           title: "Analyze Complex Research Findings",
+          url: "https://www.nngroup.com/articles/qualitative-research-methods/",
           note: "يراجع نتائج الأبحاث الكمية والنوعية، ويقارن بين احتياجات شرائح المستخدمين، ويفصل بين الملاحظات الفردية والأنماط المتكررة التي يمكن الاعتماد عليها في اتخاذ القرارات.",
         },
         {
           id: "senior-day-5",
           title: "Prioritize UX Problems",
+          url: "https://www.nngroup.com/articles/prioritizing-ux-issues/",
           note: "يرتب مشكلات تجربة المستخدم حسب شدتها وتكرارها وتأثيرها على أهداف المنتج وعدد المستخدمين المتأثرين، ثم يتفق مع فريق المنتج على أولويات المعالجة.",
         },
         {
           id: "senior-day-6",
           title: "Define Experience Architecture",
+          url: "https://www.nngroup.com/articles/information-architecture-ia/",
           note: "يشرف على Information Architecture وNavigation Model وUser Flows للمنتج، ويتأكد من أن الهيكل يدعم المهام الأساسية ويتوسع مع نمو المنتج.",
         },
         {
           id: "senior-day-7",
           title: "Review Critical User Journeys",
+          url: "https://www.nngroup.com/articles/journey-mapping-101/",
           note: "يراجع الرحلات الأساسية مثل Onboarding والبحث والشراء وإدارة الحساب، ويحدد نقاط الاحتكاك التي قد تؤثر على إتمام المهام أو ثقة المستخدم.",
         },
         {
           id: "senior-day-8",
           title: "Lead Concept Validation",
+          url: "https://www.nngroup.com/articles/concept-testing/",
           note: "يختبر مفاهيم الحلول قبل الاستثمار في تطويرها، ويحدد نوع Prototype المناسب وأسئلة التحقق ومعايير نجاح الاختبار، ثم يقرر ما إذا كان الحل يحتاج إلى تعديل أو بحث إضافي.",
         },
         {
           id: "senior-day-9",
           title: "Facilitate Usability Testing",
+          url: "https://www.nngroup.com/articles/usability-testing-101/",
           note: "يدير اختبارات استخدام للوظائف الحساسة أو المعقدة، ويراجع جودة السيناريوهات وطريقة إدارة الجلسات، ويحلل النتائج لتحديد المشكلات ذات الأولوية.",
         },
         {
           id: "senior-day-10",
           title: "Connect UX Insights to Product Metrics",
+          url: "https://amplitude.com/docs/analytics/product-analytics",
           note: "يتعاون مع Product Analyst لمراجعة مؤشرات مثل Task Success Rate وTime on Task وConversion Rate وRetention، ويربط التغيرات في الأرقام بالأبحاث والسلوك الفعلي.",
         },
         {
           id: "senior-day-11",
           title: "Resolve Cross-Functional Design Conflicts",
+          url: "https://www.nngroup.com/articles/design-thinking/",
           note: "يتعامل مع اختلاف وجهات النظر بين Product وEngineering وBusiness، ويوضح أثر كل قرار على المستخدم والتكلفة التقنية وأهداف العمل، ويساعد الفريق على الوصول إلى حل متوازن.",
         },
         {
           id: "senior-day-12",
           title: "Review Accessibility and Inclusivity",
+          url: "https://www.w3.org/WAI/standards-guidelines/wcag/",
           note: "يراجع التجارب المهمة من منظور Accessibility وInclusive Design، ويتأكد من معالجة الحواجز التي تمنع فئات مختلفة من استخدام المنتج بفاعلية.",
         },
         {
           id: "senior-day-13",
           title: "Oversee RTL and Localization Experience",
+          url: "https://www.w3.org/TR/i18n-html-tech-bidi/",
           note: "يشرف على تجربة اللغات المختلفة، خاصة العربية، ويراجع اتجاه الواجهات والمحتوى المختلط والتنقل والمصطلحات والتجربة الثقافية للمستخدمين في الأسواق المستهدفة.",
         },
         {
           id: "senior-day-14",
           title: "Conduct Design Critiques",
+          url: "https://www.nngroup.com/articles/design-critiques/",
           note: "يقود Design Reviews لمراجعة الحلول التي يقدمها أعضاء الفريق، ويقدم ملاحظات مبنية على احتياجات المستخدم والأدلة ومبادئ الاستخدام، وليس على التفضيلات الشخصية.",
         },
         {
           id: "senior-day-15",
           title: "Mentor Junior UX Designers",
+          url: "https://www.nngroup.com/articles/mentoring-ux/",
           note: "يراجع أعمال المصممين الأقل خبرة، ويساعدهم على تطوير مهارات البحث والتحليل والتفكير التصميمي، ويشرح كيفية الدفاع عن القرارات بالأدلة.",
         },
         {
           id: "senior-day-16",
           title: "Collaborate with Engineering on Implementation",
+          url: "https://www.nngroup.com/articles/design-handoff/",
           note: "يجتمع مع المطورين لمراجعة السيناريوهات والحالات الاستثنائية والقيود التقنية، ويتأكد من أن التنفيذ يحافظ على منطق التجربة ولا يخلق مشكلات استخدام جديدة.",
         },
         {
           id: "senior-day-17",
           title: "Evaluate Released Experiences",
+          url: "https://www.gov.uk/service-manual/measuring-success",
           note: "يراجع تجربة المستخدم بعد الإطلاق من خلال Feedback وAnalytics وSupport Tickets والاختبارات، ويحدد الفجوة بين التجربة المصممة والتجربة الفعلية.",
         },
         {
           id: "senior-day-18",
           title: "Present UX Recommendations to Leadership",
+          url: "https://www.nngroup.com/articles/presenting-design-work/",
           note: "يعرض على الإدارة نتائج الأبحاث والمشكلات ذات التأثير المرتفع والفرص المقترحة، ويوضح الأدلة والأثر المتوقع والموارد والمخاطر اللازمة لتنفيذ التحسينات.",
         },
       ],
+      aiAssisted: {
+        research: {
+          title: "AI-Assisted UX Research",
+          description:
+            "استخدام أدوات الذكاء الاصطناعي لتسريع مراحل البحث عن المستخدمين، وتجهيز المقابلات، وتحليل الملاحظات، ودراسة المنافسين، مع الاعتماد على بيانات ومصادر حقيقية.",
+          days: [
+            {
+              id: "ai-research-1",
+              title: "Generate User Interview Questions",
+              url: "https://chatgpt.com/",
+              note: "يستخدم ChatGPT للمساعدة في إعداد Interview Questions بناءً على أهداف البحث والـ User Persona المستهدفة. يطلب أسئلة مفتوحة ومحايدة تساعد على فهم سلوك المستخدم واحتياجاته دون توجيهه لإجابة معينة، ثم يراجع الأسئلة بنفسه قبل استخدامها في المقابلات.",
+            },
+            {
+              id: "ai-research-2",
+              title: "Prepare UX Research Plans",
+              url: "https://www.anthropic.com/claude",
+              note: "يستخدم Claude لتنظيم Research Brief يحدد المشكلة وأسئلة البحث والفئة المستهدفة وطريقة جمع البيانات والنتائج المتوقعة. يساعده ذلك في تحويل طلبات Product Manager إلى خطة بحث واضحة يمكن تنفيذها ومراجعتها مع الفريق.",
+            },
+            {
+              id: "ai-research-3",
+              title: "Conduct Secondary UX Research",
+              url: "https://www.perplexity.ai/",
+              note: "يستخدم Perplexity للبحث عن الدراسات والتقارير والمقالات المتعلقة بسلوك المستخدمين وأنماط الاستخدام في المجال الذي يعمل عليه. يتحقق من المصادر الأصلية وتاريخ النشر، ويفصل بين المعلومات الموثقة والافتراضات قبل إدخالها في Research Findings.",
+            },
+            {
+              id: "ai-research-4",
+              title: "Transcribe and Summarize User Interviews",
+              url: "https://dovetail.com/",
+              note: "يستخدم Dovetail لتنظيم تسجيلات وملاحظات مقابلات المستخدمين وتحويلها إلى نصوص قابلة للمراجعة، والاستفادة من إمكانيات AI في تلخيص المقابلات واكتشاف الموضوعات المتكررة. يراجع التسجيلات الأصلية حتى لا يفقد سياق كلام المستخدم أو يعتمد على تلخيص غير دقيق.",
+            },
+            {
+              id: "ai-research-5",
+              title: "Prepare Research Discussion Guides",
+              url: "https://chatgpt.com/",
+              note: "يستخدم ChatGPT لتحويل أهداف البحث إلى Discussion Guide منظم، يتضمن أسئلة البداية والأسئلة المتعمقة والسيناريوهات وأسئلة المتابعة. يراجع ترتيب الأسئلة ويتأكد من أنها لا تكشف للمشارك عن الحل الذي يريد الفريق اختباره.",
+            },
+            {
+              id: "ai-research-6",
+              title: "Analyze Competitor UX Patterns",
+              url: "https://www.perplexity.ai/",
+              note: "يستخدم Perplexity لجمع معلومات عن تجارب المنافسين في التسجيل والبحث والشراء والحجز وإدارة الحساب. ينظم النتائج في Competitor Analysis، مع إضافة روابط المصادر ولقطات الواجهات التي فحصها بنفسه بدل اعتبار نتائج البحث دليلًا نهائيًا على جودة تجربة المنافس.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "AI-Assisted UX Analysis",
+          description:
+            "الاستعانة بالذكاء الاصطناعي في تنظيم نتائج الأبحاث وتحليل سلوك المستخدمين واكتشاف نقاط الاحتكاك وتحديد فرص تحسين تجربة الاستخدام.",
+          days: [
+            {
+              id: "ai-analysis-1",
+              title: "Synthesize Qualitative Research",
+              url: "https://dovetail.com/",
+              note: "يستخدم Dovetail للمساعدة في تصنيف مقابلات المستخدمين وملاحظات الاختبارات إلى Themes وTags، واكتشاف الموضوعات التي تكررت بين المشاركين. يراجع الأدلة المرتبطة بكل Theme قبل اعتباره Finding حقيقيًا.",
+            },
+            {
+              id: "ai-analysis-2",
+              title: "Create Evidence-Based Affinity Maps",
+              url: "https://www.nngroup.com/articles/affinity-diagram/",
+              note: "يستعين بأدوات AI في تجميع Research Notes المتشابهة واقتراح مجموعات أولية لمخطط Affinity Map. بعد ذلك يراجع كل مجموعة ويعيد تنظيمها وفق المعنى والسياق، حتى لا يخلط بين مشكلات مختلفة لمجرد تشابه الكلمات.",
+            },
+            {
+              id: "ai-analysis-3",
+              title: "Identify Usability Issues",
+              url: "https://maze.co/",
+              note: "يستخدم Maze لتنظيم نتائج Usability Tests والاستفادة من إمكانيات تحليل النتائج المدعومة بالذكاء الاصطناعي، بهدف تحديد المهام التي واجه المشاركون صعوبة فيها ومراجعة أنماط التردد والأخطاء. يربط كل مشكلة بملاحظات الاختبار الفعلية.",
+            },
+            {
+              id: "ai-analysis-4",
+              title: "Analyze Product Behavior",
+              url: "https://amplitude.com/",
+              note: "يستخدم Amplitude لفهم سلوك المستخدمين من خلال Product Analytics، مثل Funnel Analysis وUser Journeys وRetention. يمكن الاستعانة بمساعدات التحليل المدعومة بالـ AI عند توفرها لتفسير البيانات، لكن يظل مسؤولًا عن التحقق من الأرقام وربطها بملاحظات البحث النوعي.",
+            },
+            {
+              id: "ai-analysis-5",
+              title: "Identify Session Friction",
+              url: "https://www.fullstory.com/",
+              note: "يستخدم Fullstory لمراجعة سلوك المستخدم داخل المنتج من خلال Session Replay وBehavioral Data، والاستفادة من إمكانيات البحث والتحليل المتاحة لتحديد أماكن التعثر أو تكرار المحاولات أو التخلي عن المهام. يراعي خصوصية المستخدمين وسياسات تسجيل البيانات.",
+            },
+            {
+              id: "ai-analysis-6",
+              title: "Review Accessibility Issues",
+              url: "https://www.deque.com/axe/devtools/",
+              note: "يستخدم axe DevTools لفحص مشكلات Accessibility في الواجهات، مثل مشاكل أسماء العناصر وخصائص HTML والتباين وبعض متطلبات الوصول. يمكنه الاستعانة بالـ AI في تفسير نتائج الفحص واقتراح حلول، لكنه لا يعتبر الفحص الآلي بديلًا عن الاختبار اليدوي باستخدام Keyboard وScreen Readers.",
+            },
+            {
+              id: "ai-analysis-7",
+              title: "Prioritize UX Problems",
+              url: "https://chatgpt.com/",
+              note: "يستخدم ChatGPT لتنظيم قائمة UX Issues وفق معايير مثل Severity وFrequency وUser Impact وBusiness Impact، واقتراح ترتيب أولي للأولويات. يراجع التقييمات مع نتائج الأبحاث والبيانات الفعلية، ولا يسمح للأداة باختراع أرقام أو تقديرات غير موجودة.",
+            },
+          ],
+        },
+
+        production: {
+          title: "AI-Assisted UX Design Production",
+          description:
+            "استخدام أدوات الذكاء الاصطناعي للمساعدة في تحويل نتائج البحث إلى Information Architecture وUser Flows وWireframes وPrototypes قابلة للمراجعة والاختبار.",
+          days: [
+            {
+              id: "ai-production-1",
+              title: "Generate Initial User Flow Ideas",
+              url: "https://www.figma.com/figjam/",
+              note: "يستخدم FigJam وأدواته المدعومة بالذكاء الاصطناعي للمساعدة في تنظيم الأفكار وتوليد مسارات أولية للمهام. يراجع نقاط البداية والقرارات والمسارات البديلة وحالات الخطأ، ثم يعتمد الـ User Flow النهائي بناءً على متطلبات المنتج.",
+            },
+            {
+              id: "ai-production-2",
+              title: "Generate Website Sitemap and Wireframes",
+              url: "https://www.relume.io/",
+              note: "يستخدم Relume لتحويل وصف المشروع إلى Sitemap ومقترحات أولية للصفحات وWireframes، خاصة في مشاريع المواقع الإلكترونية. يراجع ترتيب الصفحات والمحتوى والـ User Journey قبل نقل الهيكل المناسب إلى Figma.",
+            },
+            {
+              id: "ai-production-3",
+              title: "Generate Early UI Concepts",
+              url: "https://uizard.io/",
+              note: "يستخدم Uizard لإنشاء أفكار أولية لواجهات المستخدم من خلال وصف نصي أو مدخلات بصرية، بهدف استكشاف أكثر من اتجاه تصميمي بسرعة. يتعامل مع النتائج باعتبارها Concepts تحتاج إلى مراجعة وتطوير، وليست تصميمات نهائية جاهزة للتسليم.",
+            },
+            {
+              id: "ai-production-4",
+              title: "Explore AI-Powered Design Generation",
+              url: "https://www.figma.com/ai/",
+              note: "يستفيد من إمكانيات Figma AI المتاحة لتسريع بعض مهام التصميم وتنظيم المحتوى وتوليد أو تعديل عناصر العمل بحسب الخصائص المتاحة في حسابه. يراجع النتائج داخل ملف التصميم ويتأكد من اتساقها مع Components وStyles وDesign System الخاص بالمشروع.",
+            },
+            {
+              id: "ai-production-5",
+              title: "Create Interactive UX Prototypes",
+              url: "https://www.figma.com/make/",
+              note: "يستخدم Figma Make لتحويل وصف التجربة أو فكرة التصميم إلى Prototype تفاعلي يمكن استكشافه واختبار منطق التفاعل من خلاله. يراجع تدفق المهام وحالات الاستخدام المختلفة، ولا يعتبر النموذج المولد بديلًا تلقائيًا عن ملف التصميم المعتمد.",
+            },
+            {
+              id: "ai-production-6",
+              title: "Generate UX Copy and Microcopy",
+              url: "https://www.anthropic.com/claude",
+              note: "يستخدم Claude لاقتراح نصوص الواجهات مثل Button Labels وError Messages وEmpty States وOnboarding Instructions. يراجع وضوح النصوص ونبرتها واتساق المصطلحات مع المنتج، ويتأكد من أن الرسائل تشرح للمستخدم ما حدث وما الخطوة التالية.",
+            },
+            {
+              id: "ai-production-7",
+              title: "Prepare Developer Handoff Documentation",
+              url: "https://chatgpt.com/",
+              note: "يستخدم ChatGPT للمساعدة في تحويل ملاحظات التصميم إلى Handoff Documentation توضح سلوك العناصر وحالات Loading وError وSuccess والـ Responsive Behavior. يراجع المواصفات مع ملف Figma والمطورين حتى لا تحتوي الوثائق على سلوك غير موجود في التصميم.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "AI-Assisted UX Workflow Automation",
+          description:
+            "بناء Workflows تربط أدوات البحث والتصميم وإدارة المهام، لتقليل الأعمال اليدوية المتكررة وتسريع انتقال المعلومات بين UX Designer وباقي الفريق.",
+          days: [
+            {
+              id: "ai-automation-1",
+              title: "Automate UX Feedback Collection",
+              url: "https://n8n.io/",
+              note: "يبني Workflow باستخدام n8n لاستقبال User Feedback من النماذج أو البريد أو قنوات الدعم، ثم تنظيم كل ملاحظة في سجل يحتوي على مصدرها وتاريخها والصفحة أو الوظيفة المرتبطة بها. يمكن استخدام AI لتصنيف الملاحظات مبدئيًا مع الاحتفاظ بالنص الأصلي للمراجعة.",
+            },
+            {
+              id: "ai-automation-2",
+              title: "Classify and Route UX Feedback",
+              url: "https://n8n.io/",
+              note: "ينشئ Automation يصنف الملاحظات الواردة إلى فئات مثل Navigation وUsability وPerformance وAccessibility وContent، ثم يوجهها إلى الفريق المناسب أو يضيفها إلى Feedback Backlog. لا تتحول التصنيفات المقترحة إلى قرارات نهائية دون مراجعة بشرية.",
+            },
+            {
+              id: "ai-automation-3",
+              title: "Generate UX Research Summaries",
+              url: "https://dovetail.com/",
+              note: "ينظم مخرجات المقابلات والأبحاث في مساحة مركزية داخل Dovetail، ويستفيد من خصائص التحليل والتلخيص المتاحة لتقليل الوقت المطلوب لإعداد Research Summary. يحتفظ بروابط الملاحظات والمصادر الأصلية حتى يستطيع الفريق مراجعة الأدلة.",
+            },
+            {
+              id: "ai-automation-4",
+              title: "Create UX Issues from Research Findings",
+              url: "https://www.atlassian.com/software/jira",
+              note: "يربط نتائج الأبحاث بأداة Jira من خلال Automation أو API، بحيث يتم إنشاء Draft Issues تحتوي على وصف المشكلة ودليلها وتأثيرها والصفحات المتأثرة. يراجع UX Designer صياغة كل Issue ويوافق عليها قبل إضافتها رسميًا إلى Backlog.",
+            },
+            {
+              id: "ai-automation-5",
+              title: "Automate Design Review Checklists",
+              url: "https://www.figma.com/developers/api",
+              note: "يستفيد من Figma API مع أدوات Automation لفحص البيانات التي يمكن الوصول إليها من ملفات التصميم وتجهيز قائمة مراجعة أولية تشمل أسماء الصفحات والعناصر والـ Components والتوثيق. لا يفترض أن الـ API يستطيع فحص كل التفاصيل البصرية أو تعديل أي عنصر على Canvas دون وسيلة تكامل تدعم ذلك.",
+            },
+            {
+              id: "ai-automation-6",
+              title: "Prepare Weekly UX Reports",
+              url: "https://n8n.io/",
+              note: "يبني Workflow يجمع تحديثات UX Research وUsability Testing وFeedback Backlog ومؤشرات المنتج من المصادر المتصلة، ثم يستخدم AI لإعداد مسودة تقرير أسبوعي توضح المشكلات المفتوحة والتقدم والقرارات المطلوبة. يراجع الأرقام والاستنتاجات قبل مشاركة التقرير مع الإدارة.",
+            },
+          ],
+        },
+
+        appBuilder: {
+          title: "AI-Powered UX Prototyping and App Builders",
+          description:
+            "استخدام منصات AI لإنشاء نماذج تفاعلية وتجارب أولية قابلة للاختبار، بهدف التحقق من الأفكار وسيناريوهات الاستخدام قبل الانتقال إلى التطوير الكامل.",
+          days: [
+            {
+              id: "ai-appbuilder-1",
+              title: "Build Interactive Design Prototypes",
+              url: "https://www.figma.com/make/",
+              note: "يستخدم Figma Make لإنشاء تجربة تفاعلية من Prompt أو فكرة تصميم، ويختبر من خلالها ترتيب الخطوات والتنقل بين الشاشات وسلوك العناصر. يستخدم النموذج لاستكشاف الفكرة والتحقق منها، ثم يراجع التصميم النهائي داخل نظام التصميم المعتمد.",
+            },
+            {
+              id: "ai-appbuilder-2",
+              title: "Build Functional UI Prototypes",
+              url: "https://v0.app/",
+              note: "يستخدم v0 لإنشاء واجهات وتجارب Frontend أولية من وصف نصي، بهدف اختبار شكل الصفحة وتفاعل المستخدم مع المكونات. يراجع الناتج من ناحية Responsive Design وAccessibility واتساق المكونات قبل استخدامه في أي عرض أو اختبار.",
+            },
+            {
+              id: "ai-appbuilder-3",
+              title: "Create Product Prototypes from Prompts",
+              url: "https://lovable.dev/",
+              note: "يستخدم Lovable لإنشاء نموذج أولي تفاعلي لفكرة منتج أو User Journey من خلال وصف المتطلبات باللغة الطبيعية. يمكنه استخدام النموذج لاستكشاف سيناريوهات الاستخدام ومناقشتها مع Product Manager، مع مراجعة تدفق البيانات وسلوك الواجهة وعدم اعتبار النموذج منتجًا جاهزًا للإطلاق.",
+            },
+            {
+              id: "ai-appbuilder-4",
+              title: "Generate Website Experiences",
+              url: "https://www.relume.io/",
+              note: "يستخدم Relume لتوليد هيكل الموقع وصفحاته ومقترحات Wireframes، ثم يراجع Information Architecture وتسلسل المحتوى قبل نقل التصميم إلى أدوات التصميم أو التطوير.",
+            },
+            {
+              id: "ai-appbuilder-5",
+              title: "Build and Preview Website Experiences",
+              url: "https://www.framer.com/ai/",
+              note: "يستخدم Framer AI لتوليد مسودات مواقع وتجارب صفحات ويب من وصف نصي، ويختبر تنظيم المحتوى والـ Layout والتجاوب والتفاعل. يراجع تجربة الاستخدام على أحجام الشاشات المختلفة قبل اعتماد أي تصميم أو نشره.",
+            },
+            {
+              id: "ai-appbuilder-6",
+              title: "Validate Interactive Prototypes with Users",
+              url: "https://maze.co/",
+              note: "يرفع Prototype أو يربط تجربة التصميم بمنصة Maze لإعداد Usability Tests وقياس نجاح المهام ومراجعة أماكن التعثر. يستخدم النتائج لتعديل الـ User Flow والواجهات، بدل الاكتفاء برأي الفريق الداخلي.",
+            },
+          ],
+        },
+      },
+
+      aiAgent: {
+        singleAgent: {
+          title: "AI UX Designer Agent",
+          description:
+            "وكيل ذكاء اصطناعي يساعد UX Designer في تنفيذ Workflow متكامل يبدأ من متطلبات المنتج وبيانات المستخدمين، ثم يحلل المشكلات ويجهز مقترحات لتطوير التجربة ويوثق النتائج. يعمل ضمن صلاحيات محددة، ويحتاج إلى مراجعة المصمم قبل اعتماد القرارات أو تعديل الملفات.",
+          days: [
+            {
+              id: "ai-agent-single-1",
+              title: "Collect UX Requirements and Research Sources",
+              url: "https://platform.openai.com/docs/guides/agents",
+              note: "يستقبل الـ Agent وصف الميزة ومتطلبات المنتج وروابط Research Documents وUser Feedback من المصادر المسموح له بالوصول إليها. ينظم المعلومات ويحدد البيانات الناقصة، مع الاحتفاظ بمصدر كل معلومة حتى يستطيع المصمم التحقق منها.",
+            },
+            {
+              id: "ai-agent-single-2",
+              title: "Analyze User Research Evidence",
+              url: "https://platform.openai.com/docs/guides/agents",
+              note: "يحلل الـ Agent مقابلات المستخدمين ونتائج الاختبارات والملاحظات المتاحة، ويجمع الأدلة المتشابهة في Themes ويحدد المشكلات المتكررة. يميز بين Verified Findings وHypotheses ويفصل بين ما قاله المستخدم بالفعل وما استنتجه النموذج.",
+            },
+            {
+              id: "ai-agent-single-3",
+              title: "Generate UX Problem Statements",
+              url: "https://www.anthropic.com/claude",
+              note: "يحول الـ Agent نتائج البحث إلى Draft Problem Statements توضح المستخدم المتأثر والمشكلة والسياق والأثر المحتمل. يقترح أسئلة تحتاج إلى تحقق إضافي بدل اختراع احتياجات أو دوافع لم تظهر في البيانات.",
+            },
+            {
+              id: "ai-agent-single-4",
+              title: "Prepare User Journey and Flow Drafts",
+              url: "https://www.figma.com/developers/api",
+              note: "ينشئ الـ Agent مسودة User Journey وUser Flow بناءً على المتطلبات والـ Research Findings، ويوضح نقاط البداية والقرارات والمسارات البديلة وحالات الخطأ. يمكنه تجهيز البيانات أو استخدام تكامل مدعوم مع أدوات التصميم، لكن لا يفترض أن Figma API وحده ينفذ كل عمليات الرسم والتعديل على Canvas.",
+            },
+            {
+              id: "ai-agent-single-5",
+              title: "Generate Wireframe and Prototype Specifications",
+              url: "https://www.figma.com/make/",
+              note: "يجهز الـ Agent وصفًا تفصيليًا للشاشات والمكونات وحالات التفاعل، ثم يستخدم أداة Prototype متصلة عند توفرها لتوليد نموذج أولي قابل للمراجعة. يتأكد UX Designer من صحة المحتوى والتسلسل وسلوك العناصر قبل عرض النموذج على المستخدمين.",
+            },
+            {
+              id: "ai-agent-single-6",
+              title: "Check Design Consistency",
+              url: "https://www.figma.com/developers/api",
+              note: "يراجع الـ Agent البيانات المتاحة من ملفات التصميم والـ Design System، ويقارن أسماء المكونات والـ Tokens والمواصفات الموثقة، ثم يخرج قائمة بالملاحظات المحتملة. لا يعتمد على الفحص الآلي وحده للحكم على جودة التجربة أو التناسق البصري.",
+            },
+            {
+              id: "ai-agent-single-7",
+              title: "Create UX Tasks and Documentation",
+              url: "https://www.atlassian.com/software/jira",
+              note: "بعد موافقة المصمم، يحول الـ Agent المشكلات والتوصيات المعتمدة إلى Draft Tasks داخل Jira، ويضيف وصف المشكلة والأدلة والسيناريوهات ومعايير القبول. يترك إنشاء المهام النهائية أو تغيير حالة المشروع خاضعًا لصلاحيات وموافقة الفريق.",
+            },
+            {
+              id: "ai-agent-single-8",
+              title: "Prepare UX Review and Progress Report",
+              url: "https://platform.openai.com/docs/guides/agents",
+              note: "يجمع الـ Agent مخرجات البحث والتحليل والتصميم والمهام المرتبطة بها، ثم ينشئ تقريرًا يوضح ما تم إنجازه والمشكلات المفتوحة والقرارات التي تحتاج إلى اعتماد. يرفق مصادر المعلومات ويعرض أي تعارض أو نقص في البيانات بدل إخفائه.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "Multi-Agent UX Design System",
+          description:
+            "نظام يضم مجموعة AI Agents متخصصة تعمل معًا على مراحل UX المختلفة. كل Agent لديه مسؤولية واضحة ومصادر محددة، بينما يتولى Supervisor Agent التنسيق والتحقق من جودة المخرجات، ويظل UX Designer صاحب القرار النهائي.",
+          agents: {
+            researchAgent: {
+              title: "UX Research Agent",
+              description:
+                "مسؤول عن جمع وتنظيم أدلة البحث وتجهيز مواد المقابلات وتحليل ملاحظات المستخدمين ودراسة المنافسين، مع ربط كل نتيجة بمصدرها الأصلي.",
+              days: [
+                {
+                  id: "ai-agent-research-1",
+                  title: "Collect User Research Data",
+                  url: "https://dovetail.com/",
+                  note: "يجمع الـ Research Agent المقابلات والملاحظات ونتائج الاستبيانات المتاحة في المصادر المتصلة، وينظمها حسب المشروع والميزة ونوع المستخدم. لا يصل إلى بيانات خاصة أو أنظمة خارج الصلاحيات الممنوحة له.",
+                },
+                {
+                  id: "ai-agent-research-2",
+                  title: "Prepare Interview and Testing Guides",
+                  url: "https://chatgpt.com/",
+                  note: "ينشئ مسودات Interview Guides وUsability Testing Scenarios بناءً على Research Goals وProduct Requirements، ويقترح أسئلة محايدة تساعد على اكتشاف احتياجات المستخدمين دون توجيههم.",
+                },
+                {
+                  id: "ai-agent-research-3",
+                  title: "Research Competitor Experiences",
+                  url: "https://www.perplexity.ai/",
+                  note: "يجمع معلومات ومصادر عن تجارب المنافسين في الوظائف المرتبطة بالمشروع، مثل التسجيل والبحث والشراء، وينظم المقارنة في تقرير يوضح مصدر كل ملاحظة وتاريخها.",
+                },
+                {
+                  id: "ai-agent-research-4",
+                  title: "Deliver Evidence-Based Research Findings",
+                  url: "https://dovetail.com/",
+                  note: "يقدم ملخصًا للأدلة والموضوعات المتكررة والاقتباسات المرتبطة بها، ويفصل النتائج المؤكدة عن الفرضيات والأسئلة التي تحتاج إلى بحث إضافي قبل إرسالها إلى Analysis Agent.",
+                },
+              ],
+            },
+
+            analysisAgent: {
+              title: "UX Analysis Agent",
+              description:
+                "مسؤول عن تحليل نتائج البحث والبيانات السلوكية واكتشاف نقاط الاحتكاك وتقييم مشكلات الاستخدام وإعداد توصيات قابلة للمراجعة.",
+              days: [
+                {
+                  id: "ai-agent-analysis-1",
+                  title: "Synthesize Research Themes",
+                  url: "https://dovetail.com/",
+                  note: "يستقبل نتائج Research Agent ويجمع الملاحظات المتشابهة في Themes، ويربط كل Theme بالأدلة والاقتباسات التي تدعمه. يكتشف التعارضات بين آراء المستخدمين بدل دمجها في استنتاج واحد غير دقيق.",
+                },
+                {
+                  id: "ai-agent-analysis-2",
+                  title: "Identify User Journey Friction",
+                  url: "https://maze.co/",
+                  note: "يراجع نتائج Usability Testing وبيانات نجاح المهام لتحديد المراحل التي يواجه فيها المستخدمون صعوبة، ويقترح نقاط الاحتكاك التي تحتاج إلى مراجعة من UX Designer.",
+                },
+                {
+                  id: "ai-agent-analysis-3",
+                  title: "Connect UX Findings with Product Analytics",
+                  url: "https://amplitude.com/",
+                  note: "يقارن نتائج البحث النوعي مع مؤشرات الاستخدام المتاحة، مثل Funnel Drop-off وTask Completion وRetention، بهدف فهم العلاقة بين مشكلات التجربة وسلوك المستخدم الفعلي.",
+                },
+                {
+                  id: "ai-agent-analysis-4",
+                  title: "Prioritize UX Improvement Opportunities",
+                  url: "https://chatgpt.com/",
+                  note: "يرتب فرص التحسين في قائمة أولويات أولية وفق شدة المشكلة وتكرارها وتأثيرها على المستخدم وأهداف المنتج، مع توضيح الأدلة الناقصة وأسباب كل توصية حتى يراجعها المصمم.",
+                },
+              ],
+            },
+
+            executionAgent: {
+              title: "UX Design Execution Agent",
+              description:
+                "مسؤول عن تحويل التوصيات المعتمدة إلى مخرجات تصميمية أولية، مثل User Flows وInformation Architecture وWireframe Specifications وPrototype Tasks وDeveloper Handoff Documentation.",
+              days: [
+                {
+                  id: "ai-agent-execution-1",
+                  title: "Generate User Flow Drafts",
+                  url: "https://www.figma.com/figjam/",
+                  note: "يستقبل المشكلات والتوصيات من Analysis Agent ويجهز مسودات User Flows توضح خطوات المستخدم والقرارات والمسارات البديلة وحالات الخطأ، ثم يعرضها على UX Designer للمراجعة.",
+                },
+                {
+                  id: "ai-agent-execution-2",
+                  title: "Prepare Information Architecture",
+                  url: "https://www.figma.com/figjam/",
+                  note: "يقترح تنظيم الصفحات والأقسام والتنقل بناءً على مهام المستخدم ومتطلبات المنتج، ويجهز Sitemap أو Content Hierarchy أولية يمكن للفريق تعديلها واعتمادها.",
+                },
+                {
+                  id: "ai-agent-execution-3",
+                  title: "Create Wireframe Specifications",
+                  url: "https://www.relume.io/",
+                  note: "يحول الـ User Flows المعتمدة إلى مواصفات للشاشات ومحتوياتها والعناصر الأساسية وحالات الاستخدام، ويمكنه استخدام أدوات Wireframing متصلة لإنتاج مسودات أولية يراجعها المصمم.",
+                },
+                {
+                  id: "ai-agent-execution-4",
+                  title: "Prepare Interactive Prototype",
+                  url: "https://www.figma.com/make/",
+                  note: "يجهز وصف التفاعلات والانتقالات بين الشاشات ويستخدم أداة Prototype متاحة لإنشاء نموذج تفاعلي أولي. يتحقق المصمم من صحة السيناريوهات وسلوك الواجهة قبل استخدامه في اختبار المستخدمين.",
+                },
+                {
+                  id: "ai-agent-execution-5",
+                  title: "Generate Developer Handoff Tasks",
+                  url: "https://www.atlassian.com/software/jira",
+                  note: "ينشئ مسودات مهام للمطورين تشمل وصف الشاشة وسلوك المكونات والحالات المختلفة والـ Acceptance Criteria والروابط إلى التصميم المعتمد، ثم يطلب موافقة UX Designer قبل إرسالها للفريق.",
+                },
+              ],
+            },
+
+            supervisorAgent: {
+              title: "UX Supervisor Agent",
+              description:
+                "المسؤول عن تنسيق عمل الوكلاء ومراجعة ترابط المخرجات وجودة الأدلة والالتزام بمتطلبات المنتج والـ Design System وAccessibility، مع منع اعتماد نتائج غير موثقة.",
+              days: [
+                {
+                  id: "ai-agent-supervisor-1",
+                  title: "Coordinate UX Research and Analysis Agents",
+                  url: "https://langchain-ai.github.io/langgraph/",
+                  note: "ينظم انتقال العمل بين Research Agent وAnalysis Agent، ويتأكد من اكتمال مصادر البحث قبل بدء التحليل، ومن أن كل Finding مرتبط بمصدر يمكن الرجوع إليه.",
+                },
+                {
+                  id: "ai-agent-supervisor-2",
+                  title: "Validate Research Evidence and Conclusions",
+                  url: "https://platform.openai.com/docs/guides/agents",
+                  note: "يراجع العلاقة بين الأدلة والاستنتاجات، ويكشف النتائج التي لا يدعمها البحث أو التي تعتمد على افتراضات غير مثبتة. يطلب استكمال البيانات عند وجود نقص بدل تمرير استنتاج غير موثوق إلى مرحلة التصميم.",
+                },
+                {
+                  id: "ai-agent-supervisor-3",
+                  title: "Review Design System Consistency",
+                  url: "https://www.figma.com/developers/api",
+                  note: "يتحقق من مدى توافق مخرجات التصميم مع المعلومات المتاحة عن Components وDesign Tokens وقواعد الاستخدام، ويجهز قائمة بالمخالفات المحتملة للمراجعة البشرية.",
+                },
+                {
+                  id: "ai-agent-supervisor-4",
+                  title: "Check Accessibility and Inclusive UX",
+                  url: "https://www.w3.org/WAI/standards-guidelines/wcag/",
+                  note: "يراجع متطلبات Accessibility المرتبطة بالتصميم، مثل Keyboard Navigation وColor Contrast وLabels وFocus States، ويطلب فحصًا متخصصًا عند وجود متطلبات لا يمكن التأكد منها آليًا.",
+                },
+                {
+                  id: "ai-agent-supervisor-5",
+                  title: "Review Multi-Agent Deliverables",
+                  url: "https://langchain-ai.github.io/langgraph/",
+                  note: "يقارن مخرجات الوكلاء ويتأكد من عدم وجود تعارض بين Research Findings وUser Flows وWireframes وHandoff Specifications، ويجهز قائمة بالمشكلات التي تحتاج إلى قرار من UX Designer.",
+                },
+                {
+                  id: "ai-agent-supervisor-6",
+                  title: "Request Human Approval Before Execution",
+                  url: "https://platform.openai.com/docs/guides/agents",
+                  note: "يوقف أي خطوة مؤثرة مثل تعديل ملف تصميم معتمد أو إنشاء مهام رسمية أو نشر تغييرات، حتى يراجع UX Designer المخرجات ويوافق عليها. يحتفظ بسجل للقرارات والتعديلات التي تمت الموافقة عليها.",
+                },
+              ],
+            },
+          },
+        },
+      },
     },
 
     /* -------------------------------------------------------

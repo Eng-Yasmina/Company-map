@@ -521,308 +521,594 @@
      * الأدوات والمنصات التقنية
      * ----------------------------------------------------- */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "Visual Studio Code",
-        url: "https://code.visualstudio.com/",
-        note: "محرر الأكواد الأساسي لتطوير واجهات الويب مع دعم Extensions وDebugging وGit.",
-      },
-      {
-        id: "tool-2",
-        title: "Chrome DevTools",
-        url: "https://developer.chrome.com/docs/devtools/",
-        note: "فحص HTML وCSS وJavaScript وتحليل Network Requests واكتشاف مشكلات الأداء.",
-      },
-      {
-        id: "tool-3",
-        title: "Firefox Developer Tools",
-        url: "https://firefox-source-docs.mozilla.org/devtools-user/",
-        note: "فحص واجهات الويب واختبار CSS وJavaScript وتحليل أداء الصفحات.",
-      },
-      {
-        id: "tool-4",
-        title: "CodePen",
-        url: "https://codepen.io/",
-        note: "تجربة HTML وCSS وJavaScript وإنشاء نماذج أولية ومشاركة الأكواد.",
-      },
-      {
-        id: "tool-5",
-        title: "JSFiddle",
-        url: "https://jsfiddle.net/",
-        note: "تجربة ومشاركة أكواد HTML وCSS وJavaScript بسرعة.",
-      },
-      {
-        id: "tool-6",
-        title: "StackBlitz",
-        url: "https://stackblitz.com/",
-        note: "تطوير وتشغيل مشروعات Frontend مباشرة داخل المتصفح باستخدام بيئات تطوير متكاملة.",
-      },
-      {
-        id: "tool-7",
-        title: "CodeSandbox",
-        url: "https://codesandbox.io/",
-        note: "إنشاء مشروعات React وJavaScript وتجربة المكونات والتعاون في تطوير التطبيقات.",
-      },
-      {
-        id: "tool-8",
-        title: "Git",
-        url: "https://git-scm.com/",
-        note: "إدارة إصدارات الكود وتتبع التغييرات والعمل باستخدام Branches وCommits.",
-      },
-      {
-        id: "tool-9",
-        title: "GitHub",
-        url: "https://github.com/",
-        note: "استضافة المشروعات البرمجية وإدارة Pull Requests والتعاون ومراجعة الأكواد.",
-      },
-      {
-        id: "tool-10",
-        title: "GitHub Desktop",
-        url: "https://desktop.github.com/",
-        note: "إدارة مستودعات Git وتنفيذ عمليات Commit وPush وPull وBranch من خلال واجهة رسومية.",
-      },
-      {
-        id: "tool-11",
-        title: "Node.js",
-        url: "https://nodejs.org/",
-        note: "تشغيل JavaScript خارج المتصفح واستخدام أدوات تطوير وبناء مشروعات Frontend.",
-      },
-      {
-        id: "tool-12",
-        title: "NPM",
-        url: "https://www.npmjs.com/",
-        note: "تثبيت وإدارة مكتبات JavaScript والاعتماديات البرمجية للمشروعات.",
-      },
-      {
-        id: "tool-13",
-        title: "Vite",
-        url: "https://vite.dev/",
-        note: "إعداد بيئة تطوير سريعة وتشغيل وبناء تطبيقات JavaScript وReact وVue.",
-      },
-      {
-        id: "tool-14",
-        title: "Webpack",
-        url: "https://webpack.js.org/",
-        note: "إدارة وتجميع ملفات JavaScript وCSS والصور والموارد داخل تطبيقات الويب.",
-      },
-      {
-        id: "tool-15",
-        title: "React",
-        url: "https://react.dev/",
-        note: "بناء واجهات مستخدم تفاعلية باستخدام Components وHooks وإدارة الحالة.",
-      },
-      {
-        id: "tool-16",
-        title: "Next.js",
-        url: "https://nextjs.org/",
-        note: "تطوير تطبيقات React متقدمة مع Routing وRendering وتحسين الأداء وSEO.",
-      },
-      {
-        id: "tool-17",
-        title: "Vue.js",
-        url: "https://vuejs.org/",
-        note: "بناء واجهات تفاعلية باستخدام Components وReactivity وComposition API.",
-      },
-      {
-        id: "tool-18",
-        title: "Angular",
-        url: "https://angular.dev/",
-        note: "تطوير تطبيقات Frontend كبيرة باستخدام Components وServices وRouting وTypeScript.",
-      },
-      {
-        id: "tool-19",
-        title: "TypeScript",
-        url: "https://www.typescriptlang.org/",
-        note: "تطوير JavaScript باستخدام Static Typing وتحسين اكتشاف الأخطاء وتنظيم الكود.",
-      },
-      {
-        id: "tool-20",
-        title: "Tailwind CSS",
-        url: "https://tailwindcss.com/",
-        note: "تصميم واجهات متجاوبة باستخدام Utility-First CSS Framework.",
-      },
-      {
-        id: "tool-21",
-        title: "Bootstrap",
-        url: "https://getbootstrap.com/",
-        note: "إنشاء واجهات متجاوبة باستخدام Grid System وComponents وCSS Utilities.",
-      },
-      {
-        id: "tool-22",
-        title: "Sass",
-        url: "https://sass-lang.com/",
-        note: "كتابة CSS بطريقة منظمة باستخدام Variables وMixins وNesting وPartials.",
-      },
-      {
-        id: "tool-23",
-        title: "Material UI",
-        url: "https://mui.com/",
-        note: "استخدام مكتبة React Components الجاهزة لبناء واجهات احترافية ومتناسقة.",
-      },
-      {
-        id: "tool-24",
-        title: "Chakra UI",
-        url: "https://chakra-ui.com/",
-        note: "إنشاء واجهات React باستخدام مكونات جاهزة تدعم Accessibility والتخصيص.",
-      },
-      {
-        id: "tool-25",
-        title: "shadcn/ui",
-        url: "https://ui.shadcn.com/",
-        note: "استخدام مكونات واجهات قابلة للتخصيص وإعادة الاستخدام في مشروعات React.",
-      },
-      {
-        id: "tool-26",
-        title: "Figma",
-        url: "https://www.figma.com/",
-        note: "مراجعة التصميمات وتحويل UI Designs إلى واجهات برمجية والتعاون مع UI/UX Designers.",
-      },
-      {
-        id: "tool-27",
-        title: "Penpot",
-        url: "https://penpot.app/",
-        note: "مراجعة التصميمات والنماذج الأولية والتعاون بين فرق التصميم والتطوير.",
-      },
-      {
-        id: "tool-28",
-        title: "Postman",
-        url: "https://www.postman.com/",
-        note: "اختبار REST APIs وفحص Requests وResponses والتأكد من صحة التكامل مع Backend.",
-      },
-      {
-        id: "tool-29",
-        title: "Insomnia",
-        url: "https://insomnia.rest/",
-        note: "إرسال HTTP Requests واختبار APIs وفحص استجابات الخدمات الخلفية.",
-      },
-      {
-        id: "tool-30",
-        title: "ESLint",
-        url: "https://eslint.org/",
-        note: "تحليل JavaScript وTypeScript واكتشاف الأخطاء ومشكلات جودة الكود.",
-      },
-      {
-        id: "tool-31",
-        title: "Prettier",
-        url: "https://prettier.io/",
-        note: "تنسيق الأكواد تلقائيًا وتوحيد أسلوب الكتابة داخل المشروعات.",
-      },
-      {
-        id: "tool-32",
-        title: "Vitest",
-        url: "https://vitest.dev/",
-        note: "كتابة وتشغيل Unit Tests وIntegration Tests لمكونات ووظائف Frontend.",
-      },
-      {
-        id: "tool-33",
-        title: "Jest",
-        url: "https://jestjs.io/",
-        note: "اختبار وظائف JavaScript ومكونات التطبيقات والتحقق من النتائج المتوقعة.",
-      },
-      {
-        id: "tool-34",
-        title: "React Testing Library",
-        url: "https://testing-library.com/docs/react-testing-library/intro/",
-        note: "اختبار مكونات React من منظور المستخدم والتحقق من التفاعلات والسلوك المتوقع.",
-      },
-      {
-        id: "tool-35",
-        title: "Playwright",
-        url: "https://playwright.dev/",
-        note: "تنفيذ End-to-End Tests واختبار تطبيقات الويب عبر متصفحات متعددة.",
-      },
-      {
-        id: "tool-36",
-        title: "Cypress",
-        url: "https://www.cypress.io/",
-        note: "اختبار واجهات المستخدم وتدفقات العمل داخل المتصفح وتنفيذ Automated Testing.",
-      },
-      {
-        id: "tool-37",
-        title: "Lighthouse",
-        url: "https://developer.chrome.com/docs/lighthouse/",
-        note: "قياس الأداء وإمكانية الوصول وSEO وأفضل ممارسات تطبيقات الويب.",
-      },
-      {
-        id: "tool-38",
-        title: "PageSpeed Insights",
-        url: "https://pagespeed.web.dev/",
-        note: "تحليل سرعة المواقع وCore Web Vitals والحصول على توصيات لتحسين الأداء.",
-      },
-      {
-        id: "tool-39",
-        title: "WebPageTest",
-        url: "https://www.webpagetest.org/",
-        note: "تحليل سرعة تحميل صفحات الويب واختبار الأداء من مواقع وأجهزة مختلفة.",
-      },
-      {
-        id: "tool-40",
-        title: "Sentry",
-        url: "https://sentry.io/",
-        note: "تتبع أخطاء JavaScript ومراقبة أداء التطبيقات واكتشاف المشكلات في بيئة الإنتاج.",
-      },
-      {
-        id: "tool-41",
-        title: "Storybook",
-        url: "https://storybook.js.org/",
-        note: "تطوير وعرض واختبار UI Components بشكل مستقل عن التطبيق الرئيسي.",
-      },
-      {
-        id: "tool-42",
-        title: "Framer Motion",
-        url: "https://motion.dev/",
-        note: "إضافة Animations وTransitions وتفاعلات حركية إلى تطبيقات React.",
-      },
-      {
-        id: "tool-43",
-        title: "GSAP",
-        url: "https://gsap.com/",
-        note: "إنشاء حركات وتفاعلات بصرية متقدمة باستخدام JavaScript.",
-      },
-      {
-        id: "tool-44",
-        title: "Lucide Icons",
-        url: "https://lucide.dev/",
-        note: "استخدام مكتبة أيقونات مفتوحة المصدر داخل واجهات المستخدم.",
-      },
-      {
-        id: "tool-45",
-        title: "Google Fonts",
-        url: "https://fonts.google.com/",
-        note: "اختيار وإضافة الخطوط المناسبة لتصميم واجهات المستخدم.",
-      },
-      {
-        id: "tool-46",
-        title: "Font Awesome",
-        url: "https://fontawesome.com/",
-        note: "إضافة الأيقونات والرموز إلى مواقع وتطبيقات الويب.",
-      },
-      {
-        id: "tool-47",
-        title: "Vercel",
-        url: "https://vercel.com/",
-        note: "نشر تطبيقات Frontend وNext.js وإدارة Preview Deployments وProduction Deployments.",
-      },
-      {
-        id: "tool-48",
-        title: "Netlify",
-        url: "https://www.netlify.com/",
-        note: "نشر مواقع Frontend وإدارة عمليات Build وHosting وContinuous Deployment.",
-      },
-      {
-        id: "tool-49",
-        title: "Cloudflare Pages",
-        url: "https://pages.cloudflare.com/",
-        note: "استضافة ونشر تطبيقات الويب الثابتة وربطها بمستودعات Git.",
-      },
-      {
-        id: "tool-50",
-        title: "Can I Use",
-        url: "https://caniuse.com/",
-        note: "التحقق من توافق خصائص HTML وCSS وJavaScript مع المتصفحات المختلفة.",
-      },
-    ],
+    tools: {
+  // 3.1 ما قبل البرامج
+  beforeSoftware: [
+    {
+      title: "Hand-Coded HTML Documents",
+      period: "بدايات الويب",
+      year: 1990,
+      url: "https://www.w3.org/History/19921103-hypertext/hypertext/WWW/TheProject.html",
+      note: "كانت صفحات الويب تُكتب يدويًا باستخدام HTML داخل ملفات نصية، مع تحديد العناوين والفقرات والروابط والصور دون الاعتماد على محررات مرئية أو أنظمة تصميم جاهزة.",
+    },
+    {
+      title: "Manual CSS Styling",
+      period: "بدايات تنسيق صفحات الويب",
+      year: 1996,
+      url: "https://www.w3.org/Style/CSS/",
+      note: "كان المطور يكتب قواعد CSS يدويًا لتنسيق الألوان والخطوط والمسافات وتخطيط الصفحات، مع اختبار التعديلات مباشرة داخل المتصفح.",
+    },
+    {
+      title: "Table-Based Layouts",
+      period: "قبل انتشار CSS Layout Systems",
+      year: 1997,
+      url: "https://www.w3.org/TR/html401/struct/tables.html",
+      note: "اعتمد المطورون على جداول HTML لتنظيم أعمدة وصفوف صفحات الويب وتحديد أماكن الصور والنصوص والقوائم، قبل انتشار تقنيات CSS الحديثة لتخطيط الواجهات.",
+    },
+    {
+      title: "Manual Image Slicing",
+      period: "عصر المواقع المعتمدة على الصور",
+      year: 1998,
+      url: "https://www.adobe.com/products/photoshop.html",
+      note: "كان المصمم يجهز عناصر الواجهة كصور منفصلة باستخدام برامج تحرير الصور، ثم يقطع التصميم إلى أجزاء ويضعها داخل صفحات HTML مع ضبط أبعادها وروابطها يدويًا.",
+    },
+    {
+      title: "Manual Cross-Browser Testing",
+      period: "قبل أدوات الاختبار الآلي",
+      year: 2000,
+      url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Testing",
+      note: "كان المطور يفتح الموقع على متصفحات وإصدارات مختلفة، ويفحص اختلافات عرض HTML وCSS وسلوك JavaScript يدويًا، ثم يضيف تعديلات خاصة لمعالجة مشكلات التوافق.",
+    },
+  ],
+
+  // 3.2 ما قبل الذكاء الاصطناعي
+  beforeAI: [
+    {
+      title: "HTML",
+      year: 1991,
+      url: "https://developer.mozilla.org/en-US/docs/Web/HTML",
+      note: "لغة بناء هيكل صفحات الويب، وتُستخدم لتعريف العناوين والفقرات والصور والروابط والنماذج والعناصر الدلالية التي تعرضها المتصفحات.",
+    },
+    {
+      title: "JavaScript",
+      year: 1995,
+      url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+      note: "لغة البرمجة الأساسية لإضافة التفاعلات إلى صفحات الويب، والتعامل مع DOM والأحداث والبيانات وواجهات APIs.",
+    },
+    {
+      title: "CSS",
+      year: 1996,
+      url: "https://developer.mozilla.org/en-US/docs/Web/CSS",
+      note: "لغة تنسيق واجهات الويب والتحكم في الألوان والخطوط والمسافات والتخطيطات والحركات واستجابة الصفحات لأحجام الشاشات المختلفة.",
+    },
+    {
+      title: "Apache HTTP Server",
+      year: 1995,
+      url: "https://httpd.apache.org/",
+      note: "خادم ويب يُستخدم لاستضافة صفحات ومشروعات Frontend وتقديم ملفات HTML وCSS وJavaScript والصور إلى المتصفحات.",
+    },
+    {
+      title: "PHP",
+      year: 1995,
+      url: "https://www.php.net/",
+      note: "لغة تعمل على الخادم، ويتعامل معها مطور Frontend عند التكامل مع مواقع وتطبيقات مبنية باستخدام PHP أو أنظمة مثل WordPress.",
+    },
+    {
+      title: "Sass",
+      year: 2006,
+      url: "https://sass-lang.com/",
+      note: "معالج CSS مسبق يوفر Variables وMixins وNesting وتقسيم ملفات التنسيق إلى وحدات منظمة تسهّل صيانة الواجهات الكبيرة.",
+    },
+    {
+      title: "jQuery",
+      year: 2006,
+      url: "https://jquery.com/",
+      note: "مكتبة JavaScript لتسهيل التعامل مع DOM والأحداث وطلبات AJAX والحركات، وكانت من الأدوات الشائعة لبناء تفاعلات صفحات الويب.",
+    },
+    {
+      title: "Git",
+      year: 2005,
+      url: "https://git-scm.com/",
+      note: "نظام Version Control لتتبع تغييرات الأكواد وإدارة Branches وCommits وMerges والعمل الجماعي على مشروعات Frontend.",
+    },
+    {
+      title: "GitHub",
+      year: 2008,
+      url: "https://github.com/",
+      note: "منصة لاستضافة Git Repositories وإدارة Pull Requests ومراجعة الأكواد وتتبع Issues والتعاون بين المطورين.",
+    },
+    {
+      title: "Google Fonts",
+      year: 2010,
+      url: "https://fonts.google.com/",
+      note: "مكتبة خطوط تساعد المطور على اختيار الخطوط المناسبة وإضافتها إلى صفحات الويب لتحسين وضوح النصوص واتساق الهوية البصرية.",
+    },
+    {
+      title: "Firefox Developer Tools",
+      year: 2008,
+      url: "https://firefox-source-docs.mozilla.org/devtools-user/",
+      note: "أدوات مدمجة في Firefox لفحص HTML وCSS وJavaScript وتحليل الشبكة والأداء واكتشاف مشكلات الواجهات أثناء التطوير.",
+    },
+    {
+      title: "Chrome DevTools",
+      year: 2009,
+      url: "https://developer.chrome.com/docs/devtools/",
+      note: "مجموعة أدوات لفحص DOM وCSS وتشغيل JavaScript وتحليل Network Requests وPerformance واكتشاف أخطاء الواجهة داخل Chrome.",
+    },
+    {
+      title: "Node.js",
+      year: 2009,
+      url: "https://nodejs.org/",
+      note: "بيئة تشغيل JavaScript خارج المتصفح، وتُستخدم لتشغيل أدوات التطوير وإدارة الحزم وتشغيل خوادم التطوير وبناء تطبيقات Frontend.",
+    },
+    {
+      title: "NPM",
+      year: 2010,
+      url: "https://www.npmjs.com/",
+      note: "مدير حزم JavaScript لتثبيت المكتبات وإدارة Dependencies وتشغيل Scripts الخاصة ببناء واختبار مشروعات الويب.",
+    },
+    {
+      title: "WebStorm",
+      year: 2010,
+      url: "https://www.jetbrains.com/webstorm/",
+      note: "بيئة تطوير متخصصة في JavaScript وTypeScript توفر Code Navigation وRefactoring وDebugging وتكاملًا مع أدوات Frontend.",
+    },
+    {
+      title: "Bootstrap",
+      year: 2011,
+      url: "https://getbootstrap.com/",
+      note: "CSS Framework يوفر Grid System ومكونات جاهزة وUtilities لبناء واجهات متجاوبة بسرعة وبأسلوب موحد.",
+    },
+    {
+      title: "AngularJS",
+      year: 2010,
+      url: "https://angularjs.org/",
+      note: "إطار JavaScript لبناء تطبيقات Single Page Applications باستخدام Data Binding وDirectives وDependency Injection. وهو الإصدار القديم المنفصل عن Angular الحديث.",
+    },
+    {
+      title: "CodePen",
+      year: 2012,
+      url: "https://codepen.io/",
+      note: "بيئة تجريبية عبر المتصفح لكتابة HTML وCSS وJavaScript وعرض النتائج مباشرة وإنشاء نماذج أولية ومشاركة الأكواد.",
+    },
+    {
+      title: "JSFiddle",
+      year: 2009,
+      url: "https://jsfiddle.net/",
+      note: "أداة عبر الإنترنت لتجربة ومشاركة أكواد HTML وCSS وJavaScript واختبار سلوك أجزاء صغيرة من الواجهة.",
+    },
+    {
+      title: "Angular",
+      year: 2016,
+      url: "https://angular.dev/",
+      note: "إطار عمل متكامل لبناء تطبيقات Frontend كبيرة باستخدام TypeScript وComponents وServices وRouting وDependency Injection.",
+    },
+    {
+      title: "Visual Studio Code",
+      year: 2015,
+      url: "https://code.visualstudio.com/",
+      note: "محرر أكواد أساسي لتطوير واجهات الويب، مع دعم HTML وCSS وJavaScript وTypeScript والإضافات وDebugging وGit.",
+    },
+    {
+      title: "Webpack",
+      year: 2012,
+      url: "https://webpack.js.org/",
+      note: "Module Bundler يجمع ملفات JavaScript وCSS والصور والموارد الأخرى وينظمها لإعداد نسخ قابلة للتشغيل والنشر.",
+    },
+    {
+      title: "React",
+      year: 2013,
+      url: "https://react.dev/",
+      note: "مكتبة JavaScript لبناء واجهات مستخدم قائمة على Components قابلة لإعادة الاستخدام، مع Hooks وإدارة التفاعلات والحالة.",
+    },
+    {
+      title: "GitHub Desktop",
+      year: 2015,
+      url: "https://desktop.github.com/",
+      note: "واجهة رسومية لإدارة مستودعات Git وتنفيذ Commit وPush وPull وBranch ومراجعة تغييرات الملفات دون الاعتماد الكامل على Terminal.",
+    },
+    {
+      title: "Postman",
+      year: 2012,
+      url: "https://www.postman.com/",
+      note: "اختبار REST APIs وإرسال HTTP Requests وفحص Responses وإدارة Collections وEnvironments للتحقق من التكامل بين الواجهة والخدمات الخلفية.",
+    },
+    {
+      title: "Insomnia",
+      year: 2014,
+      url: "https://insomnia.rest/",
+      note: "أداة لإرسال HTTP Requests واختبار REST وGraphQL APIs وفحص استجابات Backend قبل ربطها بمكونات الواجهة.",
+    },
+    {
+      title: "Vite",
+      year: 2020,
+      url: "https://vite.dev/",
+      note: "أداة Build وDevelopment Server توفر تشغيلًا سريعًا لمشروعات JavaScript وReact وVue وغيرها، مع Hot Module Replacement.",
+    },
+    {
+      title: "Vue.js",
+      year: 2014,
+      url: "https://vuejs.org/",
+      note: "إطار JavaScript لبناء واجهات تفاعلية باستخدام Components وReactivity وComposition API وتنظيم تطبيقات الويب.",
+    },
+    {
+      title: "TypeScript",
+      year: 2012,
+      url: "https://www.typescriptlang.org/",
+      note: "لغة مبنية على JavaScript تضيف Static Typing وأدوات تحليل تساعد على اكتشاف الأخطاء وتنظيم التطبيقات الكبيرة.",
+    },
+    {
+      title: "Material UI",
+      year: 2014,
+      url: "https://mui.com/",
+      note: "مكتبة React Components مبنية على مبادئ Material Design، وتوفر عناصر واجهة جاهزة قابلة للتخصيص.",
+    },
+    {
+      title: "Jest",
+      year: 2014,
+      url: "https://jestjs.io/",
+      note: "إطار اختبار JavaScript يُستخدم لكتابة Unit Tests والتحقق من وظائف الكود وسلوك المكونات البرمجية.",
+    },
+    {
+      title: "React Testing Library",
+      year: 2018,
+      url: "https://testing-library.com/docs/react-testing-library/intro/",
+      note: "مكتبة لاختبار مكونات React من منظور المستخدم، والتحقق من ظهور العناصر والتفاعلات والسلوك المتوقع.",
+    },
+    {
+      title: "ESLint",
+      year: 2013,
+      url: "https://eslint.org/",
+      note: "أداة Static Analysis لتحليل JavaScript وTypeScript واكتشاف الأخطاء ومخالفات قواعد كتابة الكود.",
+    },
+    {
+      title: "Prettier",
+      year: 2017,
+      url: "https://prettier.io/",
+      note: "أداة تنسيق تلقائي للكود توحد أسلوب كتابة JavaScript وTypeScript وCSS وHTML داخل المشروع.",
+    },
+    {
+      title: "Figma",
+      year: 2016,
+      url: "https://www.figma.com/",
+      note: "أداة لمراجعة UI Designs وPrototypes وDesign Systems وقياسات العناصر والألوان والخطوط قبل تحويل التصميم إلى كود Frontend.",
+    },
+    {
+      title: "Penpot",
+      year: 2017,
+      url: "https://penpot.app/",
+      note: "منصة تصميم مفتوحة المصدر لمراجعة الواجهات والنماذج الأولية والتعاون بين المصممين ومطوري Frontend.",
+    },
+    {
+      title: "Storybook",
+      year: 2016,
+      url: "https://storybook.js.org/",
+      note: "بيئة لتطوير وعرض واختبار UI Components بشكل مستقل عن التطبيق الرئيسي، وتوثيق حالات المكونات المختلفة.",
+    },
+    {
+      title: "Chakra UI",
+      year: 2019,
+      url: "https://chakra-ui.com/",
+      note: "مكتبة مكونات React لبناء واجهات قابلة للتخصيص مع مراعاة Accessibility وتوفير أدوات تنسيق وتخطيط جاهزة.",
+    },
+    {
+      title: "Tailwind CSS",
+      year: 2017,
+      url: "https://tailwindcss.com/",
+      note: "Utility-First CSS Framework لبناء الواجهات باستخدام Classes جاهزة للتحكم في التخطيط والألوان والمسافات والاستجابة.",
+    },
+    {
+      title: "Framer Motion",
+      year: 2019,
+      url: "https://motion.dev/",
+      note: "مكتبة لإنشاء Animations وTransitions وتفاعلات حركية داخل واجهات React. تُعرف حاليًا باسم Motion for React.",
+    },
+    {
+      title: "Next.js",
+      year: 2016,
+      url: "https://nextjs.org/",
+      note: "إطار مبني على React لتطوير تطبيقات الويب مع Routing وRendering وتحسين الأداء وSEO وإدارة البيانات.",
+    },
+    {
+      title: "Cypress",
+      year: 2017,
+      url: "https://www.cypress.io/",
+      note: "منصة لاختبار تطبيقات الويب وأتمتة تفاعلات المستخدم والتحقق من تدفقات العمل داخل المتصفح.",
+    },
+    {
+      title: "Lighthouse",
+      year: 2016,
+      url: "https://developer.chrome.com/docs/lighthouse/",
+      note: "أداة لتحليل صفحات الويب وقياس الأداء وإمكانية الوصول وSEO وأفضل الممارسات، مع تقارير توضح فرص التحسين.",
+    },
+    {
+      title: "Font Awesome",
+      year: 2012,
+      url: "https://fontawesome.com/",
+      note: "مكتبة أيقونات توفر رموزًا جاهزة للاستخدام داخل واجهات الويب والتطبيقات.",
+    },
+    {
+      title: "GSAP",
+      year: 2008,
+      url: "https://gsap.com/",
+      note: "مكتبة JavaScript لإنشاء Animations متقدمة والتحكم في الحركة والتوقيت والتفاعلات داخل صفحات الويب.",
+    },
+    {
+      title: "Sentry",
+      year: 2012,
+      url: "https://sentry.io/",
+      note: "منصة لمراقبة أخطاء JavaScript وتتبع Exceptions وتحليل أداء التطبيقات واكتشاف المشكلات التي تظهر في بيئة الإنتاج.",
+    },
+    {
+      title: "Webpack Bundle Analyzer",
+      year: 2016,
+      url: "https://www.npmjs.com/package/webpack-bundle-analyzer",
+      note: "أداة لتحليل أحجام ملفات JavaScript الناتجة عن Webpack، وتحديد المكتبات والاعتماديات التي تزيد حجم ملفات التطبيق.",
+    },
+    {
+      title: "Puppeteer",
+      year: 2017,
+      url: "https://pptr.dev/",
+      note: "مكتبة للتحكم في Chrome وChromium برمجيًا، وتُستخدم في أتمتة المتصفح واختبار الصفحات والتقاط Screenshots.",
+    },
+    {
+      title: "Playwright",
+      year: 2020,
+      url: "https://playwright.dev/",
+      note: "إطار لاختبار تطبيقات الويب عبر Chromium وFirefox وWebKit، وتنفيذ End-to-End Tests ومحاكاة تفاعلات المستخدم.",
+    },
+    {
+      title: "WebPageTest",
+      year: 2008,
+      url: "https://www.webpagetest.org/",
+      note: "منصة لتحليل سرعة تحميل صفحات الويب واختبار الأداء من مواقع وأجهزة واتصالات مختلفة.",
+    },
+    {
+      title: "PageSpeed Insights",
+      year: 2013,
+      url: "https://pagespeed.web.dev/",
+      note: "أداة من Google لتحليل أداء صفحات الويب وCore Web Vitals وتقديم توصيات لتحسين سرعة وتجربة المستخدم.",
+    },
+    {
+      title: "Lucide Icons",
+      year: 2022,
+      url: "https://lucide.dev/",
+      note: "مكتبة أيقونات مفتوحة المصدر توفر رموز SVG قابلة للاستخدام والتخصيص داخل واجهات الويب.",
+    },
+    {
+      title: "Vitest",
+      year: 2021,
+      url: "https://vitest.dev/",
+      note: "إطار اختبار سريع لمشروعات JavaScript وTypeScript، ويتكامل بصورة جيدة مع بيئات Vite.",
+    },
+    {
+      title: "React Router",
+      year: 2014,
+      url: "https://reactrouter.com/",
+      note: "مكتبة لإدارة التنقل والمسارات داخل تطبيقات React، وتنظيم الصفحات والروابط ومعالجة انتقال المستخدم بينها.",
+    },
+    {
+      title: "TanStack Query",
+      year: 2019,
+      url: "https://tanstack.com/query/latest",
+      note: "مكتبة لإدارة Server State وعمليات جلب البيانات من APIs، مع دعم Caching وRefetching وإدارة حالات التحميل والأخطاء.",
+    },
+    {
+      title: "Zustand",
+      year: 2019,
+      url: "https://zustand.docs.pmnd.rs/",
+      note: "مكتبة خفيفة لإدارة الحالة المشتركة داخل تطبيقات React دون الحاجة إلى إعدادات معقدة.",
+    },
+    {
+      title: "Netlify",
+      year: 2014,
+      url: "https://www.netlify.com/",
+      note: "منصة لنشر مواقع Frontend وإدارة Hosting وBuild Processes وContinuous Deployment وربط المشروعات بمستودعات Git.",
+    },
+    {
+      title: "Vercel",
+      year: 2015,
+      url: "https://vercel.com/",
+      note: "منصة لنشر تطبيقات Frontend وNext.js وإدارة Preview Deployments وProduction Deployments وربط النشر بمستودعات Git.",
+    },
+    {
+      title: "Cloudflare Pages",
+      year: 2021,
+      url: "https://pages.cloudflare.com/",
+      note: "منصة لاستضافة ونشر تطبيقات الويب الثابتة وربطها بمستودعات Git وتشغيل عمليات Build وDeployment.",
+    },
+    {
+      title: "Nginx",
+      year: 2004,
+      url: "https://nginx.org/",
+      note: "خادم ويب يُستخدم لتقديم ملفات Frontend الثابتة وإدارة Reverse Proxy وCaching وتوجيه الطلبات إلى الخدمات الخلفية.",
+    },
+    {
+      title: "Web Components",
+      year: 2011,
+      url: "https://developer.mozilla.org/en-US/docs/Web/API/Web_components",
+      note: "مجموعة معايير ويب تتيح إنشاء عناصر HTML مخصصة وقابلة لإعادة الاستخدام باستخدام Custom Elements وShadow DOM وHTML Templates.",
+    },
+    {
+      title: "Web Accessibility Evaluation Tool (WAVE)",
+      year: 2011,
+      url: "https://wave.webaim.org/",
+      note: "أداة لفحص إمكانية الوصول إلى صفحات الويب واكتشاف مشكلات مثل غياب النصوص البديلة وضعف التباين ومشكلات بنية العناصر.",
+    },
+  ],
+
+  // 3.3 الذكاء الاصطناعي
+  ai: [
+    {
+      title: "GitHub Copilot",
+      year: 2021,
+      url: "https://github.com/features/copilot",
+      note: "مساعد برمجي داخل بيئات التطوير يساعد مطور Frontend في كتابة HTML وCSS وJavaScript وTypeScript، وإنشاء Components والاختبارات وشرح الكود وتنفيذ مهام متعددة الخطوات من خلال Agent Mode.",
+    },
+    {
+      title: "ChatGPT",
+      year: 2022,
+      url: "https://chatgpt.com/",
+      note: "مساعد عام لمطور Frontend في تحليل متطلبات الواجهة وتحويل التصميمات إلى خطة تنفيذ، وكتابة Components وCSS وJavaScript، وتشخيص أخطاء المتصفح وتحسين Accessibility وResponsive Design.",
+    },
+    {
+      title: "Cursor",
+      year: 2023,
+      url: "https://cursor.com/",
+      note: "بيئة تطوير مدعومة بالذكاء الاصطناعي تفهم Codebase وتساعد في بناء وتعديل Components وPages عبر ملفات متعددة، وإعادة هيكلة الكود وتشغيل أوامر المشروع واختبار التغييرات باستخدام Agent Workflows.",
+    },
+    {
+      title: "Claude",
+      year: 2023,
+      url: "https://claude.ai/",
+      note: "نموذج ذكاء اصطناعي يساعد في تحليل تصميمات الواجهات وشرح React وCSS وTypeScript ومراجعة Frontend Architecture وكتابة Components ومعالجة مشكلات الأداء وإمكانية الوصول.",
+    },
+    {
+      title: "Gemini",
+      year: 2023,
+      url: "https://gemini.google.com/",
+      note: "مساعد ذكاء اصطناعي يساعد في تحليل الصور ولقطات التصميم وشرح الأكواد وتوليد مكونات الواجهة ومراجعة HTML وCSS وJavaScript واقتراح تحسينات لتجربة المستخدم.",
+    },
+    {
+      title: "v0 by Vercel",
+      year: 2023,
+      url: "https://v0.app/",
+      note: "منصة متخصصة في توليد واجهات الويب من وصف نصي أو مراجع بصرية، مع إنشاء React Components وصفحات باستخدام تقنيات مثل Next.js وTailwind CSS وshadcn/ui، وإتاحة معاينة النتائج وتعديلها وتصديرها إلى مشروع قابل للتطوير.",
+    },
+    {
+      title: "Lovable",
+      year: 2024,
+      url: "https://lovable.dev/",
+      note: "منصة Prompt-to-App تحول وصف المنتج إلى تطبيق ويب بواجهات تفاعلية، وتساعد في إنشاء الصفحات والمكونات وربط الواجهات بالخدمات والبيانات، مع إمكانية مزامنة الكود مع GitHub ومتابعة التطوير خارجيًا.",
+    },
+    {
+      title: "Bolt.new",
+      year: 2024,
+      url: "https://bolt.new/",
+      note: "منصة AI Development تعمل داخل المتصفح لإنشاء وتعديل وتشغيل تطبيقات الويب من خلال Prompts، وتتعامل مع ملفات المشروع والحزم وTerminal وLive Preview، وتناسب بناء نماذج أولية وتطبيقات Frontend قابلة للتطوير.",
+    },
+    {
+      title: "Windsurf",
+      year: 2024,
+      url: "https://windsurf.com/",
+      note: "بيئة تطوير Agentic تساعد مطور Frontend على فهم المشروع وتعديل ملفات متعددة وتنفيذ مهام بناء الواجهات وتشغيل الأوامر والتحقق من التغييرات من خلال وكلاء برمجيين.",
+    },
+    {
+      title: "Figma Make",
+      year: 2025,
+      url: "https://www.figma.com/make/",
+      note: "أداة AI داخل Figma لتحويل وصف نصي أو تصميم مرجعي إلى تجارب وواجهات تفاعلية قابلة للمعاينة والتعديل، وتساعد في استكشاف الأفكار وتحويل التصورات إلى نماذج أولية قبل دمجها في مسار التطوير الفعلي.",
+    },
+    {
+      title: "GitHub Copilot Coding Agent",
+      year: 2025,
+      url: "https://github.com/features/copilot",
+      note: "وكيل برمجي يستقبل مهام Frontend من خلال GitHub Issues، ويستطيع فحص المستودع وتعديل Components وStyles وملفات المشروع وتشغيل الاختبارات وإنشاء Pull Request لمراجعة التغييرات قبل دمجها.",
+    },
+    {
+      title: "Claude Code",
+      year: 2025,
+      url: "https://docs.anthropic.com/en/docs/claude-code/overview",
+      note: "Coding Agent يعمل من Terminal وبيئات التطوير، ويمكنه تحليل مشروع Frontend وتعديل ملفات React وCSS وTypeScript وتشغيل Dev Server والاختبارات وأوامر التحليل وإصلاح الأخطاء وتنفيذ مهام متعددة الخطوات.",
+    },
+    {
+      title: "OpenAI Codex",
+      year: 2025,
+      url: "https://openai.com/codex/",
+      note: "وكيل هندسة برمجيات ينفذ مهام Frontend داخل بيئة عمل، مثل بناء صفحات ومكونات وتعديل Styles وإصلاح Bugs وتشغيل الاختبارات ومراجعة التغييرات، مع إمكانية تفويض مهام مستقلة ومتوازية.",
+    },
+    {
+      title: "Google Antigravity",
+      year: 2025,
+      url: "https://antigravity.google/",
+      note: "بيئة تطوير Agent-First تتيح تفويض مهام بناء واجهات الويب إلى وكلاء AI، مثل إنشاء صفحات React وتعديل Components وتشغيل التطبيق والتحقق من النتائج عبر بيئة التطوير والمتصفح.",
+    },
+    {
+      title: "Gemini Code Assist",
+      year: 2024,
+      url: "https://codeassist.google/",
+      note: "مساعد برمجي من Google يعمل داخل بيئات التطوير، ويساعد في كتابة JavaScript وTypeScript وReact وCSS وشرح الأكواد وتحليل الأخطاء وتوليد الاختبارات.",
+    },
+    {
+      title: "Devin",
+      year: 2024,
+      url: "https://devin.ai/",
+      note: "وكيل هندسة برمجيات مستقل نسبيًا يستطيع التعامل مع مستودعات Frontend واستخدام Terminal وEditor والمتصفح لتنفيذ مهام مثل بناء Features وإصلاح Bugs وتشغيل الاختبارات وفتح تغييرات لمراجعتها.",
+    },
+    {
+      title: "JetBrains Junie",
+      year: 2025,
+      url: "https://www.jetbrains.com/junie/",
+      note: "Coding Agent داخل بيئات JetBrains يساعد في فهم مشروع Frontend وتنفيذ مهام متعددة الخطوات وتعديل الملفات وتشغيل الأوامر والاختبارات والتحقق من النتائج.",
+    },
+    {
+      title: "OpenCode",
+      year: 2025,
+      url: "https://opencode.ai/",
+      note: "Coding Agent مفتوح المصدر يعمل من Terminal وبيئات التطوير، ويدعم نماذج متعددة لمساعدة المطور على فهم مشروع Frontend وتعديل الملفات وتشغيل الأوامر والاختبارات.",
+    },
+    {
+      title: "Cline",
+      year: 2024,
+      url: "https://cline.bot/",
+      note: "وكيل برمجي مفتوح المصدر داخل VS Code، يستطيع قراءة ملفات المشروع وتعديل Components وStyles وتشغيل أوامر Terminal واستخدام المتصفح والأدوات الخارجية وفق موافقة المطور.",
+    },
+    {
+      title: "Replit Agent",
+      year: 2024,
+      url: "https://replit.com/ai",
+      note: "وكيل بناء تطبيقات داخل بيئة Replit السحابية، يحول وصف الفكرة إلى تطبيق ويب ويكتب الكود ويشغل المشروع ويختبره ويساعد في إصلاح الأخطاء ونشر النسخة الناتجة.",
+    },
+    {
+      title: "Builder.io Visual Copilot",
+      year: 2023,
+      url: "https://www.builder.io/m/design-to-code",
+      note: "أداة Design-to-Code تحول تصميمات Figma إلى كود واجهات قابل للتعديل، وتساعد في توليد Components وربط التصميم بأنظمة React وHTML وCSS وتقليل العمل اليدوي في نقل التصميم إلى الكود.",
+    },
+    {
+      title: "Locofy.ai",
+      year: 2022,
+      url: "https://www.locofy.ai/",
+      note: "منصة Design-to-Code تحول تصميمات Figma إلى كود Frontend، وتساعد في إنشاء React وNext.js وHTML وCSS وتحديد المكونات والروابط وتجهيز واجهات قابلة للتطوير بعد مراجعة المطور.",
+    },
+    {
+      title: "Anima",
+      year: 2017,
+      url: "https://www.animaapp.com/",
+      note: "منصة لتحويل تصميمات Figma إلى كود Frontend قابل للتعديل، وتساعد في توليد React وHTML وCSS وتسريع تنفيذ الواجهات من التصميمات مع ضرورة مراجعة بنية الكود الناتج.",
+    },
+    {
+      title: "Framer AI",
+      year: 2023,
+      url: "https://www.framer.com/ai/",
+      note: "أداة لبناء مواقع وصفحات ويب من وصف نصي، وتساعد في توليد تخطيطات الصفحات والمحتوى والتصميمات المتجاوبة وتعديلها بصريًا داخل Framer ثم نشر الموقع من المنصة.",
+    },
+    {
+      title: "MCP Servers for Frontend Development",
+      year: 2025,
+      url: "https://modelcontextprotocol.io/",
+      note: "خوادم MCP تربط Coding Agents بأدوات ومصادر خارجية يحتاجها مطور Frontend، مثل المتصفح وFigma والتوثيق ومكونات الواجهة وبيئة التطوير، وتتيح تنفيذ عمليات الفحص والتعديل والاختبار وفق الصلاحيات الممنوحة.",
+    },
+    {
+      title: "Frontend Agent Skills",
+      year: 2025,
+      url: "https://agentskills.io/",
+      note: "ملفات تعليمات ومهارات قابلة لإعادة الاستخدام توجه Coding Agents إلى اتباع قواعد المشروع في بناء Components وResponsive Layouts وAccessibility وDesign Systems والاختبارات، بدل الاعتماد على Prompt عام في كل مهمة.",
+    },
+    {
+      title: "Playwright MCP",
+      year: 2025,
+      url: "https://github.com/microsoft/playwright-mcp",
+      note: "خادم MCP يتيح لوكلاء AI التفاعل مع المتصفح باستخدام Playwright، وفحص صفحات الويب والتنقل بينها والتعامل مع عناصر الواجهة والتحقق من السلوك الفعلي للتطبيق أثناء التطوير والاختبار.",
+    },
+    {
+      title: "Storybook MCP",
+      year: 2025,
+      url: "https://storybook.js.org/",
+      note: "تكامل يتيح لوكلاء AI الاستفادة من سياق مكونات Storybook وتوثيقها وحالاتها، لمساعدة المطور في اختيار المكونات الموجودة وإعادة استخدامها والتحقق من اتساق الواجهة مع Design System.",
+    },
+  ],
+},
 
     /* -------------------------------------------------------
      * PRACTICE
@@ -1391,6 +1677,452 @@
           note: "تقديم Technical Guidance للمطورين الأقل خبرة ومراجعة تنفيذ المهام ومشاركة أفضل الممارسات في كتابة الكود وبناء الواجهات.",
         },
       ],
+
+aiAssisted: {
+  research: {
+    title: "Frontend Research with AI",
+    description:
+      "استخدام أدوات الذكاء الاصطناعي للبحث في تقنيات Frontend والـ Frameworks والـ Libraries ومعايير تطوير الواجهات، ومقارنة الحلول قبل اختيار التقنية المناسبة للمشروع.",
+    days: [
+      {
+        id: "ai-research-1",
+        title: "Research Frontend Frameworks",
+        url: "https://react.dev/",
+        note: "يستخدم المطور ChatGPT أو Claude أو Perplexity لمقارنة React وVue وAngular وSvelte من حيث Component Architecture وState Management وPerformance وEcosystem، ثم يراجع الوثائق الرسمية ويقيّم مدى ملاءمة كل Framework لطبيعة المشروع."
+      },
+      {
+        id: "ai-research-2",
+        title: "Research JavaScript Libraries",
+        url: "https://www.npmjs.com/",
+        note: "يستخدم المطور ChatGPT أو Claude للبحث عن Libraries مناسبة لمهام مثل Form Validation وData Fetching وAnimations وDate Handling، ومقارنة حجم المكتبة واعتمادياتها وتوافقها مع المشروع، ثم يتحقق من الإصدارات والتحديثات وعدد الاعتماديات من npm والوثائق الرسمية."
+      },
+      {
+        id: "ai-research-3",
+        title: "Research UI Component Libraries",
+        url: "https://ui.shadcn.com/",
+        note: "يستخدم المطور ChatGPT أو Perplexity لمقارنة أدوات بناء الواجهات مثل shadcn/ui وMUI وAnt Design وChakra UI، وتحليل Customization وAccessibility وTheming وComponent APIs، ثم يختار المكتبة التي تتناسب مع Design System الخاص بالمشروع."
+      },
+      {
+        id: "ai-research-4",
+        title: "Research Frontend Performance Techniques",
+        url: "https://web.dev/learn/performance/",
+        note: "يستخدم المطور ChatGPT أو Claude للبحث عن حلول تحسين Rendering وBundle Size وCode Splitting وLazy Loading وImage Optimization، ثم يراجع التوصيات مع web.dev وChrome DevTools ويحدد التحسينات المناسبة بناءً على قياسات فعلية."
+      },
+      {
+        id: "ai-research-5",
+        title: "Research Accessibility Standards",
+        url: "https://www.w3.org/WAI/WCAG22/quickref/",
+        note: "يستخدم المطور ChatGPT أو Claude لفهم متطلبات WCAG وطرق تطبيق Semantic HTML وARIA Attributes وKeyboard Navigation وScreen Reader Support، ثم يراجع المعايير الرسمية ويختبر الواجهة باستخدام أدوات Accessibility Testing."
+      },
+      {
+        id: "ai-research-6",
+        title: "Research Frontend Security Practices",
+        url: "https://cheatsheetseries.owasp.org/",
+        note: "يستخدم المطور ChatGPT أو Claude للبحث عن مخاطر Frontend Security مثل Cross-Site Scripting وCross-Site Request Forgery وInsecure Token Storage وDependency Vulnerabilities، ثم يراجع OWASP Cheat Sheet Series ويحدد ممارسات الحماية المناسبة."
+      }
+    ]
+  },
+
+  analysis: {
+    title: "Frontend Analysis with AI",
+    description:
+      "استخدام أدوات AI لتحليل الكود والواجهات والأداء والأخطاء وتجربة المستخدم، واكتشاف المشكلات وتحديد التحسينات المطلوبة.",
+    days: [
+      {
+        id: "ai-analysis-1",
+        title: "Analyze Frontend Codebase",
+        url: "https://docs.github.com/en/copilot",
+        note: "يستخدم المطور GitHub Copilot Chat أو Cursor أو Claude Code لفهم Project Structure وتتبع العلاقات بين Components وHooks وServices وRoutes وState Management، وتحديد الملفات المتأثرة بالمهمة وتحليل تأثير التعديلات قبل تنفيذها."
+      },
+      {
+        id: "ai-analysis-2",
+        title: "Analyze UI Implementation against Figma",
+        url: "https://www.figma.com/",
+        note: "يستخدم المطور Claude أو ChatGPT مع Screenshots وتصميمات Figma لمقارنة الواجهة المنفذة بالتصميم، واكتشاف الاختلافات في Spacing وTypography وColors وComponent Dimensions وResponsive Behavior، ثم يتحقق من التفاصيل باستخدام Browser DevTools."
+      },
+      {
+        id: "ai-analysis-3",
+        title: "Analyze Frontend Runtime Errors",
+        url: "https://sentry.io/",
+        note: "يستخدم المطور Sentry مع أدوات مثل Claude أو ChatGPT لتحليل Stack Traces وBrowser Errors وFailed Requests بعد إزالة البيانات الحساسة، وتصنيف المشكلات حسب تكرارها وتأثيرها على المستخدمين، ثم يتتبع السبب داخل الكود ويختبر الإصلاح."
+      },
+      {
+        id: "ai-analysis-4",
+        title: "Analyze React Rendering Performance",
+        url: "https://react.dev/learn/react-developer-tools",
+        note: "يستخدم المطور React Developer Tools وProfiler لجمع معلومات عن Component Re-renders وRendering Time، ثم يستعين بـ Claude أو ChatGPT لتفسير النتائج واكتشاف احتمالات Unnecessary Re-renders وExpensive Components ومشكلات State Updates، ويتحقق من التحسينات بالقياس قبل وبعد."
+      },
+      {
+        id: "ai-analysis-5",
+        title: "Analyze Core Web Vitals",
+        url: "https://pagespeed.web.dev/",
+        note: "يستخدم المطور ChatGPT أو Claude لتحليل تقارير Lighthouse وPageSpeed Insights ومؤشرات LCP وINP وCLS، وتحديد أسباب بطء تحميل الصفحات أو تأخر التفاعل أو تحرك العناصر، ثم يراجع النتائج باستخدام Chrome DevTools وWeb Vitals."
+      },
+      {
+        id: "ai-analysis-6",
+        title: "Analyze Frontend Accessibility",
+        url: "https://www.deque.com/axe/devtools/",
+        note: "يستخدم المطور axe DevTools أو Lighthouse لاكتشاف Accessibility Violations، ويستعين بـ ChatGPT أو Claude لفهم أسبابها واقتراح إصلاحات Semantic HTML وARIA وColor Contrast وKeyboard Navigation، ثم يعيد الاختبار ويتحقق من سلوك الواجهة مع أدوات الوصول."
+      },
+      {
+        id: "ai-analysis-7",
+        title: "Analyze Frontend Bundle Size",
+        url: "https://bundlephobia.com/",
+        note: "يستخدم المطور ChatGPT أو Claude لتحليل Bundle Reports وDependency Trees واكتشاف المكتبات كبيرة الحجم والـ Duplicate Dependencies والـ Unused Code، ويستخدم أدوات مثل Bundlephobia وWebpack Bundle Analyzer لتحديد فرص Tree Shaking وCode Splitting وتقليل حجم الملفات."
+      }
+    ]
+  },
+
+  production: {
+    title: "Frontend Production with AI",
+    description:
+      "استخدام أدوات AI للمساعدة في إنتاج Components وPages وStyling وAPI Integrations وTests وDocumentation، مع مراجعة جودة الكود وسلوكه قبل دمجه.",
+    days: [
+      {
+        id: "ai-production-1",
+        title: "Generate React Components",
+        url: "https://react.dev/",
+        note: "يستخدم المطور GitHub Copilot أو Cursor أو Claude Code لتوليد React Components بناءً على متطلبات الواجهة، مثل Cards وTables وNavigation Bars وModals وReusable Form Components، ثم يراجع Props وState وComponent Composition ويتأكد من قابلية إعادة الاستخدام."
+      },
+      {
+        id: "ai-production-2",
+        title: "Convert Figma Designs into Frontend Code",
+        url: "https://www.figma.com/",
+        note: "يستخدم المطور Figma مع أدوات مثل Builder.io Visual Copilot أو Anima لتحويل التصميمات إلى مسودات React وHTML وCSS، ثم يراجع Responsive Layout وTypography وSpacing وComponent Structure ويعيد تنظيم الكود ليتوافق مع معايير المشروع."
+      },
+      {
+        id: "ai-production-3",
+        title: "Generate Responsive CSS Layouts",
+        url: "https://developer.mozilla.org/en-US/docs/Web/CSS",
+        note: "يستخدم المطور GitHub Copilot أو Cursor لتوليد CSS وFlexbox وGrid وMedia Queries من وصف التصميم، ويطلب اقتراح Responsive Breakpoints وLayout Adjustments، ثم يختبر النتائج على أحجام شاشات مختلفة ويتأكد من عدم حدوث Overflow أو Layout Shifts."
+      },
+      {
+        id: "ai-production-4",
+        title: "Generate Frontend Forms and Validation",
+        url: "https://react-hook-form.com/",
+        note: "يستخدم المطور Claude Code أو GitHub Copilot لإنشاء Forms باستخدام React Hook Form وZod، بما يشمل Input Fields وValidation Rules وError Messages وConditional Fields، ثم يختبر Required Fields وInvalid Inputs وSubmission States والحالات غير المتوقعة."
+      },
+      {
+        id: "ai-production-5",
+        title: "Integrate Frontend with REST APIs",
+        url: "https://tanstack.com/query/latest",
+        note: "يستخدم المطور Cursor أو GitHub Copilot لإنشاء API Services وربط React Components بالـ Backend باستخدام Fetch أو Axios وTanStack Query، مع إعداد Loading وError وRetry وCaching وData Refetching، ثم يراجع API Contracts ويتحقق من التعامل الصحيح مع Responses."
+      },
+      {
+        id: "ai-production-6",
+        title: "Generate Next.js Pages and Components",
+        url: "https://nextjs.org/docs",
+        note: "يستخدم المطور Claude Code أو Cursor لتوليد Next.js App Router Pages وLayouts وServer Components وClient Components وDynamic Routes، ثم يراجع Rendering Strategy وData Fetching وMetadata وSEO وServer/Client Boundaries."
+      },
+      {
+        id: "ai-production-7",
+        title: "Generate Frontend Unit and Component Tests",
+        url: "https://vitest.dev/",
+        note: "يستخدم المطور GitHub Copilot أو Qodo لتوليد Unit Tests وComponent Tests باستخدام Vitest وReact Testing Library، ويطلب تغطية User Interactions وProps وState Changes وForm Validation وError States، ثم يشغل الاختبارات ويراجع صحة Assertions."
+      },
+      {
+        id: "ai-production-8",
+        title: "Generate End-to-End Tests",
+        url: "https://playwright.dev/",
+        note: "يستخدم المطور Claude Code أو GitHub Copilot لإنشاء Playwright Tests تحاكي User Journeys مثل تسجيل الدخول والبحث وإضافة المنتجات وإرسال النماذج، ثم يشغل الاختبارات على المتصفحات المختلفة ويراجع Screenshots وTraces عند حدوث فشل."
+      },
+      {
+        id: "ai-production-9",
+        title: "Refactor Frontend Code",
+        url: "https://docs.anthropic.com/en/docs/claude-code/overview",
+        note: "يستخدم المطور Claude Code أو Cursor لتحليل Components الكبيرة واقتراح تقسيمها إلى وحدات أصغر، وتقليل تكرار الكود وتحسين Hooks وSeparation of Concerns، ثم يراجع Git Diff ويشغل Tests وLinting للتأكد من عدم تغيير السلوك الحالي."
+      },
+      {
+        id: "ai-production-10",
+        title: "Generate Frontend Technical Documentation",
+        url: "https://storybook.js.org/docs",
+        note: "يستخدم المطور GitHub Copilot أو Claude Code لإعداد Component Documentation وProps Descriptions وUsage Examples وStorybook Stories، ثم يراجع التوثيق ليتأكد من مطابقته للكود الفعلي ويسهل على أعضاء الفريق استخدام المكونات."
+      }
+    ]
+  },
+
+  automation: {
+    title: "Frontend Workflow Automation with AI",
+    description:
+      "ربط أدوات AI بمنصات التطوير والاختبار والتصميم وأدوات إدارة المشروعات لأتمتة مراجعة الكود والاختبارات والتوثيق ومتابعة أخطاء الواجهة.",
+    days: [
+      {
+        id: "ai-automation-1",
+        title: "Automate Frontend Pull Request Reviews",
+        url: "https://www.coderabbit.ai/",
+        note: "يربط المطور CodeRabbit مع GitHub Repository لمراجعة Pull Requests تلقائيًا واكتشاف احتمالات Bugs وCode Quality Issues وSecurity Problems، ويستخدم GitHub Actions لتشغيل Linting وTests، ثم يراجع المطور التعليقات ويقرر التعديلات التي سيتم اعتمادها."
+      },
+      {
+        id: "ai-automation-2",
+        title: "Automate Frontend Testing Pipelines",
+        url: "https://docs.github.com/en/actions",
+        note: "يستخدم المطور GitHub Actions لتشغيل Workflow عند Push أو Pull Request، بحيث يتم تنفيذ ESLint وTypeScript Checks وVitest وPlaywright وProduction Build، ويمكن استخدام GitHub Copilot للمساعدة في إنشاء Workflow Configuration ومراجعة نتائج الفشل."
+      },
+      {
+        id: "ai-automation-3",
+        title: "Automate UI Regression Testing",
+        url: "https://percy.io/",
+        note: "يستخدم المطور Playwright مع Percy أو Chromatic لتصوير الواجهات ومقارنة Screenshots بين الإصدارات واكتشاف Visual Regressions، ويستعين بـ AI Tools لتلخيص الاختلافات وتحديد المكونات المتأثرة، ثم يراجع التغييرات البصرية قبل اعتمادها."
+      },
+      {
+        id: "ai-automation-4",
+        title: "Automate Frontend Error Notifications",
+        url: "https://n8n.io/",
+        note: "يربط المطور Sentry مع n8n لاستقبال Error Events الجديدة، ثم يستخدم OpenAI API أو Claude API لتصنيف الأخطاء حسب النوع والتأثير والصفحات المتأثرة، ويرسل ملخصًا إلى Slack أو Jira مع الاحتفاظ برابط الخطأ الأصلي للمراجعة."
+      },
+      {
+        id: "ai-automation-5",
+        title: "Automate Design-to-Development Handoffs",
+        url: "https://www.figma.com/developers/api",
+        note: "يربط المطور Figma API مع n8n أو أدوات Automation لمتابعة تغييرات التصميمات واستخراج معلومات Components وDesign Tokens، ثم يستخدم AI API لإعداد ملخص بالتغييرات وإرساله إلى فريق Frontend أو إنشاء مهام مراجعة في Jira."
+      },
+      {
+        id: "ai-automation-6",
+        title: "Automate Frontend Documentation Updates",
+        url: "https://docs.github.com/en/actions",
+        note: "يستخدم GitHub Actions لمتابعة تغييرات Components وAPI Interfaces وStorybook Files، ثم يرسل الملفات المتأثرة إلى Claude API أو OpenAI API لإعداد مسودات تحديث Documentation وUsage Examples، ويطلب مراجعة المطور قبل دمج التحديثات."
+      },
+      {
+        id: "ai-automation-7",
+        title: "Automate Dependency Security Checks",
+        url: "https://docs.npmjs.com/auditing-package-dependencies-for-security-vulnerabilities",
+        note: "يستخدم المطور GitHub Actions لتشغيل npm audit وDependabot Security Updates عند تغييرات Dependencies، ويستعين بـ GitHub Copilot أو Claude لفهم تقارير الثغرات وتقييم تأثير تحديث الحزم، ثم يختبر التحديثات قبل دمجها."
+      }
+    ]
+  },
+
+  appBuilder: {
+    title: "AI App Builders & Frontend Generation",
+    description:
+      "استخدام منصات AI لبناء واجهات ومواقع وتطبيقات تفاعلية من وصف المتطلبات أو التصميمات، وتوليد Pages وComponents وRouting وAPI Integrations، ثم مراجعة الكود وتجربة المستخدم والأداء قبل النشر.",
+    days: [
+      {
+        id: "ai-app-builder-1",
+        title: "Generate Complete Web Applications from Prompts",
+        url: "https://lovable.dev/",
+        note: "يستخدم المطور Lovable لوصف فكرة التطبيق والصفحات والوظائف المطلوبة، مثل إنشاء SaaS Dashboard أو Customer Portal أو E-commerce Interface، ويطلب توليد واجهات React وربطها بخدمات مثل Supabase. يراجع Routing وComponents وAuthentication وDatabase Integrations ويتأكد من أن التطبيق يطابق المتطلبات الفعلية."
+      },
+      {
+        id: "ai-app-builder-2",
+        title: "Generate React and Next.js Interfaces",
+        url: "https://v0.app/",
+        note: "يستخدم المطور v0 لتوليد React وNext.js UI من وصف نصي أو صور مرجعية، مع استخدام Tailwind CSS وshadcn/ui في بناء Components مثل Dashboards وLanding Pages وTables وForms. ينقل الكود إلى المشروع ويراجع Component Structure وResponsive Behavior وAccessibility قبل اعتماده."
+      },
+      {
+        id: "ai-app-builder-3",
+        title: "Build Full-Stack Applications with AI",
+        url: "https://bolt.new/",
+        note: "يستخدم المطور Bolt.new لوصف تطبيق متكامل وتوليد واجهاته وكود المشروع وتشغيله داخل بيئة التطوير، مع إمكانية ربطه بخدمات مثل Supabase. يراجع Frontend Architecture وAPI Integrations وDatabase Connections وAuthentication، ويختبر الوظائف الأساسية قبل نشر التطبيق."
+      },
+      {
+        id: "ai-app-builder-4",
+        title: "Generate and Run Web Applications in the Browser",
+        url: "https://replit.com/ai",
+        note: "يستخدم المطور Replit Agent لوصف تطبيق ويب مطلوب، مثل CRM Dashboard أو Booking Platform أو Project Management Tool، ويطلب إنشاء صفحات React وNavigation وForms وAPI Connections وتشغيل التطبيق داخل Replit. يختبر User Flows ويتحقق من الكود الناتج والـ Dependencies قبل نشره."
+      },
+      {
+        id: "ai-app-builder-5",
+        title: "Convert Figma Designs into Working Interfaces",
+        url: "https://www.builder.io/",
+        note: "يستخدم المطور Builder.io Visual Copilot لتحويل تصميمات Figma إلى مسودات Frontend Code باستخدام Frameworks مثل React، ثم ينقل المكونات إلى المشروع ويراجع CSS وResponsive Layout وComponent Reusability، ويعدل الكود ليتوافق مع Design System الحالي."
+      },
+      {
+        id: "ai-app-builder-6",
+        title: "Generate Interactive UI Prototypes",
+        url: "https://www.figma.com/make/",
+        note: "يستخدم المطور Figma Make لتحويل وصف تجربة المستخدم أو الأفكار والتصميمات إلى Interactive Prototypes، ويجرب Navigation وUser Flows وInteractions قبل بدء التطوير الكامل. يراجع قابلية تنفيذ الواجهات ويستخدم النتائج للتنسيق مع UI/UX Designers."
+      },
+      {
+        id: "ai-app-builder-7",
+        title: "Generate Admin Dashboards and Data Interfaces",
+        url: "https://v0.app/",
+        note: "يستخدم المطور v0 لتوليد Admin Dashboards تحتوي على Data Tables وCharts وFilters وSearch وForms وSidebar Navigation باستخدام React وshadcn/ui. يربط المكونات بمصادر البيانات الحقيقية ويراجع Loading States وEmpty States وError Handling وصلاحيات الوصول."
+      },
+      {
+        id: "ai-app-builder-8",
+        title: "Generate Responsive Landing Pages",
+        url: "https://www.framer.com/ai/",
+        note: "يستخدم المطور Framer AI لتوليد Landing Pages من وصف المنتج والجمهور المستهدف والأقسام المطلوبة، مع تجهيز Layouts وTypography وResponsive Design. يراجع المحتوى والتسلسل البصري وسلوك الصفحة على الموبايل ويضبط SEO وPerformance قبل النشر."
+      },
+      {
+        id: "ai-app-builder-9",
+        title: "Build AI-Powered Frontend Features",
+        url: "https://platform.openai.com/docs/",
+        note: "يستخدم المطور Cursor أو Claude Code لإنشاء واجهات تفاعلية لخصائص AI مثل Chat Interfaces وAI Search وContent Generation وFile Upload Experiences، ويربطها بـ Backend APIs التي تستدعي OpenAI API أو غيرها من مزودي النماذج. يراجع Streaming Responses وLoading States وError Handling، ويتأكد من عدم وضع API Keys أو الأسرار داخل Frontend Code."
+      },
+      {
+        id: "ai-app-builder-10",
+        title: "Generate Frontend Code from Natural Language",
+        url: "https://www.cursor.com/",
+        note: "يستخدم المطور Cursor Agent لوصف تعديلات على مشروع قائم، مثل إنشاء صفحة جديدة أو إضافة Component أو بناء Navigation Flow أو إعادة تصميم Form، ويطلب من الأداة قراءة الملفات المرتبطة وتنفيذ التعديلات. يراجع الملفات المعدلة وGit Diff ويشغل Tests وBuild للتأكد من سلامة التطبيق."
+      },
+      {
+        id: "ai-app-builder-11",
+        title: "Test AI-Generated Applications",
+        url: "https://playwright.dev/",
+        note: "يستخدم المطور Claude Code أو GitHub Copilot لتوليد Playwright Tests للتطبيقات المنشأة بواسطة AI Builders، ويختبر Navigation وForms وAuthentication وResponsive Layout وAPI Interactions. يراجع Test Results وScreenshots وBrowser Traces ويصلح المشكلات قبل النشر."
+      },
+      {
+        id: "ai-app-builder-12",
+        title: "Prepare AI-Generated Applications for Production",
+        url: "https://vercel.com/",
+        note: "يستخدم المطور Vercel لنشر تطبيقات React وNext.js التي تم إنشاؤها أو تطويرها باستخدام v0 أو Lovable أو Cursor، ويجهز Environment Variables وBuild Settings وPreview Deployments وProduction Domains. يراجع Build Logs وRuntime Errors وPerformance وSecurity Settings قبل إتاحة التطبيق للمستخدمين."
+      }
+    ]
+  }
+},
+
+aiAgent: {
+  singleAgent: {
+    title: "AI Frontend Developer Agent",
+    description:
+      "استخدام Coding Agents لديها صلاحية قراءة ملفات المشروع وتعديل الكود وتشغيل الأوامر والاختبارات لتنفيذ مهام Frontend متعددة الخطوات، مع مراجعة المطور للتغييرات والنتائج قبل دمجها.",
+    days: [
+      {
+        id: "ai-agent-single-1",
+        title: "Build Complete Frontend Features",
+        url: "https://docs.anthropic.com/en/docs/claude-code/overview",
+        note: "يستخدم المطور Claude Code أو Cursor Agent لقراءة المشروع وفهم بنيته، ثم يطلب تنفيذ Feature كاملة تشمل React Components وRouting وState Management وAPI Integration وForm Validation. ينفذ الـ Agent التعديلات داخل الملفات ويشغل الأوامر والاختبارات، بينما يراجع المطور Architecture وBusiness Requirements والنتيجة النهائية."
+      },
+      {
+        id: "ai-agent-single-2",
+        title: "Implement Figma Designs into Existing Projects",
+        url: "https://www.cursor.com/",
+        note: "يعطي المطور Cursor Agent أو Claude Code التصميمات والمتطلبات، ويطلب منه فحص المشروع وتحديد المكونات والملفات المطلوبة ثم تنفيذ الواجهة باستخدام React وCSS أو Tailwind. يراجع المطور Pixel Accuracy وResponsive Layout وDesign System Consistency قبل اعتماد التعديلات."
+      },
+      {
+        id: "ai-agent-single-3",
+        title: "Debug and Fix Frontend Issues",
+        url: "https://docs.github.com/en/copilot",
+        note: "يستخدم المطور GitHub Copilot Coding Agent أو Claude Code لتحليل Bug Report وStack Trace، وفحص الملفات المرتبطة وإعادة إنتاج المشكلة محليًا، ثم تنفيذ الإصلاح وإضافة Regression Tests. يراجع المطور سبب المشكلة والتغييرات ويتأكد من عدم ظهور أخطاء جديدة."
+      },
+      {
+        id: "ai-agent-single-4",
+        title: "Refactor Frontend Architecture",
+        url: "https://www.cursor.com/",
+        note: "يطلب المطور من Cursor Agent أو Claude Code تحليل مشروع Frontend وتحديد Components المتكررة والملفات شديدة التعقيد، ثم تنفيذ Refactoring وتقسيم Features وتنظيم Hooks وServices. يشغل الـ Agent Tests وLinting، ويراجع المطور Git Diff ويتأكد من الحفاظ على السلوك الحالي."
+      },
+      {
+        id: "ai-agent-single-5",
+        title: "Generate and Execute Frontend Tests",
+        url: "https://playwright.dev/",
+        note: "يستخدم المطور Claude Code أو Cursor Agent لتحليل User Flows وإنشاء Unit وIntegration وEnd-to-End Tests باستخدام Vitest وReact Testing Library وPlaywright، ثم تشغيل الاختبارات وتحليل حالات الفشل وإصلاحها. يراجع المطور جودة Test Coverage وصحة السيناريوهات قبل اعتماد النتائج."
+      },
+      {
+        id: "ai-agent-single-6",
+        title: "Optimize Frontend Performance",
+        url: "https://web.dev/learn/performance/",
+        note: "يمنح المطور Claude Code أو Cursor Agent إمكانية فحص المشروع وتقارير Performance، ويطلب تحليل Bundle Size وRendering وImage Loading وCode Splitting وتنفيذ التحسينات المقترحة. يقارن المطور القياسات قبل وبعد باستخدام Lighthouse وChrome DevTools ويتأكد من عدم التأثير على تجربة المستخدم."
+      },
+      {
+        id: "ai-agent-single-7",
+        title: "Review and Prepare Pull Requests",
+        url: "https://github.com/features/copilot",
+        note: "يستخدم المطور GitHub Copilot Coding Agent أو Claude Code لمراجعة التغييرات وتشغيل Tests وLinting وإنشاء Pull Request يحتوي على ملخص التعديلات والملفات المتأثرة. يراجع المطور الكود والاختبارات والصلاحيات قبل الموافقة على الدمج."
+      }
+    ]
+  },
+
+  multiAgent: {
+    title: "Multi-Agent Frontend Development Team",
+    description:
+      "تقسيم تطوير Frontend Feature بين مجموعة Agents متخصصة تتعاون من خلال Orchestration Framework مثل LangGraph؛ بحيث يتولى كل Agent مرحلة البحث والتحليل والتنفيذ والاختبار، بينما يراجع Supervisor النتائج ويتأكد من اكتمال المهمة.",
+    agents: {
+      researchAgent: {
+        title: "Frontend Research Agent",
+        description:
+          "مسؤول عن فهم المتطلبات والبحث في التقنيات والوثائق الرسمية وتحديد الحلول المناسبة قبل بدء التنفيذ.",
+        days: [
+          {
+            id: "ai-multi-research-1",
+            title: "Research Frontend Implementation Options",
+            url: "https://react.dev/",
+            note: "يستقبل Research Agent متطلبات Feature جديدة ويستخدم أدوات مثل Perplexity وClaude للبحث عن React Patterns وLibraries وImplementation Approaches، ويراجع الوثائق الرسمية ويجهز تقريرًا يقارن الحلول ومخاطرها واعتمادياتها."
+          },
+          {
+            id: "ai-multi-research-2",
+            title: "Research Existing Project Standards",
+            url: "https://docs.github.com/en/copilot",
+            note: "يستخدم Research Agent أدوات مثل GitHub Copilot أو Claude Code لفحص Documentation وPackage Files وProject Conventions واستخراج قواعد Coding Style وComponent Structure وTesting Strategy، ثم يقدم ملخصًا لباقي الفريق."
+          }
+        ]
+      },
+
+      analysisAgent: {
+        title: "Frontend Analysis Agent",
+        description:
+          "مسؤول عن تحليل متطلبات المهمة والكود الحالي والتصميمات والاعتماديات وتحديد خطة التنفيذ والاختبارات المطلوبة.",
+        days: [
+          {
+            id: "ai-multi-analysis-1",
+            title: "Analyze Frontend Requirements",
+            url: "https://www.figma.com/",
+            note: "يحلل Analysis Agent متطلبات Feature وتصميمات Figma، ويحدد الصفحات والمكونات والـ States والـ User Interactions وResponsive Breakpoints المطلوبة، ثم يجهز Implementation Plan واضحة تشمل الملفات المتوقع تعديلها."
+          },
+          {
+            id: "ai-multi-analysis-2",
+            title: "Analyze Technical Dependencies",
+            url: "https://www.npmjs.com/",
+            note: "يفحص Analysis Agent Dependencies وExisting Components وAPI Contracts باستخدام أدوات مثل Claude Code وCursor، ويحدد التعارضات المحتملة والمكتبات المطلوبة وتأثير التغيير على بقية أجزاء التطبيق، ثم يرسل توصياته إلى Execution Agent."
+          }
+        ]
+      },
+
+      executionAgent: {
+        title: "Frontend Execution Agent",
+        description:
+          "مسؤول عن تنفيذ التعديلات البرمجية وبناء الواجهات وربطها بالـ APIs وإضافة الاختبارات بناءً على خطة التنفيذ المعتمدة.",
+        days: [
+          {
+            id: "ai-multi-execution-1",
+            title: "Implement Frontend Components and Pages",
+            url: "https://docs.anthropic.com/en/docs/claude-code/overview",
+            note: "يستخدم Execution Agent أدوات مثل Claude Code أو Cursor Agent لإنشاء React Components وPages وHooks وCSS أو Tailwind Styles بناءً على Implementation Plan، ثم يربط المكونات بالـ APIs وينفذ User Interactions المطلوبة."
+          },
+          {
+            id: "ai-multi-execution-2",
+            title: "Implement API Integration and State Management",
+            url: "https://tanstack.com/query/latest",
+            note: "ينفذ Execution Agent API Services وData Fetching وState Management باستخدام TanStack Query أو الأدوات المعتمدة في المشروع، ويضيف Loading وError وEmpty States وForm Validation، ثم يجهز Unit وComponent Tests للتحقق من التنفيذ."
+          },
+          {
+            id: "ai-multi-execution-3",
+            title: "Run Frontend Tests and Build",
+            url: "https://vitest.dev/",
+            note: "يشغل Execution Agent اختبارات Vitest وReact Testing Library وPlaywright وProduction Build، ويحلل نتائج الفشل ويصلح المشكلات التي تقع ضمن نطاق المهمة، ثم يقدم تقارير الاختبارات والملفات المعدلة إلى Supervisor Agent."
+          }
+        ]
+      },
+
+      supervisorAgent: {
+        title: "Frontend Supervisor Agent",
+        description:
+          "مسؤول عن تنسيق عمل الـ Agents ومراجعة مخرجات البحث والتحليل والتنفيذ والتأكد من مطابقة النتيجة للمتطلبات ومعايير الجودة.",
+        days: [
+          {
+            id: "ai-multi-supervisor-1",
+            title: "Coordinate Frontend Development Agents",
+            url: "https://langchain-ai.github.io/langgraph/",
+            note: "يستخدم Supervisor Agent إطار LangGraph لتنظيم انتقال المهمة بين Research وAnalysis وExecution Agents، وتمرير المتطلبات والنتائج بينهم، وتحديد ما إذا كانت هناك معلومات ناقصة أو حاجة لإعادة مرحلة معينة قبل إكمال التنفيذ."
+          },
+          {
+            id: "ai-multi-supervisor-2",
+            title: "Review Frontend Code Quality",
+            url: "https://www.coderabbit.ai/",
+            note: "يراجع Supervisor Agent التغييرات باستخدام أدوات مثل CodeRabbit وESLint وTypeScript Checks، ويتحقق من Component Reusability وAccessibility وError Handling وCoding Standards، ويطلب تعديلات من Execution Agent عند اكتشاف مشكلات."
+          },
+          {
+            id: "ai-multi-supervisor-3",
+            title: "Validate Final Frontend Delivery",
+            url: "https://playwright.dev/",
+            note: "يقارن Supervisor Agent النتيجة النهائية بالمتطلبات والتصميمات ويجمع نتائج Playwright وVitest وBuild Checks، ويتأكد من نجاح User Flows وعدم وجود Regression واضح. يجهز Delivery Summary يوضح ما تم تنفيذه والمشكلات المتبقية، ويترك الموافقة النهائية للمطور المسؤول."
+          }
+        ]
+      }
+    }
+  }
+},
+
     },
 
     /* -------------------------------------------------------

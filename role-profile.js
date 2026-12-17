@@ -140,7 +140,26 @@ const tabDefinitions = [
       loadError: 'تعذر تحميل ملف هذا التخصص.',
       missingProfile: 'لم يتم العثور على بيانات هذا التخصص.',
       retry: 'حاولي فتح الملف مرة أخرى.',
-      close: 'إغلاق الملف'
+      close: 'إغلاق الملف',
+      aiAssisted: 'العمل بمساعدة الذكاء الاصطناعي',
+      aiAgent: 'تنفيذ العمل بواسطة AI Agents',
+      junior: 'Junior',
+      senior: 'Senior',
+      noDays: 'لا توجد أيام عمل مضافة لهذا القسم حاليًا.',
+      dayWorkflow: 'أيام العمل والـWorkflows',
+      selectDaySection: 'اختاري طريقة تنفيذ العمل',
+      singleAgent: 'Single AI Agent Workflow',
+      multiAgent: 'Multi-Agent Team Workflow',
+      researchAgent: 'Research Agent',
+      analysisAgent: 'Analysis Agent',
+      executionAgent: 'Execution Agent',
+      supervisorAgent: 'Supervisor Agent',
+      aiAssistedResearch: 'AI Research & Information Gathering',
+      aiAssistedAnalysis: 'AI Analysis & Decision Support',
+      aiAssistedProduction: 'AI Content & Work Production',
+      aiAssistedAutomation: 'AI Workflow Automation & Integration',
+      multiAgent: 'Multi-Agent Team Workflow',
+      aiAssistedAppBuilder: 'AI App Builders & Rapid Application Development',
     },
 
     en: {
@@ -162,7 +181,26 @@ const tabDefinitions = [
       loadError: 'Could not load this role profile.',
       missingProfile: 'No data was found for this role.',
       retry: 'Please try opening the profile again.',
-      close: 'Close profile'
+      close: 'Close profile',
+      aiAssisted: 'AI-Assisted Work',
+      aiAgent: 'AI Agent Workflows',
+      junior: 'Junior',
+      senior: 'Senior',
+      noDays: 'No workdays have been added to this section yet.',
+      dayWorkflow: 'Workdays & Workflows',
+      selectDaySection: 'Select a work execution approach',
+      singleAgent: 'Single AI Agent Workflow',
+      multiAgent: 'Multi-Agent Team Workflow',
+      researchAgent: 'Research Agent',
+      analysisAgent: 'Analysis Agent',
+      executionAgent: 'Execution Agent',
+      supervisorAgent: 'Supervisor Agent',
+      aiAssistedResearch: 'AI Research & Information Gathering',
+      aiAssistedAnalysis: 'AI Analysis & Decision Support',
+      aiAssistedProduction: 'AI Content & Work Production',
+      aiAssistedAutomation: 'AI Workflow Automation & Integration',
+      multiAgent: 'Multi-Agent Team Workflow',
+      aiAssistedAppBuilder: 'AI App Builders & Rapid Application Development',
     }
   };
 
@@ -177,6 +215,7 @@ const tabDefinitions = [
 
   let activeTab = 'overview';
   let activeLevel = 'junior';
+  let activeDaySection = 'junior';
   let activeProfile = null;
 
   /*
@@ -269,6 +308,26 @@ const tabDefinitions = [
     return Array.isArray(value) ? value : [];
   }
 
+  function normalizeTools(value) {
+  // دعم البيانات القديمة مؤقتًا:
+  // القائمة القديمة تُعامل كأدوات ما قبل الذكاء الاصطناعي.
+  if (Array.isArray(value)) {
+    return {
+      beforeSoftware: [],
+      beforeAI: value,
+      ai: []
+    };
+  }
+
+  const tools = value || {};
+
+  return {
+    beforeSoftware: getArray(tools.beforeSoftware),
+    beforeAI: getArray(tools.beforeAI),
+    ai: getArray(tools.ai)
+  };
+}
+
   function getProfileId(value) {
     const id = String(value || '').trim();
 
@@ -288,10 +347,23 @@ const tabDefinitions = [
    * تجهيز البيانات حتى لو بعض الأقسام غير موجودة
    * ======================================================= */
 
+    function normalizeDaySection(section) {
+    return {
+      title: section?.title || '',
+      description: section?.description || '',
+      days: getArray(section?.days)
+    };
+  }
+
   function normalizeProfile(profile) {
     const source = profile.data || {};
     const sourceGroups = source.sources || {};
     const days = source.days || {};
+
+    const aiAssisted = days.aiAssisted || {};
+    const aiAgent = days.aiAgent || {};
+    const multiAgent = aiAgent.multiAgent || {};
+    const agents = multiAgent.agents || {};
 
     return {
       sources: {
@@ -303,18 +375,42 @@ const tabDefinitions = [
       },
 
       knowledge: getArray(source.knowledge),
-      tools: getArray(source.tools),
+      tools: normalizeTools(source.tools),
       practice: getArray(source.practice),
       troubleshooting: getArray(source.troubleshooting),
 
       days: {
         junior: getArray(days.junior),
-        senior: getArray(days.senior)
+        senior: getArray(days.senior),
+
+        aiAssisted: {
+  research: normalizeDaySection(aiAssisted.research),
+  analysis: normalizeDaySection(aiAssisted.analysis),
+  production: normalizeDaySection(aiAssisted.production),
+
+  // AI App Builders & Rapid Application Development
+  appBuilder: normalizeDaySection(aiAssisted.appBuilder),
+
+  automation: normalizeDaySection(aiAssisted.automation)
+},
+
+        aiAgent: {
+          singleAgent: normalizeDaySection(aiAgent.singleAgent),
+
+          multiAgent: {
+            title: multiAgent.title || 'Multi-Agent Team Workflow',
+            description: multiAgent.description || '',
+
+            agents: {
+              researchAgent: normalizeDaySection(agents.researchAgent),
+              analysisAgent: normalizeDaySection(agents.analysisAgent),
+              executionAgent: normalizeDaySection(agents.executionAgent),
+              supervisorAgent: normalizeDaySection(agents.supervisorAgent)
+            }
+          }
+        }
       },
 
-      /*
-       * مهارات أو تصنيفات اختيارية تظهر في بطاقة الملخص.
-       */
       skills: getArray(source.skills)
     };
   }
@@ -682,10 +778,275 @@ loadingProfiles.set(id, promise);
    * 11. KNOWLEDGE / TOOLS / PRACTICE
    * ======================================================= */
 
+  
+function renderTools() {
+  const tools = activeProfile.data.tools;
+
+  const sections = [
+    {
+      key: 'beforeSoftware',
+      number: '3.1',
+      titleAr: 'ما قبل البرامج',
+      titleEn: 'Before Software',
+      descriptionAr: 'الأساليب والأدوات التقليدية التي سبقت ظهور البرامج الرقمية.',
+      descriptionEn: 'Traditional methods and tools used before digital software.'
+    },
+    {
+      key: 'beforeAI',
+      number: '3.2',
+      titleAr: 'ما قبل الذكاء الاصطناعي',
+      titleEn: 'Before Artificial Intelligence',
+      descriptionAr: 'البرامج والأدوات الرقمية التي ظهرت قبل أدوات الذكاء الاصطناعي.',
+      descriptionEn: 'Digital software and tools created before modern AI tools.'
+    },
+    {
+      key: 'ai',
+      number: '3.3',
+      titleAr: 'الذكاء الاصطناعي',
+      titleEn: 'Artificial Intelligence',
+      descriptionAr: 'أدوات الذكاء الاصطناعي المستخدمة في هذا التخصص.',
+      descriptionEn: 'Artificial intelligence tools used in this role.'
+    }
+  ];
+
+  const sortByYear = (items) => {
+    return [...items].sort((a, b) => {
+      const yearA = Number(a.year) || Infinity;
+      const yearB = Number(b.year) || Infinity;
+
+      return yearA - yearB;
+    });
+  };
+
+  const sectionMarkup = sections.map((section) => {
+    const items = sortByYear(tools[section.key]);
+
+    const title = language === 'ar'
+      ? section.titleAr
+      : section.titleEn;
+
+    const description = language === 'ar'
+      ? section.descriptionAr
+      : section.descriptionEn;
+
+    const cards = items.length
+      ? `
+        <div class="rp-resource-grid">
+          ${items.map((item, index) => {
+            const link = renderLink(
+              item.url,
+              `${getText('openLink')} ↗`
+            );
+
+            const yearLabel = language === 'ar'
+              ? 'سنة الإنشاء'
+              : 'Year created';
+
+            const dateValue = item.year
+              ? `${yearLabel}: ${item.year}`
+              : (item.period || '');
+
+            return `
+              <article class="rp-resource-card">
+
+                <span class="rp-resource-number">
+                  ${section.number}.${index + 1}
+                </span>
+
+                ${dateValue
+                  ? `<span class="rp-tool-year">${escapeHTML(dateValue)}</span>`
+                  : ''
+                }
+
+                <h4>${escapeHTML(item.title)}</h4>
+
+                ${item.note
+                  ? `<p class="rp-resource-note">${escapeHTML(item.note)}</p>`
+                  : ''
+                }
+
+                ${link}
+
+              </article>
+            `;
+          }).join('')}
+        </div>
+      `
+      : `
+        <div class="rp-library-empty">
+          <h4>${escapeHTML(getText('noItems'))}</h4>
+        </div>
+      `;
+
+    return `
+      <section class="rp-tools-section">
+
+        <div class="rp-tab-intro">
+          <div>
+            <span class="rp-overline">
+              ${section.number} / ${escapeHTML(title)}
+            </span>
+
+            <h3>${escapeHTML(title)}</h3>
+
+            <p>${escapeHTML(description)}</p>
+          </div>
+        </div>
+
+        ${cards}
+
+      </section>
+    `;
+  }).join('');
+
+  return `
+    <div class="rp-tools-timeline">
+      ${sectionMarkup}
+    </div>
+
+    ${renderLocalNote()}
+  `;
+}
+
+  
+function renderTools() {
+  const tools = activeProfile.data.tools;
+
+  const sections = [
+    {
+      key: 'beforeSoftware',
+      number: '3.1',
+      titleAr: 'ما قبل البرامج',
+      titleEn: 'Before Software',
+      descriptionAr: 'الأساليب والأدوات التقليدية التي سبقت ظهور البرامج الرقمية.',
+      descriptionEn: 'Traditional methods and tools used before digital software.'
+    },
+    {
+      key: 'beforeAI',
+      number: '3.2',
+      titleAr: 'ما قبل الذكاء الاصطناعي',
+      titleEn: 'Before Artificial Intelligence',
+      descriptionAr: 'البرامج والأدوات الرقمية التي ظهرت قبل أدوات الذكاء الاصطناعي.',
+      descriptionEn: 'Digital software and tools created before modern AI tools.'
+    },
+    {
+      key: 'ai',
+      number: '3.3',
+      titleAr: 'الذكاء الاصطناعي',
+      titleEn: 'Artificial Intelligence',
+      descriptionAr: 'أدوات الذكاء الاصطناعي المستخدمة في هذا التخصص.',
+      descriptionEn: 'Artificial intelligence tools used in this role.'
+    }
+  ];
+
+  const sortByYear = (items) => {
+    return [...items].sort((a, b) => {
+      const yearA = Number(a.year) || Infinity;
+      const yearB = Number(b.year) || Infinity;
+
+      return yearA - yearB;
+    });
+  };
+
+  const sectionMarkup = sections.map((section) => {
+    const items = sortByYear(tools[section.key]);
+
+    const title = language === 'ar'
+      ? section.titleAr
+      : section.titleEn;
+
+    const description = language === 'ar'
+      ? section.descriptionAr
+      : section.descriptionEn;
+
+    const cards = items.length
+      ? `
+        <div class="rp-resource-grid">
+          ${items.map((item, index) => {
+            const link = renderLink(
+              item.url,
+              `${getText('openLink')} ↗`
+            );
+
+            const yearLabel = language === 'ar'
+              ? 'سنة الإنشاء'
+              : 'Year created';
+
+            const dateValue = item.year
+              ? `${yearLabel}: ${item.year}`
+              : (item.period || '');
+
+            return `
+              <article class="rp-resource-card">
+
+                <span class="rp-resource-number">
+                  ${section.number}.${index + 1}
+                </span>
+
+                ${dateValue
+                  ? `<span class="rp-tool-year">${escapeHTML(dateValue)}</span>`
+                  : ''
+                }
+
+                <h4>${escapeHTML(item.title)}</h4>
+
+                ${item.note
+                  ? `<p class="rp-resource-note">${escapeHTML(item.note)}</p>`
+                  : ''
+                }
+
+                ${link}
+
+              </article>
+            `;
+          }).join('')}
+        </div>
+      `
+      : `
+        <div class="rp-library-empty">
+          <h4>${escapeHTML(getText('noItems'))}</h4>
+        </div>
+      `;
+
+    return `
+      <section class="rp-tools-section">
+
+        <div class="rp-tab-intro">
+          <div>
+            <span class="rp-overline">
+              ${section.number} / ${escapeHTML(title)}
+            </span>
+
+            <h3>${escapeHTML(title)}</h3>
+
+            <p>${escapeHTML(description)}</p>
+          </div>
+        </div>
+
+        ${cards}
+
+      </section>
+    `;
+  }).join('');
+
+  return `
+    <div class="rp-tools-timeline">
+      ${sectionMarkup}
+    </div>
+
+    ${renderLocalNote()}
+  `;
+}
+
+  
   function renderLibrary(section) {
     const config = libraries.find((item) => item.key === section);
 
     if (!config) return '';
+
+    if (section === 'tools') {
+  return renderTools();
+}
 
     const items = activeProfile.data[section];
 
@@ -819,11 +1180,123 @@ loadingProfiles.set(id, promise);
     `;
   }
 
-  /* =========================================================
+    /* =========================================================
    * 13. A DAY IN THE ROLE
+   * Junior / Senior / AI-Assisted / AI Agent
    * ======================================================= */
 
-  function renderDayItem(item, index) {
+  function getDayViews() {
+    const days = activeProfile.data.days;
+
+    const views = [
+      {
+        id: 'junior',
+        group: 'human',
+        title: getText('junior'),
+        description: getText('juniorTrack'),
+        days: days.junior
+      },
+      {
+        id: 'senior',
+        group: 'human',
+        title: getText('senior'),
+        description: getText('seniorTrack'),
+        days: days.senior
+      }
+    ];
+
+    const assistedSections = [
+  {
+    id: 'aiAssisted.research',
+    key: 'research',
+    titleKey: 'aiAssistedResearch'
+  },
+  {
+    id: 'aiAssisted.analysis',
+    key: 'analysis',
+    titleKey: 'aiAssistedAnalysis'
+  },
+  {
+    id: 'aiAssisted.production',
+    key: 'production',
+    titleKey: 'aiAssistedProduction'
+  },
+  {
+    id: 'aiAssisted.automation',
+    key: 'automation',
+    titleKey: 'aiAssistedAutomation'
+      },
+  {
+    id: 'aiAssisted.appBuilder',
+    key: 'appBuilder',
+    titleKey: 'aiAssistedAppBuilder'
+  },
+];
+
+    assistedSections.forEach((item) => {
+      const section = days.aiAssisted[item.key];
+
+      views.push({
+        id: item.id,
+        group: 'aiAssisted',
+        title: section.title || getText(item.titleKey),
+        description: section.description,
+        days: section.days
+      });
+    });
+
+    const singleAgent = days.aiAgent.singleAgent;
+
+    views.push({
+      id: 'aiAgent.singleAgent',
+      group: 'aiAgent',
+      title: singleAgent.title || getText('singleAgent'),
+      description: singleAgent.description,
+      days: singleAgent.days
+    });
+
+    const multiAgent = days.aiAgent.multiAgent;
+    const agents = multiAgent.agents;
+
+    const agentSections = [
+      {
+        id: 'aiAgent.multiAgent.researchAgent',
+        key: 'researchAgent',
+        titleKey: 'researchAgent'
+      },
+      {
+        id: 'aiAgent.multiAgent.analysisAgent',
+        key: 'analysisAgent',
+        titleKey: 'analysisAgent'
+      },
+      {
+        id: 'aiAgent.multiAgent.executionAgent',
+        key: 'executionAgent',
+        titleKey: 'executionAgent'
+      },
+      {
+        id: 'aiAgent.multiAgent.supervisorAgent',
+        key: 'supervisorAgent',
+        titleKey: 'supervisorAgent'
+      }
+    ];
+
+    agentSections.forEach((item) => {
+      const section = agents[item.key];
+
+      views.push({
+        id: item.id,
+        group: 'multiAgent',
+        title: section.title || getText(item.titleKey),
+        description: section.description,
+        days: section.days
+      });
+    });
+
+    return views;
+  }
+
+  function renderDayItem(item, index, sectionTitle) {
     const link = renderLink(
       item.url,
       `${getText('watchDay')} ↗`,
@@ -841,7 +1314,7 @@ loadingProfiles.set(id, promise);
         <div class="rp-day-copy">
 
           <span class="rp-day-level-tag">
-            ${escapeHTML(getText(activeLevel))}
+            ${escapeHTML(sectionTitle)}
           </span>
 
           <h4>${escapeHTML(item.title)}</h4>
@@ -859,98 +1332,179 @@ loadingProfiles.set(id, promise);
     `;
   }
 
-  function renderDay() {
-    const days = activeProfile.data.days[activeLevel];
+  
+function renderDay() {
+  const views = getDayViews();
 
-    const emptyMessage = activeLevel === 'junior'
-      ? getText('noDaysJunior')
-      : getText('noDaysSenior');
+  const mainGroups = [
+    {
+      id: 'human',
+      title: language === 'ar' ? 'المسار البشري' : 'Human Work',
+      description: language === 'ar'
+        ? 'المهام اليومية حسب مستوى الخبرة.'
+        : 'Daily responsibilities by experience level.'
+    },
+    {
+      id: 'aiAssisted',
+      title: getText('aiAssisted'),
+      description: language === 'ar'
+        ? 'المختص يستخدم أدوات AI لمساعدته في تنفيذ مهامه.'
+        : 'The professional uses AI tools to assist with their work.'
+    },
+    {
+      id: 'aiAgent',
+      title: getText('aiAgent'),
+      description: language === 'ar'
+        ? 'تنفيذ المهام بواسطة Agent واحد.'
+        : 'Tasks performed by a single AI Agent.'
+    },
+    {
+      id: 'multiAgent',
+      title: getText('multiAgent'),
+      description: language === 'ar'
+        ? 'توزيع المهام بين Agents متخصصين يعملون كفريق.'
+        : 'Tasks distributed among specialized agents working as a team.'
+    }
+  ];
 
-    const list = days.length
-      ? `
-        <div class="rp-days-list">
-          ${days.map(renderDayItem).join('')}
-        </div>
-      `
-      : `
-        <div class="rp-days-empty">
-          <span class="rp-day-empty-graphic">◷</span>
-          <p>${escapeHTML(emptyMessage)}</p>
-        </div>
-      `;
+  let selectedView = views.find(
+    (view) => view.id === activeDaySection
+  );
+
+  if (!selectedView) {
+    selectedView = views[0];
+    activeDaySection = selectedView.id;
+  }
+
+  const activeGroup = selectedView.group;
+
+  const visibleViews = views.filter(
+    (view) => view.group === activeGroup
+  );
+
+  function renderMainToggle(group) {
+    const isActive = activeGroup === group.id;
 
     return `
-      <section class="rp-day-hero">
+      <button
+        type="button"
+        class="rp-day-main-toggle-button ${isActive ? 'is-active' : ''}"
+        data-day-group="${escapeHTML(group.id)}"
+        aria-pressed="${isActive}">
 
-        <div class="rp-day-sun" aria-hidden="true">◷</div>
+        ${escapeHTML(group.title)}
 
-        <span class="rp-overline">
-          06 / REAL WORK, REAL ROUTINES
-        </span>
+      </button>
+    `;
+  }
 
-        <h3>${escapeHTML(getText('dayTitle'))}</h3>
+  function renderDayViewButton(view) {
+    const isActive = activeDaySection === view.id;
 
-        <p>${escapeHTML(getText('dayIntro'))}</p>
+    return `
+      <button
+        type="button"
+        class="rp-day-section-button ${isActive ? 'is-active' : ''}"
+        data-day-view="${escapeHTML(view.id)}"
+        aria-pressed="${isActive}">
 
-      </section>
+        <span>${escapeHTML(view.title)}</span>
 
-      <div class="rp-level-switch"
-        role="tablist"
-        aria-label="${escapeHTML(getText('dayTitle'))}">
+        <small>${view.days.length}</small>
 
-        <button
-          type="button"
-          role="tab"
-          aria-selected="${activeLevel === 'junior'}"
-          class="${activeLevel === 'junior' ? 'is-active' : ''}"
-          data-level="junior">
+      </button>
+    `;
+  }
 
-          <span class="rp-level-dot junior-dot"></span>
+  const activeGroupInfo = mainGroups.find(
+    (group) => group.id === activeGroup
+  );
 
-          ${escapeHTML(getText('junior'))}
+  const list = selectedView.days.length
+    ? `
+      <div class="rp-days-list">
+        ${selectedView.days.map((item, index) =>
+          renderDayItem(item, index, selectedView.title)
+        ).join('')}
+      </div>
+    `
+    : `
+      <div class="rp-days-empty">
+        <span class="rp-day-empty-graphic">◷</span>
+        <p>${escapeHTML(getText('noDays'))}</p>
+      </div>
+    `;
 
-          <small>${activeProfile.data.days.junior.length}</small>
+  return `
+    <section class="rp-day-hero">
 
-        </button>
+      <div class="rp-day-sun" aria-hidden="true">◷</div>
 
-        <button
-          type="button"
-          role="tab"
-          aria-selected="${activeLevel === 'senior'}"
-          class="${activeLevel === 'senior' ? 'is-active' : ''}"
-          data-level="senior">
+      <span class="rp-overline">
+        07 / REAL WORK, REAL ROUTINES
+      </span>
 
-          <span class="rp-level-dot senior-dot"></span>
+      <h3>${escapeHTML(getText('dayTitle'))}</h3>
 
-          ${escapeHTML(getText('senior'))}
+      <p>${escapeHTML(getText('dayIntro'))}</p>
 
-          <small>${activeProfile.data.days.senior.length}</small>
+    </section>
 
-        </button>
+    <div class="rp-day-main-toggle" role="group">
+
+      ${mainGroups.map(renderMainToggle).join('')}
+
+    </div>
+
+    <section class="rp-day-navigation">
+
+      <div class="rp-day-group-heading">
+
+        <h4>${escapeHTML(activeGroupInfo.title)}</h4>
+
+        <p>${escapeHTML(activeGroupInfo.description)}</p>
 
       </div>
+
+      <div class="rp-day-section-list">
+
+        ${visibleViews.map(renderDayViewButton).join('')}
+
+      </div>
+
+    </section>
+
+    <section class="rp-selected-day-section">
 
       <div class="rp-day-list-head">
 
         <div>
           <span class="rp-overline">
-            ${escapeHTML(
-              activeLevel === 'junior'
-                ? sharedText[language].juniorTrack
-                : sharedText[language].seniorTrack
-            )}
+            ${escapeHTML(getText('dayWorkflow'))}
           </span>
 
-          <h4>${escapeHTML(getText(activeLevel))}</h4>
+          <h4>${escapeHTML(selectedView.title)}</h4>
+
+          ${selectedView.description
+            ? `<p>${escapeHTML(selectedView.description)}</p>`
+            : ''
+          }
         </div>
+
+        <span class="rp-day-count">
+          ${selectedView.days.length}
+        </span>
 
       </div>
 
       ${list}
 
-      ${renderLocalNote()}
-    `;
-  }
+    </section>
+
+    ${renderLocalNote()}
+  `;
+}
+
 
   /* =========================================================
    * 14. LOCAL NOTE
@@ -1125,6 +1679,7 @@ loadingProfiles.set(id, promise);
     activeProfile = null;
     activeTab = 'overview';
     activeLevel = 'junior';
+    activeDaySection = 'junior';
 
     if (!dialog.open) {
       dialog.showModal();
@@ -1291,6 +1846,45 @@ loadingProfiles.set(id, promise);
 
       content.querySelector(
         `[data-level="${activeLevel}"]`
+      )?.focus();
+    }
+
+
+const dayGroupButton = event.target.closest('[data-day-group]');
+
+if (dayGroupButton) {
+  const nextGroup = dayGroupButton.dataset.dayGroup;
+
+  const availableViews = getDayViews().filter(
+    (view) => view.group === nextGroup
+  );
+
+  if (!availableViews.length) return;
+
+  activeDaySection = availableViews[0].id;
+
+  render();
+  return;
+}
+
+
+    const dayViewButton = event.target.closest('[data-day-view]');
+
+    if (dayViewButton) {
+      const nextView = dayViewButton.dataset.dayView;
+
+      const availableViews = getDayViews();
+
+      if (!availableViews.some((view) => view.id === nextView)) {
+        return;
+      }
+
+      activeDaySection = nextView;
+
+      render();
+
+      content.querySelector(
+        `[data-day-view="${activeDaySection}"]`
       )?.focus();
     }
   });

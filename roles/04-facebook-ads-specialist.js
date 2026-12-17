@@ -147,523 +147,457 @@
      * TOOLS
      * ===================================================== */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "Meta Ads Manager",
-        url: "https://adsmanager.facebook.com/",
-        note: "إنشاء وإدارة وتحليل الحملات الإعلانية على منصات Meta.",
-      },
-
-      {
-        id: "tool-2",
-        title: "Meta Business Suite",
-        url: "https://business.facebook.com/",
-        note: "إدارة الصفحات والرسائل والمحتوى والأصول التجارية.",
-      },
-
-      {
-        id: "tool-3",
-        title: "Meta Events Manager",
-        url: "https://www.facebook.com/events_manager2/",
-        note: "إدارة Pixel ومصادر البيانات والأحداث.",
-      },
-
-      {
-        id: "tool-4",
-        title: "Meta Ad Library",
-        url: "https://www.facebook.com/ads/library/",
-        note: "البحث عن إعلانات المنافسين وتحليل محتواهم.",
-      },
-
-      {
-        id: "tool-5",
-        title: "Meta Pixel Helper",
-        url: "https://chromewebstore.google.com/detail/meta-pixel-helper/",
-        note: "فحص أحداث Meta Pixel من المتصفح.",
-      },
-
-      {
-        id: "tool-6",
-        title: "Google Tag Manager",
-        url: "https://tagmanager.google.com/",
-        note: "إدارة أكواد التتبع والأحداث.",
-      },
-
-      {
-        id: "tool-7",
-        title: "Google Analytics 4",
-        url: "https://analytics.google.com/",
-        note: "تحليل أداء الموقع والتحويلات.",
-      },
-
-      {
-        id: "tool-8",
-        title: "Looker Studio",
-        url: "https://lookerstudio.google.com/",
-        note: "إنشاء لوحات تقارير الأداء الإعلاني.",
-      },
-
-      {
-        id: "tool-9",
-        title: "Canva",
-        url: "https://www.canva.com/",
-        note: "إنشاء التصميمات الإعلانية.",
-      },
-
-      {
-        id: "tool-10",
-        title: "CapCut",
-        url: "https://www.capcut.com/",
-        note: "تحرير الفيديوهات الإعلانية وReels.",
-      },
-
-      {
-        id: "tool-11",
-        title: "Google Sheets",
-        url: "https://sheets.google.com/",
-        note: "تنظيم البيانات وحساب مؤشرات الأداء.",
-      },
-
-      {
-        id: "tool-12",
-        title: "Microsoft Excel",
-        url: "https://www.microsoft.com/microsoft-365/excel",
-        note: "تحليل بيانات الحملات وإنشاء التقارير.",
-      },
-
-      {
-        id: "tool-13",
-        title: "Hotjar",
-        url: "https://www.hotjar.com/",
-        note: "تحليل تجربة المستخدم داخل صفحات الهبوط.",
-      },
-
-      {
-        id: "tool-14",
-        title: "Unbounce",
-        url: "https://unbounce.com/",
-        note: "إنشاء صفحات الهبوط واختبار التحويلات.",
-      },
-
-      {
-        id: "tool-15",
-        title: "Klaviyo",
-        url: "https://www.klaviyo.com/",
-        note: "التسويق بالبريد الإلكتروني والرسائل للمتاجر.",
-      },
-
-      {
-        id: "tool-16",
-        title: "HubSpot CRM",
-        url: "https://www.hubspot.com/",
-        note: "إدارة العملاء المحتملين ومتابعة المبيعات.",
-      },
-
-      {
-        id: "tool-17",
-        title: "Triple Whale",
-        url: "https://www.triplewhale.com/",
-        note: "تحليل أداء التسويق وإيرادات التجارة الإلكترونية.",
-      },
-
-      {
-        id: "tool-18",
-        title: "Motion",
-        url: "https://motionapp.com/",
-        note: "تحليل الأداء الإبداعي للإعلانات.",
-      },
-
-      {
-        id: "tool-19",
-        title: "Figma",
-        url: "https://www.figma.com/",
-        note: "التعاون مع المصممين وتجهيز التصميمات.",
-      },
-
-      {
-        id: "tool-20",
-        title: "ChatGPT",
-        url: "https://chatgpt.com/",
-        note: "تحليل الجمهور وتوليد الأفكار وكتابة الإعلانات والتقارير.",
-      },
-
-      {
-        id: "tool-21",
-        title: "Campaign Structure",
-        note: `فهم مستويات الحملة Campaign وAd Set وAd.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-22",
-        title: "Campaign Objectives",
-        note: `اختيار أهداف Awareness وTraffic وEngagement وLeads وSales وApp Promotion.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-23",
-        title: "Audience Research",
-        note: `دراسة العملاء المثاليين واحتياجاتهم ومشكلاتهم ودوافع الشراء.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-24",
-        title: "Core Audiences",
-        note: `تحديد الجمهور باستخدام الموقع والعمر والاهتمامات والخصائص المتاحة.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-25",
-        title: "Custom Audiences",
-        note: `إنشاء جماهير مخصصة بناءً على مصادر البيانات والتفاعلات.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-26",
-        title: "Lookalike Audiences",
-        note: `إنشاء جماهير مشابهة لمصادر جمهور موجودة عند توفر الأهلية.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-27",
-        title: "Retargeting",
-        note: `إعادة استهداف الأشخاص الذين تفاعلوا مع النشاط التجاري.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-28",
-        title: "Advantage+",
-        note: `فهم حلول Meta المعتمدة على الأتمتة والذكاء الاصطناعي.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-29",
-        title: "Ad Placements",
-        note: `فهم Facebook Feed وInstagram Feed وStories وReels.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-30",
-        title: "Creative Strategy",
-        note: `بناء استراتيجية للرسائل والصور والفيديوهات والعروض.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-31",
-        title: "Conversion Funnel",
-        note: `فهم رحلة العميل من الوعي حتى الشراء والاحتفاظ.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-32",
-        title: "Meta Pixel",
-        note: `تتبع تفاعلات المستخدم وإرسال أحداث التحويل.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-33",
-        title: "Conversions API",
-        note: `إرسال أحداث التحويل من الخادم إلى Meta.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-34",
-        title: "Event Match Quality",
-        note: `فهم جودة مطابقة بيانات الأحداث.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-35",
-        title: "A/B Testing",
-        note: `اختبار الإعلانات والجماهير والصفحات ومقارنة النتائج.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-36",
-        title: "Budget Optimization",
-        note: `إدارة الميزانية على مستوى الحملة أو مجموعة الإعلانات.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-37",
-        title: "Campaign Scaling",
-        note: `توسيع الحملات الناجحة مع مراقبة التكلفة والربحية.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-38",
-        title: "Attribution",
-        note: `فهم نوافذ الإسناد وطرق احتساب التحويلات.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-39",
-        title: "Learning Phase",
-        note: `فهم مرحلة التعلم وتأثير التعديلات وحجم البيانات.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-40",
-        title: "Ad Auction",
-        note: `فهم آلية المزاد والعوامل المؤثرة على عرض الإعلانات.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-41",
-        title: "Creative Fatigue",
-        note: `التعرف على تراجع استجابة الجمهور نتيجة تكرار الإعلانات.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-42",
-        title: "Landing Page Optimization",
-        note: `تحسين سرعة الصفحة ووضوح العرض وتجربة المستخدم.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-43",
-        title: "Lead Quality",
-        note: `تقييم جودة العملاء المحتملين ومدى توافقهم مع المبيعات.
-        ده يعتبر concept أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-44",
-        title: "CPM",
-        note: `Cost Per 1,000 Impressions: تكلفة ألف ظهور.
-        ده يعتبر metric أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-45",
-        title: "CPC",
-        note: `Cost Per Click: متوسط تكلفة النقرة.
-        ده يعتبر metric أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-46",
-        title: "CTR",
-        note: `Click Through Rate: نسبة النقر إلى الظهور.
-        ده يعتبر metric أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-47",
-        title: "CPA",
-        note: `Cost Per Acquisition: تكلفة الحصول على الإجراء المطلوب.
-        ده يعتبر metric أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-48",
-        title: "CPL",
-        note: `Cost Per Lead: تكلفة العميل المحتمل.
-        ده يعتبر metric أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-49",
-        title: "ROAS",
-        note: `Return On Ad Spend: الإيرادات المنسوبة للإعلانات مقارنة بالإنفاق.
-        ده يعتبر metric أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-50",
-        title: "ROI",
-        note: `Return On Investment: العائد على الاستثمار.
-        ده يعتبر metric أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-51",
-        title: "Frequency",
-        note: `متوسط عدد مرات ظهور الإعلان لكل شخص.
-        ده يعتبر metric أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-52",
-        title: "Reach",
-        note: `عدد الأشخاص الذين شاهدوا الإعلان.
-        ده يعتبر metric أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-53",
-        title: "Impressions",
-        note: `إجمالي مرات ظهور الإعلان.
-        ده يعتبر metric أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-54",
-        title: "CVR",
-        note: `Conversion Rate: معدل التحويل.
-        ده يعتبر metric أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-55",
-        title: "AOV",
-        note: `Average Order Value: متوسط قيمة الطلب.
-        ده يعتبر metric أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-56",
-        title: "CAC",
-        note: `Customer Acquisition Cost: تكلفة اكتساب العميل. 
-        ده يعتبر metric أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-57",
-        title: "LTV",
-        note: `Lifetime Value: القيمة الإجمالية المتوقعة للعميل. 
-        ده يعتبر metric أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-58",
-        title: "MER",
-        note: `Marketing Efficiency Ratio: الإيرادات مقارنة بإجمالي الإنفاق التسويقي. 
-        ده يعتبر metric أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-59",
-        title: "Hook Rate",
-        note: `مؤشر جذب بداية الفيديو للمشاهد. 
-        ده يعتبر metric أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-60",
-        title: "Hold Rate",
-        note: `مؤشر استمرار المشاهد في مشاهدة الفيديو. 
-        ده يعتبر metric أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-61",
-        title: "Cost Per Result",
-        note: `متوسط تكلفة النتيجة المحددة للحملة. 
-        ده يعتبر metric أساسي في إدارة الحملات الإعلانية على Meta.`,
-      },
-
-      {
-        id: "tool-62",
-        title: "CTR",
-        note: `نسبة النقر إلى الظهور.
-        (Clicks / Impressions) * 100.
-        for example, if your ad received 5 clicks and 100 impressions, your CTR would be (5 / 100) * 100 = 5%.
-        ده تعتبر formula أساسية في قياس أداء الإعلانات على Meta.`,
-      },
-
-      {
-        id: "tool-63",
-        title: "CPM",
-        note: `تكلفة ألف ظهور.
-        (Ad Spend / Impressions) * 1000.
-         for example, if you spent $50 on an ad that received 10,000 impressions, your CPM would be ($50 / 10,000) * 1000 = $5.ده تعتبر formula أساسية في قياس أداء الإعلانات على Meta.`,
-      },
-
-      {
-        id: "tool-64",
-        title: "CPC",
-        note: `متوسط تكلفة النقرة.
-        Ad Spend / Clicks.
-        for example, if you spent $50 on an ad that received 100 clicks, your CPC would be $50 / 100 = $0.50 per click.
-        ده تعتبر formula أساسية في قياس أداء الإعلانات على Meta.`,
-      },
-
-      {
-        id: "tool-65",
-        title: "CPA",
-        note: `تكلفة التحويل.
-        Ad Spend / Conversions.
-        for example, if you spent $50 on an ad that resulted in 10 conversions, your CPA would be $50 / 10 = $5 per conversion.
-        ده تعتبر formula أساسية في قياس أداء الإعلانات على Meta.`,
-      },
-
-      {
-        id: "tool-66",
-        title: "CPL",
-        note: `تكلفة العميل المحتمل.
-        Ad Spend / Leads.
-        for example, if you spent $50 on an ad that generated 20 leads, your CPL would be $50 / 20 = $2.50 per lead.
-        ده تعتبر formula أساسية في قياس أداء الإعلانات على Meta.`,
-      },
-
-      {
-        id: "tool-67",
-        title: "ROAS",
-        note: `العائد على الإنفاق الإعلاني.
-        Attributed Revenue / Ad Spend.
-        for example, if your ad generated $200 in revenue and you spent $50 on the ad, your ROAS would be $200 / $50 = 4, meaning you earned $4 for every $1 spent.
-        ده تعتبر formula أساسية في قياس أداء الإعلانات على Meta.`,
-      },
-
-      {
-        id: "tool-68",
-        title: "CVR",
-        note: `معدل التحويل.
-        (Conversions / Visitors) * 100.
-        for example, if your website had 1,000 visitors and 50 of them made a purchase, your CVR would be (50 / 1,000) * 100 = 5%.
-        ده تعتبر formula أساسية في قياس أداء الإعلانات على Meta.`,
-      },
-
-      {
-        id: "tool-69",
-        title: "Frequency",
-        note: `متوسط التكرار.
-        (Impressions / Reach).
-        for example, if your ad received 10,000 impressions and reached 5,000 unique users, your frequency would be 10,000 / 5,000 = 2.
-        ده تعتبر formula أساسية في قياس أداء الإعلانات على Meta.`,
-      },
-
-      {
-        id: "tool-70",
-        title: "AOV",
-        note: `متوسط قيمة الطلب.
-        Total Revenue / Number of Orders.
-        for example, if your total revenue is $1,000 and you had 50 orders, your AOV would be $1,000 / 50 = $20.
-        ده تعتبر formula أساسية في قياس أداء الإعلانات على Meta.`,
-      },
-
-      {
-        id: "tool-71",
-        title: "CAC",
-        note: `تكلفة اكتساب العميل.
-        Total Acquisition Costs / New Customers.
-        for example, if you spent $500 on customer acquisition and gained 100 new customers, your CAC would be $500 / 100 = $5 per customer.
-        ده تعتبر formula أساسية في قياس أداء الإعلانات على Meta.`,
-      },
-    ],
+    tools: {
+      beforeSoftware: [
+        {
+          id: "before-1",
+          title: "Campaign Structure",
+          year: null,
+          url: "",
+          note: "فهم مستويات الحملة الإعلانية: Campaign لتحديد الهدف والإعدادات العامة، Ad Set لتحديد الجمهور والميزانية والـ Placements، وAd لتحديد التصميم والنص والرابط. ده الهيكل الأساسي لتنظيم الحملات على Meta.",
+        },
+        {
+          id: "before-2",
+          title: "Campaign Objectives",
+          year: null,
+          url: "",
+          note: "اختيار هدف الحملة بناءً على النتيجة التجارية المطلوبة، مثل Awareness وTraffic وEngagement وLeads وSales وApp Promotion. اختيار الهدف بيحدد نوع النتائج اللي النظام هيحاول تحسينها.",
+        },
+        {
+          id: "before-3",
+          title: "Audience Research",
+          year: null,
+          url: "",
+          note: "دراسة العملاء المثاليين واحتياجاتهم ومشكلاتهم ودوافع الشراء واعتراضاتهم، وتحويل المعلومات دي إلى شرائح جمهور ورسائل إعلانية مناسبة.",
+        },
+        {
+          id: "before-4",
+          title: "Core Audiences",
+          year: null,
+          url: "",
+          note: "تحديد الجمهور باستخدام خيارات الاستهداف المتاحة مثل الموقع الجغرافي والسن والخصائص الديموغرافية والاهتمامات، مع مراعاة التغييرات والقيود الحالية في خيارات Meta.",
+        },
+        {
+          id: "before-5",
+          title: "Custom Audiences",
+          year: null,
+          url: "",
+          note: "إنشاء جماهير مخصصة بالاعتماد على مصادر بيانات مؤهلة، مثل قوائم العملاء وزوار الموقع ومستخدمي التطبيق والمتفاعلين مع حسابات وصفحات النشاط التجاري.",
+        },
+        {
+          id: "before-6",
+          title: "Lookalike Audiences",
+          year: null,
+          url: "",
+          note: "إنشاء جمهور مشابه لجمهور مصدره النشاط التجاري، بهدف الوصول إلى أشخاص جدد يتشابهون في خصائصهم مع العملاء أو المستخدمين الحاليين، عند توفر الأهلية.",
+        },
+        {
+          id: "before-7",
+          title: "Retargeting",
+          year: null,
+          url: "",
+          note: "إعادة استهداف الأشخاص الذين زاروا الموقع أو شاهدوا منتجات أو أضافوا منتجات للسلة أو تفاعلوا مع النشاط التجاري، برسائل وعروض مناسبة للمرحلة التي وصلوا إليها.",
+        },
+        {
+          id: "before-8",
+          title: "Ad Placements",
+          year: null,
+          url: "",
+          note: "اختيار أماكن ظهور الإعلانات مثل Facebook Feed وInstagram Feed وStories وReels وMessenger، وفهم الفرق في أبعاد التصميم وسلوك الجمهور بين كل Placement.",
+        },
+        {
+          id: "before-9",
+          title: "Creative Strategy",
+          year: null,
+          url: "",
+          note: "بناء استراتيجية المحتوى الإعلاني من خلال تحديد الرسالة والـ Hook والـ Visual والـ Offer والـ CTA، وتجهيز زوايا إعلانية متعددة تناسب احتياجات الجمهور ومراحل الشراء.",
+        },
+        {
+          id: "before-10",
+          title: "Conversion Funnel",
+          year: null,
+          url: "",
+          note: "فهم رحلة العميل من Awareness إلى Consideration ثم Conversion وRetention، وتحديد نوع الإعلان والرسالة والجمهور المناسب لكل مرحلة.",
+        },
+        {
+          id: "before-11",
+          title: "Meta Pixel",
+          year: null,
+          url: "",
+          note: "فهم آلية تتبع تفاعلات المستخدم على الموقع وإرسال أحداث مثل PageView وViewContent وAddToCart وInitiateCheckout وPurchase إلى Meta لقياس التحويلات وتحسين الحملات.",
+        },
+        {
+          id: "before-12",
+          title: "Conversions API",
+          year: null,
+          url: "",
+          note: "فهم إرسال أحداث التحويل من الخادم Server إلى Meta مباشرةً، إلى جانب Browser Events، لتحسين مشاركة بيانات الأحداث وقياس النتائج عند تطبيق الإعدادات بشكل صحيح.",
+        },
+        {
+          id: "before-13",
+          title: "Event Match Quality",
+          year: null,
+          url: "",
+          note: "فهم مؤشر جودة مطابقة بيانات الأحداث مع حسابات مستخدمي Meta. مراجعة البيانات المسموح بمشاركتها وطريقة إرسالها لتحسين إمكانية المطابقة، مع الالتزام بسياسات الخصوصية والموافقة المطلوبة.",
+        },
+        {
+          id: "before-14",
+          title: "A/B Testing",
+          year: null,
+          url: "",
+          note: "اختبار متغير واحد أو مجموعة متغيرات بطريقة منظمة، مثل الجمهور أو التصميم أو النص أو العرض أو صفحة الهبوط، ومقارنة النتائج لتحديد الاختيار الأفضل.",
+        },
+        {
+          id: "before-15",
+          title: "Budget Optimization",
+          year: null,
+          url: "",
+          note: "إدارة الميزانية على مستوى الحملة أو مجموعة الإعلانات، وفهم الفرق بين Campaign Budget Optimization وAd Set Budget Optimization، وتوزيع الإنفاق بناءً على نتائج الاختبار والأداء.",
+        },
+        {
+          id: "before-16",
+          title: "Campaign Scaling",
+          year: null,
+          url: "",
+          note: "توسيع الحملات الناجحة تدريجيًا من خلال زيادة الميزانية أو توسيع الجمهور أو اختبار Creatives جديدة، مع مراقبة تكلفة الاستحواذ والربحية وعدم الاعتماد على حجم الإنفاق وحده.",
+        },
+        {
+          id: "before-17",
+          title: "Attribution",
+          year: null,
+          url: "",
+          note: "فهم كيفية إسناد التحويلات للإعلانات وفق Attribution Settings وConversion Windows، والفرق بين نتائج Meta وبيانات Analytics وبيانات المبيعات الفعلية.",
+        },
+        {
+          id: "before-18",
+          title: "Learning Phase",
+          year: null,
+          url: "",
+          note: "فهم مرحلة التعلم التي يستخدم فيها نظام Meta بيانات النتائج لتحسين توصيل الإعلان، والعوامل التي قد تعيد مجموعة الإعلانات إلى مرحلة التعلم، مثل التعديلات الكبيرة أو عدم كفاية بيانات التحويل.",
+        },
+        {
+          id: "before-19",
+          title: "Ad Auction",
+          year: null,
+          url: "",
+          note: "فهم آلية مزاد الإعلانات والعوامل التي تؤثر على فرص ظهور الإعلان، ومنها قيمة المزايدة ومعدل الإجراء المتوقع وجودة الإعلان وتجربة المستخدم.",
+        },
+        {
+          id: "before-20",
+          title: "Creative Fatigue",
+          year: null,
+          url: "",
+          note: "التعرف على تراجع استجابة الجمهور للإعلان مع تكرار عرضه، ومراجعة مؤشرات مثل Frequency وCTR وCPA، ثم اختبار زوايا ورسائل وتصميمات جديدة.",
+        },
+        {
+          id: "before-21",
+          title: "Landing Page Optimization",
+          year: null,
+          url: "",
+          note: "تحسين صفحة الهبوط من حيث سرعة التحميل ووضوح العرض وتوافق الصفحة مع الإعلان وسهولة إتمام الإجراء، ومراجعة تجربة المستخدم على الموبايل قبل زيادة الإنفاق.",
+        },
+        {
+          id: "before-22",
+          title: "Lead Quality",
+          year: null,
+          url: "",
+          note: "تقييم جودة العملاء المحتملين من خلال مدى جديتهم وملاءمتهم للمنتج وإمكانية تحويلهم إلى عملاء فعليين، بالتعاون مع فريق المبيعات بدل الاعتماد على عدد الـ Leads فقط.",
+        },
+        {
+          id: "before-23",
+          title: "CPM",
+          year: null,
+          url: "",
+          note: "Cost Per 1,000 Impressions: تكلفة الحصول على ألف ظهور للإعلان. Formula: (Ad Spend / Impressions) * 1000. مثال: إنفاق 50 دولارًا مقابل 10,000 ظهور يعني CPM = 5 دولارات.",
+        },
+        {
+          id: "before-24",
+          title: "CPC",
+          year: null,
+          url: "",
+          note: "Cost Per Click: متوسط تكلفة النقرة. Formula: Ad Spend / Clicks. مثال: إنفاق 50 دولارًا مقابل 100 نقرة يعني CPC = 0.50 دولار.",
+        },
+        {
+          id: "before-25",
+          title: "CTR",
+          year: null,
+          url: "",
+          note: "Click-Through Rate: نسبة النقر إلى الظهور. Formula: (Clicks / Impressions) * 100. مثال: 5 نقرات من 100 ظهور تعني CTR = 5%. لازم تحديد نوع CTR المستخدم، مثل Link CTR أو Outbound CTR أو All CTR.",
+        },
+        {
+          id: "before-26",
+          title: "CPA",
+          year: null,
+          url: "",
+          note: "Cost Per Acquisition: تكلفة الحصول على عملية التحويل أو الإجراء المطلوب. Formula: Ad Spend / Number of Attributed Conversions. مثال: إنفاق 50 دولارًا مقابل 10 تحويلات يعني CPA = 5 دولارات.",
+        },
+        {
+          id: "before-27",
+          title: "CPL",
+          year: null,
+          url: "",
+          note: "Cost Per Lead: متوسط تكلفة الحصول على عميل محتمل. Formula: Ad Spend / Number of Leads. مثال: إنفاق 50 دولارًا مقابل 20 Lead يعني CPL = 2.50 دولار.",
+        },
+        {
+          id: "before-28",
+          title: "ROAS",
+          year: null,
+          url: "",
+          note: "Return On Ad Spend: الإيرادات المنسوبة للإعلانات مقارنة بالإنفاق الإعلاني. Formula: Attributed Revenue / Ad Spend. مثال: إيرادات 200 دولار مقابل إنفاق 50 دولارًا تعني ROAS = 4x. ده لا يعني صافي الربح.",
+        },
+        {
+          id: "before-29",
+          title: "ROI",
+          year: null,
+          url: "",
+          note: "Return On Investment: العائد على الاستثمار بعد مقارنة الربح الناتج بتكلفة الاستثمار. Formula: ((Net Profit - Investment Cost) / Investment Cost) * 100. لازم تحديد التكاليف الداخلة في الحساب.",
+        },
+        {
+          id: "before-30",
+          title: "Frequency",
+          year: null,
+          url: "",
+          note: "متوسط عدد مرات ظهور الإعلان لكل شخص تم الوصول إليه. Formula: Impressions / Reach. مثال: 10,000 ظهور و5,000 شخص تم الوصول إليهم يعني Frequency = 2.",
+        },
+        {
+          id: "before-31",
+          title: "Reach",
+          year: null,
+          url: "",
+          note: "عدد الأشخاص أو الحسابات الفريدة التي وصل إليها الإعلان مرة واحدة على الأقل خلال الفترة المحددة. يختلف عن Impressions لأنه لا يحسب إجمالي مرات الظهور.",
+        },
+        {
+          id: "before-32",
+          title: "Impressions",
+          year: null,
+          url: "",
+          note: "إجمالي عدد مرات ظهور الإعلان، بما فيها مرات ظهور متعددة للشخص نفسه. يُستخدم مع Reach لفهم حجم التوزيع ومتوسط التكرار.",
+        },
+        {
+          id: "before-33",
+          title: "CVR",
+          year: null,
+          url: "",
+          note: "Conversion Rate: معدل التحويل. Formula: (Number of Conversions / Number of Visitors or Clicks) * 100. مثال: 50 عملية شراء من 1,000 زائر تعني معدل تحويل 5%. لازم تحديد المقام المستخدم في التقرير.",
+        },
+        {
+          id: "before-34",
+          title: "AOV",
+          year: null,
+          url: "",
+          note: "Average Order Value: متوسط قيمة الطلب. Formula: Total Revenue / Number of Orders. مثال: إيرادات 1,000 دولار من 50 طلبًا تعني AOV = 20 دولارًا.",
+        },
+        {
+          id: "before-35",
+          title: "CAC",
+          year: null,
+          url: "",
+          note: "Customer Acquisition Cost: متوسط تكلفة اكتساب عميل جديد. Formula: Total Sales and Marketing Acquisition Costs / Number of New Customers. مثال: تكلفة 500 دولار مقابل 100 عميل جديد تعني CAC = 5 دولارات.",
+        },
+        {
+          id: "before-36",
+          title: "LTV",
+          year: null,
+          url: "",
+          note: "Customer Lifetime Value: القيمة المالية المتوقعة من العميل طوال فترة علاقته بالنشاط التجاري. تُحسب بطرق مختلفة حسب نموذج العمل، ويمكن تقديرها باستخدام متوسط قيمة الطلب وتكرار الشراء ومتوسط مدة الاحتفاظ بالعميل.",
+        },
+        {
+          id: "before-37",
+          title: "MER",
+          year: null,
+          url: "",
+          note: "Marketing Efficiency Ratio: مقارنة إجمالي إيرادات النشاط التجاري بإجمالي الإنفاق التسويقي. Formula: Total Revenue / Total Marketing Spend. يختلف عن ROAS لأنه يقارن الإيرادات بإجمالي التسويق وليس بحملة إعلانية واحدة فقط.",
+        },
+        {
+          id: "before-38",
+          title: "Hook Rate",
+          year: null,
+          url: "",
+          note: "مؤشر يوضح قدرة بداية الفيديو على جذب الانتباه. يمكن حسابه في بعض التقارير باستخدام (3-Second Video Plays / Impressions) * 100، لكن التعريف وطريقة الحساب قد يختلفان حسب المنصة وأداة القياس.",
+        },
+        {
+          id: "before-39",
+          title: "Hold Rate",
+          year: null,
+          url: "",
+          note: "مؤشر يوضح مدى استمرار المشاهد في مشاهدة الفيديو بعد البداية. تختلف معادلته حسب التعريف المستخدم، مثل مقارنة مشاهدات مدة معينة بمشاهدات البداية؛ لذلك يجب توثيق مدة المشاهدة ومصدر البيانات قبل المقارنة.",
+        },
+        {
+          id: "before-40",
+          title: "Cost Per Result",
+          year: null,
+          url: "",
+          note: "متوسط تكلفة النتيجة التي تم اختيارها كهدف للحملة. Formula: Amount Spent / Number of Results. نوع النتيجة يختلف حسب الهدف، مثل الرسائل أو Leads أو عمليات الشراء.",
+        },
+      ],
+
+      beforeAI: [
+        {
+          id: "tool-1",
+          title: "Microsoft Excel",
+          year: 1987,
+          url: "https://www.microsoft.com/microsoft-365/excel",
+          note: "تحليل بيانات الحملات وإنشاء التقارير والجداول المحورية Pivot Tables، وحساب مؤشرات الأداء ومقارنة النتائج بين الحملات والفترات المختلفة.",
+        },
+        {
+          id: "tool-2",
+          title: "Google Analytics",
+          year: 2005,
+          url: "https://analytics.google.com/",
+          note: "تحليل زيارات الموقع وسلوك المستخدم ومصادر الزيارات والتحويلات. الإصدار المستخدم حاليًا هو Google Analytics 4، ويمكن ربط بياناته بنتائج الحملات الإعلانية.",
+        },
+        {
+          id: "tool-3",
+          title: "Google Sheets",
+          year: 2006,
+          url: "https://sheets.google.com/",
+          note: "تنظيم بيانات الحملات وحساب مؤشرات الأداء وإنشاء تقارير مشتركة مع الفريق، ومتابعة الميزانيات والنتائج باستخدام المعادلات والرسوم البيانية.",
+        },
+        {
+          id: "tool-4",
+          title: "HubSpot CRM",
+          year: 2006,
+          url: "https://www.hubspot.com/",
+          note: "إدارة العملاء المحتملين ومتابعة مراحل المبيعات وتسجيل تفاعلات العملاء وربط نتائج الحملات بفرص البيع والعملاء الذين تحولوا إلى مشترين.",
+        },
+        {
+          id: "tool-5",
+          title: "Unbounce",
+          year: 2009,
+          url: "https://unbounce.com/",
+          note: "إنشاء صفحات هبوط للحملات الإعلانية دون الحاجة إلى تطوير الصفحة من الصفر، وتجربة نسخ مختلفة من الصفحات وتحسين معدلات التحويل.",
+        },
+        {
+          id: "tool-6",
+          title: "Klaviyo",
+          year: 2012,
+          url: "https://www.klaviyo.com/",
+          note: "إدارة التسويق عبر البريد الإلكتروني والرسائل النصية للمتاجر الإلكترونية، وتقسيم العملاء وإعداد Flows للترحيب واستعادة السلات ومتابعة ما بعد الشراء.",
+        },
+        {
+          id: "tool-7",
+          title: "Google Tag Manager",
+          year: 2012,
+          url: "https://tagmanager.google.com/",
+          note: "إدارة أكواد التتبع والأحداث من خلال Tags وTriggers وVariables، وربط Meta Pixel وGoogle Analytics وأدوات التحليل دون الحاجة إلى تعديل الكود في كل مرة.",
+        },
+        {
+          id: "tool-8",
+          title: "Meta Ads Manager",
+          year: 2012,
+          url: "https://adsmanager.facebook.com/",
+          note: "الأداة الأساسية لإنشاء وإدارة وتحليل الحملات الإعلانية على Facebook وInstagram وباقي مواضع Meta، والتحكم في الأهداف والجمهور والميزانية والإعلانات وقياس النتائج.",
+        },
+        {
+          id: "tool-9",
+          title: "Meta Business Suite",
+          year: 2020,
+          url: "https://business.facebook.com/",
+          note: "إدارة صفحات Facebook وحسابات Instagram والرسائل والتعليقات والمحتوى المجدول وبعض الأصول التجارية، ومتابعة التفاعل وإدارة التواصل اليومي.",
+        },
+        {
+          id: "tool-10",
+          title: "Canva",
+          year: 2013,
+          url: "https://www.canva.com/",
+          note: "إعداد التصميمات الإعلانية والصور والـ Carousels والمواد البصرية للحملات، وتجهيز مقاسات مختلفة تناسب Feed وStories وReels.",
+        },
+        {
+          id: "tool-11",
+          title: "Hotjar",
+          year: 2014,
+          url: "https://www.hotjar.com/",
+          note: "تحليل تجربة المستخدم داخل صفحات الهبوط باستخدام Heatmaps وتسجيلات الجلسات والاستبيانات، واكتشاف العوائق التي قد تمنع الزائر من إتمام التحويل.",
+        },
+        {
+          id: "tool-12",
+          title: "Meta Events Manager",
+          year: 2015,
+          url: "https://www.facebook.com/events_manager2/",
+          note: "إدارة مصادر البيانات مثل Meta Pixel وConversions API، ومراجعة الأحداث المستلمة وتشخيص مشكلات التتبع ومتابعة جودة إعدادات التحويل.",
+        },
+        {
+          id: "tool-13",
+          title: "Figma",
+          year: 2016,
+          url: "https://www.figma.com/",
+          note: "التعاون مع المصممين ومراجعة تصميمات الإعلانات والـ Creatives وصفحات الهبوط، وإضافة الملاحظات ومراجعة النماذج قبل تسليمها للتنفيذ.",
+        },
+        {
+          id: "tool-14",
+          title: "Meta Pixel Helper",
+          year: 2016,
+          url: "https://chromewebstore.google.com/detail/meta-pixel-helper/",
+          note: "إضافة لمتصفح Chrome تساعد في فحص Meta Pixel على صفحات الموقع، والتأكد من إطلاق الأحداث واكتشاف بعض أخطاء التثبيت أو التكرار.",
+        },
+        {
+          id: "tool-15",
+          title: "Looker Studio",
+          year: 2016,
+          url: "https://lookerstudio.google.com/",
+          note: "إنشاء لوحات تقارير تفاعلية لمتابعة الإنفاق والنتائج والتحويلات ومؤشرات الأداء، وربط مصادر البيانات المتاحة في Dashboard واحدة.",
+        },
+        {
+          id: "tool-16",
+          title: "Meta Ad Library",
+          year: 2018,
+          url: "https://www.facebook.com/ads/library/",
+          note: "البحث عن الإعلانات النشطة التي تنشرها الصفحات على منصات Meta، ودراسة رسائل المنافسين وزواياهم الإعلانية وأنواع الـ Creatives والعروض المستخدمة.",
+        },
+        {
+          id: "tool-17",
+          title: "Triple Whale",
+          year: 2019,
+          url: "https://www.triplewhale.com/",
+          note: "تحليل أداء التسويق وإيرادات التجارة الإلكترونية من خلال لوحات وتقارير تجمع بيانات المتجر والقنوات التسويقية، ومتابعة مؤشرات مثل MER وCAC وROAS.",
+        },
+        {
+          id: "tool-18",
+          title: "CapCut",
+          year: 2020,
+          url: "https://www.capcut.com/",
+          note: "تحرير فيديوهات الإعلانات وReels، وإضافة النصوص والترجمة والمؤثرات والانتقالات وتجهيز نسخ متعددة من الفيديو لاختبار الـ Creatives.",
+        },
+      ],
+
+      ai: [
+        {
+          id: "ai-1",
+          title: "ChatGPT",
+          year: 2022,
+          url: "https://chatgpt.com/",
+          note: "تحليل الجمهور والمنافسين، وبناء زوايا إعلانية وCreative Briefs، وكتابة نسخ الإعلانات والـ Hooks، واقتراح اختبارات A/B، وتحليل تقارير الحملات واستخلاص فرص التحسين.",
+        },
+        {
+          id: "ai-2",
+          title: "AdCreative.ai",
+          year: 2022,
+          url: "https://www.adcreative.ai/",
+          note: "توليد أفكار وتصميمات إعلانية ونسخ تسويقية بمساعدة الذكاء الاصطناعي، وتجهيز Variations متعددة للـ Creatives بهدف اختبار الرسائل والتصميمات الإعلانية.",
+        },
+        {
+          id: "ai-3",
+          title: "Meta Advantage+",
+          year: 2022,
+          url: "https://www.facebook.com/business/ads/advantage-plus",
+          note: "حلول Meta المعتمدة على الأتمتة والذكاء الاصطناعي لتحسين جوانب من إعداد الحملات وتوزيع الميزانية والوصول للجمهور وتوليد أو تحسين بعض عناصر الإعلانات، حسب نوع الحملة والميزات المتاحة.",
+        },
+        {
+          id: "ai-4",
+          title: "Google Gemini",
+          year: 2023,
+          url: "https://gemini.google.com/",
+          note: "المساعدة في تحليل تقارير الحملات وملفات البيانات، ودراسة المنافسين، وتوليد أفكار إعلانية ونسخ متعددة، وإعداد ملخصات وتوصيات لتحسين الأداء.",
+        },
+        {
+          id: "ai-5",
+          title: "Claude",
+          year: 2023,
+          url: "https://claude.ai/",
+          note: "تحليل ملفات الحملات وتقارير الأداء الطويلة، ومراجعة استراتيجية الإعلانات، وبناء Personas وCustomer Journeys، وصياغة Creative Testing Plans وتوصيات مبنية على البيانات المتاحة.",
+        },
+      ],
+    },
 
     /* =======================================================
      * PRACTICAL PROJECTS
@@ -950,58 +884,6 @@
           note: "التأكد من استقبال الأحداث الأساسية وتوثيق مشكلات القياس.",
         },
       ],
-
-      mid: [
-        {
-          id: "mid-day-1",
-          title: "تحليل الأداء والتحسين",
-          url: "https://adsmanager.facebook.com/",
-          note: "تحليل النتائج على مستوى الحملات والجماهير والإعلانات.",
-        },
-
-        {
-          id: "mid-day-2",
-          title: "إدارة اختبارات الإعلانات",
-          url: "https://www.facebook.com/business/learn",
-          note: "اختبار الرسائل والـ Hooks والتصميمات والفيديوهات.",
-        },
-
-        {
-          id: "mid-day-3",
-          title: "إدارة الميزانيات",
-          url: "https://adsmanager.facebook.com/",
-          note: "توزيع الميزانيات ومراقبة الإنفاق والتكلفة والعائد.",
-        },
-
-        {
-          id: "mid-day-4",
-          title: "تحليل جودة العملاء المحتملين",
-          url: "https://www.hubspot.com/",
-          note: "مراجعة نتائج العملاء مع فريق المبيعات.",
-        },
-
-        {
-          id: "mid-day-5",
-          title: "مراجعة استراتيجية الاستهداف",
-          url: "https://www.facebook.com/business/learn",
-          note: "تقييم الجماهير المخصصة وإعادة الاستهداف وحلول Advantage+.",
-        },
-
-        {
-          id: "mid-day-6",
-          title: "تحليل التتبع والتحويلات",
-          url: "https://www.facebook.com/events_manager2/",
-          note: "مراجعة الأحداث ومصادر البيانات ومشكلات القياس.",
-        },
-
-        {
-          id: "mid-day-7",
-          title: "إعداد تقارير الأداء",
-          url: "https://lookerstudio.google.com/",
-          note: "تقديم قراءة للنتائج مع توصيات قابلة للتنفيذ.",
-        },
-      ],
-
       senior: [
         {
           id: "senior-day-1",
@@ -1059,6 +941,452 @@
           note: "تطوير إجراءات العمل ومعايير الجودة ومتابعة أداء الفريق.",
         },
       ],
+      aiAssisted: {
+        research: {
+          title: "AI-Assisted Ads Research",
+          description:
+            "استخدام الذكاء الاصطناعي في تحليل المنافسين والجمهور والعروض الإعلانية واكتشاف فرص تحسين الحملات على Meta.",
+          days: [
+            {
+              id: "ai-research-1",
+              title: "Competitor Ads Research",
+              url: "https://www.facebook.com/ads/library/",
+              note: "يحلل إعلانات المنافسين من حيث الرسائل التسويقية والـ Hooks والعروض والـ Creative Formats، ويصنف الأنماط المتكررة لاستخراج أفكار يمكن اختبارها.",
+            },
+            {
+              id: "ai-research-2",
+              title: "Audience Research and Customer Insights",
+              url: "https://chatgpt.com/",
+              note: "يحلل بيانات العملاء ومراجعات المنتجات وأسئلة الجمهور لاكتشاف الاحتياجات والاعتراضات والدوافع الشرائية التي يمكن استخدامها في بناء زوايا إعلانية.",
+            },
+            {
+              id: "ai-research-3",
+              title: "Advertising Angle Research",
+              url: "https://www.perplexity.ai/",
+              note: "يبحث عن أفكار وزوايا تسويقية مناسبة للمنتج والسوق، ويجمع معلومات عن المنافسين والعروض واتجاهات الجمهور لدعم Creative Strategy.",
+            },
+            {
+              id: "ai-research-4",
+              title: "Creative Trend Research",
+              url: "https://www.facebook.com/ads/library/",
+              note: "يراجع أشكال الإعلانات المستخدمة في السوق مثل UGC وTestimonials وProduct Demonstrations وProblem-Solution Ads، ويحدد الأفكار المناسبة للاختبار.",
+            },
+            {
+              id: "ai-research-5",
+              title: "Customer Persona and Buying Motivation Research",
+              url: "https://www.notion.com/",
+              note: "ينظم نتائج أبحاث الجمهور في Personas تشمل الاحتياجات والاعتراضات والسلوك الشرائي والرسائل التي قد تؤثر في قرار الشراء.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "AI-Assisted Ads Analysis",
+          description:
+            "استخدام AI لتحليل أداء حملات Meta Ads واكتشاف المشكلات والفرص وتحسين كفاءة الإنفاق الإعلاني.",
+          days: [
+            {
+              id: "ai-analysis-1",
+              title: "Meta Ads Performance Analysis",
+              url: "https://adsmanager.facebook.com/",
+              note: "يحلل بيانات الحملات والإعلانات مثل CPM وCTR وCPC وCPA وROAS، ويقارن النتائج بالأهداف والفترات السابقة لاكتشاف التغيرات المهمة.",
+            },
+            {
+              id: "ai-analysis-2",
+              title: "Ad Creative Performance Analysis",
+              url: "https://adsmanager.facebook.com/",
+              note: "يقارن أداء الصور والفيديوهات والـ Hooks والـ Copy والـ Formats لتحديد العناصر الإبداعية المرتبطة بأفضل نتائج، مع مراعاة اختلاف الجمهور والميزانية.",
+            },
+            {
+              id: "ai-analysis-3",
+              title: "Audience Performance Analysis",
+              url: "https://adsmanager.facebook.com/",
+              note: "يحلل نتائج شرائح الجمهور والـ Retargeting والـ Lookalike Audiences عند استخدامها، ويحدد الفروق في تكلفة الوصول والتحويل وجودة النتائج.",
+            },
+            {
+              id: "ai-analysis-4",
+              title: "Ad Funnel Drop-off Analysis",
+              url: "https://analytics.google.com/",
+              note: "يربط نتائج الإعلانات بسلوك المستخدم بعد النقر، ويحلل مراحل Landing Page View وAdd to Cart وInitiate Checkout وPurchase لاكتشاف أماكن فقدان العملاء.",
+            },
+            {
+              id: "ai-analysis-5",
+              title: "CPA and ROAS Trend Analysis",
+              url: "https://lookerstudio.google.com/",
+              note: "يتابع تغير تكلفة الحصول على العميل والعائد على الإنفاق الإعلاني عبر الزمن، ويساعد في اكتشاف تراجع الأداء أو تحسن الكفاءة.",
+            },
+            {
+              id: "ai-analysis-6",
+              title: "Attribution and Conversion Data Analysis",
+              url: "https://www.facebook.com/events_manager2/",
+              note: "يقارن بيانات Meta Pixel وConversions API وGA4 وبيانات المبيعات الفعلية، ويبحث عن اختلافات القياس ومشكلات تسجيل الأحداث ونسب المطابقة.",
+            },
+            {
+              id: "ai-analysis-7",
+              title: "Budget and Scaling Opportunity Analysis",
+              url: "https://adsmanager.facebook.com/",
+              note: "يحلل أداء الحملات ومعدلات الإنفاق والنتائج لتحديد الحملات التي يمكن اختبار زيادة ميزانيتها فيها دون افتراض أن الأداء الحالي سيستمر بنفس الكفاءة.",
+            },
+          ],
+        },
+
+        production: {
+          title: "AI-Assisted Ads Production",
+          description:
+            "استخدام أدوات الذكاء الاصطناعي في إنتاج وتطوير الإعلانات والـ Creatives والنسخ الإعلانية المخصصة لحملات Meta.",
+          days: [
+            {
+              id: "ai-production-1",
+              title: "Ad Copy and Headline Generation",
+              url: "https://chatgpt.com/",
+              note: "ينشئ نسخًا إعلانية متعددة وHeadlines وPrimary Text وفق المنتج والجمهور والـ Marketing Angle، ثم يراجعها لاختيار الرسائل المناسبة للاختبار.",
+            },
+            {
+              id: "ai-production-2",
+              title: "Creative Concept Generation",
+              url: "https://www.adobe.com/products/firefly.html",
+              note: "يحول الأفكار التسويقية إلى Creative Concepts ومراجع بصرية للإعلانات، مع تحديد الرسالة والـ Visual Direction والـ CTA.",
+            },
+            {
+              id: "ai-production-3",
+              title: "Ad Image Production",
+              url: "https://www.canva.com/",
+              note: "يجهز تصميمات إعلانية بمقاسات تناسب Facebook وInstagram Feed وStories وReels، ويطور Variations لاختبار الرسائل والتصميمات.",
+            },
+            {
+              id: "ai-production-4",
+              title: "UGC Video Ad Production",
+              url: "https://runwayml.com/",
+              note: "يستخدم أدوات AI للمساعدة في إعداد أفكار ومشاهد أولية للفيديوهات الإعلانية، وتطوير نسخ قصيرة تناسب Reels وStories، مع مراجعة واقعية المحتوى وعدم اختلاق شهادات عملاء.",
+            },
+            {
+              id: "ai-production-5",
+              title: "Ad Video Editing and Variations",
+              url: "https://www.capcut.com/",
+              note: "يجهز نسخًا مختلفة من الفيديو الإعلاني بتغيير البداية والـ Hook والترجمة والإيقاع والـ CTA لاختبار تأثير كل عنصر على الأداء.",
+            },
+            {
+              id: "ai-production-6",
+              title: "Creative Testing Asset Preparation",
+              url: "https://www.canva.com/",
+              note: "ينظم مجموعة إعلانات للاختبار تشمل اختلافات في الصور والفيديوهات والرسائل والعروض، مع تسمية كل نسخة وتوثيق الفرضية التي تختبرها.",
+            },
+            {
+              id: "ai-production-7",
+              title: "Ad Creative Localization",
+              url: "https://www.deepl.com/",
+              note: "يجهز نسخًا إعلانية بلغات ولهجات مختلفة حسب السوق المستهدف، مع مراجعة المصطلحات والعروض والرسائل لتناسب الجمهور المحلي.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "AI Ads Automation",
+          description:
+            "أتمتة متابعة حملات Meta Ads وتجهيز التقارير والتنبيهات وربط بيانات الإعلانات بمصادر التسويق والمبيعات.",
+          days: [
+            {
+              id: "ai-automation-1",
+              title: "Automated Meta Ads Reporting",
+              url: "https://n8n.io/",
+              note: "يربط بيانات الحملات بمصادر التقارير ويجهز تحديثات دورية لمؤشرات الإنفاق والوصول والنقرات والتحويلات وROAS.",
+            },
+            {
+              id: "ai-automation-2",
+              title: "Ad Performance Alert Automation",
+              url: "https://n8n.io/",
+              note: "ينشئ تنبيهات عند تجاوز CPA حدًا معينًا أو انخفاض ROAS أو توقف الإنفاق أو حدوث تغير غير معتاد في نتائج الحملات.",
+            },
+            {
+              id: "ai-automation-3",
+              title: "Creative Testing Tracker",
+              url: "https://sheets.google.com/",
+              note: "ينظم نتائج اختبارات الإعلانات تلقائيًا في جدول يتضمن Creative ID والـ Hook والجمهور والميزانية والنتائج والقرار النهائي.",
+            },
+            {
+              id: "ai-automation-4",
+              title: "Lead Ads CRM Integration",
+              url: "https://www.hubspot.com/",
+              note: "يربط Meta Lead Ads بنظام CRM لنقل بيانات العملاء المحتملين وتصنيفهم وتوجيههم إلى فريق المبيعات ومتابعة جودة الـ Leads.",
+            },
+            {
+              id: "ai-automation-5",
+              title: "Automated Lead Quality Feedback",
+              url: "https://n8n.io/",
+              note: "يربط نتائج متابعة العملاء من CRM ببيانات الحملات لتجميع مؤشرات جودة الـ Leads والصفقات الناتجة عنها، ومساعدة الفريق في تقييم مصادر العملاء.",
+            },
+            {
+              id: "ai-automation-6",
+              title: "Campaign Monitoring Workflow",
+              url: "https://www.make.com/",
+              note: "يبني Workflow لمتابعة حالة الحملات والميزانيات والنتائج وإرسال ملخصات دورية للفريق عند تحقق شروط محددة.",
+            },
+            {
+              id: "ai-automation-7",
+              title: "Ad Creative Production Workflow",
+              url: "https://n8n.io/",
+              note: "ينظم انتقال الـ Creative Brief من فريق التسويق إلى التصميم والمراجعة والاعتماد، مع حفظ نسخ الإعلانات وربطها بالحملات التي ستستخدمها.",
+            },
+          ],
+        },
+
+        appBuilder: {
+          title: "AI Ads App Builder",
+          description:
+            "استخدام منصات AI لبناء أدوات داخلية تساعد متخصص إعلانات Meta في إدارة الحملات وتحليل النتائج وتنظيم اختبارات الإعلانات.",
+          days: [
+            {
+              id: "ai-app-1",
+              title: "Meta Ads Performance Dashboard",
+              url: "https://lovable.dev/",
+              note: "يبني لوحة تحكم تجمع بيانات الحملات وتعرض الإنفاق وCPM وCTR وCPC وCPA وROAS مع فلاتر حسب الحملة والإعلان والفترة الزمنية.",
+            },
+            {
+              id: "ai-app-2",
+              title: "Creative Testing Management Tool",
+              url: "https://bolt.new/",
+              note: "ينشئ تطبيقًا لتنظيم تجارب الإعلانات وتسجيل الـ Hooks والـ Angles والـ Creatives والجمهور والنتائج والنسخ الفائزة.",
+            },
+            {
+              id: "ai-app-3",
+              title: "Ad Budget Calculator",
+              url: "https://replit.com/",
+              note: "يبني أداة لحساب توزيع الميزانية ومقارنة سيناريوهات الإنفاق وتقدير النتائج بناءً على افتراضات واضحة وبيانات الحملات السابقة.",
+            },
+            {
+              id: "ai-app-4",
+              title: "Campaign Naming Generator",
+              url: "https://lovable.dev/",
+              note: "ينشئ أداة لتوليد Naming Conventions موحدة للحملات والـ Ad Sets والإعلانات، بما يسهل قراءة التقارير وتحليل الأداء.",
+            },
+            {
+              id: "ai-app-5",
+              title: "Lead Quality Tracking Dashboard",
+              url: "https://replit.com/",
+              note: "يبني لوحة تربط نتائج الحملات بجودة العملاء المحتملين ومراحل البيع داخل CRM، بدل الاعتماد على عدد الـ Leads وحده.",
+            },
+          ],
+        },
+      },
+
+      aiAgent: {
+        singleAgent: {
+          title: "AI Facebook Ads Agent",
+          description:
+            "وكيل ذكي يساعد متخصص Meta Ads في البحث وتحليل الحملات ومتابعة الأداء وتنظيم الاختبارات، ويمكنه تنفيذ إجراءات داخل الحساب عند منحه صلاحيات مناسبة.",
+          days: [
+            {
+              id: "ai-agent-single-1",
+              title: "Competitor Ads Research Agent",
+              url: "https://www.facebook.com/ads/library/",
+              note: "يجمع أمثلة إعلانات المنافسين ويصنفها حسب الرسائل والـ Hooks والعروض والـ Formats، ثم يقدم ملخصًا بأفكار يمكن اختبارها.",
+            },
+            {
+              id: "ai-agent-single-2",
+              title: "Campaign Performance Analyst Agent",
+              url: "https://adsmanager.facebook.com/",
+              note: "يقرأ بيانات الحملات المتاحة ويحلل مؤشرات CPM وCTR وCPC وCPA وROAS، ثم يحدد الإعلانات التي تحتاج إلى مراجعة.",
+            },
+            {
+              id: "ai-agent-single-3",
+              title: "Creative Testing Agent",
+              url: "https://www.facebook.com/ads/library/",
+              note: "ينظم اختبارات الـ Creatives ويقارن أداء الـ Hooks والرسائل والتصميمات، ويجهز توصيات للاختبارات التالية بناءً على النتائج.",
+            },
+            {
+              id: "ai-agent-single-4",
+              title: "Campaign Optimization Agent",
+              url: "https://adsmanager.facebook.com/",
+              note: "يفحص أداء الحملات وفق قواعد محددة ويقترح تغييرات في الميزانية والجمهور والإعلانات، ولا ينفذ التغييرات المؤثرة على الإنفاق إلا بصلاحية وموافقة معتمدة.",
+            },
+            {
+              id: "ai-agent-single-5",
+              title: "Pixel and Tracking Diagnostic Agent",
+              url: "https://www.facebook.com/events_manager2/",
+              note: "يراجع بيانات الأحداث ومشكلات استقبال التحويلات ومؤشرات جودة المطابقة المتاحة، ويجهز تقريرًا بالمشكلات التي تحتاج إلى تدخل تقني.",
+            },
+            {
+              id: "ai-agent-single-6",
+              title: "Ads Reporting Agent",
+              url: "https://lookerstudio.google.com/",
+              note: "يجمع مؤشرات الأداء ويجهز تقريرًا يوميًا أو أسبوعيًا يوضح الإنفاق والنتائج والـ CPA والـ ROAS وأهم التغيرات والتوصيات.",
+            },
+            {
+              id: "ai-agent-single-7",
+              title: "Lead Quality Analysis Agent",
+              url: "https://www.hubspot.com/",
+              note: "يربط بيانات الإعلانات بمعلومات العملاء داخل CRM لتحليل جودة الـ Leads ومعدلات التحول إلى فرص بيع أو عملاء فعليين.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "Multi-Agent Facebook Ads System",
+          description:
+            "نظام من وكلاء متخصصين يتعاونون في البحث وبناء استراتيجية الإعلانات وإنتاج الـ Creatives ومتابعة الأداء وتحسين الحملات، تحت إشراف وكيل رئيسي.",
+          agents: {
+            researchAgent: {
+              title: "Competitor Research Agent",
+              description:
+                "مسؤول عن دراسة المنافسين والإعلانات والعروض والرسائل التسويقية المستخدمة في السوق.",
+              days: [
+                {
+                  id: "ai-agent-research-1",
+                  title: "Competitor Ad Collection",
+                  url: "https://www.facebook.com/ads/library/",
+                  note: "يجمع أمثلة الإعلانات المتاحة للمنافسين وينظمها حسب المنتج والرسالة والـ Creative Format والعرض.",
+                },
+                {
+                  id: "ai-agent-research-2",
+                  title: "Advertising Angle Discovery",
+                  url: "https://chatgpt.com/",
+                  note: "يحلل بيانات السوق والجمهور لاستخراج زوايا إعلانية وفرضيات تسويقية جديدة يمكن اختبارها.",
+                },
+              ],
+            },
+
+            audienceAgent: {
+              title: "Audience Research Agent",
+              description:
+                "مسؤول عن تحليل الجمهور المستهدف ودوافع الشراء والاعتراضات وسلوك العملاء.",
+              days: [
+                {
+                  id: "ai-agent-audience-1",
+                  title: "Customer Persona Analysis",
+                  url: "https://chatgpt.com/",
+                  note: "يحلل بيانات العملاء والمراجعات والتفاعلات لإنشاء شرائح جمهور توضح الاحتياجات والدوافع والاعتراضات الشرائية.",
+                },
+                {
+                  id: "ai-agent-audience-2",
+                  title: "Lead Quality Insights",
+                  url: "https://www.hubspot.com/",
+                  note: "يراجع بيانات العملاء المحتملين ونتائج التواصل والمبيعات لاكتشاف خصائص الشرائح التي تحقق جودة أعلى.",
+                },
+              ],
+            },
+
+            strategyAgent: {
+              title: "Media Buying Strategy Agent",
+              description:
+                "مسؤول عن تحويل أهداف النشاط التجاري وبيانات الجمهور إلى استراتيجية حملات Meta Ads وهيكل اختبارات واضح.",
+              days: [
+                {
+                  id: "ai-agent-strategy-1",
+                  title: "Campaign Structure Planning",
+                  url: "https://adsmanager.facebook.com/",
+                  note: "يقترح هيكل الحملات والـ Ad Sets والإعلانات وفق الهدف التسويقي وطبيعة المنتج ومرحلة الـ Funnel.",
+                },
+                {
+                  id: "ai-agent-strategy-2",
+                  title: "Budget Allocation Planning",
+                  url: "https://chatgpt.com/",
+                  note: "يحلل الميزانية والأهداف والنتائج التاريخية ليقترح سيناريوهات توزيع الإنفاق بين الحملات والاختبارات.",
+                },
+              ],
+            },
+
+            creativeAgent: {
+              title: "Ad Creative Agent",
+              description:
+                "مسؤول عن تطوير الأفكار والرسائل والنسخ الإعلانية والـ Creative Briefs.",
+              days: [
+                {
+                  id: "ai-agent-creative-1",
+                  title: "Ad Copy and Hook Generation",
+                  url: "https://chatgpt.com/",
+                  note: "يجهز Hooks وPrimary Text وHeadlines وCTA Variations تتناسب مع الجمهور والـ Marketing Angle.",
+                },
+                {
+                  id: "ai-agent-creative-2",
+                  title: "Creative Brief Preparation",
+                  url: "https://www.canva.com/",
+                  note: "يحول الفكرة الإعلانية إلى Brief واضح يحدد الرسالة والـ Visual Direction والـ Format والـ CTA المطلوب من فريق التصميم.",
+                },
+              ],
+            },
+
+            productionAgent: {
+              title: "Ad Production Agent",
+              description:
+                "مسؤول عن تجهيز نسخ أولية من المواد الإعلانية وتنظيم ملفات الـ Creatives.",
+              days: [
+                {
+                  id: "ai-agent-production-1",
+                  title: "Ad Image and Video Preparation",
+                  url: "https://www.adobe.com/products/firefly.html",
+                  note: "يساعد في إنتاج أفكار وصور ومشاهد أولية للإعلانات، مع الالتزام بمتطلبات المنتج والهوية البصرية ومراجعة المخرجات قبل الاستخدام.",
+                },
+                {
+                  id: "ai-agent-production-2",
+                  title: "Creative Variations Preparation",
+                  url: "https://www.capcut.com/",
+                  note: "يجهز نسخًا مختلفة من الفيديوهات الإعلانية لتجربة بدايات ورسائل ومدد وCTA مختلفة.",
+                },
+              ],
+            },
+
+            performanceAgent: {
+              title: "Ads Performance Agent",
+              description:
+                "مسؤول عن متابعة مؤشرات الحملات واكتشاف تراجع الأداء واقتراح إجراءات التحسين.",
+              days: [
+                {
+                  id: "ai-agent-performance-1",
+                  title: "Campaign KPI Monitoring",
+                  url: "https://adsmanager.facebook.com/",
+                  note: "يتابع مؤشرات الحملات والإعلانات ويقارنها بالأهداف والحدود المحددة لاكتشاف المشكلات مبكرًا.",
+                },
+                {
+                  id: "ai-agent-performance-2",
+                  title: "Ad Set and Creative Optimization",
+                  url: "https://adsmanager.facebook.com/",
+                  note: "يحلل أداء الـ Ad Sets والـ Creatives ويقترح الإعلانات التي تحتاج إلى تعديل أو اختبار بديل أو مراجعة الميزانية.",
+                },
+              ],
+            },
+
+            trackingAgent: {
+              title: "Tracking and Attribution Agent",
+              description:
+                "مسؤول عن مراجعة قياس التحويلات ومقارنة بيانات Meta مع مصادر القياس الأخرى.",
+              days: [
+                {
+                  id: "ai-agent-tracking-1",
+                  title: "Meta Pixel Events Monitoring",
+                  url: "https://www.facebook.com/events_manager2/",
+                  note: "يتابع استقبال أحداث Pixel مثل ViewContent وAddToCart وInitiateCheckout وPurchase، ويرصد الأحداث المفقودة أو المكررة.",
+                },
+                {
+                  id: "ai-agent-tracking-2",
+                  title: "Conversion Attribution Review",
+                  url: "https://analytics.google.com/",
+                  note: "يقارن بيانات Meta Ads مع GA4 وبيانات المبيعات، ويشرح الفروق المحتملة الناتجة عن Attribution Windows أو اختلاف طرق القياس.",
+                },
+              ],
+            },
+
+            supervisorAgent: {
+              title: "Facebook Ads Supervisor Agent",
+              description:
+                "الوكيل الرئيسي الذي يوزع المهام على الوكلاء المتخصصين ويجمع النتائج ويقدم توصيات لتحسين أداء الحساب الإعلاني.",
+              days: [
+                {
+                  id: "ai-agent-supervisor-1",
+                  title: "Ads Workflow Coordination",
+                  url: "https://n8n.io/",
+                  note: "يستقبل أهداف الحملات ويقسم العمل إلى بحث واستراتيجية وإنتاج وتحليل وتتبع، ثم ينسق تنفيذ المهام بين الوكلاء.",
+                },
+                {
+                  id: "ai-agent-supervisor-2",
+                  title: "Campaign Performance Decision Report",
+                  url: "https://lookerstudio.google.com/",
+                  note: "يجمع تقارير الوكلاء في ملخص موحد يوضح أداء الحساب والمشكلات والفرص والاختبارات المقترحة، ويرفع القرارات المؤثرة على الميزانية للمختص البشري.",
+                },
+              ],
+            },
+          },
+        },
+      },
     },
 
     /* -------------------------------------------------------
@@ -1098,7 +1426,6 @@
       "Marketing Funnel",
       "Data Analysis",
     ],
-
   };
 
   /* =========================================================

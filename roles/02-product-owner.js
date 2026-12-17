@@ -2,7 +2,7 @@
   "use strict";
 
   /* =========================================================
-   * 1. Product Analyst DATA
+   * 1. Product Owner DATA
    * ======================================================= */
 
   const data = {
@@ -182,116 +182,240 @@
      * الأدوات والمواقع المستخدمة في التخصص
      * ----------------------------------------------------- */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "Jira",
-        url: "https://www.atlassian.com/software/jira",
-        note: "إدارة Product Backlog وUser Stories وEpics وSprint Planning ومتابعة تنفيذ المهام بالتعاون مع فريق التطوير.",
-      },
-      {
-        id: "tool-2",
-        title: "Azure DevOps",
-        url: "https://azure.microsoft.com/en-us/products/devops",
-        note: "إدارة Work Items وProduct Backlog وSprints ومتابعة دورة تطوير المنتج بالتعاون مع فرق الهندسة.",
-      },
-      {
-        id: "tool-3",
-        title: "Linear",
-        url: "https://linear.app/",
-        note: "إدارة Issues وProjects وCycles وتنظيم أولويات العمل ومتابعة تنفيذ المنتج مع فرق التطوير.",
-      },
-      {
-        id: "tool-4",
-        title: "Trello",
-        url: "https://trello.com/",
-        note: "تنظيم المهام وProduct Backlog ومتابعة مراحل العمل باستخدام Boards وLists وCards.",
-      },
-      {
-        id: "tool-5",
-        title: "Productboard",
-        url: "https://www.productboard.com/",
-        note: "تنظيم Product Feedback وربط احتياجات العملاء بفرص التطوير وتحديد أولويات الخصائص وإدارة Product Roadmap.",
-      },
-      {
-        id: "tool-6",
-        title: "Aha!",
-        url: "https://www.aha.io/",
-        note: "تخطيط Product Strategy وProduct Roadmaps وربط أهداف المنتج بالمبادرات والخصائص المطلوبة.",
-      },
-      {
-        id: "tool-7",
-        title: "airfocus",
-        url: "https://airfocus.com/",
-        note: "إدارة Product Roadmaps وترتيب الأولويات باستخدام Scoring Frameworks وربط القرارات بأهداف المنتج.",
-      },
-      {
-        id: "tool-8",
-        title: "Confluence",
-        url: "https://www.atlassian.com/software/confluence",
-        note: "توثيق Product Requirements وProduct Decisions وMeeting Notes وProduct Specifications ومشاركة المعرفة مع الفريق.",
-      },
-      {
-        id: "tool-9",
-        title: "Miro",
-        url: "https://miro.com/",
-        note: "إدارة ورش العمل والتعاون البصري وإنشاء User Journey Maps وUser Story Maps وProduct Discovery Boards.",
-      },
-      {
-        id: "tool-10",
-        title: "FigJam",
-        url: "https://www.figma.com/figjam/",
-        note: "رسم الأفكار وخرائط رحلة المستخدم وتنظيم جلسات Brainstorming وProduct Discovery بالتعاون مع فرق التصميم والمنتج.",
-      },
-      {
-        id: "tool-11",
-        title: "Figma",
-        url: "https://www.figma.com/",
-        note: "مراجعة واجهات المنتج والنماذج التفاعلية Prototypes والتعاون مع UX/UI Designers لفهم تجربة المستخدم والخصائص المقترحة.",
-      },
-      {
-        id: "tool-12",
-        title: "Google Analytics 4",
-        url: "https://analytics.google.com/",
-        note: "متابعة سلوك المستخدمين ومصادر الزيارات والأحداث والتحويلات لفهم أداء المنتج الرقمي.",
-      },
-      {
-        id: "tool-13",
-        title: "Amplitude",
-        url: "https://amplitude.com/",
-        note: "تحليل سلوك المستخدمين وFunnels وRetention وCohorts وقياس استخدام خصائص المنتج.",
-      },
-      {
-        id: "tool-14",
-        title: "Mixpanel",
-        url: "https://mixpanel.com/",
-        note: "تحليل تفاعل المستخدمين مع المنتج ومتابعة Product Metrics وConversion Funnels وUser Retention.",
-      },
-      {
-        id: "tool-15",
-        title: "Pendo",
-        url: "https://www.pendo.io/",
-        note: "تحليل استخدام خصائص المنتج وجمع User Feedback ومتابعة Product Adoption وتحسين تجربة المستخدم.",
-      },
-      {
-        id: "tool-16",
-        title: "Dovetail",
-        url: "https://dovetail.com/",
-        note: "تنظيم وتحليل مقابلات المستخدمين وملاحظات العملاء ونتائج User Research لاستخراج الأنماط والاحتياجات المتكررة.",
-      },
-      {
-        id: "tool-17",
-        title: "ProductPlan Roadmaps",
-        url: "https://www.productplan.com/",
-        note: "إنشاء وإدارة Product Roadmaps وتوضيح اتجاه المنتج والمبادرات والأولويات لأصحاب المصلحة.",
-      },
-      {
-        id: "tool-18",
-        title: "Notion",
-        url: "https://www.notion.com/",
-        note: "تنظيم Product Documentation وProduct Requirements وMeeting Notes ومتابعة المبادرات والمهام.",
-      },
-    ],
+    tools: {
+      beforeSoftware: [
+        {
+          id: "before-1",
+          title: "Manual Product Backlog",
+          year: "قديمًا",
+          url: "",
+          note: "تسجيل طلبات العملاء والميزات المقترحة والمشكلات في دفاتر وجداول ورقية، ثم مراجعتها وترتيبها يدويًا حسب الأولوية.",
+        },
+        {
+          id: "before-2",
+          title: "Physical Kanban Board",
+          year: "قبل انتشار أدوات إدارة المهام الرقمية",
+          url: "",
+          note: "استخدام لوحة فعلية وأوراق لتمثيل المهام ومراحل العمل مثل To Do وIn Progress وDone، ومتابعة تقدم الفريق بشكل مرئي.",
+        },
+        {
+          id: "before-3",
+          title: "Manual User Story Mapping",
+          year: "قبل انتشار أدوات التعاون الرقمية",
+          url: "",
+          note: "ترتيب أنشطة المستخدم وخطواته على بطاقات ورقية لتحديد الوظائف الأساسية للمنتج وتقسيم العمل إلى إصدارات قابلة للتنفيذ.",
+        },
+        {
+          id: "before-4",
+          title: "Paper Sprint Planning",
+          year: "قبل انتشار أدوات Agile الرقمية",
+          url: "",
+          note: "تحديد المهام التي سينفذها فريق التطوير خلال دورة العمل باستخدام قوائم وبطاقات ورقية، ومناقشة حجم العمل والقدرة الاستيعابية للفريق.",
+        },
+        {
+          id: "before-5",
+          title: "Manual Requirements Documentation",
+          year: "قبل انتشار أدوات التوثيق الرقمية",
+          url: "",
+          note: "كتابة متطلبات المنتج وقواعد العمل وشروط قبول الميزات في مستندات ورقية، ومراجعتها مع أصحاب المصلحة وفريق التطوير.",
+        },
+        {
+          id: "before-6",
+          title: "Physical Prioritization Matrix",
+          year: "قبل انتشار أدوات Product Management",
+          url: "",
+          note: "مقارنة الميزات والطلبات باستخدام بطاقات وجداول ورقية، وترتيبها حسب القيمة المتوقعة والتكلفة والجهد والاستعجال.",
+        },
+      ],
+
+      beforeAI: [
+        {
+          id: "software-1",
+          title: "Microsoft Excel",
+          year: 1985,
+          url: "https://www.microsoft.com/en-us/microsoft-365/excel",
+          note: "تنظيم Product Backlog وFeature Requests وتحليل الأولويات والتكاليف ومتابعة مؤشرات الأداء باستخدام Formulas وPivot Tables وCharts.",
+        },
+        {
+          id: "software-2",
+          title: "Jira",
+          year: 2002,
+          url: "https://www.atlassian.com/software/jira",
+          note: "إدارة Product Backlog وUser Stories وEpics وSprint Planning ومتابعة تنفيذ المهام بالتعاون مع فريق التطوير.",
+        },
+        {
+          id: "software-3",
+          title: "Confluence",
+          year: 2004,
+          url: "https://www.atlassian.com/software/confluence",
+          note: "توثيق Product Requirements وProduct Decisions وMeeting Notes وProduct Specifications ومشاركة المعرفة مع الفريق.",
+        },
+        {
+          id: "software-4",
+          title: "Azure DevOps",
+          year: 2005,
+          url: "https://azure.microsoft.com/en-us/products/devops",
+          note: "إدارة Work Items وProduct Backlog وSprints ومتابعة دورة تطوير المنتج بالتعاون مع فرق الهندسة. يمتد تاريخه إلى أدوات Team Foundation Server.",
+        },
+        {
+          id: "software-5",
+          title: "GitHub",
+          year: 2008,
+          url: "https://github.com/",
+          note: "متابعة Issues وPull Requests والإصدارات البرمجية، وفهم تقدم العمل التقني والتعاون مع فريق التطوير حول المشكلات والتغييرات.",
+        },
+        {
+          id: "software-6",
+          title: "Mixpanel",
+          year: 2009,
+          url: "https://mixpanel.com/",
+          note: "تحليل تفاعل المستخدمين مع المنتج ومتابعة Product Metrics وConversion Funnels وUser Retention.",
+        },
+        {
+          id: "software-7",
+          title: "Trello",
+          year: 2011,
+          url: "https://trello.com/",
+          note: "تنظيم المهام وProduct Backlog ومتابعة مراحل العمل باستخدام Boards وLists وCards.",
+        },
+        {
+          id: "software-8",
+          title: "Miro",
+          year: 2011,
+          url: "https://miro.com/",
+          note: "إدارة ورش العمل والتعاون البصري وإنشاء User Journey Maps وUser Story Maps وProduct Discovery Boards.",
+        },
+        {
+          id: "software-9",
+          title: "Amplitude",
+          year: 2012,
+          url: "https://amplitude.com/",
+          note: "تحليل سلوك المستخدمين وFunnels وRetention وCohorts وقياس استخدام خصائص المنتج واكتشاف فرص التحسين.",
+        },
+        {
+          id: "software-10",
+          title: "Figma",
+          year: 2012,
+          url: "https://www.figma.com/",
+          note: "مراجعة واجهات المنتج والنماذج التفاعلية Prototypes والتعاون مع UX/UI Designers لفهم تجربة المستخدم والخصائص المقترحة.",
+        },
+        {
+          id: "software-11",
+          title: "Aha!",
+          year: 2013,
+          url: "https://www.aha.io/",
+          note: "تخطيط Product Strategy وProduct Roadmaps وربط أهداف المنتج بالمبادرات والخصائص المطلوبة.",
+        },
+        {
+          id: "software-12",
+          title: "ProductPlan Roadmaps",
+          year: 2013,
+          url: "https://www.productplan.com/",
+          note: "إنشاء وإدارة Product Roadmaps وتوضيح اتجاه المنتج والمبادرات والأولويات لأصحاب المصلحة.",
+        },
+        {
+          id: "software-13",
+          title: "Pendo",
+          year: 2013,
+          url: "https://www.pendo.io/",
+          note: "تحليل استخدام خصائص المنتج وجمع User Feedback ومتابعة Product Adoption وتحسين تجربة المستخدم.",
+        },
+        {
+          id: "software-14",
+          title: "Productboard",
+          year: 2014,
+          url: "https://www.productboard.com/",
+          note: "تنظيم Product Feedback وربط احتياجات العملاء بفرص التطوير وتحديد أولويات الخصائص وإدارة Product Roadmap.",
+        },
+        {
+          id: "software-15",
+          title: "Slack",
+          year: 2013,
+          url: "https://slack.com/",
+          note: "التواصل اليومي مع فرق التصميم والتطوير وأصحاب المصلحة، ومتابعة النقاشات وقرارات المنتج والتحديثات.",
+        },
+        {
+          id: "software-16",
+          title: "airfocus",
+          year: 2017,
+          url: "https://airfocus.com/",
+          note: "إدارة Product Roadmaps وترتيب الأولويات باستخدام Scoring Frameworks وربط القرارات بأهداف المنتج.",
+        },
+        {
+          id: "software-17",
+          title: "Dovetail",
+          year: 2017,
+          url: "https://dovetail.com/",
+          note: "تنظيم وتحليل مقابلات المستخدمين وملاحظات العملاء ونتائج User Research لاستخراج الأنماط والاحتياجات المتكررة.",
+        },
+        {
+          id: "software-18",
+          title: "Linear",
+          year: 2019,
+          url: "https://linear.app/",
+          note: "إدارة Issues وProjects وCycles وتنظيم أولويات العمل ومتابعة تنفيذ المنتج مع فرق التطوير.",
+        },
+        {
+          id: "software-19",
+          title: "Google Analytics 4",
+          year: 2020,
+          url: "https://analytics.google.com/",
+          note: "متابعة سلوك المستخدمين ومصادر الزيارات والأحداث والتحويلات لفهم أداء المنتج الرقمي وقياس النتائج.",
+        },
+        {
+          id: "software-20",
+          title: "FigJam",
+          year: 2021,
+          url: "https://www.figma.com/figjam/",
+          note: "رسم الأفكار وخرائط رحلة المستخدم وتنظيم جلسات Brainstorming وProduct Discovery بالتعاون مع فرق التصميم والمنتج.",
+        },
+      ],
+
+      ai: [
+        {
+          id: "ai-1",
+          title: "ChatGPT",
+          year: 2022,
+          url: "https://chatgpt.com/",
+          note: "المساعدة في كتابة User Stories وAcceptance Criteria وProduct Requirements، وتلخيص اجتماعات المنتج وتحليل ملاحظات العملاء واقتراح طرق لترتيب الأولويات.",
+        },
+        {
+          id: "ai-2",
+          title: "Claude",
+          year: 2023,
+          url: "https://claude.ai/",
+          note: "تحليل مستندات المتطلبات الطويلة وUser Research وProduct Specifications، واستخراج النقاط المتكررة ومراجعة وضوح الـUser Stories.",
+        },
+        {
+          id: "ai-3",
+          title: "Google Gemini",
+          year: 2023,
+          url: "https://gemini.google.com/",
+          note: "المساعدة في تحليل المعلومات والمستندات وتلخيص الأبحاث وتوليد أفكار للميزات وصياغة متطلبات المنتج ومقارنة الحلول.",
+        },
+        {
+          id: "ai-4",
+          title: "Notion AI",
+          year: 2023,
+          url: "https://www.notion.com/product/ai",
+          note: "تلخيص اجتماعات المنتج ومستندات المتطلبات، واستخراج المهام والقرارات وتنظيم المعرفة وكتابة مسودات Product Documentation.",
+        },
+        {
+          id: "ai-5",
+          title: "Atlassian Intelligence",
+          year: 2023,
+          url: "https://www.atlassian.com/platform/artificial-intelligence",
+          note: "مساعدة فرق المنتج داخل أدوات Atlassian في تلخيص العمل والمستندات وصياغة المحتوى والبحث عن المعلومات وتحسين متابعة المهام.",
+        },
+        {
+          id: "ai-6",
+          title: "Perplexity",
+          year: 2022,
+          url: "https://www.perplexity.ai/",
+          note: "البحث عن معلومات السوق والمنافسين والاتجاهات، وتجميع المصادر التي تساعد في التحقق من احتياجات المستخدمين ومتطلبات المنتج.",
+        },
+      ],
+    },
 
     /* -------------------------------------------------------
      * PRACTICE
@@ -635,71 +759,85 @@
         {
           id: "junior-day-1",
           title: "Reviewing the Product Backlog",
+          url: "https://www.scrum.org/resources/what-is-a-product-backlog",
           note: "يبدأ اليوم بمراجعة Product Backlog على Jira أو الأداة المستخدمة، ويتأكد من أن User Stories مرتبة وواضحة وأن الأولويات تتوافق مع أهداف المنتج الحالية.",
         },
         {
           id: "junior-day-2",
           title: "Attending the Daily Scrum",
+          url: "https://scrumguides.org/scrum-guide.html",
           note: "يتابع Daily Scrum لفهم تقدم العمل والعوائق التي تواجه Developers، ويقدم توضيحات حول المتطلبات عند الحاجة دون تحويل الاجتماع إلى جلسة لإدارة الفريق.",
         },
         {
           id: "junior-day-3",
           title: "Clarifying User Stories",
+          url: "https://www.atlassian.com/agile/project-management/user-stories",
           note: "يراجع User Stories التي يعمل عليها الفريق ويضيف التفاصيل الناقصة والأمثلة وسيناريوهات الاستخدام بالتعاون مع Developers وQA Engineers.",
         },
         {
           id: "junior-day-4",
           title: "Writing Acceptance Criteria",
+          url: "https://www.atlassian.com/agile/project-management/acceptance-criteria",
           note: "يكتب Acceptance Criteria للخصائص الجديدة، ويحدد السلوك المتوقع والحالات الأساسية والاستثنائية حتى يكون قبول العمل مبنيًا على معايير واضحة.",
         },
         {
           id: "junior-day-5",
           title: "Backlog Refinement Session",
+          url: "https://www.atlassian.com/agile/project-management/backlog-refinement-meeting/",
           note: "يشارك في Backlog Refinement لمناقشة العناصر القادمة وتقسيم User Stories الكبيرة والإجابة عن أسئلة الفريق وتوضيح الأولويات.",
         },
         {
           id: "junior-day-6",
           title: "Sprint Planning Preparation",
+          url: "https://scrumguides.org/scrum-guide.html",
           note: "يجهز العناصر ذات الأولوية في Product Backlog قبل Sprint Planning، ويتأكد من وضوح المتطلبات والهدف المتوقع من العمل القادم.",
         },
         {
           id: "junior-day-7",
           title: "Attending Sprint Planning",
+          url: "https://scrumguides.org/scrum-guide.html",
           note: "يشرح الأولويات وProduct Goal ويشارك في مناقشة Sprint Goal مع الفريق، بينما يقرر Developers كيفية تنفيذ العمل وما يمكنهم إنجازه.",
         },
         {
           id: "junior-day-8",
           title: "Reviewing Completed Features",
+          url: "https://www.mountaingoatsoftware.com/agile/scrum/events/sprint-review",
           note: "يراجع الخصائص التي انتهى الفريق من تنفيذها، ويتحقق من توافقها مع Acceptance Criteria، ويقدم ملاحظاته أو يوضح ما يحتاج إلى تعديل.",
         },
         {
           id: "junior-day-9",
           title: "Collaborating with UX/UI Designers",
+          url: "https://www.nngroup.com/articles/prototype-testing/",
           note: "يجتمع مع UX/UI Designers لمراجعة Wireframes وPrototypes والتأكد من أن التصميم يعالج مشكلة المستخدم ويدعم متطلبات المنتج.",
         },
         {
           id: "junior-day-10",
           title: "Collecting Stakeholder Feedback",
+          url: "https://www.atlassian.com/agile/product-management/stakeholder-management",
           note: "يجمع ملاحظات أصحاب المصلحة والعملاء حول الخصائص الحالية والمقترحة، ويوثق الطلبات ويحول الملاحظات المهمة إلى عناصر قابلة للتقييم داخل Backlog.",
         },
         {
           id: "junior-day-11",
           title: "Competitor Product Research",
+          url: "https://www.productplan.com/glossary/competitive-analysis/",
           note: "يدرس منتجات منافسة ويقارن تجربة المستخدم والخصائص والأسعار وطريقة تقديم القيمة، ثم يوثق الفرص والأفكار التي تستحق الدراسة.",
         },
         {
           id: "junior-day-12",
           title: "Product Metrics Review",
+          url: "https://amplitude.com/docs/analytics/product-analytics",
           note: "يراجع مؤشرات أساسية مثل Activation وRetention وConversion، ويتعلم ربط أداء الخصائص بأهداف المنتج بالتعاون مع Product Analyst.",
         },
         {
           id: "junior-day-13",
           title: "Sprint Review Participation",
+          url: "https://scrumguides.org/scrum-guide.html",
           note: "يشارك في Sprint Review لمراجعة Increment المنجز مع أصحاب المصلحة، ومناقشة Feedback والتغييرات التي قد تؤثر على Product Backlog.",
         },
         {
           id: "junior-day-14",
           title: "Product Documentation",
+          url: "https://www.atlassian.com/agile/product-management/requirements",
           note: "يوثق Product Decisions وUser Stories وAcceptance Criteria وMeeting Notes، ويحدث المستندات حتى يظل الفريق وأصحاب المصلحة على اطلاع.",
         },
       ],
@@ -712,94 +850,612 @@
         {
           id: "senior-day-1",
           title: "Reviewing Product Strategy and Goals",
+          url: "https://scrumguides.org/scrum-guide.html",
           note: "يبدأ اليوم بمراجعة Product Vision وProduct Goals ومدى ارتباط أولويات العمل الحالية بالاستراتيجية العامة والنتائج التجارية المستهدفة.",
         },
         {
           id: "senior-day-2",
           title: "Analyzing Product Performance",
+          url: "https://amplitude.com/docs/analytics/product-analytics",
           note: "يراجع Product KPIs بالتعاون مع Product Analyst، مثل Retention وActivation وConversion وRevenue، ويحدد الانحرافات والفرص التي تستحق التحقيق.",
         },
         {
           id: "senior-day-3",
           title: "Prioritization Decision Making",
+          url: "https://www.productplan.com/glossary/rice-scoring-model/",
           note: "يقارن بين فرص التطوير والطلبات المختلفة باستخدام RICE أو Value vs. Effort أو أطر أخرى مناسبة، ويحدد ما يحقق أعلى قيمة للمنتج.",
         },
         {
           id: "senior-day-4",
           title: "Stakeholder Alignment Meeting",
+          url: "https://www.atlassian.com/agile/product-management/stakeholder-management",
           note: "يجتمع مع الإدارة والتسويق والمبيعات وخدمة العملاء والهندسة لمناقشة الأولويات والتوقعات والاعتماديات والوصول إلى فهم مشترك لاتجاه المنتج.",
         },
         {
           id: "senior-day-5",
           title: "Product Discovery Review",
+          url: "https://www.atlassian.com/agile/product-management/discovery",
           note: "يراجع نتائج Customer Interviews وUser Research وPrototype Testing مع فريق التصميم والبحث، ويتحقق من صحة المشكلات والفرص قبل الاستثمار في الحلول.",
         },
         {
           id: "senior-day-6",
           title: "Managing High-Impact Backlog Items",
+          url: "https://www.mountaingoatsoftware.com/agile/product-backlog",
           note: "يراجع العناصر ذات التأثير الكبير في Product Backlog ويتأكد من وضوح Business Value والمخاطر والاعتماديات ومعايير القبول قبل ترتيبها للتنفيذ.",
         },
         {
           id: "senior-day-7",
           title: "Technical Alignment with Engineering",
+          url: "https://scrumguides.org/scrum-guide.html",
           note: "يناقش مع Engineering Lead وDevelopers القيود التقنية والديون التقنية والاعتماديات، ويوازن بين الاحتياجات التجارية والجدوى التقنية دون فرض تفاصيل التنفيذ على الفريق.",
         },
         {
           id: "senior-day-8",
           title: "Product Roadmap Review",
+          url: "https://www.atlassian.com/agile/product-management/product-roadmaps",
           note: "يراجع Product Roadmap ويحدث المبادرات والأولويات وفق نتائج المنتج والتغيرات في السوق واحتياجات العملاء وقدرة المؤسسة على التنفيذ.",
         },
         {
           id: "senior-day-9",
           title: "Managing Conflicting Business Requests",
+          url: "https://www.mountaingoatsoftware.com/agile/scrum/roles/product-owner",
           note: "يتعامل مع طلبات متعارضة من الإدارة والتسويق والمبيعات، ويستخدم أهداف المنتج والبيانات ومعايير الأولوية لتوضيح أسباب القرارات.",
         },
         {
           id: "senior-day-10",
           title: "Evaluating Product Experiments",
+          url: "https://www.amplitude.com/docs/feature-experiment/overview",
           note: "يراجع نتائج A/B Tests والتجارب مع فريق التحليل، ويقرر بالتعاون مع أصحاب الاختصاص ما إذا كانت النتائج تدعم اعتماد التغيير أو تعديله أو التراجع عنه.",
         },
         {
           id: "senior-day-11",
           title: "Managing Product Risks",
+          url: "https://www.mountaingoatsoftware.com/agile/product-backlog",
           note: "يراجع مخاطر الإطلاق والاعتماديات والمشكلات المحتملة في تجربة المستخدم والتكاملات التقنية، ويحدد الإجراءات المطلوبة بالتعاون مع الفرق المعنية.",
         },
         {
           id: "senior-day-12",
           title: "Release Planning",
+          url: "https://www.atlassian.com/agile/product-management/release-planning",
           note: "ينسق نطاق الإصدارات القادمة مع Engineering وQA وDesign وMarketing، ويتأكد من وضوح الأهداف ومتطلبات الجاهزية وخطة الإطلاق.",
         },
         {
           id: "senior-day-13",
           title: "Product Launch Coordination",
+          url: "https://www.atlassian.com/agile/product-management/new-product-development-process",
           note: "يتابع استعداد الفرق لإطلاق Feature أو Product Release، ويتأكد من جاهزية المتطلبات والتوثيق والتواصل الداخلي وتجربة المستخدم.",
         },
         {
           id: "senior-day-14",
           title: "Reviewing Customer and Market Insights",
+          url: "https://www.nngroup.com/articles/user-interviews/",
           note: "يراجع اتجاهات السوق وشكاوى العملاء وطلبات المبيعات ونتائج أبحاث المستخدمين، ويحدد ما إذا كانت هناك حاجة لتعديل اتجاه المنتج أو أولوياته.",
         },
         {
           id: "senior-day-15",
           title: "Product Value Assessment",
+          url: "https://amplitude.com/docs/analytics/product-analytics",
           note: "يقيم ما إذا كانت الخصائص التي تم إطلاقها تحقق القيمة المتوقعة، ويربط النتائج بسلوك المستخدمين ومؤشرات الأداء والأهداف التجارية.",
         },
         {
           id: "senior-day-16",
           title: "Executive Product Reporting",
+          url: "https://www.mountaingoatsoftware.com/agile/scrum/roles/product-owner",
           note: "يعرض للإدارة تقدم المنتج والنتائج المحققة والمخاطر والقرارات المطلوبة، ويركز على Outcomes وتأثيرها بدل الاكتفاء بعدد المهام المنجزة.",
         },
         {
           id: "senior-day-17",
           title: "Product Backlog Governance",
+          url: "https://www.mountaingoatsoftware.com/agile/product-backlog",
           note: "يراجع جودة إدارة Backlog ويضمن وضوح الأولويات والملكية والتوثيق وآلية اتخاذ القرارات، ويعالج المشكلات المتكررة في دورة العمل.",
         },
         {
           id: "senior-day-18",
           title: "Cross-Functional Product Leadership",
+          url: "https://www.mountaingoatsoftware.com/agile/scrum/roles/product-owner",
           note: "يقود التنسيق بين Product وEngineering وDesign وMarketing وSales وCustomer Success لضمان توافق الفرق حول أهداف المنتج وتحقيق نتائج مشتركة.",
         },
       ],
+
+      aiAssisted: {
+        /* -----------------------------------------------------
+         * AI-ASSISTED RESEARCH
+         * --------------------------------------------------- */
+
+        research: {
+          title: "AI-Assisted Product Research",
+          description:
+            "استخدام AI لمساعدة Product Owner في جمع وفهم المعلومات المتعلقة بالمستخدمين والسوق والمنافسين واحتياجات أصحاب المصلحة، وتحويلها إلى Insights تدعم توضيح المتطلبات، مع الرجوع للمصادر الأصلية قبل اعتماد أي استنتاج.",
+          days: [
+            {
+              id: "ai-research-1",
+              title: "Analyzing Customer Feedback",
+              url: "https://www.dovetail.com/",
+              note: "يستخدم Dovetail AI أو ChatGPT لتحليل Customer Feedback القادم من Interviews وSupport Tickets وSurveys، وتجميع التعليقات المتشابهة في Themes مثل صعوبة التسجيل أو مشاكل الدفع أو طلب خصائص جديدة. يراجع التعليقات الأصلية ويتأكد أن الـ Themes تعكس احتياجات حقيقية وليست استنتاجات مولدة فقط.",
+            },
+            {
+              id: "ai-research-2",
+              title: "Researching Competitor Products",
+              url: "https://www.perplexity.ai/",
+              note: "يستخدم Perplexity وChatGPT للبحث عن منتجات المنافسين ومقارنة Features وPricing وUser Experience وTarget Audience. يطلب مصادر وروابط لكل معلومة، ثم يتحقق من المواقع الرسمية وصفحات المنتجات قبل تسجيل أي Competitive Insight.",
+            },
+            {
+              id: "ai-research-3",
+              title: "Preparing Customer Interview Questions",
+              url: "https://chatgpt.com/",
+              note: "يستخدم ChatGPT أو Claude لتحويل Product Problem أو فرضية معينة إلى مجموعة أسئلة مفتوحة لمقابلات المستخدمين، مع تجنب الأسئلة الموجهة التي تدفع العميل لإجابة محددة. يراجع الأسئلة ويعدلها قبل استخدامها في Customer Interviews.",
+            },
+            {
+              id: "ai-research-4",
+              title: "Summarizing User Research",
+              url: "https://www.dovetail.com/",
+              note: "يرفع Interview Transcripts أو Research Notes إلى Dovetail أو أداة AI مناسبة، ويطلب تلخيص احتياجات المستخدمين ومشكلاتهم والاعتراضات المتكررة. يربط كل Insight بالاقتباسات أو الملاحظات الأصلية حتى يستطيع الفريق الرجوع إلى الأدلة.",
+            },
+            {
+              id: "ai-research-5",
+              title: "Exploring Feature Opportunities",
+              url: "https://www.atlassian.com/software/jira/product-discovery",
+              note: "يستخدم Jira Product Discovery مع AI لمراجعة الأفكار والاقتراحات القادمة من العملاء والفرق الداخلية، وتجميع الأفكار المتقاربة واكتشاف الفرص المحتملة. يقارن كل فرصة بأهداف المنتج والمشكلات التي يحاول المستخدمون حلها قبل إضافتها إلى قائمة الأفكار.",
+            },
+            {
+              id: "ai-research-6",
+              title: "Understanding Market and Industry Changes",
+              url: "https://www.perplexity.ai/",
+              note: "يستخدم Perplexity وClaude للبحث عن التغيرات في السوق وسلوك العملاء والتقنيات المؤثرة على المنتج. يطلب مصادر حديثة ويقارن المعلومات من أكثر من مصدر، ثم يحدد ما إذا كان التغيير يستدعي تعديل Product Backlog أو مجرد متابعة.",
+            },
+            {
+              id: "ai-research-7",
+              title: "Preparing Product Discovery Briefs",
+              url: "https://www.notion.com/product/ai",
+              note: "يستخدم Notion AI أو Claude لتحويل مخرجات البحث إلى Discovery Brief يوضح المشكلة، المستخدم المتأثر، الأدلة المتاحة، الفرضيات، والأسئلة التي تحتاج إلى تحقق. يراجع المستند مع Product Manager وUX Researcher قبل استخدامه في اتخاذ قرارات المنتج.",
+            },
+          ],
+        },
+
+        /* -----------------------------------------------------
+         * AI-ASSISTED ANALYSIS
+         * --------------------------------------------------- */
+
+        analysis: {
+          title: "AI-Assisted Product Analysis",
+          description:
+            "استخدام AI لفهم أداء الخصائص، وتحليل الأولويات والمتطلبات والمخاطر، ومراجعة جودة User Stories وAcceptance Criteria. يظل Product Owner مسؤولًا عن تفسير النتائج واختيار الأولويات.",
+          days: [
+            {
+              id: "ai-analysis-1",
+              title: "Analyzing Product Metrics",
+              url: "https://amplitude.com/docs",
+              note: "يستخدم Amplitude مع ChatGPT أو Claude لفهم مؤشرات مثل Activation وRetention وConversion وFeature Adoption. يراجع الـ Funnels والـ Cohorts والبيانات الفعلية، ثم يستخدم AI للمساعدة في تفسير الأنماط وتحديد الأسئلة التي تحتاج إلى تحقيق مع Product Analyst.",
+            },
+            {
+              id: "ai-analysis-2",
+              title: "Evaluating Feature Performance",
+              url: "https://www.statsig.com/",
+              note: "يراجع نتائج Features وExperiments باستخدام Statsig أو Amplitude، ويستعين بـ AI لتلخيص التغيرات في Conversion وEngagement وRetention. يتأكد من حجم العينة وفترة التجربة والـ Statistical Significance قبل اعتبار النتيجة دليلًا على نجاح أو فشل الخاصية.",
+            },
+            {
+              id: "ai-analysis-3",
+              title: "Prioritizing Product Backlog Items",
+              url: "https://www.productplan.com/glossary/rice-scoring-model/",
+              note: "يستخدم ChatGPT أو Claude للمساعدة في تنظيم عناصر Backlog وفق RICE أو Value vs. Effort، ويقدم لكل عنصر بيانات Reach وImpact وConfidence وEffort المتاحة. يراجع الافتراضات والأرقام بنفسه، ولا يسمح للـ AI باختراع Scores أو اتخاذ قرار الأولوية تلقائيًا.",
+            },
+            {
+              id: "ai-analysis-4",
+              title: "Reviewing User Stories Quality",
+              url: "https://www.atlassian.com/agile/project-management/user-stories",
+              note: "يستخدم ChatGPT أو Claude لمراجعة User Stories وفق وضوح المستخدم والاحتياج والقيمة المتوقعة، ويطلب اكتشاف الغموض والاعتماديات والسيناريوهات الناقصة. يقارن المخرجات بمعايير الفريق مثل INVEST، ثم يناقش التعديلات مع Developers وQA.",
+            },
+            {
+              id: "ai-analysis-5",
+              title: "Validating Acceptance Criteria",
+              url: "https://www.atlassian.com/agile/project-management/acceptance-criteria",
+              note: "يطلب من AI مراجعة Acceptance Criteria واكتشاف الحالات غير المغطاة، مثل Empty States وValidation Errors وPermission Restrictions وFailure Scenarios. يحول الحالات المناسبة إلى معايير قابلة للاختبار، ويتأكد من اتفاق Product Owner وQA وDevelopers على السلوك المتوقع.",
+            },
+            {
+              id: "ai-analysis-6",
+              title: "Identifying Backlog Dependencies and Risks",
+              url: "https://www.atlassian.com/software/jira",
+              note: "يستخدم Jira مع Atlassian Rovo أو Claude لمراجعة العناصر المرتبطة ببعضها واكتشاف Dependencies وBlockers والمخاطر المحتملة بين الخصائص. يتحقق من العلاقات الفعلية مع الفرق الفنية قبل تعديل ترتيب التنفيذ أو مواعيد الإصدارات.",
+            },
+            {
+              id: "ai-analysis-7",
+              title: "Analyzing Conflicting Stakeholder Requests",
+              url: "https://www.atlassian.com/agile/product-management/stakeholder-management",
+              note: "يدخل طلبات الإدارة والتسويق والمبيعات وخدمة العملاء إلى ChatGPT أو Claude، ويطلب تصنيفها حسب المشكلة التي تحاول حلها والمستخدم المتأثر والقيمة التجارية والاعتماديات. يستخدم التحليل لتوضيح نقاط التعارض، لكنه يتولى التفاوض وتحديد القرار النهائي.",
+            },
+            {
+              id: "ai-analysis-8",
+              title: "Reviewing Release Readiness",
+              url: "https://www.atlassian.com/agile/product-management/release-planning",
+              note: "يستخدم AI لمراجعة Release Checklist ومعلومات Jira وQA Reports وKnown Issues، ويطلب إعداد ملخص بالمخاطر والعناصر غير المكتملة والاعتماديات. لا يعتبر الملخص موافقة على الإطلاق؛ فالقرار يعتمد على Release Criteria ومراجعة Engineering وQA والجهات المسؤولة.",
+            },
+          ],
+        },
+
+        /* -----------------------------------------------------
+         * AI-ASSISTED PRODUCTION
+         * --------------------------------------------------- */
+
+        production: {
+          title: "AI-Assisted Product Owner Deliverables",
+          description:
+            "استخدام AI لإنتاج وتحسين المخرجات اليومية للـ Product Owner، من User Stories وAcceptance Criteria إلى Backlog Documentation وRelease Notes وتقارير أصحاب المصلحة.",
+          days: [
+            {
+              id: "ai-production-1",
+              title: "Drafting User Stories",
+              url: "https://www.atlassian.com/software/jira",
+              note: "يستخدم ChatGPT أو Atlassian Rovo لإنشاء مسودة User Stories من Product Requirements أو Customer Feedback، مع صياغة User Persona وNeed وExpected Value. ينقح النص ويتأكد من أنه يعبر عن احتياج حقيقي قبل إضافته إلى Jira Backlog.",
+            },
+            {
+              id: "ai-production-2",
+              title: "Generating Acceptance Criteria",
+              url: "https://www.atlassian.com/agile/project-management/acceptance-criteria",
+              note: "يستخدم AI لتحويل User Story إلى Acceptance Criteria منظمة، ويمكنه اقتراح صياغة Given / When / Then لتوضيح السلوك المتوقع. يراجع الحالات الأساسية والاستثنائية والـ Business Rules مع QA وDevelopers قبل اعتمادها.",
+            },
+            {
+              id: "ai-production-3",
+              title: "Creating Product Requirement Documents",
+              url: "https://www.notion.com/product/ai",
+              note: "يستخدم Notion AI أو Claude لإعداد مسودة PRD تشمل Problem Statement وObjectives وScope وFunctional Requirements وNon-Functional Requirements وSuccess Metrics وDependencies. يراجع كل قسم ويتأكد من عدم وجود متطلبات غير متفق عليها أو افتراضات مكتوبة كأنها حقائق.",
+            },
+            {
+              id: "ai-production-4",
+              title: "Breaking Down Epics into User Stories",
+              url: "https://www.atlassian.com/agile/project-management/epics-stories-themes",
+              note: "يستخدم ChatGPT أو Jira Rovo لاقتراح تقسيم Epic كبيرة إلى User Stories أصغر، مع توضيح السيناريوهات والاعتماديات وترتيب التنفيذ المحتمل. يناقش التقسيم مع Developers للتأكد من أن العناصر قابلة للتنفيذ والاختبار بشكل مستقل.",
+            },
+            {
+              id: "ai-production-5",
+              title: "Preparing Backlog Refinement Materials",
+              url: "https://www.atlassian.com/agile/project-management/backlog-refinement-meeting",
+              note: "يستخدم AI لتجهيز ملخص لعناصر Backlog المرشحة للـ Refinement، ويجمع الأسئلة المفتوحة والقرارات المطلوبة والاعتماديات لكل عنصر. يشارك الملخص مع الفريق قبل الاجتماع حتى يركز النقاش على النقاط التي تحتاج إلى توضيح.",
+            },
+            {
+              id: "ai-production-6",
+              title: "Writing Product Release Notes",
+              url: "https://www.atlassian.com/software/rovo",
+              note: "يستخدم Atlassian Rovo أو Claude لتحويل قائمة Features وBug Fixes المنفذة إلى مسودة Release Notes مفهومة للمستخدمين وأصحاب المصلحة. يفرق بين التغييرات الداخلية والتغييرات التي تؤثر على المستخدم، ويتحقق من كل معلومة قبل النشر.",
+            },
+            {
+              id: "ai-production-7",
+              title: "Preparing Sprint Review Summaries",
+              url: "https://www.atlassian.com/software/jira",
+              note: "يستخدم Rovo أو ChatGPT لتلخيص Sprint Results والخصائص المكتملة والعناصر المؤجلة والملاحظات الواردة من Sprint Review. يربط الملخص بالعمل الفعلي داخل Jira، ويوضح ما تم إنجازه وما يحتاج إلى متابعة دون المبالغة في وصف التقدم.",
+            },
+            {
+              id: "ai-production-8",
+              title: "Preparing Executive Product Updates",
+              url: "https://www.notion.com/product/ai",
+              note: "يستخدم Claude أو Notion AI لإعداد Product Update للإدارة يوضح التقدم نحو Product Goals والنتائج والمخاطر والقرارات المطلوبة. يركز التقرير على Outcomes وتأثير العمل على المنتج بدل الاكتفاء بعدد User Stories أو Tasks المنجزة.",
+            },
+          ],
+        },
+
+        /* -----------------------------------------------------
+         * AI-ASSISTED AUTOMATION
+         * --------------------------------------------------- */
+
+        automation: {
+          title: "AI-Assisted Product Owner Automation",
+          description:
+            "استخدام AI وWorkflow Automation لتقليل المهام المتكررة بين Jira وConfluence وSlack وأدوات Feedback وAnalytics، مع وضع مراجعة بشرية قبل تنفيذ التغييرات المؤثرة.",
+          days: [
+            {
+              id: "ai-automation-1",
+              title: "Automating Customer Feedback Collection",
+              url: "https://n8n.io/",
+              note: "يبني Workflow باستخدام n8n يستقبل Feedback من Forms أو Support Platforms أو Webhooks، ثم يمرر النص إلى AI لتصنيفه حسب نوع المشكلة والخاصية المتأثرة ودرجة الإلحاح. يحفظ النتائج في مصدر مركزي مع الاحتفاظ برابط الرسالة الأصلية ومراجعة التصنيف قبل تحويله إلى Product Idea.",
+            },
+            {
+              id: "ai-automation-2",
+              title: "Automating Feedback-to-Backlog Workflow",
+              url: "https://www.atlassian.com/software/jira",
+              note: "يربط n8n أو Jira Automation بين Feedback المصنف وJira، بحيث يتم إنشاء Draft Work Item يحتوي على ملخص المشكلة ومصدرها والـ Evidence المرتبط بها. يترك العنصر في حالة تحتاج إلى مراجعة Product Owner بدل إضافته تلقائيًا إلى Sprint.",
+            },
+            {
+              id: "ai-automation-3",
+              title: "Automating Backlog Quality Checks",
+              url: "https://www.atlassian.com/software/rovo",
+              note: "يستخدم Jira Automation وRovo لمراجعة العناصر الجديدة أو المعدلة واكتشاف الحقول الناقصة والعناوين غير الواضحة والـ Duplicate Items والاعتماديات غير الموثقة. يرسل قائمة بالعناصر التي تحتاج إلى تحسين بدل تعديل المتطلبات المهمة دون موافقة.",
+            },
+            {
+              id: "ai-automation-4",
+              title: "Automating Product Status Reports",
+              url: "https://n8n.io/",
+              note: "يبني Workflow يجمع Sprint Progress وBlocked Items وRelease Status من Jira، ثم يستخدم AI لإعداد مسودة تقرير أسبوعي. يرسل التقرير إلى Notion أو Slack بعد مراجعة Product Owner للتأكد من صحة الأرقام وعدم الخلط بين العمل المكتمل والعمل الجاري.",
+            },
+            {
+              id: "ai-automation-5",
+              title: "Automating Product Metrics Alerts",
+              url: "https://amplitude.com/",
+              note: "يربط Amplitude أو أداة Analytics مع n8n لمراقبة مؤشرات مثل Activation وConversion وRetention، ويرسل تنبيهًا عند تجاوز Thresholds محددة. يمكن للـ AI تلخيص التغيرات والفرضيات المحتملة، بينما يتولى Product Analyst التحقق من السبب قبل اتخاذ قرار.",
+            },
+            {
+              id: "ai-automation-6",
+              title: "Automating Meeting Action Items",
+              url: "https://www.atlassian.com/software/loom",
+              note: "يستخدم Loom AI أو أدوات Meeting Transcription لتلخيص اجتماعات Product وStakeholders واستخراج Action Items والقرارات والأسئلة المفتوحة. يراجع المخرجات ويحدد المسؤولين والمواعيد المتفق عليها قبل تحويلها إلى Jira Tasks أو Confluence Notes.",
+            },
+            {
+              id: "ai-automation-7",
+              title: "Automating Release Communication",
+              url: "https://n8n.io/",
+              note: "يربط n8n بين Jira Release Information وConfluence، ويستخدم AI لإنشاء مسودة Release Announcement أو Internal Update عند اكتمال مجموعة من العناصر. يتأكد من موافقة الفرق المسؤولة على المحتوى والتوقيت قبل إرسال أي إعلان خارجي.",
+            },
+          ],
+        },
+
+        /* -----------------------------------------------------
+         * AI APP BUILDERS
+         * --------------------------------------------------- */
+
+        appBuilder: {
+          title: "AI Product Owner App Builders",
+          description:
+            "استخدام AI App Builders لبناء Prototypes وأدوات داخلية تساعد Product Owner في تنظيم Product Feedback وBacklog وPrioritization وRoadmap وStakeholder Communication، دون اعتبار التطبيقات المولدة بديلًا عن أنظمة الإنتاج أو مراجعة المتطلبات.",
+          days: [
+            {
+              id: "ai-app-1",
+              title: "Building a Product Feedback Portal",
+              url: "https://lovable.dev/",
+              note: "يستخدم Lovable لبناء Prototype لبوابة تجمع Product Feedback من العملاء، وتتيح تصنيف الاقتراحات والتصويت عليها وعرض حالة كل فكرة. يحدد Data Model والحقول والصلاحيات، ويربط التطبيق بقاعدة بيانات مثل Supabase عند الحاجة، ثم يختبر صلاحيات المستخدمين وحماية بيانات العملاء.",
+            },
+            {
+              id: "ai-app-2",
+              title: "Building a Product Backlog Dashboard",
+              url: "https://bolt.new/",
+              note: "يستخدم Bolt لإنشاء Internal Dashboard يعرض Epics وUser Stories وPriority وStatus وDependencies وAcceptance Criteria في واجهة واحدة. يمكن ربطه بـ Jira API من خلال Backend آمن، مع حماية API Credentials ومراجعة صلاحيات القراءة والتعديل.",
+            },
+            {
+              id: "ai-app-3",
+              title: "Building a Prioritization Tool",
+              url: "https://replit.com/ai",
+              note: "يستخدم Replit Agent لبناء أداة داخلية لحساب RICE Scores أو Value vs. Effort، بحيث يدخل الفريق Reach وImpact وConfidence وEffort وتعرض الأداة النتائج والمقارنات. يحدد طريقة الحساب بوضوح، ولا يسمح للـ AI باختلاق البيانات أو اعتبار النتيجة الرياضية قرارًا نهائيًا.",
+            },
+            {
+              id: "ai-app-4",
+              title: "Building a Product Roadmap Prototype",
+              url: "https://v0.app/",
+              note: "يستخدم v0 لإنشاء واجهة تفاعلية لـ Product Roadmap تعرض Initiatives وObjectives وStatus وExpected Outcomes والاعتماديات بين المبادرات. يختبر سهولة قراءة الخطة ومشاركة أصحاب المصلحة، ويمكن تحويل التصميم إلى تطبيق مرتبط بمصدر بيانات حقيقي بعد مراجعة الكود والتكاملات.",
+            },
+            {
+              id: "ai-app-5",
+              title: "Building a Product Requirements Workspace",
+              url: "https://www.notion.com/product/ai",
+              note: "يستخدم Notion AI لإنشاء Workspace منظم يحتوي على PRDs وUser Stories وDecision Logs وAcceptance Criteria وRelease Notes، مع Templates موحدة وربط المستندات ببعضها. يحدد قواعد التوثيق والملكية وآلية تحديث المعلومات حتى لا تتحول المساحة إلى مستندات قديمة أو متعارضة.",
+            },
+            {
+              id: "ai-app-6",
+              title: "Building a Product Operations Portal",
+              url: "https://lovable.dev/",
+              note: "يستخدم Lovable أو Replit لبناء Internal Portal يجمع Product KPIs وBacklog Overview وCustomer Feedback وRelease Updates في مكان واحد. يبدأ بـ Prototype، ثم يحدد APIs ومصادر البيانات والصلاحيات المطلوبة، ويطلب مراجعة Engineering قبل استخدامه مع بيانات المؤسسة الفعلية.",
+            },
+          ],
+        },
+      },
+
+      /* -----------------------------------------------------
+       * AI AGENT
+       * --------------------------------------------------- */
+
+      aiAgent: {
+        /* -----------------------------------------------------
+         * SINGLE PRODUCT OWNER AGENT
+         * --------------------------------------------------- */
+
+        singleAgent: {
+          title: "AI Product Owner Agent",
+          description:
+            "وكيل AI يعمل كمساعد تنفيذي للـ Product Owner، ويستطيع قراءة معلومات المنتج من الأدوات المتصلة، وتحليل Feedback وBacklog، وتجهيز User Stories وAcceptance Criteria، واقتراح تحديثات وتنفيذ إجراءات محددة عند امتلاكه الصلاحيات المناسبة. لا يمتلك صلاحية تقرير Product Strategy أو تغيير الأولويات الجوهرية أو اعتماد الإطلاق بشكل مستقل.",
+          days: [
+            {
+              id: "ai-agent-single-1",
+              title: "Product Context and Knowledge Retrieval",
+              url: "https://www.atlassian.com/software/rovo",
+              note: "يستخدم Atlassian Rovo Agent للبحث داخل Jira وConfluence والمصادر المتصلة، واسترجاع Product Goals وPRDs وقرارات المنتج السابقة وUser Stories المرتبطة بطلب جديد. يعرض الروابط والمعلومات التي اعتمد عليها حتى يستطيع Product Owner التحقق من السياق بدل الاعتماد على إجابة عامة من النموذج.",
+            },
+            {
+              id: "ai-agent-single-2",
+              title: "Customer Feedback Investigation",
+              url: "https://www.dovetail.com/",
+              note: "يستقبل Agent مجموعة Feedback من Dovetail أو CRM أو Support System، ويبحث عن التعليقات المتشابهة ويصنفها حسب المشكلة والميزة المتأثرة ونوع المستخدم. ينتج Evidence Summary يوضح عدد الملاحظات ومصادرها وأمثلة منها، مع التنبيه إلى أن تكرار الشكوى لا يثبت وحده حجم تأثيرها على كل العملاء.",
+            },
+            {
+              id: "ai-agent-single-3",
+              title: "User Story Generation and Refinement",
+              url: "https://www.atlassian.com/software/jira",
+              note: "يقرأ Agent Product Requirements أو Feature Request، ثم ينشئ Draft User Story تحتوي على User Persona وNeed وExpected Value وAcceptance Criteria والـ Edge Cases. يستطيع إنشاء Jira Work Item أو تحديثه من خلال Jira Integration أو Rovo Skills بعد مراجعة Product Owner، مع الحفاظ على الروابط بالمصدر الأصلي.",
+            },
+            {
+              id: "ai-agent-single-4",
+              title: "Backlog Readiness Assessment",
+              url: "https://www.atlassian.com/software/rovo",
+              note: "يفحص Agent عناصر Backlog ويقارنها بمعايير Definition of Ready التي يحددها الفريق، مثل وضوح الوصف وAcceptance Criteria وDependencies وBusiness Context. ينتج Readiness Report ويحدد العناصر التي تحتاج إلى توضيح قبل Sprint Planning، دون اعتبار تقييمه بديلًا عن نقاش Developers.",
+            },
+            {
+              id: "ai-agent-single-5",
+              title: "Product Prioritization Recommendations",
+              url: "https://www.productplan.com/glossary/rice-scoring-model/",
+              note: "يقرأ Agent بيانات المبادرات ويجهز مقارنة بين RICE Scores وExpected Business Value وCustomer Impact وEffort المتاح. يوضح مصادر الأرقام والافتراضات والبيانات الناقصة، ثم يقدم توصية قابلة للمناقشة؛ ولا ينفذ إعادة ترتيب Product Backlog إلا بعد موافقة Product Owner.",
+            },
+            {
+              id: "ai-agent-single-6",
+              title: "Sprint and Release Preparation",
+              url: "https://www.atlassian.com/software/jira",
+              note: "يراجع Agent العناصر المرشحة للـ Sprint أو Release، ويتحقق من وجود Acceptance Criteria والاعتماديات والـ Open Bugs والمهام غير المكتملة. يجهز قائمة بالمخاطر والأسئلة المطلوبة للاجتماع، ويمكنه إنشاء Draft Planning Document أو Release Checklist داخل الأدوات المتصلة.",
+            },
+            {
+              id: "ai-agent-single-7",
+              title: "Product Status and Stakeholder Reporting",
+              url: "https://www.atlassian.com/software/rovo",
+              note: "يجمع Agent البيانات من Jira وConfluence ومصادر Analytics المتصلة، ثم يجهز تقريرًا يوضح Product Progress وBlocked Items وRelease Risks وDecisions Needed. يميز بين البيانات الفعلية والاستنتاجات، ويرسل التقرير للمراجعة قبل مشاركته مع الإدارة أو أصحاب المصلحة.",
+            },
+            {
+              id: "ai-agent-single-8",
+              title: "Executing Approved Product Operations",
+              url: "https://n8n.io/ai",
+              note: "يستخدم Agent متصل بـ n8n أو Jira API لتنفيذ إجراءات تشغيلية محددة، مثل إنشاء Jira Tickets من Feedback معتمد، وإضافة Labels، وتحديث Documentation، وإرسال إشعارات للفريق. يعمل وفق صلاحيات محدودة وقواعد موافقة، مع تسجيل ما تم تنفيذه وإتاحة التراجع عن التغييرات عند الإمكان.",
+            },
+          ],
+        },
+
+        /* -----------------------------------------------------
+         * MULTI-AGENT PRODUCT OWNER SYSTEM
+         * --------------------------------------------------- */
+
+        multiAgent: {
+          title: "Multi-Agent Product Ownership System",
+          description:
+            "نظام يوزع مهام Product Ownership على Agents متخصصين؛ Agent للبحث وجمع الأدلة، وآخر لتحليل الأولويات والمتطلبات، وثالث لتنفيذ الإجراءات داخل أدوات العمل، وSupervisor Agent يراجع النتائج والتعارضات. يمكن تنسيق الـ Agents باستخدام LangGraph، مع صلاحيات منفصلة ومراجعة بشرية للقرارات المهمة.",
+
+          agents: {
+            /* -----------------------------------------------
+             * RESEARCH AGENT
+             * --------------------------------------------- */
+
+            researchAgent: {
+              title: "Product Research Agent",
+              description:
+                "مسؤول عن جمع المعلومات من مصادر المنتج والعملاء والسوق، وتحويلها إلى Evidence منظمة يمكن لباقي الـ Agents استخدامها.",
+              days: [
+                {
+                  id: "ai-agent-research-1",
+                  title: "Collecting Product and Customer Evidence",
+                  url: "https://www.dovetail.com/",
+                  note: "يستقبل Research Agent بيانات Customer Interviews وSupport Tickets وSurveys وFeedback، ويجمع الملاحظات المتعلقة بنفس المشكلة مع الاحتفاظ بمصدر كل معلومة ورابطها الأصلي.",
+                },
+                {
+                  id: "ai-agent-research-2",
+                  title: "Competitor and Market Intelligence",
+                  url: "https://www.perplexity.ai/",
+                  note: "يبحث في مواقع المنافسين والمصادر الرسمية عن Features وPricing وProduct Changes واتجاهات السوق، ويجهز مقارنة تتضمن المصادر وتاريخ المعلومات، مع استبعاد الادعاءات التي لا يمكن التحقق منها.",
+                },
+                {
+                  id: "ai-agent-research-3",
+                  title: "Product Discovery Evidence Report",
+                  url: "https://www.atlassian.com/software/jira/product-discovery",
+                  note: "يجمع Research Agent النتائج في Evidence Report يوضح المشكلة المتكررة والـ User Segments المتأثرة والاقتباسات والفرص المحتملة والأسئلة المفتوحة. يرسل التقرير إلى Analysis Agent دون تحويل الملاحظات إلى قرارات أو أولويات من تلقاء نفسه.",
+                },
+              ],
+            },
+
+            /* -----------------------------------------------
+             * ANALYSIS AGENT
+             * --------------------------------------------- */
+
+            analysisAgent: {
+              title: "Product Analysis and Prioritization Agent",
+              description:
+                "مسؤول عن تحليل الأدلة والبيانات، ومراجعة المتطلبات وجودة Backlog، وإعداد تقييمات الأولوية والمخاطر والاعتماديات.",
+              days: [
+                {
+                  id: "ai-agent-analysis-1",
+                  title: "Analyzing Customer and Product Signals",
+                  url: "https://amplitude.com/docs",
+                  note: "يستقبل Analysis Agent مخرجات Research Agent، ويربطها بمؤشرات Product Analytics المتاحة مثل Activation وRetention وConversion وFeature Adoption. يفرق بين Customer Opinions والـ Behavioral Data، ويحدد أين تتفق الأدلة وأين تختلف.",
+                },
+                {
+                  id: "ai-agent-analysis-2",
+                  title: "Evaluating Feature Opportunities",
+                  url: "https://www.productplan.com/glossary/rice-scoring-model/",
+                  note: "يقارن المبادرات باستخدام RICE أو Value vs. Effort وفق البيانات المتاحة، ويحدد الافتراضات والـ Missing Information والاعتماديات والمخاطر. يقدم أكثر من سيناريو للأولوية عند اختلاف تقديرات Impact أو Effort بدل إظهار Score واحد باعتباره حقيقة مؤكدة.",
+                },
+                {
+                  id: "ai-agent-analysis-3",
+                  title: "Reviewing Backlog and Requirements Quality",
+                  url: "https://www.atlassian.com/agile/project-management/user-stories",
+                  note: "يفحص User Stories وAcceptance Criteria ويحدد الغموض والسيناريوهات الناقصة والـ Duplicate Requirements والـ Dependencies. يجهز قائمة بالتعديلات المقترحة ويرسلها إلى Execution Agent بعد تحديد ما يحتاج إلى موافقة Product Owner.",
+                },
+                {
+                  id: "ai-agent-analysis-4",
+                  title: "Preparing Product Decision Recommendations",
+                  url: "https://www.atlassian.com/agile/product-management",
+                  note: "يحول نتائج البحث والتحليل إلى Decision Brief يتضمن Problem Statement وEvidence وOptions وTrade-offs وRisks وExpected Outcomes. يوضح مستوى الثقة في كل استنتاج ويترك اختيار القرار النهائي للـ Product Owner.",
+                },
+              ],
+            },
+
+            /* -----------------------------------------------
+             * EXECUTION AGENT
+             * --------------------------------------------- */
+
+            executionAgent: {
+              title: "Product Execution Agent",
+              description:
+                "مسؤول عن تنفيذ الإجراءات التشغيلية المعتمدة داخل Jira وConfluence وأدوات العمل، وتحويل القرارات والمتطلبات الموافق عليها إلى Work Items ومستندات ومتابعات.",
+              days: [
+                {
+                  id: "ai-agent-execution-1",
+                  title: "Creating Approved Jira Work Items",
+                  url: "https://www.atlassian.com/software/jira",
+                  note: "يستقبل Execution Agent User Stories المعتمدة من Product Owner، وينشئ Jira Epics وStories وTasks بالحقول المتفق عليها، ويربط كل عنصر بالـ PRD أو Customer Feedback أو Decision Record الذي يفسر سبب إنشائه.",
+                },
+                {
+                  id: "ai-agent-execution-2",
+                  title: "Updating Product Documentation",
+                  url: "https://www.atlassian.com/software/confluence",
+                  note: "يحدث Execution Agent مستندات Confluence المعتمدة مثل PRDs وProduct Decisions وAcceptance Criteria وRelease Notes، مع الحفاظ على Version History والروابط بين المستندات وعناصر Jira.",
+                },
+                {
+                  id: "ai-agent-execution-3",
+                  title: "Managing Backlog Operational Tasks",
+                  url: "https://www.atlassian.com/software/rovo",
+                  note: "ينفذ الإجراءات المسموح بها مثل إضافة Labels وتحديث Descriptions وربط Dependencies وتجهيز عناصر Backlog للـ Refinement. لا يغير Priority أو Sprint Assignment أو Scope دون موافقة واضحة عندما تؤثر التغييرات على خطة الفريق.",
+                },
+                {
+                  id: "ai-agent-execution-4",
+                  title: "Preparing Release and Communication Materials",
+                  url: "https://n8n.io/",
+                  note: "يستخدم Execution Agent مع n8n وJira لإعداد Release Checklist وDraft Release Notes وStakeholder Updates، ثم يرسلها إلى مسار مراجعة وموافقة قبل النشر أو الإرسال.",
+                },
+              ],
+            },
+
+            /* -----------------------------------------------
+             * SUPERVISOR AGENT
+             * --------------------------------------------- */
+
+            supervisorAgent: {
+              title: "Product Ownership Supervisor Agent",
+              description:
+                "مسؤول عن تنسيق عمل الـ Agents ومراجعة جودة الأدلة والتحليلات والمخرجات التنفيذية، واكتشاف التعارضات والتأكد من أن الإجراءات تمت وفق قواعد Product Governance والصلاحيات المحددة.",
+              days: [
+                {
+                  id: "ai-agent-supervisor-1",
+                  title: "Coordinating Product Agents",
+                  url: "https://www.langchain.com/langgraph",
+                  note: "يستخدم LangGraph لتنسيق انتقال المهام بين Research Agent وAnalysis Agent وExecution Agent، بحيث لا يبدأ تنفيذ أي تغيير قبل وصول الأدلة والتحليل والموافقة المطلوبة. يحتفظ بحالة كل مهمة ويعيدها للمرحلة السابقة إذا كانت المدخلات غير مكتملة.",
+                },
+                {
+                  id: "ai-agent-supervisor-2",
+                  title: "Validating Research and Analysis Evidence",
+                  url: "https://www.langchain.com/langgraph",
+                  note: "يراجع Supervisor Agent مصادر Research Agent ويتأكد من أن Analysis Agent لم يحول افتراضات إلى حقائق أو يستخدم بيانات غير متاحة. يقارن الاستنتاجات بالأدلة ويطلب إعادة التحليل عند وجود تناقض أو نقص في المعلومات.",
+                },
+                {
+                  id: "ai-agent-supervisor-3",
+                  title: "Reviewing Backlog Changes Before Execution",
+                  url: "https://www.atlassian.com/software/jira",
+                  note: "يراجع التغييرات المقترحة على Jira Backlog ويتأكد من وجود User Story واضحة وAcceptance Criteria ومصدر للطلب وموافقة صاحب القرار. يوقف التغييرات التي تتجاوز صلاحيات النظام أو تتعارض مع Product Goals المعتمدة.",
+                },
+                {
+                  id: "ai-agent-supervisor-4",
+                  title: "Monitoring Product Workflow Execution",
+                  url: "https://n8n.io/",
+                  note: "يراقب حالة Workflows التي ينفذها Execution Agent، ويتحقق من نجاح إنشاء Tickets وتحديث المستندات وإرسال الإشعارات. يسجل الأخطاء والإجراءات المنفذة ويطلب تدخلًا بشريًا عند فشل عملية أو ظهور نتيجة غير متوقعة.",
+                },
+                {
+                  id: "ai-agent-supervisor-5",
+                  title: "Preparing Final Product Decision Review",
+                  url: "https://www.atlassian.com/software/rovo",
+                  note: "يجمع Supervisor Agent مخرجات جميع الـ Agents في تقرير نهائي يعرض المشكلة والأدلة والتحليل والتوصية والتغييرات المقترحة والمخاطر. يقدم التقرير للـ Product Owner لاتخاذ القرار واعتماد ما سيتم تنفيذه، ولا يمنح نفسه سلطة تغيير Product Strategy أو الموافقة على Release.",
+                },
+              ],
+            },
+          },
+        },
+      },
     },
 
     /* -------------------------------------------------------

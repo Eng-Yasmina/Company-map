@@ -358,188 +358,310 @@
      * الأدوات والمنصات التقنية
      * ----------------------------------------------------- */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "Jira",
-        url: "https://www.atlassian.com/software/jira",
-        note: "إدارة المتطلبات والمهام والـ User Stories ومتابعة تنفيذ المشروعات مع فرق التطوير.",
-      },
-      {
-        id: "tool-2",
-        title: "Confluence",
-        url: "https://www.atlassian.com/software/confluence",
-        note: "كتابة وتوثيق BRD وSRS والمتطلبات وسيناريوهات الاستخدام والوثائق التقنية.",
-      },
-      {
-        id: "tool-3",
-        title: "Microsoft Visio",
-        url: "https://www.microsoft.com/en-us/microsoft-365/visio/flowchart-software",
-        note: "رسم Flowcharts وProcess Diagrams وSystem Architecture Diagrams.",
-      },
-      {
-        id: "tool-4",
-        title: "Lucidchart",
-        url: "https://www.lucidchart.com/",
-        note: "إنشاء UML وERD وDFD ومخططات العمليات والأنظمة.",
-      },
-      {
-        id: "tool-5",
-        title: "Draw.io (diagrams.net)",
-        url: "https://www.drawio.com/",
-        note: "رسم مخططات الأنظمة والعمليات والعلاقات بين المكونات مجانًا.",
-      },
-      {
-        id: "tool-6",
-        title: "Visual Paradigm",
-        url: "https://www.visual-paradigm.com/",
-        note: "إنشاء UML Diagrams وBPMN وERD ونماذج تصميم الأنظمة.",
-      },
-      {
-        id: "tool-7",
-        title: "Enterprise Architect",
-        url: "https://sparxsystems.com/products/ea/",
-        note: "نمذجة الأنظمة والعمليات وإدارة المتطلبات والتصميم المعماري.",
-      },
-      {
-        id: "tool-8",
-        title: "Microsoft Excel",
-        url: "https://www.microsoft.com/en-us/microsoft-365/excel",
-        note: "تنظيم المتطلبات وإعداد Requirement Matrices وتحليل البيانات وتتبع المشكلات.",
-      },
-      {
-        id: "tool-9",
-        title: "Microsoft Word",
-        url: "https://www.microsoft.com/en-us/microsoft-365/word",
-        note: "إعداد مستندات BRD وSRS والتقارير ووثائق تحليل الأنظمة.",
-      },
-      {
-        id: "tool-10",
-        title: "Microsoft PowerPoint",
-        url: "https://www.microsoft.com/en-us/microsoft-365/powerpoint",
-        note: "عرض نتائج التحليل والحلول المقترحة والعمليات ومناقشتها مع أصحاب المصلحة.",
-      },
-      {
-        id: "tool-11",
-        title: "Postman",
-        url: "https://www.postman.com/",
-        note: "اختبار APIs وفهم Requests وResponses والتحقق من التكامل بين الأنظمة.",
-      },
-      {
-        id: "tool-12",
-        title: "Swagger / OpenAPI",
-        url: "https://swagger.io/",
-        note: "قراءة وتوثيق API Specifications وفهم Endpoints والبيانات المتبادلة.",
-      },
-      {
-        id: "tool-13",
-        title: "DBeaver",
-        url: "https://dbeaver.io/",
-        note: "الاتصال بقواعد البيانات وفحص الجداول والعلاقات وتنفيذ استعلامات SQL.",
-      },
-      {
-        id: "tool-14",
-        title: "MySQL Workbench",
-        url: "https://www.mysql.com/products/workbench/",
-        note: "تصميم قواعد البيانات وإنشاء ERD وإدارة قواعد بيانات MySQL.",
-      },
-      {
-        id: "tool-15",
-        title: "pgAdmin",
-        url: "https://www.pgadmin.org/",
-        note: "إدارة قواعد بيانات PostgreSQL وتنفيذ الاستعلامات وفحص البيانات.",
-      },
-      {
-        id: "tool-16",
-        title: "SQL Server Management Studio",
-        url: "https://learn.microsoft.com/en-us/ssms/",
-        note: "إدارة SQL Server وتحليل قواعد البيانات وتنفيذ استعلامات SQL.",
-      },
-      {
-        id: "tool-17",
-        title: "Figma",
-        url: "https://www.figma.com/",
-        note: "مراجعة تصميم واجهات المستخدم وتحليل User Flows والتعاون مع فرق UI/UX.",
-      },
-      {
-        id: "tool-18",
-        title: "Miro",
-        url: "https://miro.com/",
-        note: "تنظيم ورش العمل ورسم العمليات وتحليل الأفكار وتوثيق المتطلبات بصريًا.",
-      },
-      {
-        id: "tool-19",
-        title: "Balsamiq",
-        url: "https://balsamiq.com/",
-        note: "إنشاء Wireframes أولية لتوضيح وظائف الشاشات وتدفقات المستخدم.",
-      },
-      {
-        id: "tool-20",
-        title: "Bizagi Modeler",
-        url: "https://www.bizagi.com/en/platform/modeler",
-        note: "رسم وتوثيق Business Process Models باستخدام BPMN.",
-      },
-      {
-        id: "tool-21",
-        title: "IBM Blueworks Live",
-        url: "https://www.ibm.com/products/blueworkslive",
-        note: "تحليل وتوثيق عمليات الأعمال والتعاون في تصميم وتحسين الإجراءات.",
-      },
-      {
-        id: "tool-22",
-        title: "Notion",
-        url: "https://www.notion.com/",
-        note: "تنظيم ملاحظات الاجتماعات والمتطلبات والمهام والوثائق الخاصة بالمشروعات.",
-      },
-      {
-        id: "tool-23",
-        title: "Google Sheets",
-        url: "https://sheets.google.com/",
-        note: "مشاركة جداول المتطلبات ومتابعة التعديلات والتعاون مع فرق العمل.",
-      },
-      {
-        id: "tool-24",
-        title: "GitHub",
-        url: "https://github.com/",
-        note: "مراجعة المستودعات والوثائق التقنية ومتابعة التغييرات والتعاون مع المطورين.",
-      },
-      {
-        id: "tool-25",
-        title: "Microsoft Azure DevOps",
-        url: "https://azure.microsoft.com/en-us/products/devops",
-        note: "إدارة المتطلبات والـ Backlogs والـ Work Items ومتابعة دورة تطوير البرمجيات.",
-      },
-      {
-        id: "tool-26",
-        title: "Enterprise Architect Sparx",
-        url: "https://sparxsystems.com/",
-        note: "إدارة النماذج المعمارية ومخططات UML والربط بين المتطلبات ومكونات النظام.",
-      },
-      {
-        id: "tool-27",
-        title: "Google Sheets Data Analysis",
-        url: "https://workspace.google.com/products/sheets/",
-        note: "تحليل البيانات وتنظيمها وإعداد تقارير المتطلبات ومتابعة مؤشرات المشروع.",
-      },
-      {
-        id: "tool-28",
-        title: "PlantUML",
-        url: "https://plantuml.com/",
-        note: "إنشاء UML Diagrams باستخدام النصوص والأكواد ومشاركتها مع فرق التطوير.",
-      },
-      {
-        id: "tool-29",
-        title: "Mermaid",
-        url: "https://mermaid.js.org/",
-        note: "إنشاء Flowcharts وSequence Diagrams وERD ومخططات العمليات باستخدام النصوص.",
-      },
-      {
-        id: "tool-30",
-        title: "Google Forms",
-        url: "https://forms.google.com/",
-        note: "جمع متطلبات المستخدمين وآرائهم وإجراء الاستبيانات الأولية أثناء مرحلة التحليل.",
-      },
-    ],
+    tools: {
+      beforeSoftware: [
+        {
+          id: "before-1",
+          title: "Paper Requirement Documents",
+          year: 1900,
+          url: "",
+          note: "قبل ظهور برامج إدارة المتطلبات، كان محللو الأنظمة يوثقون احتياجات العمل يدويًا في دفاتر ومستندات ورقية، مع تسجيل المشكلات والحلول المقترحة وملاحظات أصحاب المصلحة.",
+        },
+        {
+          id: "before-2",
+          title: "Hand-Drawn Flowcharts",
+          year: 1920,
+          url: "",
+          note: "رسم خطوات العمل وتدفق المعلومات يدويًا باستخدام الورق والأقلام لتوضيح العمليات وتسلسل القرارات ونقاط التعطّل.",
+        },
+        {
+          id: "before-3",
+          title: "Index Cards and Requirement Boards",
+          year: 1960,
+          url: "",
+          note: "استخدام البطاقات واللوحات الورقية لتنظيم المتطلبات وتصنيف المهام وترتيب الأولويات ومتابعة حالة العمل أثناء الاجتماعات.",
+        },
+        {
+          id: "before-4",
+          title: "Whiteboards and Sticky Notes",
+          year: 1970,
+          url: "",
+          note: "استخدام السبورات والملاحظات اللاصقة في جلسات تحليل الأعمال وورش العمل لرسم العمليات وتجميع الأفكار وتحديد العلاقات بين المتطلبات.",
+        },
+      ],
+
+      beforeAI: [
+        {
+          id: "software-1",
+          title: "Microsoft Word",
+          year: 1983,
+          url: "https://www.microsoft.com/en-us/microsoft-365/word",
+          note: "إعداد مستندات BRD وSRS والتقارير ووثائق تحليل الأنظمة وتوثيق متطلبات أصحاب المصلحة.",
+        },
+        {
+          id: "software-2",
+          title: "Microsoft Excel",
+          year: 1985,
+          url: "https://www.microsoft.com/en-us/microsoft-365/excel",
+          note: "تنظيم المتطلبات وإعداد Requirement Matrices وتحليل البيانات وتتبع المشكلات ومقارنة الحلول.",
+        },
+        {
+          id: "software-3",
+          title: "Microsoft PowerPoint",
+          year: 1987,
+          url: "https://www.microsoft.com/en-us/microsoft-365/powerpoint",
+          note: "عرض نتائج التحليل والحلول المقترحة والعمليات على أصحاب المصلحة وفرق الإدارة والتطوير.",
+        },
+        {
+          id: "software-4",
+          title: "Microsoft Visio",
+          year: 1992,
+          url: "https://www.microsoft.com/en-us/microsoft-365/visio/flowchart-software",
+          note: "رسم Flowcharts وProcess Diagrams وSystem Architecture Diagrams لتوضيح طريقة عمل الأنظمة والعمليات.",
+        },
+        {
+          id: "software-5",
+          title: "Microsoft SQL Server Management Studio",
+          year: 1997,
+          url: "https://learn.microsoft.com/en-us/ssms/",
+          note: "إدارة قواعد بيانات SQL Server وفحص الجداول والعلاقات وتنفيذ استعلامات SQL للتحقق من البيانات.",
+        },
+        {
+          id: "software-6",
+          title: "MySQL Workbench",
+          year: 2000,
+          url: "https://www.mysql.com/products/workbench/",
+          note: "تصميم قواعد البيانات وإنشاء ERD وإدارة قواعد بيانات MySQL وفهم العلاقات بين الكيانات.",
+        },
+        {
+          id: "software-7",
+          title: "Enterprise Architect",
+          year: 2000,
+          url: "https://sparxsystems.com/products/ea/",
+          note: "نمذجة الأنظمة والعمليات باستخدام UML وإدارة المتطلبات وربطها بمكونات النظام والتصميم المعماري.",
+        },
+        {
+          id: "software-8",
+          title: "Postman",
+          year: 2012,
+          url: "https://www.postman.com/",
+          note: "اختبار APIs وفهم Requests وResponses والتحقق من البيانات المتبادلة والتكامل بين الأنظمة.",
+        },
+        {
+          id: "software-9",
+          title: "Lucidchart",
+          year: 2010,
+          url: "https://www.lucidchart.com/",
+          note: "إنشاء UML وERD وDFD ومخططات العمليات والأنظمة والتعاون مع فرق العمل في مراجعة التصميم.",
+        },
+        {
+          id: "software-10",
+          title: "Jira",
+          year: 2002,
+          url: "https://www.atlassian.com/software/jira",
+          note: "إدارة المتطلبات والمهام والـ User Stories والـ Backlogs ومتابعة تنفيذ المشروعات مع فرق التطوير.",
+        },
+        {
+          id: "software-11",
+          title: "Confluence",
+          year: 2004,
+          url: "https://www.atlassian.com/software/confluence",
+          note: "كتابة وتوثيق BRD وSRS والمتطلبات وسيناريوهات الاستخدام والقرارات التقنية ومشاركة المعرفة بين الفرق.",
+        },
+        {
+          id: "software-12",
+          title: "GitHub",
+          year: 2008,
+          url: "https://github.com/",
+          note: "مراجعة مستودعات الأكواد والوثائق التقنية ومتابعة التغييرات وفهم طريقة تنفيذ المتطلبات بالتعاون مع المطورين.",
+        },
+        {
+          id: "software-13",
+          title: "Google Sheets",
+          year: 2006,
+          url: "https://sheets.google.com/",
+          note: "مشاركة جداول المتطلبات ومتابعة التعديلات والتعاون المباشر مع فرق العمل وإعداد تقارير المشروع.",
+        },
+        {
+          id: "software-14",
+          title: "Draw.io (diagrams.net)",
+          year: 2011,
+          url: "https://www.drawio.com/",
+          note: "رسم مخططات الأنظمة والعمليات والعلاقات بين المكونات باستخدام أداة مرنة ومجانية.",
+        },
+        {
+          id: "software-15",
+          title: "Bizagi Modeler",
+          year: 2007,
+          url: "https://www.bizagi.com/en/platform/modeler",
+          note: "رسم وتوثيق Business Process Models باستخدام BPMN وتحليل خطوات العمليات وتحديد فرص التحسين.",
+        },
+        {
+          id: "software-16",
+          title: "DBeaver",
+          year: 2010,
+          url: "https://dbeaver.io/",
+          note: "الاتصال بقواعد بيانات متعددة وفحص الجداول والعلاقات وتنفيذ استعلامات SQL وتحليل البيانات.",
+        },
+        {
+          id: "software-17",
+          title: "pgAdmin",
+          year: 1998,
+          url: "https://www.pgadmin.org/",
+          note: "إدارة قواعد بيانات PostgreSQL وتنفيذ الاستعلامات وفحص البيانات والجداول والعلاقات.",
+        },
+        {
+          id: "software-18",
+          title: "Balsamiq",
+          year: 2008,
+          url: "https://balsamiq.com/",
+          note: "إنشاء Wireframes أولية لتوضيح وظائف الشاشات وتدفقات المستخدم قبل بدء تصميم الواجهات النهائية.",
+        },
+        {
+          id: "software-19",
+          title: "PlantUML",
+          year: 2009,
+          url: "https://plantuml.com/",
+          note: "إنشاء UML Diagrams باستخدام النصوص والأكواد، مثل Use Case وSequence وClass Diagrams.",
+        },
+        {
+          id: "software-20",
+          title: "Google Forms",
+          year: 2008,
+          url: "https://forms.google.com/",
+          note: "جمع متطلبات المستخدمين وآرائهم وإجراء الاستبيانات الأولية أثناء مرحلة تحليل الأعمال.",
+        },
+        {
+          id: "software-21",
+          title: "Microsoft Azure DevOps",
+          year: 2018,
+          url: "https://azure.microsoft.com/en-us/products/devops",
+          note: "إدارة المتطلبات والـ Backlogs والـ Work Items ومتابعة دورة تطوير البرمجيات والتعاون مع فرق التطوير.",
+        },
+        {
+          id: "software-22",
+          title: "Miro",
+          year: 2011,
+          url: "https://miro.com/",
+          note: "تنظيم ورش العمل ورسم العمليات وتحليل الأفكار وتوثيق المتطلبات بصريًا والتعاون مع أصحاب المصلحة.",
+        },
+        {
+          id: "software-23",
+          title: "Visual Paradigm",
+          year: 2002,
+          url: "https://www.visual-paradigm.com/",
+          note: "إنشاء UML Diagrams وBPMN وERD ونماذج تصميم الأنظمة وتوثيق العلاقات بين مكوناتها.",
+        },
+        {
+          id: "software-24",
+          title: "IBM Blueworks Live",
+          year: 2010,
+          url: "https://www.ibm.com/products/blueworkslive",
+          note: "تحليل وتوثيق عمليات الأعمال والتعاون في تصميم الإجراءات وتحسينها ومشاركة نماذج العمليات.",
+        },
+        {
+          id: "software-25",
+          title: "Notion",
+          year: 2016,
+          url: "https://www.notion.com/",
+          note: "تنظيم ملاحظات الاجتماعات والمتطلبات والمهام والوثائق الخاصة بالمشروعات في مساحة عمل مشتركة.",
+        },
+        {
+          id: "software-26",
+          title: "Swagger / OpenAPI",
+          year: 2011,
+          url: "https://swagger.io/",
+          note: "قراءة وتوثيق API Specifications وفهم Endpoints وParameters وRequests وResponses والبيانات المتبادلة بين الأنظمة.",
+        },
+        {
+          id: "software-27",
+          title: "Figma",
+          year: 2016,
+          url: "https://www.figma.com/",
+          note: "مراجعة تصميم واجهات المستخدم وتحليل User Flows وفهم تفاعلات الشاشات والتعاون مع فرق UI/UX.",
+        },
+        {
+          id: "software-28",
+          title: "Mermaid",
+          year: 2019,
+          url: "https://mermaid.js.org/",
+          note: "إنشاء Flowcharts وSequence Diagrams وERD ومخططات العمليات باستخدام نصوص قابلة للتعديل داخل الوثائق ومستودعات الأكواد.",
+        },
+      ],
+
+      ai: [
+        {
+          id: "ai-1",
+          title: "GitHub Copilot",
+          year: 2021,
+          url: "https://github.com/features/copilot",
+          note: "مساعدة محلل الأنظمة في فهم الأكواد الموجودة واقتراح أمثلة SQL وAPI Requests وشرح المنطق البرمجي أثناء التعاون مع المطورين.",
+        },
+        {
+          id: "ai-2",
+          title: "ChatGPT",
+          year: 2022,
+          url: "https://chatgpt.com/",
+          note: "تحليل متطلبات أصحاب المصلحة وتحويلها إلى User Stories وAcceptance Criteria، وتلخيص الاجتماعات، واكتشاف الغموض والتعارض بين المتطلبات، واقتراح سيناريوهات الاستخدام.",
+        },
+        {
+          id: "ai-3",
+          title: "Claude",
+          year: 2023,
+          url: "https://claude.ai/",
+          note: "تحليل مستندات BRD وSRS الطويلة، ومراجعة المتطلبات، واكتشاف التناقضات والثغرات، وصياغة وثائق تحليل الأنظمة وسيناريوهات الاختبار.",
+        },
+        {
+          id: "ai-4",
+          title: "Gemini",
+          year: 2023,
+          url: "https://gemini.google.com/",
+          note: "تحليل المستندات والمعلومات، وتلخيص اجتماعات العمل، ومقارنة المتطلبات، والمساعدة في إعداد التقارير وسيناريوهات استخدام النظام.",
+        },
+        {
+          id: "ai-5",
+          title: "Microsoft 365 Copilot",
+          year: 2023,
+          url: "https://www.microsoft.com/en-us/microsoft-365/copilot",
+          note: "تحويل ملاحظات الاجتماعات إلى مستندات ومتطلبات منظمة، وتلخيص المعلومات داخل Word وExcel وPowerPoint، وإعداد عروض نتائج التحليل.",
+        },
+        {
+          id: "ai-6",
+          title: "Miro AI",
+          year: 2023,
+          url: "https://miro.com/ai/",
+          note: "تلخيص مخرجات ورش العمل، وتجميع الملاحظات المتشابهة، وتحويل الأفكار إلى مخططات وتنظيم جلسات تحليل المتطلبات بصريًا.",
+        },
+        {
+          id: "ai-7",
+          title: "Notion AI",
+          year: 2023,
+          url: "https://www.notion.com/product/ai",
+          note: "تلخيص ملاحظات الاجتماعات والوثائق، واستخراج المهام والقرارات، وتحسين صياغة المتطلبات والبحث داخل مساحة معرفة المشروع.",
+        },
+        {
+          id: "ai-8",
+          title: "Atlassian Intelligence",
+          year: 2023,
+          url: "https://www.atlassian.com/platform/artificial-intelligence",
+          note: "المساعدة في صياغة أو تحسين أو تلخيص محتوى Jira وConfluence، وتحويل المعلومات إلى مهام ووثائق أكثر وضوحًا.",
+        },
+        {
+          id: "ai-9",
+          title: "Lucid AI",
+          year: 2024,
+          url: "https://lucid.co/ai",
+          note: "تسريع إنشاء المخططات من الأوصاف النصية، وتنظيم الأفكار والعمليات بصريًا، والمساعدة في تحويل المتطلبات إلى Diagrams قابلة للمراجعة.",
+        },
+        {
+          id: "ai-10",
+          title: "Atlassian Rovo",
+          year: 2025,
+          url: "https://www.atlassian.com/software/rovo",
+          note: "البحث الذكي داخل معرفة المؤسسة ومشروعات Jira وConfluence، وتلخيص المهام، واقتراح تقسيم المتطلبات إلى مهام فرعية، وإنشاء محتوى وأتمتة إجراءات العمل باستخدام سياق المشروع.",
+        },
+      ],
+    },
 
     /* -------------------------------------------------------
      * PRACTICE
@@ -1096,6 +1218,451 @@
           note: "تحديد أولويات التحليل والمشروعات والتسليمات ومتابعة تقدم العمل والتنسيق بين الفرق وأصحاب المصلحة.",
         },
       ],
+
+      aiAssisted: {
+        research: {
+          title: "AI-Assisted System Research",
+          description:
+            "استخدام أدوات AI للبحث وفهم الأنظمة والعمليات والتقنيات وجمع المعلومات اللازمة لتحليل متطلبات النظام.",
+          days: [
+            {
+              id: "ai-research-1",
+              title: "Research Business and System Requirements",
+              url: "https://chatgpt.com/",
+              note: "يستخدم ChatGPT أو Claude للبحث عن أفضل الممارسات المتعلقة بالنظام المطلوب، وفهم طبيعة العمليات التجارية والوظائف المتوقعة. يدرس أمثلة مشابهة ويجمع الأسئلة التي يجب طرحها على أصحاب المصلحة، مع التحقق من المعلومات وعدم اعتبار الاقتراحات بديلًا عن متطلبات العميل.",
+            },
+            {
+              id: "ai-research-2",
+              title: "Research Existing System Capabilities",
+              url: "https://www.perplexity.ai/",
+              note: "يستخدم Perplexity للبحث عن الأنظمة والمنصات المستخدمة في نفس المجال، وفهم الوظائف المتاحة وطرق التكامل والقيود المعروفة. يقارن الحلول الجاهزة بالاحتياجات المطلوبة، ويجمع روابط الوثائق الرسمية التي تساعد في تقييم مدى ملاءمتها.",
+            },
+            {
+              id: "ai-research-3",
+              title: "Research Business Process Standards",
+              url: "https://www.omg.org/bpmn/",
+              note: "يستخدم Claude أو ChatGPT لفهم كيفية تمثيل العمليات باستخدام BPMN، والبحث عن الأنماط المناسبة لتوثيق Approval Workflows وBusiness Rules وException Paths. يراجع النماذج وفقًا لمعيار BPMN حتى تكون مفهومة وقابلة للمراجعة من Business Stakeholders والفريق التقني.",
+            },
+            {
+              id: "ai-research-4",
+              title: "Research API and System Integration Options",
+              url: "https://www.postman.com/",
+              note: "يستخدم AI للبحث عن طرق التكامل بين النظام والأنظمة الخارجية، مثل REST APIs وWebhooks وMessaging وOAuth. يراجع Postman Collections والوثائق المتاحة ويقارن طرق تبادل البيانات وآليات المصادقة ومعالجة الأخطاء.",
+            },
+            {
+              id: "ai-research-5",
+              title: "Research Database and Data Modeling Concepts",
+              url: "https://www.postgresql.org/docs/",
+              note: "يستخدم ChatGPT أو Claude للبحث عن طرق تنظيم البيانات والعلاقات بين Entities وقواعد Validation وData Integrity. يدرس Normalization وIndexing وData Types، ويراجع التوصيات مقابل طبيعة البيانات والاستعلامات التي يحتاجها النظام.",
+            },
+            {
+              id: "ai-research-6",
+              title: "Research Software Requirements Standards",
+              url: "https://www.iso.org/standard/72089.html",
+              note: "يستخدم AI لفهم مبادئ هندسة المتطلبات وفق ISO/IEC/IEEE 29148، والبحث عن طرق كتابة Requirements واضحة وقابلة للاختبار والتتبع. يستخرج معايير الجودة مثل Completeness وConsistency وVerifiability ويستخدمها عند مراجعة مستندات المشروع.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "AI-Assisted System Analysis",
+          description:
+            "استخدام AI لتحليل المتطلبات وسيناريوهات المستخدمين والعمليات والبيانات والاعتماديات واكتشاف الغموض والتعارضات.",
+          days: [
+            {
+              id: "ai-analysis-1",
+              title: "Analyze Business Requirements",
+              url: "https://chatgpt.com/",
+              note: "يستخدم ChatGPT أو Claude لتحليل BRD وMeeting Notes وUser Requests، واستخراج Functional Requirements وNon-Functional Requirements وBusiness Rules. يحدد المتطلبات الناقصة والمتعارضة، ويجهز أسئلة توضيحية قبل تحويلها إلى System Specifications.",
+            },
+            {
+              id: "ai-analysis-2",
+              title: "Analyze User Stories and Acceptance Criteria",
+              url: "https://www.atlassian.com/agile/product-management/requirements",
+              note: "يستخدم AI لمراجعة User Stories والتأكد من وضوح Actor وGoal وBusiness Value، ثم يفحص Acceptance Criteria بحثًا عن السيناريوهات الناقصة وحالات Edge Cases. يقترح معايير قابلة للاختبار، ويراجعها مع Product Owner وQA Engineer قبل اعتمادها.",
+            },
+            {
+              id: "ai-analysis-3",
+              title: "Analyze Existing System Documentation",
+              url: "https://docs.anthropic.com/en/docs/claude-code/overview",
+              note: "يستخدم Claude Code أو أدوات تحليل المستندات لفحص ملفات SRS وAPI Specifications وDatabase Documentation وArchitecture Diagrams. يستخرج المكونات والوظائف والاعتماديات والقيود الحالية، ويقارنها بالمتطلبات الجديدة لتحديد الفجوات.",
+            },
+            {
+              id: "ai-analysis-4",
+              title: "Analyze Business Process Workflows",
+              url: "https://www.camunda.com/",
+              note: "يستخدم ChatGPT لتحليل خطوات العمليات الحالية وتحديد Actors وInputs وOutputs وDecision Points وException Paths. يساعد في اكتشاف الخطوات المكررة والاعتمادات اليدوية ونقاط التأخير، ثم يقارن Current State مع Proposed Future State.",
+            },
+            {
+              id: "ai-analysis-5",
+              title: "Analyze Database Structure and Relationships",
+              url: "https://dbdiagram.io/",
+              note: "يستخدم AI لفهم SQL Schemas وERD وتحليل العلاقات بين الجداول والكيانات. يكتشف الحقول المكررة والعلاقات غير الواضحة ومشكلات Referential Integrity، ويقارن تصميم البيانات بمتطلبات النظام وسيناريوهات الاستخدام.",
+            },
+            {
+              id: "ai-analysis-6",
+              title: "Analyze API Requests and Responses",
+              url: "https://www.postman.com/",
+              note: "يستخدم Postman مع AI Features المتاحة لتحليل API Requests وResponses ومراجعة JSON Payloads وStatus Codes وAuthentication. يقارن سلوك الـ API مع Business Requirements وOpenAPI Specifications، ويحدد حالات عدم التوافق والبيانات الناقصة.",
+            },
+            {
+              id: "ai-analysis-7",
+              title: "Perform Requirements Gap Analysis",
+              url: "https://chatgpt.com/",
+              note: "يقدم إلى ChatGPT قائمة المتطلبات الحالية والوظائف المتاحة في النظام، ويطلب مقارنة منظمة لتحديد Missing Requirements وUnsupported Scenarios وFunctional Gaps. يربط كل فجوة بتأثيرها على المستخدم والعملية التجارية، ثم يتحقق منها مع أصحاب المصلحة.",
+            },
+            {
+              id: "ai-analysis-8",
+              title: "Analyze Change Request Impact",
+              url: "https://www.atlassian.com/software/jira",
+              note: "يستخدم AI لتحليل Change Requests وتحديد المتطلبات والـ User Stories والـ APIs وقواعد البيانات والاختبارات التي قد تتأثر بالتغيير. يجهز Impact Analysis يوضح Scope وDependencies وRisks وEstimated Effort بالتعاون مع الفرق المسؤولة.",
+            },
+          ],
+        },
+
+        production: {
+          title: "AI-Assisted System Analysis Production",
+          description:
+            "استخدام AI لإنتاج مستندات التحليل ومخططات النظام وقواعد الأعمال ومواصفات التكامل والتقارير القابلة للتسليم.",
+          days: [
+            {
+              id: "ai-production-1",
+              title: "Generate Software Requirements Specification",
+              url: "https://chatgpt.com/",
+              note: "يستخدم ChatGPT أو Claude لتحويل Business Requirements وMeeting Notes إلى مسودة SRS منظمة تشمل System Overview وFunctional Requirements وNon-Functional Requirements وConstraints وAssumptions. يراجع كل Requirement للتأكد من وضوحها وقابليتها للتنفيذ والاختبار قبل اعتماد المستند.",
+            },
+            {
+              id: "ai-production-2",
+              title: "Create User Stories and Acceptance Criteria",
+              url: "https://www.atlassian.com/agile/project-management/user-stories",
+              note: "يستخدم AI لتحويل احتياجات المستخدمين إلى User Stories بصيغة As a User وI Want وSo That، ثم ينشئ Acceptance Criteria باستخدام Given-When-Then. يضيف Positive وNegative Scenarios وEdge Cases، ويراجعها مع Product Owner وQA.",
+            },
+            {
+              id: "ai-production-3",
+              title: "Generate UML Diagrams",
+              url: "https://plantuml.com/",
+              note: "يستخدم ChatGPT أو Claude لإنشاء PlantUML Code لمخططات Use Case وSequence وActivity وClass Diagrams بناءً على متطلبات النظام. يراجع Actors والرسائل والعلاقات وتسلسل الخطوات ويتأكد من تطابق المخططات مع السيناريوهات الفعلية.",
+            },
+            {
+              id: "ai-production-4",
+              title: "Create BPMN Process Models",
+              url: "https://bpmn.io/",
+              note: "يستخدم AI لتحويل وصف العمليات إلى BPMN Models توضح Events وTasks وGateways وSwimlanes. ينشئ مسودة للـ Workflow باستخدام bpmn.io أو Camunda Modeler، ثم يراجع مسارات الموافقة والاستثناءات ونقاط تسليم المهام بين الإدارات.",
+            },
+            {
+              id: "ai-production-5",
+              title: "Generate Entity Relationship Diagrams",
+              url: "https://dbdiagram.io/",
+              note: "يستخدم ChatGPT لتحويل متطلبات البيانات إلى DBML أو SQL Schema يمكن استخدامه في dbdiagram.io لإنشاء ERD. يحدد Entities وAttributes وPrimary Keys وForeign Keys وRelationships، ثم يراجع النموذج مع Database Developer.",
+            },
+            {
+              id: "ai-production-6",
+              title: "Prepare API Specifications",
+              url: "https://swagger.io/specification/",
+              note: "يستخدم AI لإنشاء مسودة OpenAPI Specification بناءً على System Requirements وIntegration Scenarios. يحدد Endpoints وHTTP Methods وRequest وResponse Schemas وAuthentication وError Responses، ثم يتحقق من صحة الملف باستخدام Swagger Editor.",
+            },
+            {
+              id: "ai-production-7",
+              title: "Create Requirements Traceability Matrix",
+              url: "https://www.atlassian.com/software/jira",
+              note: "يستخدم ChatGPT أو Claude لإنشاء Requirements Traceability Matrix تربط كل Requirement بمصدرها وUser Story والتصميم والـ Development Task وTest Case. يراجع الروابط مع Jira وTest Management Records حتى يمكن تتبع المتطلب من مرحلة التحليل حتى الاختبار.",
+            },
+            {
+              id: "ai-production-8",
+              title: "Prepare System Analysis Reports",
+              url: "https://www.microsoft.com/en-us/microsoft-365/word",
+              note: "يستخدم AI لتجميع نتائج التحليل والاجتماعات ومراجعة المتطلبات والمخاطر في System Analysis Report. يتضمن التقرير Current State وProposed Changes وOpen Questions وDependencies وRecommendations، ثم يراجعه قبل مشاركته مع الإدارة والفريق التقني.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "AI-Assisted System Analysis Automation",
+          description:
+            "أتمتة جمع المتطلبات وتحديث مستندات التحليل وتتبع التغييرات ومراجعة التكاملات باستخدام AI وWorkflow Automation.",
+          days: [
+            {
+              id: "ai-automation-1",
+              title: "Automate Meeting Notes and Requirement Extraction",
+              url: "https://fireflies.ai/",
+              note: "يستخدم Fireflies.ai لتسجيل وتلخيص الاجتماعات المصرح بها واستخراج القرارات والأسئلة والـ Action Items. يمرر الملخص إلى نموذج AI أو n8n لتحويل النقاط إلى مسودات Requirements، ثم يراجعها المحلل مع المشاركين قبل إضافتها إلى المشروع.",
+            },
+            {
+              id: "ai-automation-2",
+              title: "Automate Requirements Workflow",
+              url: "https://n8n.io/",
+              note: "يستخدم n8n لربط نماذج استقبال الطلبات مع Jira أو Confluence ونموذج AI. عند وصول Requirement جديدة، يتم تصنيفها واستخراج المعلومات الأساسية وتحديد الحقول الناقصة، ثم إرسالها إلى System Analyst للمراجعة قبل إنشاء Issue رسمية.",
+            },
+            {
+              id: "ai-automation-3",
+              title: "Automate Requirements Documentation",
+              url: "https://www.atlassian.com/software/confluence",
+              note: "يربط n8n أو GitHub Actions بمستندات المشروع وأدوات AI لمراجعة التغييرات في Requirements وUser Stories. ينشئ ملخصًا للتغييرات ويقترح تحديث الأقسام المتأثرة في SRS وSystem Documentation، مع مراجعة بشرية قبل نشر النسخة الجديدة.",
+            },
+            {
+              id: "ai-automation-4",
+              title: "Automate API Specification Validation",
+              url: "https://www.speakeasy.com/",
+              note: "يستخدم أدوات OpenAPI Validation وSpeakeasy ضمن CI/CD لفحص API Specifications واكتشاف أخطاء Schema والتغييرات غير المتوافقة. يستخدم AI للمساعدة في شرح Breaking Changes وتحديد الأنظمة المستهلكة للـ API التي قد تتأثر.",
+            },
+            {
+              id: "ai-automation-5",
+              title: "Automate Requirements Traceability",
+              url: "https://www.atlassian.com/software/jira",
+              note: "يستخدم Jira Automation مع n8n لمتابعة انتقال المتطلبات بين Backlog وDevelopment وTesting. يساعد AI في اكتشاف المتطلبات التي لا ترتبط بحالات اختبار أو مهام تنفيذ، ويرسل تنبيهات عند وجود روابط ناقصة أو تغييرات غير موثقة.",
+            },
+            {
+              id: "ai-automation-6",
+              title: "Automate System Analysis Knowledge Search",
+              url: "https://www.langchain.com/",
+              note: "يستخدم LangChain لبناء RAG Workflow يسترجع المعلومات من SRS وBRD وADRs وAPI Documentation وMeeting Records. يسمح للفريق بطرح أسئلة عن سلوك النظام والقرارات السابقة مع إظهار المستندات والمقاطع التي استندت إليها الإجابة.",
+            },
+            {
+              id: "ai-automation-7",
+              title: "Automate Analysis Status Reporting",
+              url: "https://www.atlassian.com/software/jira",
+              note: "يربط Jira مع n8n وأداة AI لجمع حالة Requirements وOpen Questions وChange Requests وBlocked Items. ينشئ تقريرًا دوريًا يوضح تقدم التحليل والعناصر المتأخرة والمخاطر والقرارات المطلوبة من أصحاب المصلحة.",
+            },
+          ],
+        },
+
+        appBuilder: {
+          title: "AI System Analysis & Prototyping Builders",
+          description:
+            "استخدام AI App Builders وModeling Tools لتحويل نتائج التحليل إلى نماذج تفاعلية وواجهات أولية وقواعد بيانات وWorkflows يمكن اختبارها مع المستخدمين قبل التطوير الكامل.",
+          days: [
+            {
+              id: "ai-builder-1",
+              title: "Build Interactive UI Prototypes",
+              url: "https://lovable.dev/",
+              note: "يستخدم Lovable لتحويل User Stories وRequirements إلى واجهات تفاعلية أولية مثل Login Screens وDashboards وForms وManagement Pages. يختبر User Flows مع المستخدمين ويجمع ملاحظاتهم قبل تسليم UI Specifications إلى فريق التصميم والتطوير.",
+            },
+            {
+              id: "ai-builder-2",
+              title: "Build Application Prototypes with Replit Agent",
+              url: "https://replit.com/ai",
+              note: "يستخدم Replit Agent لبناء نموذج أولي لتطبيق يعكس العمليات والوظائف المطلوبة، مثل تسجيل الطلبات وإدارة المستخدمين ومتابعة الموافقات. يختبر السيناريوهات الرئيسية والـ Edge Cases، ويقارن سلوك التطبيق مع Acceptance Criteria.",
+            },
+            {
+              id: "ai-builder-3",
+              title: "Build UI Variations with v0",
+              url: "https://v0.app/",
+              note: "يستخدم v0 لإنشاء واجهات أولية بناءً على وصف نصي أو صور مرجعية، مثل Admin Dashboards وSearch Interfaces وData Tables. يقارن البدائل مع User Requirements ويحدد عناصر الواجهة والحالات المختلفة التي يجب توثيقها للمطورين.",
+            },
+            {
+              id: "ai-builder-4",
+              title: "Build Business Process Prototypes",
+              url: "https://www.camunda.com/",
+              note: "يستخدم Camunda Modeler لإنشاء BPMN Models قابلة للتنفيذ أو المحاكاة حسب المنصة والإعدادات المتاحة. يحول Business Rules وApproval Steps إلى Process Model، ويختبر مسارات الموافقة والرفض والتصعيد والاستثناءات مع أصحاب المصلحة.",
+            },
+            {
+              id: "ai-builder-5",
+              title: "Build Database Prototypes",
+              url: "https://supabase.com/",
+              note: "يستخدم Supabase مع AI Coding Tools لإنشاء Database Prototype واختبار العلاقات بين البيانات وAuthentication وCRUD Operations. يقارن Schema مع ERD والمتطلبات، ويتحقق من Constraints وRow Level Security قبل اعتبار النموذج صالحًا للاستخدام.",
+            },
+            {
+              id: "ai-builder-6",
+              title: "Build Workflow Automation Prototypes",
+              url: "https://n8n.io/",
+              note: "يستخدم n8n لبناء Prototype للعمليات التي تحتاج إلى ربط عدة أنظمة، مثل استقبال طلب من Form ثم التحقق من البيانات وإرسال Notification وتحديث CRM. يختبر Success Paths وFailure Paths وRetry Behavior ويحدد متطلبات التكامل النهائية.",
+            },
+            {
+              id: "ai-builder-7",
+              title: "Build API Prototypes",
+              url: "https://www.postman.com/",
+              note: "يستخدم Postman لإنشاء API Collections وMock Servers تحاكي استجابات الأنظمة قبل اكتمال Backend Development. يختبر سيناريوهات Success وValidation Errors وAuthentication Failures، ويستخدم النتائج لتوضيح API Contract لفريق التطوير.",
+            },
+            {
+              id: "ai-builder-8",
+              title: "Build Data and Process Models",
+              url: "https://www.eraser.io/",
+              note: "يستخدم Eraser AI لإنشاء System Diagrams وData Flow Diagrams وEntity Relationship Diagrams من وصف المتطلبات. يراجع العلاقات وتدفق البيانات وحدود النظام، ثم يستخدم النماذج في جلسات Requirements Validation مع أصحاب المصلحة.",
+            },
+          ],
+        },
+      },
+
+      aiAgent: {
+        singleAgent: {
+          title: "AI Agent - System Analysis Execution",
+          description:
+            "توكيل AI Agent بتنفيذ مهام تحليل متعددة الخطوات باستخدام ملفات النظام والمستندات والـ APIs وأدوات المشروع، مع مراجعة المحلل للمخرجات.",
+          days: [
+            {
+              id: "ai-agent-single-1",
+              title: "Analyze Complete Requirements Documentation",
+              url: "https://docs.anthropic.com/en/docs/claude-code/overview",
+              note: "يستخدم Claude Code أو Cursor Agent لفحص ملفات BRD وSRS وUser Stories وMeeting Notes الموجودة داخل المشروع. يستخرج Functional Requirements وNon-Functional Requirements وBusiness Rules وOpen Questions، ويجهز تقريرًا يربط كل نقطة بالمستند الأصلي.",
+            },
+            {
+              id: "ai-agent-single-2",
+              title: "Generate Requirements Traceability",
+              url: "https://www.cursor.com/",
+              note: "يكلف Cursor Agent بتحليل Requirements وDevelopment Tasks وTest Cases المتاحة في ملفات المشروع. ينشئ Traceability Matrix توضح العلاقات والنقاط غير المغطاة، ويحدد المتطلبات التي ليس لها Test Coverage أو Implementation Task.",
+            },
+            {
+              id: "ai-agent-single-3",
+              title: "Generate Complete System Diagrams",
+              url: "https://plantuml.com/",
+              note: "يستخدم AI Coding Agent لفحص المتطلبات والـ API Documentation والـ Data Models وإنشاء PlantUML Diagrams تشمل Use Cases وSequence Diagrams وActivity Diagrams. يشغل أدوات توليد الرسومات ويراجع الاتساق بين المخططات والمستندات.",
+            },
+            {
+              id: "ai-agent-single-4",
+              title: "Analyze API Integration Contracts",
+              url: "https://www.postman.com/",
+              note: "يكلف Agent بفحص OpenAPI Files وPostman Collections وتحليل Endpoints وSchemas وAuthentication وError Handling. يحدد الاختلافات بين العقود والمتطلبات ويجهز تقريرًا بالـ Integration Issues التي تحتاج إلى قرار من المحلل.",
+            },
+            {
+              id: "ai-agent-single-5",
+              title: "Perform Automated Change Impact Analysis",
+              url: "https://docs.anthropic.com/en/docs/claude-code/overview",
+              note: "يطلب من Claude Code تحليل Requirement جديدة والبحث في مستندات النظام والكود والـ APIs والـ Database Schema لتحديد العناصر المتأثرة. ينتج Impact Report يشمل Dependencies وAffected Workflows وTesting Requirements والمخاطر المحتملة.",
+            },
+            {
+              id: "ai-agent-single-6",
+              title: "Generate System Analysis Documentation",
+              url: "https://docs.github.com/en/copilot",
+              note: "يستخدم GitHub Copilot أو Claude Code لإنشاء مسودات SRS وUse Case Specifications وData Dictionary وAPI Documentation من الملفات والمعلومات المتاحة. يراجع المحلل المستندات ويصحح أي استنتاج غير مدعوم قبل اعتمادها.",
+            },
+            {
+              id: "ai-agent-single-7",
+              title: "Validate Requirements Against Test Scenarios",
+              url: "https://playwright.dev/",
+              note: "يكلف Agent بتحويل Acceptance Criteria إلى Test Scenarios ثم إعداد اختبارات أولية باستخدام Playwright أو Postman حسب نوع النظام. يشغل الاختبارات على بيئة اختبار معتمدة، ويقارن النتائج بالمتطلبات لتحديد السيناريوهات التي تحتاج إلى تعديل.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "Multi-Agent System Analysis Team",
+          description:
+            "فريق من AI Agents يتعاون على جمع وتحليل المتطلبات ونمذجة النظام ومراجعة التكاملات، ثم يجمع Supervisor Agent النتائج في حزمة تحليل متكاملة للمراجعة البشرية.",
+          agents: {
+            researchAgent: {
+              title: "Requirements Research Agent",
+              description:
+                "مسؤول عن جمع المعلومات والبحث في المستندات والأنظمة والمعايير والمصادر المتعلقة بالمشروع.",
+              days: [
+                {
+                  id: "multi-research-1",
+                  title: "Collect Requirements and Business Context",
+                  url: "https://www.perplexity.ai/",
+                  note: "يستقبل وصف المشروع من Supervisor Agent ويبحث عن المعلومات المتعلقة بالمجال والعمليات والأنظمة المشابهة. يجمع المصادر والمصطلحات والقيود المحتملة، ويفصل بين الحقائق المؤكدة والافتراضات والأسئلة التي تحتاج إلى أصحاب المصلحة.",
+                },
+                {
+                  id: "multi-research-2",
+                  title: "Review Existing System Documentation",
+                  url: "https://docs.anthropic.com/en/docs/claude-code/overview",
+                  note: "يفحص مستندات النظام الحالية مثل BRD وSRS وAPI Documentation وDatabase Schemas، ويستخرج الوظائف والـ Dependencies والقيود والقرارات السابقة. يقدم ملخصًا منظمًا مع الإشارة إلى المستندات التي استند إليها.",
+                },
+                {
+                  id: "multi-research-3",
+                  title: "Research Business Rules and Standards",
+                  url: "https://www.iiba.org/",
+                  note: "يبحث عن Business Analysis Practices والمعايير والمفاهيم المتعلقة بالمجال، ويجمع المعلومات اللازمة لفهم Business Rules وStakeholder Needs وRequirements Quality. يرسل المصادر والملاحظات إلى Analysis Agent للمراجعة.",
+                },
+              ],
+            },
+
+            analysisAgent: {
+              title: "System Analysis Agent",
+              description:
+                "مسؤول عن تحليل المتطلبات والعمليات والبيانات والتكاملات وتحويل المعلومات إلى System Specifications قابلة للتحقق.",
+              days: [
+                {
+                  id: "multi-analysis-1",
+                  title: "Analyze and Classify Requirements",
+                  url: "https://chatgpt.com/",
+                  note: "يستقبل المعلومات من Research Agent ويصنفها إلى Functional Requirements وNon-Functional Requirements وBusiness Rules وConstraints وAssumptions. يحدد الأولويات والتعارضات والمتطلبات التي تحتاج إلى توضيح، ويربطها بأهداف العمل.",
+                },
+                {
+                  id: "multi-analysis-2",
+                  title: "Analyze Workflows and Use Cases",
+                  url: "https://www.omg.org/bpmn/",
+                  note: "يحلل خطوات العمليات والسيناريوهات الأساسية والاستثنائية ويحدد Actors وPreconditions وMain Flows وAlternative Flows وPostconditions. يجهز مسودات Use Cases وBPMN Models، ويتأكد من تغطية كل سيناريو لمتطلبات المستخدم.",
+                },
+                {
+                  id: "multi-analysis-3",
+                  title: "Analyze Data and Integration Requirements",
+                  url: "https://www.postman.com/",
+                  note: "يفحص Data Models وAPI Specifications وIntegration Documentation ويحدد مصادر البيانات والأنظمة المستهلكة والـ Transformation Rules. يكتشف مشكلات التوافق والبيانات الناقصة والاعتماديات بين الأنظمة ويجهز Integration Analysis.",
+                },
+                {
+                  id: "multi-analysis-4",
+                  title: "Perform Requirements Gap and Risk Analysis",
+                  url: "https://chatgpt.com/",
+                  note: "يقارن المتطلبات الحالية بالوظائف والعمليات المطلوبة ويحدد Missing Requirements وAmbiguities وConflicts وTechnical Risks. يصنف النتائج حسب التأثير والأولوية، ويجهز قائمة بالأسئلة والقرارات المطلوبة قبل بدء التنفيذ.",
+                },
+              ],
+            },
+
+            executionAgent: {
+              title: "System Analysis Execution Agent",
+              description:
+                "مسؤول عن تحويل نتائج التحليل إلى مخرجات عملية تشمل مستندات المتطلبات والمخططات والمواصفات ومصفوفات التتبع.",
+              days: [
+                {
+                  id: "multi-execution-1",
+                  title: "Generate System Requirements Specification",
+                  url: "https://chatgpt.com/",
+                  note: "يحول نتائج Analysis Agent إلى مسودة SRS منظمة تشمل System Scope وFunctional Requirements وNon-Functional Requirements وBusiness Rules وConstraints. يضيف معرفًا فريدًا لكل Requirement حتى يسهل تتبعها ومراجعتها.",
+                },
+                {
+                  id: "multi-execution-2",
+                  title: "Generate UML and BPMN Diagrams",
+                  url: "https://plantuml.com/",
+                  note: "ينشئ PlantUML وBPMN Models من Use Cases وWorkflow Analysis. ينتج Use Case وSequence وActivity Diagrams وProcess Models، ثم يشغل أدوات الرسم ويتأكد من عدم وجود تعارض بين المخططات والمتطلبات.",
+                },
+                {
+                  id: "multi-execution-3",
+                  title: "Generate API and Data Specifications",
+                  url: "https://swagger.io/specification/",
+                  note: "ينشئ مسودات OpenAPI Specifications وData Dictionary وERD بناءً على تحليل التكاملات والبيانات. يحدد Endpoints وSchemas وRelationships وValidation Rules، ويشغل أدوات التحقق على الملفات الناتجة.",
+                },
+                {
+                  id: "multi-execution-4",
+                  title: "Build Requirements Traceability Matrix",
+                  url: "https://www.atlassian.com/software/jira",
+                  note: "ينشئ Traceability Matrix تربط Requirements بالـ User Stories وSystem Components وDevelopment Tasks وTest Cases. يحدد المتطلبات التي لا يوجد لها تنفيذ أو اختبار مرتبط ويجهزها للمراجعة.",
+                },
+              ],
+            },
+
+            supervisorAgent: {
+              title: "System Analysis Supervisor Agent",
+              description:
+                "ينسق بين Research وAnalysis وExecution Agents، ويتحقق من اكتمال المتطلبات واتساق المستندات والمخططات قبل تسليمها إلى System Analyst.",
+              days: [
+                {
+                  id: "multi-supervisor-1",
+                  title: "Coordinate System Analysis Agents",
+                  url: "https://www.langchain.com/langgraph",
+                  note: "يستخدم LangGraph لإدارة Workflow يبدأ بجمع المستندات والمتطلبات، ثم يوزع المهام على Research Agent وAnalysis Agent وExecution Agent. يحدد البيانات المطلوبة لكل مرحلة ويتابع حالة التنفيذ والأخطاء وإعادة المحاولة.",
+                },
+                {
+                  id: "multi-supervisor-2",
+                  title: "Validate Requirements Completeness",
+                  url: "https://www.langchain.com/langgraph",
+                  note: "يراجع نتائج Analysis Agent ويتأكد من أن المتطلبات مصنفة وواضحة وقابلة للتحقق، وأن النقاط الغامضة والمتعارضة موثقة. يطلب إعادة التحليل عند وجود نقص بدل افتراض إجابات غير موجودة.",
+                },
+                {
+                  id: "multi-supervisor-3",
+                  title: "Review System Documentation Consistency",
+                  url: "https://www.langchain.com/langgraph",
+                  note: "يقارن SRS وUser Stories وUML Diagrams وBPMN Models وAPI Specifications وTraceability Matrix. يكتشف الاختلافات بين المستندات ويطلب تصحيحها قبل تجميع حزمة التحليل النهائية.",
+                },
+                {
+                  id: "multi-supervisor-4",
+                  title: "Prepare Final System Analysis Package",
+                  url: "https://www.atlassian.com/software/confluence",
+                  note: "يجمع مخرجات الوكلاء في System Analysis Package تشمل Requirements Specification وProcess Models وUse Cases وData Models وAPI Specifications وOpen Questions وRisk Register. يقدم الحزمة إلى System Analyst للمراجعة والتأكيد مع أصحاب المصلحة قبل تسليمها للتطوير.",
+                },
+              ],
+            },
+          },
+        },
+      },
     },
 
     /* -------------------------------------------------------

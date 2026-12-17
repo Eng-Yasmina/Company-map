@@ -398,252 +398,447 @@
      * الأدوات والمنصات الاحترافية
      * ----------------------------------------------------- */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "Archi",
-        url: "https://www.archimatetool.com/",
-        note: "أداة مجانية ومفتوحة المصدر لإنشاء نماذج ArchiMate وتوثيق البنية المعمارية للمؤسسات.",
-      },
+    tools: {
+      beforeSoftware: [
+        {
+          title: "Manual Enterprise Architecture Documentation",
+          period: "1960s–1980s",
+          year: 1960,
+          url: "https://www.opengroup.org/togaf",
+          note: "قبل انتشار أدوات النمذجة، كان المعماريون يوثقون هيكل المؤسسة والأنظمة والعمليات والعلاقات بين الإدارات باستخدام المستندات الورقية والجداول والرسومات اليدوية، مع تحديثها عند حدوث تغييرات مؤسسية.",
+        },
+        {
+          title: "Manual Organization and Process Mapping",
+          period: "1960s–1980s",
+          year: 1965,
+          url: "https://www.omg.org/bpmn/",
+          note: "رسم الهيكل التنظيمي وتدفقات العمل ومسؤوليات الإدارات يدويًا، لتوضيح كيفية انتقال المعلومات والقرارات بين الوحدات التنظيمية وتحديد نقاط التعطيل والتداخل.",
+        },
+        {
+          title: "Manual Application and Technology Inventory",
+          period: "1970s–1990s",
+          year: 1970,
+          url: "https://www.opengroup.org/togaf",
+          note: "إعداد سجلات يدوية للتطبيقات وقواعد البيانات والخوادم والتقنيات المستخدمة داخل المؤسسة، مع تسجيل المسؤولين عنها وتكاليفها واعتمادياتها لدعم قرارات التطوير والاستبدال.",
+        },
+        {
+          title: "Zachman Framework",
+          period: "1987–1990s",
+          year: 1987,
+          url: "https://www.zachman.com/",
+          note: "استخدام إطار Zachman لتنظيم وصف المؤسسة من زوايا متعددة مثل البيانات والوظائف والمواقع والأشخاص والوقت والدوافع، وبمستويات مختلفة من منظور الإدارة إلى التنفيذ التقني.",
+        },
+        {
+          title: "Manual Architecture Impact Analysis",
+          period: "1980s–1990s",
+          year: 1980,
+          url: "https://www.opengroup.org/togaf",
+          note: "تحليل تأثير التغييرات المقترحة على التطبيقات والبيانات والعمليات والبنية التحتية من خلال مراجعة الوثائق والاجتماعات مع أصحاب الأنظمة والخبراء، قبل اعتماد قرارات التحول.",
+        },
+      ],
 
-      {
-        id: "tool-2",
-        title: "Sparx Systems Enterprise Architect",
-        url: "https://sparxsystems.com/",
-        note: "منصة متخصصة في Enterprise Architecture وUML وBPMN ونمذجة الأنظمة والعمليات.",
-      },
+      beforeAI: [
+        {
+          title: "Microsoft Excel",
+          year: 1985,
+          url: "https://www.microsoft.com/en-us/microsoft-365/excel",
+          note: "إدارة Application Inventory وتحليل البيانات وإعداد جداول القدرات والمخاطر والتكاليف ومقارنة البدائل المعمارية.",
+        },
+        {
+          title: "Microsoft Visio",
+          year: 1992,
+          url: "https://www.microsoft.com/en-us/microsoft-365/visio/flowchart-software",
+          note: "إنشاء المخططات المعمارية ورسومات العمليات وتدفقات الأنظمة والشبكات وتوضيح العلاقات بين مكونات المؤسسة.",
+        },
+        {
+          title: "Microsoft SQL Server Management Studio",
+          year: 2005,
+          url: "https://learn.microsoft.com/en-us/ssms/",
+          note: "إدارة قواعد بيانات SQL Server وتنفيذ الاستعلامات وتحليل هياكل البيانات وفحص العلاقات بين الجداول.",
+        },
+        {
+          title: "MySQL Workbench",
+          year: 2005,
+          url: "https://www.mysql.com/products/workbench/",
+          note: "تصميم قواعد البيانات وإنشاء ER Diagrams وإدارة قواعد بيانات MySQL وفهم العلاقات بين مكونات البيانات.",
+        },
+        {
+          title: "Enterprise Architect Repository",
+          year: 2000,
+          url: "https://sparxsystems.com/products/ea/",
+          note: "إدارة النماذج والمستودعات المعمارية وتوثيق العلاقات بين مكونات المؤسسة باستخدام Sparx Enterprise Architect.",
+        },
+        {
+          title: "Sparx Systems Enterprise Architect",
+          year: 2000,
+          url: "https://sparxsystems.com/",
+          note: "منصة متخصصة في Enterprise Architecture وUML وBPMN وArchiMate ونمذجة الأنظمة والعمليات وتوثيق العلاقات المعمارية.",
+        },
+        {
+          title: "Microsoft SharePoint",
+          year: 2001,
+          url: "https://www.microsoft.com/en-us/microsoft-365/sharepoint/collaboration",
+          note: "إدارة المستندات والوثائق المعمارية ومشاركتها وتنظيم المعرفة المؤسسية والسياسات والقرارات التقنية.",
+        },
+        {
+          title: "MEGA HOPEX",
+          year: 2002,
+          url: "https://www.mega.com/",
+          note: "منصة متكاملة لإدارة Enterprise Architecture وGovernance وRisk وBusiness Process Management وربطها بأهداف المؤسسة.",
+        },
+        {
+          title: "Archi",
+          year: 2013,
+          url: "https://www.archimatetool.com/",
+          note: "أداة مجانية ومفتوحة المصدر لإنشاء نماذج ArchiMate وتوثيق البنية المعمارية للمؤسسات وتحليل العلاقات بين عناصرها.",
+        },
+        {
+          title: "BPMN.io",
+          year: 2014,
+          url: "https://bpmn.io/",
+          note: "إنشاء وتحرير مخططات BPMN لتوثيق وتحليل العمليات التجارية وتوضيح خطوات التنفيذ والأحداث والقرارات.",
+        },
+        {
+          title: "PlantUML",
+          year: 2009,
+          url: "https://plantuml.com/",
+          note: "إنشاء UML Diagrams ومخططات معمارية باستخدام نصوص قابلة للإدارة داخل ملفات المشاريع ومستودعات الأكواد.",
+        },
+        {
+          title: "Draw.io / diagrams.net",
+          year: 2011,
+          url: "https://www.diagrams.net/",
+          note: "أداة مجانية لإنشاء Architecture Diagrams وFlowcharts وNetwork Diagrams وتوثيق مكونات الأنظمة والعلاقات بينها.",
+        },
+        {
+          title: "Postman",
+          year: 2012,
+          url: "https://www.postman.com/",
+          note: "تحليل واختبار REST APIs وفهم التكامل بين التطبيقات والخدمات والتحقق من واجهات الاتصال بين الأنظمة.",
+        },
+        {
+          title: "Jira",
+          year: 2002,
+          url: "https://www.atlassian.com/software/jira",
+          note: "إدارة متطلبات ومهام ومشروعات التحول المعماري والتنسيق مع فرق التطوير ومتابعة تنفيذ المبادرات.",
+        },
+        {
+          title: "Confluence",
+          year: 2004,
+          url: "https://www.atlassian.com/software/confluence",
+          note: "توثيق القرارات المعمارية والسياسات والمتطلبات والمستندات التقنية وتنظيم المعرفة ومشاركتها بين الفرق.",
+        },
+        {
+          title: "Microsoft Power BI",
+          year: 2015,
+          url: "https://www.microsoft.com/en-us/power-platform/products/power-bi",
+          note: "تحليل البيانات وإنشاء لوحات معلومات لمتابعة مؤشرات الأداء والأنظمة والتطبيقات المؤسسية وتكاليفها.",
+        },
+        {
+          title: "Lucidchart",
+          year: 2010,
+          url: "https://www.lucidchart.com/",
+          note: "تصميم الرسومات المعمارية وUML وBPMN وSystem Diagrams والتعاون بين الفرق في توثيق الأنظمة.",
+        },
+        {
+          title: "Miro",
+          year: 2011,
+          url: "https://miro.com/",
+          note: "التعاون في ورش العمل المعمارية وتخطيط الأنظمة ورسم خرائط القدرات والعمليات وتنسيق جلسات التصميم مع أصحاب المصلحة.",
+        },
+        {
+          title: "DBeaver",
+          year: 2013,
+          url: "https://dbeaver.io/",
+          note: "تحليل قواعد البيانات وإدارة الاتصالات وتنفيذ استعلامات SQL وفحص البيانات والعلاقات بين قواعد البيانات.",
+        },
+        {
+          title: "GitHub",
+          year: 2008,
+          url: "https://github.com/",
+          note: "إدارة مستندات المعمارية والرسومات والملفات التقنية وتتبع التغييرات والتعاون ومراجعة التعديلات.",
+        },
+        {
+          title: "ArchiMate",
+          year: 2009,
+          url: "https://www.opengroup.org/archimate-forum/archimate-overview",
+          note: "لغة نمذجة معمارية موحدة لوصف وربط طبقات المؤسسة مثل Business وApplication وTechnology Architecture، وتوضيح تأثير التغييرات بينها.",
+        },
+        {
+          title: "TOGAF Standard",
+          year: 1995,
+          url: "https://www.opengroup.org/togaf",
+          note: "المرجع الأساسي لتطبيق منهجية TOGAF وإدارة دورة حياة Enterprise Architecture وتطوير المعمارية المستهدفة وخطط الانتقال.",
+        },
+        {
+          title: "COBIT",
+          year: 1996,
+          url: "https://www.isaca.org/resources/cobit",
+          note: "إطار لحوكمة وإدارة تكنولوجيا المعلومات وقياس الأداء وإدارة المخاطر والضوابط المؤسسية وربط التقنية بأهداف العمل.",
+        },
+        {
+          title: "NIST Cybersecurity Framework",
+          year: 2014,
+          url: "https://www.nist.gov/cyberframework",
+          note: "مرجع لتقييم ودمج متطلبات الأمن السيبراني وإدارة المخاطر داخل المعمارية المؤسسية.",
+        },
+        {
+          title: "Ardoq",
+          year: 2013,
+          url: "https://www.ardoq.com/",
+          note: "منصة لإدارة وتحليل Enterprise Architecture وربط البيانات والتطبيقات والعمليات المؤسسية ودعم تحليل التأثير والتخطيط للتحول.",
+        },
+        {
+          title: "BiZZdesign Horizzon",
+          year: 2004,
+          url: "https://bizzdesign.com/",
+          note: "منصة لإدارة Enterprise Architecture وتحليل القدرات والعمليات والتطبيقات والتحول المؤسسي وربط الاستراتيجية بالتنفيذ.",
+        },
+        {
+          title: "OrbusInfinity",
+          year: 2004,
+          url: "https://www.orbussoftware.com/product/orbusinfinity",
+          note: "منصة لإدارة البنية المعمارية للمؤسسات وتوثيق التطبيقات والعمليات والتقنيات وربط الخطط الاستراتيجية بمبادرات التحول.",
+        },
+        {
+          title: "ADOIT",
+          year: 2003,
+          url: "https://www.boc-group.com/en/adoit/",
+          note: "أداة لإدارة Enterprise Architecture وإنشاء النماذج المعمارية وتحليل العلاقات بين مكونات المؤسسة وتوثيقها.",
+        },
+        {
+          title: "LeanIX",
+          year: 2012,
+          url: "https://www.sap.com/products/leanix.html",
+          note: "إدارة Enterprise Architecture وApplication Portfolio Management وتحليل الأنظمة والتطبيقات المؤسسية واعتمادياتها ودعم قرارات التحديث والاستبدال.",
+        },
+        {
+          title: "ServiceNow",
+          year: 2004,
+          url: "https://www.servicenow.com/",
+          note: "إدارة خدمات تكنولوجيا المعلومات والأصول والتطبيقات والعمليات المؤسسية وربط بيانات التشغيل بالقرارات المعمارية.",
+        },
+        {
+          title: "Structurizr",
+          year: 2016,
+          url: "https://structurizr.com/",
+          note: "إنشاء نماذج معمارية باستخدام C4 Model وتوثيق العلاقات بين الأنظمة والخدمات والمكونات من خلال وصف معماري قابل للإدارة بالإصدارات.",
+        },
+        {
+          title: "Microsoft Azure Architecture Center",
+          year: 2010,
+          url: "https://learn.microsoft.com/en-us/azure/architecture/",
+          note: "مكتبة مرجعية لأنماط التصميم المعماري والحلول التقنية والبنية السحابية ومراجعة قرارات تصميم الأنظمة على Azure.",
+        },
+        {
+          title: "AWS Architecture Center",
+          year: 2012,
+          url: "https://aws.amazon.com/architecture/",
+          note: "مراجع وحلول معمارية لتصميم الأنظمة السحابية باستخدام AWS، والاستفادة من أنماط التصميم وأفضل الممارسات.",
+        },
+        {
+          title: "Google Cloud Architecture Center",
+          year: 2014,
+          url: "https://cloud.google.com/architecture",
+          note: "تصميم ومراجعة البنية السحابية وحلول البيانات والأنظمة المؤسسية باستخدام Google Cloud.",
+        },
+        {
+          title: "IBM Architecture Center",
+          year: 2016,
+          url: "https://www.ibm.com/architecture",
+          note: "مراجع وأنماط معمارية لتصميم حلول المؤسسات والتكامل والتحول الرقمي وربط القرارات التقنية باحتياجات الأعمال.",
+        },
+      ],
 
-      {
-        id: "tool-3",
-        title: "BiZZdesign Horizzon",
-        url: "https://bizzdesign.com/",
-        note: "منصة لإدارة Enterprise Architecture وتحليل القدرات والعمليات والتطبيقات والتحول المؤسسي.",
-      },
-
-      {
-        id: "tool-4",
-        title: "LeanIX",
-        url: "https://www.sap.com/products/leanix.html",
-        note: "إدارة Enterprise Architecture وApplication Portfolio Management وتحليل الأنظمة والتطبيقات المؤسسية.",
-      },
-
-      {
-        id: "tool-5",
-        title: "OrbusInfinity",
-        url: "https://www.orbussoftware.com/",
-        note: "منصة لإدارة البنية المعمارية للمؤسسات وتوثيق التطبيقات والعمليات والتقنيات.",
-      },
-
-      {
-        id: "tool-6",
-        title: "ADOIT",
-        url: "https://www.boc-group.com/en/adoit/",
-        note: "أداة لإدارة Enterprise Architecture وإنشاء النماذج المعمارية وتحليل العلاقات بين مكونات المؤسسة.",
-      },
-
-      {
-        id: "tool-7",
-        title: "MEGA HOPEX",
-        url: "https://www.mega.com/",
-        note: "منصة متكاملة لإدارة Enterprise Architecture وGovernance وRisk وBusiness Process Management.",
-      },
-
-      {
-        id: "tool-8",
-        title: "Ardoq",
-        url: "https://www.ardoq.com/",
-        note: "منصة لإدارة وتحليل Enterprise Architecture وربط البيانات والتطبيقات والعمليات المؤسسية.",
-      },
-
-      {
-        id: "tool-9",
-        title: "Microsoft Visio",
-        url: "https://www.microsoft.com/en-us/microsoft-365/visio/flowchart-software",
-        note: "إنشاء المخططات المعمارية ورسومات العمليات وتدفقات الأنظمة والشبكات.",
-      },
-
-      {
-        id: "tool-10",
-        title: "Lucidchart",
-        url: "https://www.lucidchart.com/",
-        note: "تصميم الرسومات المعمارية وUML وBPMN وSystem Diagrams والتعاون بين الفرق.",
-      },
-
-      {
-        id: "tool-11",
-        title: "Draw.io / diagrams.net",
-        url: "https://www.diagrams.net/",
-        note: "أداة مجانية لإنشاء Architecture Diagrams وFlowcharts وNetwork Diagrams.",
-      },
-
-      {
-        id: "tool-12",
-        title: "Miro",
-        url: "https://miro.com/",
-        note: "التعاون في ورش العمل المعمارية وتخطيط الأنظمة ورسم خرائط القدرات والعمليات.",
-      },
-
-      {
-        id: "tool-13",
-        title: "Microsoft Azure Architecture Center",
-        url: "https://learn.microsoft.com/en-us/azure/architecture/",
-        note: "مكتبة مرجعية لأنماط التصميم المعماري والحلول التقنية والبنية السحابية.",
-      },
-
-      {
-        id: "tool-14",
-        title: "AWS Architecture Center",
-        url: "https://aws.amazon.com/architecture/",
-        note: "مراجع وحلول معمارية لتصميم الأنظمة السحابية باستخدام AWS.",
-      },
-
-      {
-        id: "tool-15",
-        title: "Google Cloud Architecture Center",
-        url: "https://cloud.google.com/architecture",
-        note: "تصميم ومراجعة البنية السحابية وحلول البيانات والأنظمة المؤسسية باستخدام Google Cloud.",
-      },
-
-      {
-        id: "tool-16",
-        title: "IBM Architecture Center",
-        url: "https://www.ibm.com/architecture",
-        note: "مراجع وأنماط معمارية لتصميم حلول المؤسسات والتكامل والتحول الرقمي.",
-      },
-
-      {
-        id: "tool-17",
-        title: "Postman",
-        url: "https://www.postman.com/",
-        note: "تحليل واختبار REST APIs وفهم التكامل بين التطبيقات والخدمات.",
-      },
-
-      {
-        id: "tool-18",
-        title: "Swagger / OpenAPI",
-        url: "https://swagger.io/",
-        note: "توثيق وتصميم واجهات APIs وتوضيح العقود والعمليات بين الأنظمة.",
-      },
-
-      {
-        id: "tool-19",
-        title: "DBeaver",
-        url: "https://dbeaver.io/",
-        note: "تحليل قواعد البيانات وإدارة الاتصالات وتنفيذ استعلامات SQL وفحص البيانات.",
-      },
-
-      {
-        id: "tool-20",
-        title: "Microsoft SQL Server Management Studio",
-        url: "https://learn.microsoft.com/en-us/ssms/",
-        note: "إدارة قواعد بيانات SQL Server وتنفيذ الاستعلامات وتحليل هياكل البيانات.",
-      },
-
-      {
-        id: "tool-21",
-        title: "MySQL Workbench",
-        url: "https://www.mysql.com/products/workbench/",
-        note: "تصميم قواعد البيانات وإنشاء ER Diagrams وإدارة قواعد بيانات MySQL.",
-      },
-
-      {
-        id: "tool-22",
-        title: "Enterprise Architect Repository",
-        url: "https://sparxsystems.com/products/ea/",
-        note: "إدارة النماذج والمستودعات المعمارية وتوثيق العلاقات بين مكونات المؤسسة باستخدام Sparx Enterprise Architect.",
-      },
-
-      {
-        id: "tool-23",
-        title: "Jira",
-        url: "https://www.atlassian.com/software/jira",
-        note: "إدارة متطلبات ومهام ومشروعات التحول المعماري والتنسيق مع فرق التطوير.",
-      },
-
-      {
-        id: "tool-24",
-        title: "Confluence",
-        url: "https://www.atlassian.com/software/confluence",
-        note: "توثيق القرارات المعمارية والسياسات والمتطلبات والمستندات التقنية.",
-      },
-
-      {
-        id: "tool-25",
-        title: "SharePoint",
-        url: "https://www.microsoft.com/en-us/microsoft-365/sharepoint/collaboration",
-        note: "إدارة المستندات والوثائق المعمارية ومشاركتها وتنظيم المعرفة المؤسسية.",
-      },
-
-      {
-        id: "tool-26",
-        title: "ServiceNow",
-        url: "https://www.servicenow.com/",
-        note: "إدارة خدمات تكنولوجيا المعلومات والأصول والتطبيقات والعمليات المؤسسية.",
-      },
-
-      {
-        id: "tool-27",
-        title: "BPMN.io",
-        url: "https://bpmn.io/",
-        note: "إنشاء وتحرير مخططات BPMN لتوثيق وتحليل العمليات التجارية.",
-      },
-
-      {
-        id: "tool-28",
-        title: "PlantUML",
-        url: "https://plantuml.com/",
-        note: "إنشاء UML Diagrams ومخططات معمارية باستخدام نصوص قابلة للإدارة داخل ملفات المشاريع.",
-      },
-
-      {
-        id: "tool-29",
-        title: "GitHub",
-        url: "https://github.com/",
-        note: "إدارة مستندات المعمارية والرسومات والملفات التقنية وتتبع التغييرات والتعاون.",
-      },
-
-      {
-        id: "tool-30",
-        title: "Microsoft Power BI",
-        url: "https://www.microsoft.com/en-us/power-platform/products/power-bi",
-        note: "تحليل البيانات وإنشاء لوحات معلومات لمتابعة مؤشرات الأداء والأنظمة والتطبيقات المؤسسية.",
-      },
-
-      {
-        id: "tool-31",
-        title: "Microsoft Excel",
-        url: "https://www.microsoft.com/en-us/microsoft-365/excel",
-        note: "إدارة Application Inventory وتحليل البيانات وإعداد جداول القدرات والمخاطر والتكاليف.",
-      },
-
-      {
-        id: "tool-32",
-        title: "Structurizr",
-        url: "https://structurizr.com/",
-        note: "إنشاء نماذج معمارية باستخدام C4 Model وتوثيق العلاقات بين الأنظمة والخدمات والمكونات.",
-      },
-
-      {
-        id: "tool-33",
-        title: "NIST Cybersecurity Framework",
-        url: "https://www.nist.gov/cyberframework",
-        note: "مرجع لتقييم ودمج متطلبات الأمن السيبراني وإدارة المخاطر داخل المعمارية المؤسسية.",
-      },
-
-      {
-        id: "tool-34",
-        title: "TOGAF Standard",
-        url: "https://www.opengroup.org/togaf",
-        note: "المرجع الأساسي لتطبيق منهجية TOGAF وإدارة دورة حياة Enterprise Architecture.",
-      },
-
-      {
-        id: "tool-35",
-        title: "COBIT",
-        url: "https://www.isaca.org/resources/cobit",
-        note: "إطار لحوكمة وإدارة تكنولوجيا المعلومات وقياس الأداء وإدارة المخاطر والضوابط المؤسسية.",
-      },
-    ],
+      ai: [
+        {
+          title: "ChatGPT",
+          year: 2022,
+          url: "https://chatgpt.com/",
+          note: "مساعد عام لدعم Enterprise Architect في تحليل المتطلبات، وتلخيص المستندات، ومقارنة Architecture Patterns، وصياغة Architecture Decision Records، وتجهيز أسئلة ورش العمل، مع التحقق من المقترحات مقابل معايير المؤسسة ومصادرها المعتمدة.",
+        },
+        {
+          title: "Claude",
+          year: 2023,
+          url: "https://claude.ai/",
+          note: "تحليل مستندات المعمارية الطويلة مثل Architecture Principles وBusiness Requirements وSystem Specifications، واستخراج التعارضات والاعتماديات، ومراجعة البدائل وإعداد مسودات القرارات المعمارية.",
+        },
+        {
+          title: "Microsoft 365 Copilot",
+          year: 2023,
+          url: "https://www.microsoft.com/en-us/microsoft-365-copilot",
+          note: "مساعدة Enterprise Architect في تحليل مستندات Word وExcel وPowerPoint، وتلخيص اجتماعات أصحاب المصلحة، وتجهيز عروض Architecture Review ومقارنة المبادرات والبيانات المؤسسية داخل بيئة Microsoft 365 وفق صلاحيات الوصول.",
+        },
+        {
+          title: "SAP LeanIX Enterprise Architecture Assistant",
+          year: 2025,
+          url: "https://www.leanix.net/en/enterprise-architecture",
+          note: "مساعد AI مدمج في SAP LeanIX للإجابة عن الأسئلة المتعلقة بالـApplication Landscape باستخدام اللغة الطبيعية، وجمع معلومات Fact Sheets، وتحليل الاعتماديات، وتحديث بيانات المستودع وفق صلاحيات المستخدم وضوابط الحوكمة.",
+        },
+        {
+          title: "Ardoq Omnipresent AI Assistant",
+          year: 2026,
+          url: "https://help.ardoq.com/en/articles/510373-omnipresent-ai-assistant",
+          note: "مساعد AI مدمج في Ardoq يتيح الاستعلام باللغة الطبيعية عن التطبيقات والقدرات والعلاقات المعمارية، واستكشاف التقارير والـDashboards والـMetamodel، والمساعدة في إنشاء وتحديث بيانات المعمارية مع مراجعة التغييرات قبل اعتمادها.",
+        },
+        {
+          title: "Ardoq AI Custom Agents",
+          year: 2026,
+          url: "https://help.ardoq.com/en/articles/721047-ardoq-custom-agents",
+          note: "وكلاء AI ينفذون إجراءات تحليلية متعددة الخطوات على مستودع Enterprise Architecture، مثل اكتشاف مشكلات جودة البيانات والتناقضات وتحليل مكونات المعمارية وإنتاج تقارير وتوصيات منظمة.",
+        },
+        {
+          title: "Kernaro Assist",
+          year: 2026,
+          url: "https://sparxsystems.com/kernaro/resources/uncategorized/user-management-for-hub-and-assist/",
+          note: "مساعد AI مرتبط بمنظومة Sparx Enterprise Architect، يساعد في فهم النماذج المعمارية والاستعلام عن مكوناتها، وإنشاء وتعديل عناصر ومخططات المعمارية، وتجهيز التوثيق ومراجعة النماذج باستخدام Intelligent Agents.",
+        },
+        {
+          title: "OrbusInfinity O.ai",
+          year: 2026,
+          url: "https://www.orbussoftware.com/product/orbusinfinity",
+          note: "مساعد AI داخل OrbusInfinity يتيح للمعماريين الوصول إلى رؤى ومعلومات معمارية وإنشاء محتوى وأتمتة بعض المهام من خلال أوامر باللغة الطبيعية، مع دعم تحليل البيانات وإنشاء الرسومات ولوحات المعلومات.",
+        },
+        {
+          title: "OrbusInfinity AI Charts",
+          year: 2026,
+          url: "https://www.orbussoftware.com/product/orbusinfinity",
+          note: "قدرات AI لإنشاء Charts وVisualizations من بيانات المؤسسة، بما يساعد Enterprise Architect على عرض مؤشرات التطبيقات والقدرات والمخاطر والتحول بصورة أوضح لأصحاب القرار.",
+        },
+        {
+          title: "ServiceNow Otto for Enterprise Architecture",
+          year: 2026,
+          url: "https://www.servicenow.com/docs/r/application-portfolio-management/using-now-assist-for-ea.html",
+          note: "منصة AI متخصصة داخل Enterprise Architecture Workspace لتحليل بيانات التطبيقات المؤسسية، والاستعلام عن Application Portfolio باللغة الطبيعية، وتلخيص Architectural Decision Records، وإنشاء ومقارنة Architecture Diagrams، واستخراج رؤى مرتبطة بالأنظمة والاعتماديات.",
+        },
+        {
+          title: "ServiceNow Enterprise Architecture Query Agent",
+          year: 2026,
+          url: "https://www.servicenow.com/docs/r/application-portfolio-management/using-now-assist-for-ea.html",
+          note: "وكيل AI يجيب عن الأسئلة المتعلقة بمحفظة المعمارية المؤسسية باستخدام اللغة الطبيعية، ويستخرج إجابات مرتبطة ببيانات Enterprise Architecture المسجلة داخل ServiceNow بدل الاعتماد على إجابات عامة غير مرتبطة ببيانات المؤسسة.",
+        },
+        {
+          title: "ServiceNow Enterprise Architecture Diagrams AI Agent",
+          year: 2026,
+          url: "https://www.servicenow.com/docs/r/application-portfolio-management/now-assist-aiagents-ea-diagramming-usecase.html",
+          note: "وكيل متخصص في إنشاء Enterprise Architecture Diagrams توضح Business Application Hierarchies والعلاقات بين التطبيقات والمكونات المؤسسية من خلال أوامر محادثة، ثم تلخيص العناصر والعلاقات التي ظهرت في المخطط.",
+        },
+        {
+          title: "ServiceNow AI Data Explorer",
+          year: 2026,
+          url: "https://www.servicenow.com/docs/r/application-portfolio-management/exploring-now-assist-for-ea.html",
+          note: "قدرة AI لتحليل بيانات ولوحات معلومات Enterprise Architecture Workspace من خلال الأسئلة باللغة الطبيعية، واستخراج الاتجاهات والمؤشرات والرؤى من بيانات التطبيقات والمحفظة المؤسسية.",
+        },
+        {
+          title: "SAP LeanIX MCP Server",
+          year: 2026,
+          url: "https://help.sap.com/docs/leanix/ea/mcp-server",
+          note: "واجهة Model Context Protocol تربط أدوات AI الخارجية وAI Agents ببيانات SAP LeanIX بطريقة منظمة وآمنة، وتتيح تنفيذ عمليات مثل البحث عن التطبيقات وقراءة Fact Sheets وفحص اكتمال البيانات وتحليل عناصر المعمارية من خلال الأدوات التي يكشفها الخادم.",
+        },
+        {
+          title: "SAP AI Agent Hub",
+          year: 2026,
+          url: "https://help.sap.com/docs/leanix/ea/ai-agent-hub",
+          note: "مركز لإدارة وحوكمة منظومة AI Agents داخل المؤسسة، يساعد Enterprise Architect على اكتشاف الوكلاء والنماذج وخوادم MCP المستخدمة، وربط الوكلاء بالـBusiness Capabilities والتطبيقات والأنظمة المتأثرة، ومتابعة ملكيتها واعتمادياتها ومخاطرها. بعض إمكانياته ما زالت ضمن Early Adopter Care.",
+        },
+        {
+          title: "SAP LeanIX AI Agent Discovery",
+          year: 2026,
+          url: "https://help.sap.com/docs/leanix/ea/managing-ai-agent-discovery-inbox-in-enterprise-architecture-assistant",
+          note: "قدرة متخصصة لاكتشاف AI Agents الموجودة داخل بيئة المؤسسة وتجميعها في Discovery Inbox، ثم تصنيفها ومراجعة بياناتها وتقييم جاهزيتها للحوكمة وربطها بسجلات المعمارية المناسبة، مع تأكيد المستخدم قبل اعتماد عمليات الربط أو الرفض.",
+        },
+        {
+          title: "Ardoq AI-Generated Capability Maps",
+          year: 2026,
+          url: "https://help.ardoq.com/en/articles/131863-ardoq-ai-capabilities-controls-and-faqs",
+          note: "توليد Business Capability Maps متعددة المستويات باستخدام سياق المؤسسة أو القطاع أو البيانات المستوردة، لتسريع Capability-Based Planning وتحليل الفجوات والمخاطر والتكاليف وربط القدرات بالتطبيقات والمبادرات.",
+        },
+        {
+          title: "Ardoq AI Business Value Streams",
+          year: 2026,
+          url: "https://help.ardoq.com/en/articles/131863-ardoq-ai-capabilities-controls-and-faqs",
+          note: "إنشاء مسودات Business Value Streams واقتراح العلاقات بينها وبين Applications وCapabilities وInitiatives، بما يساعد في ربط الاستراتيجية بالتنفيذ وتحليل القيمة التي تقدمها الأنظمة والمبادرات المؤسسية.",
+        },
+        {
+          title: "Ardoq AI Query Builder",
+          year: 2026,
+          url: "https://help.ardoq.com/en/articles/131863-ardoq-ai-capabilities-controls-and-faqs",
+          note: "تحويل الأسئلة المكتوبة باللغة الطبيعية إلى Custom Data Queries على مستودع Enterprise Architecture، لتسهيل تحليل التطبيقات والعلاقات والاعتماديات وإعداد التقارير دون الحاجة إلى كتابة الاستعلامات يدويًا.",
+        },
+        {
+          title: "Ardoq AI-Powered Viewpoint Creation",
+          year: 2026,
+          url: "https://help.ardoq.com/en/articles/131863-ardoq-ai-capabilities-controls-and-faqs",
+          note: "إنشاء مسودات Architecture Viewpoints من خلال وصف باللغة الطبيعية، مع اختيار المكونات والعلاقات والمنظور المناسب لعرض المعمارية وتحليل التأثير وتقديم المعلومات لأصحاب المصلحة.",
+        },
+        {
+          title: "Ardoq AI Visual Importer",
+          year: 2026,
+          url: "https://help.ardoq.com/en/articles/131863-ardoq-ai-capabilities-controls-and-faqs",
+          note: "تحويل Architecture Diagrams والصور ولقطات Whiteboards وPowerPoint إلى بيانات معمارية منظمة داخل Ardoq، بما يساعد على نقل المخططات القديمة إلى مستودع مركزي قابل للتحليل والربط.",
+        },
+        {
+          title: "Ardoq AI Gateway (MCP Server)",
+          year: 2026,
+          url: "https://help.ardoq.com/en/articles/131863-ardoq-ai-capabilities-controls-and-faqs",
+          note: "ربط أدوات AI الخارجية مثل Claude وMicrosoft Copilot ببيانات Enterprise Architecture الحية داخل Ardoq من خلال MCP، مع إتاحة الاستعلام عن المكونات والعلاقات وإنشاء أو تحديث بيانات معمارية داخل Scenario منفصل لمراجعتها واعتمادها قبل دمجها.",
+        },
+        {
+          title: "Ardoq AI Lens",
+          year: 2026,
+          url: "https://help.ardoq.com/en/articles/131863-ardoq-ai-capabilities-controls-and-faqs",
+          note: "منصة متخصصة في AI Governance تساعد Enterprise Architect على حصر أنظمة الذكاء الاصطناعي والـSaaS AI والـAI Agents المستخدمة داخل المؤسسة، وربطها بالملكية والمخاطر والضوابط والسياسات التنظيمية ومتابعة الامتثال.",
+        },
+        {
+          title: "Ardoq Application Rationalization Agent",
+          year: 2026,
+          url: "https://help.ardoq.com/en/articles/721047-ardoq-custom-agents",
+          note: "وكيل AI يحلل التطبيق من خلال بياناته وعلاقاته المؤسسية، بما يشمل Business Context وTechnology Products وContracts وInitiatives وInfrastructure وRisk وTechnical Debt، ثم يقدم معلومات منظمة تساعد في اتخاذ قرار الاحتفاظ بالتطبيق أو تحديثه أو استبداله أو إيقافه.",
+        },
+        {
+          title: "Ardoq Component Overview Agent",
+          year: 2026,
+          url: "https://help.ardoq.com/en/articles/721047-ardoq-custom-agents",
+          note: "وكيل AI ينشئ تقريرًا موثقًا عن أي Component داخل مستودع Ardoq، مثل Application أو Business Capability، من خلال قراءة بياناته وعلاقاته وتعريفات Metamodel والـViewpoints المرتبطة به، مع إسناد النتائج إلى مصادرها داخل المستودع.",
+        },
+        {
+          title: "Ardoq Stakeholder Map Agent",
+          year: 2026,
+          url: "https://help.ardoq.com/en/articles/721047-ardoq-custom-agents",
+          note: "وكيل AI يحدد أصحاب المصلحة المرتبطين بمكون معماري أو مبادرة، ويقترح تقييم Interest وPower مع توضيح أسباب التقييم، ثم ينظم النتائج في Stakeholder Map Quadrant، مع إمكانية تسجيل بعض النتائج في بيانات Ardoq بعد مراجعتها.",
+        },
+        {
+          title: "Ardoq Contract Extraction Agent",
+          year: 2026,
+          url: "https://help.ardoq.com/en/articles/721047-ardoq-custom-agents",
+          note: "وكيل AI يحلل عقود البرامج والخدمات التقنية لاستخراج بيانات المورد والتطبيقات والمنتجات التقنية والمالكين والإدارات المستفيدة، ثم يساعد في إدخال المعلومات المستخرجة إلى مستودع Enterprise Architecture.",
+        },
+        {
+          title: "Ardoq Disaster Recovery Blast Radius Agent",
+          year: 2026,
+          url: "https://help.ardoq.com/en/articles/721047-ardoq-custom-agents",
+          note: "وكيل AI يحلل تأثير تعطل تطبيق معين على الأنظمة والمكونات والعمليات المرتبطة به، ويقدم Disaster Recovery Blast Radius Report يوضح نطاق التأثير والاعتماديات ومدى جاهزية المؤسسة للتعافي.",
+        },
+        {
+          title: "Ardoq AI Process Modeling",
+          year: 2026,
+          url: "https://help.ardoq.com/en/articles/131863-ardoq-ai-capabilities-controls-and-faqs",
+          note: "إنشاء Process Models منظمة من وصف نصي أو صورة لمخطط موجود، مع إمكانية تعديل خطوات العملية وتدفقاتها باللغة الطبيعية وربط العمليات بالتطبيقات والعناصر المعمارية داخل المؤسسة باستخدام Ardoq ShiftX.",
+        },
+        {
+          title: "Ardoq AI Reference Creation",
+          year: 2026,
+          url: "https://help.ardoq.com/en/articles/131863-ardoq-ai-capabilities-controls-and-faqs",
+          note: "اقتراح وإنشاء العلاقات بين عناصر المعمارية باستخدام Retrieval Augmented Generation، مثل ربط Applications بالـBusiness Capabilities اعتمادًا على بيانات المؤسسة والسياق والعلاقات الموجودة بالفعل.",
+        },
+        {
+          title: "Ardoq Aria AI Support Agent",
+          year: 2026,
+          url: "https://help.ardoq.com/en/articles/131863-ardoq-ai-capabilities-controls-and-faqs",
+          note: "وكيل دعم متخصص داخل Ardoq يجيب عن أسئلة استخدام المنصة ويقدم إرشادات Enterprise Architecture وModeling Best Practices، ويبحث في الوثائق الرسمية لمساعدة المعماري على فهم الأدوات وأساليب النمذجة.",
+        },
+      ],
+    },
 
     /* -------------------------------------------------------
      * PRACTICE
@@ -1212,6 +1407,420 @@
           note: "إعداد تقارير وعروض تنفيذية توضح الوضع المعماري والمخاطر وخارطة الطريق والقرارات المطلوبة من الإدارة.",
         },
       ],
+      aiAssisted: {
+        research: {
+          title: "Research with AI",
+          description:
+            "استخدام أدوات الذكاء الاصطناعي في دراسة استراتيجية المؤسسة وتحليل الاتجاهات التقنية والمعايير المعمارية ومقارنة الحلول قبل اتخاذ القرارات.",
+          days: [
+            {
+              id: "ai-research-1",
+              title: "Research Enterprise Architecture Frameworks",
+              url: "https://www.opengroup.org/togaf",
+              note: "يستخدم Enterprise Architect أدوات ChatGPT أو Claude للبحث في TOGAF وArchiMate وZachman Framework ومقارنة طرق تطبيقها داخل المؤسسات، ثم يراجع المفاهيم والممارسات من المصادر الرسمية لتحديد الإطار الأنسب لاحتياجات الشركة.",
+            },
+            {
+              id: "ai-research-2",
+              title: "Research Enterprise Technology Trends",
+              url: "https://www.gartner.com/en/information-technology",
+              note: "يستخدم Perplexity وChatGPT لجمع وتحليل المعلومات حول الاتجاهات التقنية مثل Cloud Computing وAI وAPI Economy وComposable Architecture، ثم يقارن النتائج بالتقارير البحثية ومصادر الموردين لتحديد التقنيات التي قد تؤثر على استراتيجية المؤسسة.",
+            },
+            {
+              id: "ai-research-3",
+              title: "Research Business Capability Models",
+              url: "https://www.opengroup.org/archimate-forum",
+              note: "يستخدم Claude أو ChatGPT لدراسة Business Capability Mapping وتحليل كيفية تقسيم أنشطة المؤسسة إلى Capabilities مترابطة، ثم يساعد في إعداد تصور أولي يربط قدرات الأعمال بالعمليات والأنظمة والبيانات.",
+            },
+            {
+              id: "ai-research-4",
+              title: "Research Cloud and Application Architecture",
+              url: "https://aws.amazon.com/architecture/",
+              note: "يستخدم ChatGPT أو Claude لمقارنة Cloud Architecture Patterns وMicroservices وEvent-Driven Architecture وHybrid Cloud، ويستعين بالتوثيق الرسمي لـ AWS وAzure وGoogle Cloud للتحقق من الخصائص والقيود والتكاليف.",
+            },
+            {
+              id: "ai-research-5",
+              title: "Research Enterprise Architecture Governance",
+              url: "https://www.opengroup.org/togaf",
+              note: "يستخدم Claude أو ChatGPT للبحث في Architecture Governance وArchitecture Principles وTechnology Standards وCompliance Requirements، ثم يقارن المقترحات بسياسات المؤسسة والمتطلبات التنظيمية قبل إعداد التوصيات.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "Analysis with AI",
+          description:
+            "استخدام أدوات AI لتحليل الوضع الحالي للمؤسسة والأنظمة والتطبيقات والبيانات وتحديد الفجوات والمخاطر والفرص المعمارية.",
+          days: [
+            {
+              id: "ai-analysis-1",
+              title: "Analyze Current-State Enterprise Architecture",
+              url: "https://www.leanix.net/",
+              note: "يستخدم Enterprise Architect ChatGPT أو Claude لتحليل بيانات الأنظمة والتطبيقات والبنية التحتية المجمعة في Enterprise Architecture Repository مثل SAP LeanIX، وتحديد الأنظمة المتكررة والاعتماديات والتقنيات القديمة، ثم يتحقق من النتائج بالرجوع إلى بيانات المؤسسة الفعلية.",
+            },
+            {
+              id: "ai-analysis-2",
+              title: "Analyze Business and IT Alignment",
+              url: "https://www.opengroup.org/archimate-forum",
+              note: "يستخدم ChatGPT أو Claude لتحليل العلاقة بين Business Capabilities وBusiness Processes وApplications وTechnology Services، وتحديد المجالات التي لا تدعم فيها الأنظمة الحالية أهداف العمل بالشكل المطلوب.",
+            },
+            {
+              id: "ai-analysis-3",
+              title: "Analyze Application Portfolio",
+              url: "https://www.leanix.net/",
+              note: "يستخدم SAP LeanIX لإدارة بيانات Application Portfolio، ويستعين بـ Claude أو ChatGPT لتحليل التطبيقات حسب Business Value وTechnical Fit وCost وRisk، والمساعدة في تصنيف الأنظمة إلى Maintain أو Modernize أو Replace أو Retire.",
+            },
+            {
+              id: "ai-analysis-4",
+              title: "Analyze Enterprise Architecture Gaps",
+              url: "https://www.opengroup.org/togaf",
+              note: "يستخدم ChatGPT أو Claude لمقارنة Current-State Architecture مع Target Architecture وتحليل الفجوات في Business وData وApplication وTechnology Architecture، ثم ينظم النتائج في Gap Analysis Report يراجعه المعماري قبل اعتماده.",
+            },
+            {
+              id: "ai-analysis-5",
+              title: "Analyze Technology Risks and Dependencies",
+              url: "https://www.archimatetool.com/",
+              note: "يستخدم Claude أو ChatGPT لتحليل Technology Dependencies وIntegration Points وLegacy Systems وSingle Points of Failure بالاعتماد على بيانات المعمارية الموثقة في ArchiMate Models، ثم يحدد المخاطر والاعتماديات التي تحتاج إلى مراجعة.",
+            },
+          ],
+        },
+
+        production: {
+          title: "Production with AI",
+          description:
+            "استخدام أدوات AI لإنتاج Architecture Models وDocumentation وRoadmaps وDecision Records لدعم القرارات المعمارية.",
+          days: [
+            {
+              id: "ai-production-1",
+              title: "Create Enterprise Architecture Diagrams",
+              url: "https://www.archimatetool.com/",
+              note: "يستخدم ChatGPT أو Claude لتحويل متطلبات المؤسسة ووصف الأنظمة والعلاقات بينها إلى مسودات ArchiMate Models، ويمكنه إنشاء ملفات PlantUML أو Mermaid للمخططات المناسبة، ثم يراجع Enterprise Architect العلاقات والرموز المعمارية داخل Archi أو أداة النمذجة المعتمدة.",
+            },
+            {
+              id: "ai-production-2",
+              title: "Build Business Capability Maps",
+              url: "https://www.opengroup.org/archimate-forum",
+              note: "يستخدم Claude أو ChatGPT لتحليل وصف الإدارات والعمليات والخدمات وإنشاء مسودة Business Capability Map، مع تنظيم القدرات في مستويات Hierarchy وربطها بالأهداف الاستراتيجية، ثم يعتمد المعماري التصنيف النهائي مع أصحاب الأعمال.",
+            },
+            {
+              id: "ai-production-3",
+              title: "Generate Architecture Decision Records",
+              url: "https://adr.github.io/",
+              note: "يستخدم ChatGPT أو Claude لإعداد Architecture Decision Records تتضمن Context وDecision Drivers وOptions وTrade-offs وConsequences، ثم يراجع القرار مع الفرق الفنية وأصحاب المصلحة ويحفظ النسخة المعتمدة داخل مستودع التوثيق.",
+            },
+            {
+              id: "ai-production-4",
+              title: "Create Target Architecture Documentation",
+              url: "https://www.opengroup.org/togaf",
+              note: "يستخدم Claude أو ChatGPT لإعداد مسودات Target Architecture تتضمن Business Architecture وData Architecture وApplication Architecture وTechnology Architecture، ثم يراجع المعماري الاتساق بين الطبقات ومدى توافق التصميم مع Architecture Principles.",
+            },
+            {
+              id: "ai-production-5",
+              title: "Develop Enterprise Transformation Roadmap",
+              url: "https://www.leanix.net/",
+              note: "يستخدم ChatGPT أو Claude لتنظيم Architecture Gaps والمشروعات المطلوبة في Transformation Roadmap، وترتيب المبادرات حسب Business Value وDependencies وRisk وEstimated Effort، ثم يراجع الترتيب مع Portfolio Management وBusiness Stakeholders.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "Automation with AI",
+          description:
+            "ربط أدوات AI بمستودعات المعمارية وأنظمة إدارة المشروعات والتوثيق لأتمتة جمع البيانات ومراجعة التغييرات وإعداد التقارير.",
+          days: [
+            {
+              id: "ai-automation-1",
+              title: "Automate Enterprise Application Inventory",
+              url: "https://n8n.io/",
+              note: "يستخدم n8n لربط مصادر البيانات مثل CMDB وITSM وCloud APIs مع OpenAI API أو Claude API لتصنيف بيانات التطبيقات والخدمات وتوحيد أوصافها، ثم يرسل السجلات غير المكتملة إلى فريق Enterprise Architecture للمراجعة.",
+            },
+            {
+              id: "ai-automation-2",
+              title: "Automate Architecture Documentation Updates",
+              url: "https://n8n.io/",
+              note: "يربط n8n مستودعات التوثيق مثل Confluence وGitHub مع OpenAI API أو Claude API لتحليل التغييرات في الأنظمة والمشروعات وإعداد مسودات تحديث Architecture Documentation، ثم يطلب اعتماد المعماري قبل نشر التعديلات.",
+            },
+            {
+              id: "ai-automation-3",
+              title: "Automate Architecture Review Requests",
+              url: "https://www.atlassian.com/software/jira",
+              note: "يستخدم n8n مع Jira API وOpenAI API لتصنيف طلبات Architecture Review واستخراج نوع التغيير والأنظمة المتأثرة والمعلومات الناقصة، ثم ينشئ مهام مراجعة ويوجهها إلى المعماري المسؤول.",
+            },
+            {
+              id: "ai-automation-4",
+              title: "Automate Technology Standards Checks",
+              url: "https://www.openpolicyagent.org/",
+              note: "يربط GitHub Actions أو n8n مع Open Policy Agent لفحص بعض السياسات التقنية المحددة آليًا، ويستخدم Claude API أو OpenAI API لتلخيص نتائج الفحص وشرح المخالفات، ثم يرسل التقارير إلى فريق Architecture Governance.",
+            },
+            {
+              id: "ai-automation-5",
+              title: "Automate Enterprise Architecture Reports",
+              url: "https://www.leanix.net/",
+              note: "يستخدم n8n لجدولة استخراج بيانات Application Portfolio وTechnology Lifecycle وArchitecture Dependencies من الأدوات المتاحة عبر APIs، ثم يمرر البيانات إلى OpenAI API أو Claude API لإعداد ملخصات وتقارير دورية مع الاحتفاظ بالمؤشرات والأرقام الأصلية.",
+            },
+          ],
+        },
+        appBuilder: {
+  title: "AI Enterprise Architecture Builders",
+  description:
+    "استخدام أدوات AI ومنصات Enterprise Architecture لبناء نماذج معمارية متكاملة للمؤسسة، تشمل Business Capabilities وApplication Landscapes وData Models وTechnology Architecture وArchitecture Roadmaps، مع ربطها بأهداف الأعمال والأنظمة والعمليات الفعلية.",
+  days: [
+    {
+      id: "ai-app-builder-1",
+      title: "Build Enterprise Architecture Models from Business Requirements",
+      url: "https://www.archimatetool.com/",
+      note: "يستخدم Enterprise Architect ChatGPT أو Claude لتحويل وصف المؤسسة وأهدافها ومتطلباتها إلى مسودات ArchiMate Models، تشمل Business Actors وBusiness Processes وApplications وTechnology Services والعلاقات بينها. ينقل النموذج إلى Archi أو أداة النمذجة المعتمدة، ويراجع العلاقات والطبقات والرموز قبل اعتماده."
+    },
+    {
+      id: "ai-app-builder-2",
+      title: "Build Enterprise Application Architecture Repository",
+      url: "https://www.sap.com/products/leanix.html",
+      note: "يستخدم SAP LeanIX لبناء Application Portfolio Repository يحتوي على التطبيقات والخدمات والأنظمة والـ Interfaces والـ Business Capabilities والـ Technology Components. يستعين بـ AI Coding Tools وواجهات APIs للمساعدة في استيراد البيانات وتوحيد أوصاف الأنظمة وربط الاعتماديات، ثم يتحقق من اكتمال البيانات مع System Owners."
+    },
+    {
+      id: "ai-app-builder-3",
+      title: "Generate Business Capability Maps",
+      url: "https://www.opengroup.org/archimate-forum",
+      note: "يستخدم ChatGPT أو Claude لتحويل وصف أنشطة المؤسسة وإداراتها وخدماتها إلى Business Capability Hierarchy، ويطلب منه تنظيم القدرات في مستويات Strategic وCore وSupporting Capabilities وربطها بالأهداف والعمليات والأنظمة. يراجع المعماري النموذج مع Business Stakeholders قبل استخدامه في التخطيط الاستراتيجي."
+    },
+    {
+      id: "ai-app-builder-4",
+      title: "Build Current-State and Target-State Architecture",
+      url: "https://www.opengroup.org/togaf",
+      note: "يستخدم Enterprise Architect ChatGPT أو Claude لتحليل Current-State Architecture وتجهيز مسودة Target-State Architecture تشمل Business وData وApplication وTechnology Layers، مع تحديد الأنظمة التي سيتم الاحتفاظ بها أو تحديثها أو استبدالها. يراجع النموذج وفق TOGAF Architecture Development Method ويتأكد من توافق التصميم مع أهداف المؤسسة والقيود الفعلية."
+    },
+    {
+      id: "ai-app-builder-5",
+      title: "Generate Enterprise Architecture Diagrams",
+      url: "https://plantuml.com/",
+      note: "يستخدم Claude أو ChatGPT لتحويل وصف الأنظمة والتكاملات والعلاقات إلى PlantUML أو Mermaid Diagrams، مثل Application Communication Diagrams وDeployment Diagrams وSequence Diagrams وComponent Diagrams. يراجع المعماري صحة العلاقات واتجاهات الاتصال وحدود الأنظمة، ثم يضيف المخططات إلى Architecture Documentation."
+    },
+    {
+      id: "ai-app-builder-6",
+      title: "Build Enterprise Data Architecture Models",
+      url: "https://www.erwin.com/products/erwin-data-modeler/",
+      note: "يستخدم ChatGPT أو Claude لتحويل Business Data Requirements إلى مسودات Conceptual وLogical Data Models، وتحديد Entities وAttributes وRelationships وData Domains وOwnership. يستخدم أدوات مثل erwin Data Modeler لتوثيق النماذج ومراجعتها مع Data Architects وData Governance Teams قبل اعتماد التصميم."
+    },
+    {
+      id: "ai-app-builder-7",
+      title: "Build Enterprise Integration Architecture",
+      url: "https://www.opengroup.org/archimate-forum",
+      note: "يستخدم ChatGPT أو Claude لتصميم مسودات Enterprise Integration Architecture توضح كيفية اتصال الأنظمة عبر APIs وMessage Brokers وEvent-Driven Integrations وEnterprise Service Bus. ينشئ المعماري Integration Diagrams ويحدد System Boundaries وData Flows وIntegration Dependencies، ثم يراجعها مع Integration Architects والفرق الفنية."
+    },
+    {
+      id: "ai-app-builder-8",
+      title: "Build Technology Reference Architectures",
+      url: "https://www.opengroup.org/togaf",
+      note: "يستخدم Claude أو ChatGPT لتحويل Technology Standards وArchitecture Principles إلى مسودات Reference Architecture قابلة لإعادة الاستخدام، مثل Cloud Reference Architecture وApplication Security Architecture وAPI Architecture. يحدد المكونات المعتمدة والبدائل المسموحة ومتطلبات التكامل والأمان، ثم يراجعها مع فرق Technology وSecurity Governance."
+    },
+    {
+      id: "ai-app-builder-9",
+      title: "Generate Enterprise Architecture Roadmaps",
+      url: "https://www.leanix.net/",
+      note: "يستخدم SAP LeanIX لإدارة Application Portfolio وTechnology Lifecycle وArchitecture Dependencies، ويستعين بـ ChatGPT أو Claude لتحويل نتائج Gap Analysis إلى Transformation Initiatives وArchitecture Roadmap. يرتب المبادرات حسب Business Value وRisk وDependencies وEstimated Effort، ثم يراجع التوقيت والميزانية مع Enterprise PMO وأصحاب القرار."
+    },
+    {
+      id: "ai-app-builder-10",
+      title: "Build Architecture Governance and Compliance Workflows",
+      url: "https://www.openpolicyagent.org/",
+      note: "يستخدم Enterprise Architect أدوات مثل Open Policy Agent لبناء Policy-as-Code Rules لفحص بعض Technology Standards وSecurity Requirements وInfrastructure Policies بصورة آلية. يستعين بـ GitHub Copilot أو Claude Code لتجهيز مسودات السياسات والاختبارات، ثم يحدد حالات المخالفة والاستثناءات ومسار الموافقة قبل ربطها بعمليات Architecture Governance."
+    },
+    {
+      id: "ai-app-builder-11",
+      title: "Build Enterprise Architecture Knowledge Portals",
+      url: "https://backstage.io/",
+      note: "يستخدم Enterprise Architect منصة Backstage مع GitHub Copilot أو Claude Code لبناء Internal Architecture Portal يعرض Software Systems وAPI Catalogs وTechnical Documentation وArchitecture Standards وSystem Ownership. يربط البيانات بمستودعات GitHub وواجهات APIs، ويجهز قوالب توثيق موحدة تساعد الفرق على تسجيل الأنظمة والتغييرات المعمارية."
+    },
+    {
+      id: "ai-app-builder-12",
+      title: "Build Enterprise Architecture Reporting Dashboards",
+      url: "https://learn.microsoft.com/en-us/power-bi/",
+      note: "يستخدم Enterprise Architect Power BI مع أدوات AI مثل Microsoft Copilot المتاح ضمن السيناريوهات والتراخيص المدعومة لتحويل بيانات Application Portfolio وTechnology Lifecycle وArchitecture Risks إلى Dashboards. ينشئ تقارير عن التطبيقات المتقادمة والأنظمة المتكررة والاعتماديات ومؤشرات التحول، ويتأكد من صحة البيانات ومصادرها قبل عرض النتائج على الإدارة التنفيذية."
+    }
+  ],
+},
+      },
+
+      aiAgent: {
+        singleAgent: {
+          title: "Single AI Agent Workflow",
+          description:
+            "وكيل ذكي متصل بمصادر بيانات المؤسسة ومستودعات المعمارية وأدوات التوثيق، يستطيع تنفيذ مهام تحليلية ومعمارية متعددة الخطوات مع الالتزام بصلاحيات الوصول والمراجعة البشرية.",
+          days: [
+            {
+              id: "single-agent-1",
+              title: "Investigate Enterprise Application Landscape",
+              url: "https://www.leanix.net/",
+              note: "يستخدم Enterprise Architect وكيلًا مبنيًا باستخدام LangGraph أو LlamaIndex ومتصلًا بـ SAP LeanIX API أو CMDB، ليجمع بيانات التطبيقات والخدمات والاعتماديات، ويحدد السجلات الناقصة أو التطبيقات المتكررة، ثم ينشئ تقريرًا بالنتائج ومصادرها.",
+            },
+            {
+              id: "single-agent-2",
+              title: "Generate Enterprise Architecture Models",
+              url: "https://www.archimatetool.com/",
+              note: "يستخدم Claude Code أو وكيلًا مبنيًا باستخدام LangGraph لقراءة Architecture Requirements وبيانات الأنظمة، ثم إنشاء مسودة ArchiMate Model أو PlantUML Diagram، مع فحص العلاقات والرموز قبل تقديم النموذج للمعماري للمراجعة.",
+            },
+            {
+              id: "single-agent-3",
+              title: "Evaluate Architecture Design Options",
+              url: "https://aws.amazon.com/architecture/",
+              note: "يستخدم Agent مبنيًا باستخدام LangGraph مع AWS Documentation Tools وAzure Documentation وGoogle Cloud Documentation لمقارنة Architecture Design Options، وتحليل الاعتماديات والتكلفة والأمان وقابلية التوسع، ثم يقدم Architecture Recommendation موثقًا بالمصادر والافتراضات.",
+            },
+            {
+              id: "single-agent-4",
+              title: "Prepare Architecture Review Documents",
+              url: "https://www.atlassian.com/software/confluence",
+              note: "يستخدم Claude Code أو Agent مبنيًا باستخدام LangGraph للبحث داخل Confluence وJira ومستودعات المشروع، وتجميع المتطلبات والقرارات والتغييرات المعمارية، ثم إعداد Architecture Review Document يتضمن المخاطر والأسئلة المفتوحة والنقاط التي تحتاج إلى موافقة.",
+            },
+            {
+              id: "single-agent-5",
+              title: "Monitor Enterprise Architecture Standards",
+              url: "https://www.openpolicyagent.org/",
+              note: "يستخدم Agent متصلًا بـ Open Policy Agent وGitHub API لمراجعة ملفات Infrastructure as Code وConfiguration Files مقابل السياسات التقنية المعتمدة، ثم يصنف المخالفات ويجهز تقارير بالاستثناءات التي تحتاج إلى مراجعة Enterprise Architect.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "Multi-Agent Team Workflow",
+          description:
+            "فريق من الوكلاء المتخصصين يعمل كفريق Enterprise Architecture: وكيل للبحث وجمع البيانات، ووكيل للتحليل، ووكيل لإعداد المخرجات المعمارية، ووكيل للإشراف على جودة النتائج والالتزام بالمعايير.",
+
+          agents: {
+            researchAgent: {
+              title: "Research Agent",
+              description:
+                "مسؤول عن جمع بيانات المؤسسة والبحث في المعايير المعمارية والتوثيق الرسمي والحلول التقنية المتاحة.",
+              days: [
+                {
+                  id: "research-agent-1",
+                  title: "Collect Enterprise Application Data",
+                  url: "https://www.leanix.net/",
+                  note: "يستخدم Research Agent مبنيًا باستخدام LangGraph مع SAP LeanIX API أو CMDB Connectors لجمع بيانات التطبيقات والأنظمة والمالكين والاعتماديات ودورة حياة التقنيات، ثم ينظمها في Dataset موحد مع تحديد مصدر كل معلومة.",
+                },
+                {
+                  id: "research-agent-2",
+                  title: "Research Architecture Frameworks and Standards",
+                  url: "https://www.opengroup.org/togaf",
+                  note: "يستخدم Research Agent أدوات Web Search وTOGAF Documentation Retrieval مع Claude API أو OpenAI API للبحث عن Architecture Standards وGovernance Practices وArchiMate Concepts، ثم يقدم ملخصًا مدعومًا بالمراجع الرسمية.",
+                },
+                {
+                  id: "research-agent-3",
+                  title: "Research Technology Solutions and Vendors",
+                  url: "https://aws.amazon.com/architecture/",
+                  note: "يستخدم Research Agent أدوات البحث واسترجاع الوثائق الرسمية من AWS وMicrosoft Azure وGoogle Cloud لجمع تفاصيل الخدمات والقيود والتكاملات، ثم يقارن المعلومات المتعلقة بالحلول التي تدرس المؤسسة اعتمادها.",
+                },
+                {
+                  id: "research-agent-4",
+                  title: "Collect Business Requirements and Strategic Goals",
+                  url: "https://www.atlassian.com/software/confluence",
+                  note: "يستخدم Research Agent Confluence API وJira API مع Claude API أو OpenAI API لاستخراج Business Requirements وProject Objectives وStakeholder Concerns من المستندات والمهام، ثم يصنفها ويربط كل متطلب بمصدره.",
+                },
+              ],
+            },
+
+            analysisAgent: {
+              title: "Analysis Agent",
+              description:
+                "مسؤول عن تحليل البيانات والمتطلبات وتحديد الفجوات والمخاطر والاعتماديات ومدى توافق التقنية مع استراتيجية المؤسسة.",
+              days: [
+                {
+                  id: "analysis-agent-1",
+                  title: "Analyze Business and IT Alignment",
+                  url: "https://www.opengroup.org/archimate-forum",
+                  note: "يستخدم Analysis Agent نموذج Claude أو GPT مع بيانات Research Agent لتحليل العلاقة بين Strategic Goals وBusiness Capabilities وApplications وTechnology Services، وتحديد المجالات التي لا تدعم فيها الأنظمة الحالية أهداف المؤسسة.",
+                },
+                {
+                  id: "analysis-agent-2",
+                  title: "Analyze Application Portfolio Health",
+                  url: "https://www.leanix.net/",
+                  note: "يستخدم Analysis Agent بيانات SAP LeanIX مع Claude API أو OpenAI API لتقييم التطبيقات حسب Business Value وTechnical Fit وLifecycle وCost وRisk، ثم يقترح تصنيفات أولية مثل Maintain وModernize وReplace وRetire.",
+                },
+                {
+                  id: "analysis-agent-3",
+                  title: "Analyze Current and Target Architecture Gaps",
+                  url: "https://www.opengroup.org/togaf",
+                  note: "يستخدم Analysis Agent Claude أو GPT لمقارنة Current-State Architecture وTarget-State Architecture وتحليل الفجوات عبر Business وData وApplication وTechnology Layers، ثم ينشئ Gap Analysis Matrix توضح الأولويات والاعتماديات.",
+                },
+                {
+                  id: "analysis-agent-4",
+                  title: "Analyze Enterprise Technology Risks",
+                  url: "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                  note: "يستخدم Analysis Agent Claude API أو OpenAI API لتحليل Technology Lifecycle Data وSecurity Findings وArchitecture Dependencies، ويربط النتائج بمصادر المخاطر مثل CISA KEV عند انطباقها، ثم يصنف المخاطر حسب التأثير والاحتمالية.",
+                },
+              ],
+            },
+
+            executionAgent: {
+              title: "Execution Agent",
+              description:
+                "مسؤول عن تحويل نتائج التحليل إلى مخرجات معمارية قابلة للاستخدام، مثل النماذج والوثائق والـ Roadmaps وArchitecture Decision Records.",
+              days: [
+                {
+                  id: "execution-agent-1",
+                  title: "Build Enterprise Architecture Models",
+                  url: "https://www.archimatetool.com/",
+                  note: "يستخدم Execution Agent Claude Code أو LangGraph مع أدوات إنشاء الملفات لإنتاج مسودات ArchiMate Models أو PlantUML Diagrams بناءً على البيانات المعتمدة، ثم يفحص العلاقات والـ Elements ويجهز الملفات لفتحها ومراجعتها داخل أداة النمذجة.",
+                },
+                {
+                  id: "execution-agent-2",
+                  title: "Generate Architecture Decision Records",
+                  url: "https://adr.github.io/",
+                  note: "يستخدم Execution Agent Claude Code أو OpenAI API لإنشاء Architecture Decision Records من نتائج التحليل، ويملأ Context وOptions وDecision Drivers وTrade-offs وConsequences، ثم يحفظ المسودة داخل مستودع Git للمراجعة.",
+                },
+                {
+                  id: "execution-agent-3",
+                  title: "Prepare Enterprise Transformation Roadmap",
+                  url: "https://www.leanix.net/",
+                  note: "يستخدم Execution Agent LangGraph مع بيانات Application Portfolio وArchitecture Gaps لإنشاء مسودة Transformation Roadmap، وترتيب المبادرات حسب Dependencies وBusiness Value وRisk وEffort، ثم يجهزها لمراجعة أصحاب القرار.",
+                },
+                {
+                  id: "execution-agent-4",
+                  title: "Create Architecture Governance Documentation",
+                  url: "https://www.opengroup.org/togaf",
+                  note: "يستخدم Execution Agent Claude Code أو OpenAI API لإنشاء مسودات Architecture Principles وTechnology Standards وReview Checklists وException Reports، ثم يتحقق من اتساقها مع السياسات والقرارات المعمارية المعتمدة.",
+                },
+              ],
+            },
+
+            supervisorAgent: {
+              title: "Supervisor Agent",
+              description:
+                "مسؤول عن تنسيق عمل الوكلاء ومراجعة الأدلة والمخرجات والتحقق من التوافق بين القرارات المعمارية وأهداف المؤسسة، مع إحالة القرارات النهائية لأصحاب الصلاحية.",
+              days: [
+                {
+                  id: "supervisor-agent-1",
+                  title: "Coordinate Enterprise Architecture Workflow",
+                  url: "https://docs.langchain.com/oss/javascript/langgraph/overview",
+                  note: "يستخدم Supervisor Agent المبني باستخدام LangGraph لتقسيم مهام Enterprise Architecture بين Research وAnalysis وExecution Agents، وتحديد البيانات المطلوبة لكل مرحلة، ومتابعة انتقال النتائج بينها مع الاحتفاظ بحالة المهمة.",
+                },
+                {
+                  id: "supervisor-agent-2",
+                  title: "Verify Research Sources and Findings",
+                  url: "https://www.opengroup.org/togaf",
+                  note: "يستخدم Supervisor Agent Claude API أو OpenAI API لمراجعة تقارير Research Agent والتحقق من أن التوصيات مدعومة بمراجع رسمية وحديثة، وإعادة البحث عند وجود بيانات متضاربة أو افتراضات غير موثقة.",
+                },
+                {
+                  id: "supervisor-agent-3",
+                  title: "Review Architecture Models and Decisions",
+                  url: "https://www.archimatetool.com/",
+                  note: "يستخدم Supervisor Agent Claude API مع ArchiMate Model Data وArchitecture Decision Records لمراجعة الاتساق بين Business وApplication وData وTechnology Architecture، واكتشاف العلاقات الناقصة أو القرارات المتعارضة قبل عرضها على Enterprise Architect.",
+                },
+                {
+                  id: "supervisor-agent-4",
+                  title: "Validate Architecture Governance Compliance",
+                  url: "https://www.openpolicyagent.org/",
+                  note: "يستخدم Supervisor Agent Open Policy Agent لفحص السياسات القابلة للتحويل إلى قواعد آلية، مع Claude API أو OpenAI API لتلخيص نتائج الفحص وتصنيف الاستثناءات، ثم يرفع الحالات التي تتطلب حكمًا معماريًا بشريًا.",
+                },
+                {
+                  id: "supervisor-agent-5",
+                  title: "Approve Enterprise Architecture Deliverables",
+                  url: "https://www.atlassian.com/software/jira",
+                  note: "يستخدم Supervisor Agent LangGraph مع Jira API وConfluence API للتأكد من اكتمال Architecture Reviews وتوثيق المخاطر والقرارات والملاحظات، ثم يرسل المخرجات إلى Enterprise Architect وArchitecture Board للاعتماد النهائي بدلًا من اتخاذ قرارات استراتيجية أو تنظيمية بشكل مستقل.",
+                },
+              ],
+            },
+          },
+        },
+      },
     },
 
     /* -------------------------------------------------------

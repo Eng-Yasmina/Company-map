@@ -231,541 +231,540 @@
      * الأدوات والمواقع
      * ===================================================== */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "Google Search Console",
-        url: "https://search.google.com/search-console/",
-        note: "متابعة ظهور الموقع والنقرات والانطباعات ومتوسط الترتيب والفهرسة.",
-      },
+    tools: {
+  beforeSoftware: [
+    {
+      id: "before-1",
+      title: "Keyword Research",
+      year: null,
+      url: "",
+      note: "البحث عن الكلمات المفتاحية التي يستخدمها الجمهور في محركات البحث، وتحديد الكلمات المناسبة لطبيعة النشاط التجاري وحجم المنافسة وفرص الظهور.",
+    },
+    {
+      id: "before-2",
+      title: "Search Intent Analysis",
+      year: null,
+      url: "",
+      note: "تحليل نية الباحث وتصنيفها إلى Informational وNavigational وCommercial وTransactional، وتحديد نوع الصفحة والمحتوى المناسب لكل نية.",
+    },
+    {
+      id: "before-3",
+      title: "Keyword Mapping",
+      year: null,
+      url: "",
+      note: "توزيع الكلمات المفتاحية على صفحات الموقع، وتحديد الكلمة الرئيسية والكلمات الداعمة لكل صفحة لتجنب Keyword Cannibalization.",
+    },
+    {
+      id: "before-4",
+      title: "SERP Analysis",
+      year: null,
+      url: "",
+      note: "تحليل صفحات نتائج البحث SERPs لمعرفة أنواع النتائج والمحتوى المتصدر والمنافسين وSearch Features، وتحديد ما يحتاجه الموقع للمنافسة.",
+    },
+    {
+      id: "before-5",
+      title: "Competitor SEO Analysis",
+      year: null,
+      url: "",
+      note: "تحليل الكلمات المفتاحية والصفحات والروابط الخلفية لدى المنافسين، واكتشاف نقاط القوة والضعف والفرص التي يمكن استغلالها.",
+    },
+    {
+      id: "before-6",
+      title: "On-Page SEO",
+      year: null,
+      url: "",
+      note: "تحسين عناصر الصفحة مثل Title Tag وMeta Description وHeadings والمحتوى والروابط الداخلية والصور بما يتناسب مع موضوع الصفحة ونية البحث.",
+    },
+    {
+      id: "before-7",
+      title: "Technical SEO",
+      year: null,
+      url: "",
+      note: "فحص الجوانب التقنية للموقع، مثل Crawlability وIndexability وCanonical وRedirects وXML Sitemap وRobots.txt وبنية الروابط.",
+    },
+    {
+      id: "before-8",
+      title: "Content Optimization",
+      year: null,
+      url: "",
+      note: "تحسين المحتوى من حيث الصلة بموضوع البحث ووضوح المعلومات وتغطية احتياجات المستخدم، مع مراجعة العناوين والتنظيم والروابط الداخلية.",
+    },
+    {
+      id: "before-9",
+      title: "Internal Linking",
+      year: null,
+      url: "",
+      note: "بناء روابط داخلية تربط الصفحات ذات الصلة، وتساعد المستخدم ومحركات البحث على اكتشاف المحتوى وفهم بنية الموقع.",
+    },
+    {
+      id: "before-10",
+      title: "Link Building",
+      year: null,
+      url: "",
+      note: "اكتساب روابط خلفية من مواقع ذات صلة وموثوقية، مع التركيز على جودة الروابط وسياقها وتجنب أساليب بناء الروابط المخالفة لإرشادات محركات البحث.",
+    },
+    {
+      id: "before-11",
+      title: "Structured Data & Schema Markup",
+      year: null,
+      url: "",
+      note: "إضافة البيانات المنظمة المناسبة للصفحات، مثل Article وProduct وOrganization وBreadcrumbList، لمساعدة محركات البحث على فهم محتوى الصفحة.",
+    },
+    {
+      id: "before-12",
+      title: "Local SEO",
+      year: null,
+      url: "",
+      note: "تحسين ظهور الأنشطة التجارية في نتائج البحث المحلية وGoogle Maps، ومراجعة بيانات النشاط التجاري والمراجعات والمعلومات المحلية.",
+    },
+    {
+      id: "before-13",
+      title: "International SEO & Hreflang",
+      year: null,
+      url: "",
+      note: "إدارة استهداف الصفحات حسب اللغة والدولة، ومراجعة Hreflang وCanonical وبنية الروابط لتوجيه المستخدمين ومحركات البحث إلى النسخة المناسبة.",
+    },
+    {
+      id: "before-14",
+      title: "Core Web Vitals Optimization",
+      year: null,
+      url: "",
+      note: "تحليل مؤشرات تجربة الصفحة LCP وINP وCLS، وتحديد أسباب ضعف الأداء والتنسيق مع المطورين لمعالجة المشكلات.",
+    },
+    {
+      id: "before-15",
+      title: "SEO Content Planning",
+      year: null,
+      url: "",
+      note: "تخطيط المقالات والصفحات بناءً على Keyword Research وSearch Intent وContent Gaps، وإنشاء Content Calendar واضح لأولويات النشر.",
+    },
+    {
+      id: "before-16",
+      title: "SEO Auditing",
+      year: null,
+      url: "",
+      note: "مراجعة الموقع لاكتشاف مشكلات المحتوى والتقنيات والفهرسة والروابط، وتوثيق الأخطاء وتحديد تأثيرها وأولوية إصلاحها.",
+    },
+    {
+      id: "before-17",
+      title: "SEO Reporting",
+      year: null,
+      url: "",
+      note: "إعداد تقارير دورية توضح أداء البحث العضوي والتغيرات في النقرات والظهور والترتيب والتحويلات، مع تفسير النتائج وتقديم توصيات عملية.",
+    },
+    {
+      id: "before-18",
+      title: "Organic Clicks",
+      year: null,
+      url: "",
+      note: "إجمالي النقرات التي حصل عليها الموقع من نتائج البحث المجانية خلال فترة محددة. يمكن قياسها من Google Search Console.",
+    },
+    {
+      id: "before-19",
+      title: "Organic Impressions",
+      year: null,
+      url: "",
+      note: "عدد مرات ظهور صفحات الموقع في نتائج البحث. في Google Search Console يُحتسب الظهور وفق قواعد ظهور النتيجة ونوعها؛ لذلك لا يعني بالضرورة أن كل ظهور بصري للمحتوى يُحسب بالطريقة نفسها.",
+    },
+    {
+      id: "before-20",
+      title: "Organic CTR",
+      year: null,
+      url: "",
+      formula: "(Organic Clicks / Organic Impressions) * 100",
+      note: "نسبة النقرات إلى مرات الظهور في نتائج البحث. مثال: إذا حصلت الصفحة على 1000 Impression و50 Click، فإن CTR يساوي 5%. يساعد المؤشر على تقييم جاذبية ظهور الصفحة ومدى ملاءمته لبحث المستخدم.",
+    },
+    {
+      id: "before-21",
+      title: "Average Position",
+      year: null,
+      url: "",
+      note: "متوسط موضع ظهور نتائج الموقع في Google Search Console للاستعلامات أو الصفحات المحددة. الرقم الأقل يعني موضعًا أقرب إلى بداية النتائج، لكن المتوسط يتأثر باختلاف الاستعلامات والأجهزة والمواقع.",
+    },
+    {
+      id: "before-22",
+      title: "Organic Sessions",
+      year: null,
+      url: "",
+      note: "عدد الجلسات المنسوبة إلى قناة Organic Search في Google Analytics 4. قد يبدأ المستخدم أكثر من جلسة، لذلك لا يساوي هذا المؤشر عدد المستخدمين.",
+    },
+    {
+      id: "before-23",
+      title: "Organic Users",
+      year: null,
+      url: "",
+      note: "عدد المستخدمين الذين وصلوا إلى الموقع من البحث العضوي خلال فترة محددة، وفق تعريف المستخدمين وطريقة الإسناد في أداة التحليل.",
+    },
+    {
+      id: "before-24",
+      title: "Organic Conversion Rate",
+      year: null,
+      url: "",
+      formula: "(Organic Conversions / Organic Sessions) * 100",
+      note: "نسبة الجلسات العضوية التي نتج عنها تحويل محدد. مثال: 50 تحويلًا من 1000 جلسة عضوية تعني Conversion Rate يساوي 5%. يجب تحديد نوع التحويل قبل المقارنة.",
+    },
+    {
+      id: "before-25",
+      title: "Organic Leads",
+      year: null,
+      url: "",
+      note: "عدد العملاء المحتملين الناتجين عن الزيارات العضوية، مثل إرسال نموذج تواصل أو طلب عرض سعر أو التسجيل، مع استبعاد العملاء غير المؤهلين حسب تعريف النشاط التجاري.",
+    },
+    {
+      id: "before-26",
+      title: "Organic Revenue (EGP)",
+      year: null,
+      url: "",
+      note: "إجمالي الإيرادات المنسوبة إلى البحث العضوي خلال فترة محددة، وفق نموذج Attribution وإعدادات التجارة الإلكترونية في أداة التحليل.",
+    },
+    {
+      id: "before-27",
+      title: "SEO ROI",
+      year: null,
+      url: "",
+      formula: "((Organic Revenue - SEO Investment) / SEO Investment) * 100",
+      note: "العائد على الاستثمار في SEO. مثال: إيرادات عضوية قدرها 10000 جنيه واستثمار قدره 2000 جنيه تعطي ROI يساوي 400%. يجب مراعاة نموذج الإسناد والتكاليف التي تم تضمينها في الاستثمار.",
+    },
+    {
+      id: "before-28",
+      title: "Cost Per Organic Lead (EGP)",
+      year: null,
+      url: "",
+      formula: "Total SEO Investment / Organic Leads",
+      note: "متوسط تكلفة الاستثمار في SEO مقابل كل عميل محتمل عضوي. مثال: استثمار 2000 جنيه نتج عنه 100 Lead يعني تكلفة 20 جنيهًا لكل Lead.",
+    },
+    {
+      id: "before-29",
+      title: "Organic Traffic Growth",
+      year: null,
+      url: "",
+      formula: "((Current Traffic - Previous Traffic) / Previous Traffic) * 100",
+      note: "معدل نمو الزيارات العضوية مقارنة بفترة سابقة. مثال: الانتقال من 1000 إلى 1500 Organic Sessions يعني نموًا قدره 50%. يجب مقارنة فترات متساوية ومراعاة الموسمية.",
+    },
+    {
+      id: "before-30",
+      title: "Organic Traffic Share",
+      year: null,
+      url: "",
+      formula: "(Organic Sessions / Total Sessions) * 100",
+      note: "نسبة جلسات البحث العضوي من إجمالي جلسات الموقع. مثال: 1500 جلسة عضوية من أصل 5000 جلسة تعني أن Organic Traffic Share يساوي 30%.",
+    },
+    {
+      id: "before-31",
+      title: "Revenue Per Organic Session",
+      year: null,
+      url: "",
+      formula: "Organic Revenue / Organic Sessions",
+      note: "متوسط الإيرادات المنسوبة للبحث العضوي لكل جلسة عضوية. مثال: إيرادات 10000 جنيه من 2000 جلسة تعني 5 جنيهات لكل جلسة.",
+    },
+    {
+      id: "before-32",
+      title: "Keyword Ranking Improvement",
+      year: null,
+      url: "",
+      formula: "Previous Position - Current Position",
+      note: "مقدار التحسن في ترتيب كلمة مفتاحية عند مقارنة فترتين. مثال: الانتقال من المركز 10 إلى المركز 5 يعني تحسنًا بمقدار 5 مراكز. يجب مقارنة الكلمة نفسها وعلى إعدادات قياس متشابهة.",
+    },
+    {
+      id: "before-33",
+      title: "Indexed Pages",
+      year: null,
+      url: "",
+      note: "عدد عناوين URL التي تظهر على أنها مفهرسة في محرك البحث أو أداة الفحص. يجب التمييز بين الصفحات المفهرسة والصفحات التي يُفترض أن تكون مؤهلة للفهرسة.",
+    },
+    {
+      id: "before-34",
+      title: "Indexation Rate",
+      year: null,
+      url: "",
+      formula: "(Indexed Eligible Pages / Total Eligible Pages) * 100",
+      note: "نسبة الصفحات المؤهلة للفهرسة التي تمت فهرستها بالفعل. مثال: 800 صفحة مفهرسة من أصل 1000 صفحة مؤهلة تعني 80%. يجب استبعاد الصفحات التي لا ينبغي فهرستها من المقام.",
+    },
+    {
+      id: "before-35",
+      title: "Backlinks",
+      year: null,
+      url: "",
+      note: "عدد الروابط الخلفية التي ترصدها أداة التحليل وتشير إلى الموقع. لا يكفي العدد وحده لتقييم جودة ملف الروابط؛ يجب مراجعة المصدر والسياق والارتباط.",
+    },
+    {
+      id: "before-36",
+      title: "Referring Domains",
+      year: null,
+      url: "",
+      note: "عدد النطاقات الفريدة التي تحتوي على روابط تشير إلى الموقع. يساعد على تقييم تنوع مصادر الروابط الخلفية، مع ضرورة مراجعة جودة النطاقات.",
+    },
+    {
+      id: "before-37",
+      title: "Engagement Rate",
+      year: null,
+      url: "",
+      formula: "(Engaged Sessions / Total Sessions) * 100",
+      note: "نسبة الجلسات المتفاعلة من إجمالي الجلسات وفق تعريف GA4. مثال: 600 جلسة متفاعلة من 1000 جلسة تعني Engagement Rate يساوي 60%. يُفضّل تحليل المؤشر لزيارات Organic Search تحديدًا عند تقييم SEO.",
+    },
+    {
+      id: "before-38",
+      title: "Non-Branded Organic Clicks",
+      year: null,
+      url: "",
+      note: "عدد النقرات العضوية الناتجة عن استعلامات لا تتضمن اسم العلامة التجارية أو صيغها المعروفة. يساعد على قياس قدرة الموقع على جذب جمهور جديد من البحث غير المرتبط بالعلامة.",
+    },
+    {
+      id: "before-39",
+      title: "Branded Organic Clicks",
+      year: null,
+      url: "",
+      note: "عدد النقرات العضوية الناتجة عن عمليات البحث التي تتضمن اسم العلامة التجارية أو صيغًا مرتبطة بها. يمكن تصنيفها من بيانات Search Console باستخدام قواعد واضحة للكلمات البراند.",
+    },
+    {
+      id: "before-40",
+      title: "Local SEO Actions",
+      year: null,
+      url: "",
+      formula: "Calls + Website Clicks + Direction Requests",
+      note: "مجموع التفاعلات المحلية التي يرصدها ملف النشاط التجاري، مثل المكالمات والنقرات على الموقع وطلبات الاتجاهات، بحسب البيانات المتاحة. يجب عدم اعتبار هذه التفاعلات كلها عملاء أو تحويلات مؤكدة.",
+    },
+    {
+      id: "before-41",
+      title: "Core Web Vitals",
+      year: null,
+      url: "",
+      note: "مجموعة مؤشرات لتقييم تجربة تحميل الصفحة والتفاعل والاستقرار البصري: LCP وINP وCLS. لا يتم جمع هذه القيم في معادلة واحدة؛ لكل مؤشر حدوده وطريقة تقييمه الخاصة.",
+    },
+    {
+      id: "before-42",
+      title: "Cost of SEO (EGP)",
+      year: null,
+      url: "",
+      formula: "Content + Technical + Tools + Labor + Other Costs",
+      note: "إجمالي تكلفة أنشطة SEO، بما يشمل إنتاج المحتوى والعمل التقني والأدوات وأجور الفريق والتكاليف الأخرى. يجب توحيد الفترة المحاسبية وعدم احتساب التكلفة نفسها مرتين.",
+    },
+    {
+      id: "before-43",
+      title: "Organic Sales",
+      year: null,
+      url: "",
+      note: "عدد عمليات الشراء أو المعاملات البيعية المنسوبة إلى الزيارات العضوية خلال فترة محددة. يختلف هذا المؤشر عن Organic Revenue الذي يقيس قيمة الإيرادات وليس عدد المبيعات.",
+    },
+    {
+      id: "before-44",
+      title: "Organic Lead Growth",
+      year: null,
+      url: "",
+      formula: "((Current Leads - Previous Leads) / Previous Leads) * 100",
+      note: "معدل نمو العملاء المحتملين الناتجين عن البحث العضوي مقارنة بالفترة السابقة. مثال: الانتقال من 100 إلى 150 Lead يعني نموًا قدره 50%.",
+    },
+  ],
 
-      {
-        id: "tool-2",
-        title: "Google Analytics 4",
-        url: "https://analytics.google.com/",
-        note: "تحليل الزيارات العضوية والتفاعل والتحويلات.",
-      },
+  beforeAI: [
+    {
+      id: "tool-1",
+      title: "WordPress",
+      year: 2003,
+      url: "https://wordpress.org/",
+      note: "إدارة المحتوى والصفحات والمقالات والتصنيفات، وتنفيذ إعدادات SEO الأساسية من خلال النظام والإضافات المناسبة.",
+    },
+    {
+      id: "tool-2",
+      title: "Google Analytics 4",
+      year: 2020,
+      url: "https://analytics.google.com/",
+      note: "تحليل الزيارات العضوية والجلسات والمستخدمين والتفاعل والتحويلات والإيرادات، ومقارنة أداء قناة Organic Search بباقي قنوات الاكتساب.",
+    },
+    {
+      id: "tool-3",
+      title: "Google Trends",
+      year: 2006,
+      url: "https://trends.google.com/",
+      note: "تحليل اتجاهات البحث والموسمية والاهتمامات ومقارنة شعبية الكلمات المفتاحية في مصر والأسواق الأخرى.",
+    },
+    {
+      id: "tool-4",
+      title: "Google Sheets",
+      year: 2006,
+      url: "https://sheets.google.com/",
+      note: "تنظيم الكلمات المفتاحية وخطط المحتوى وبيانات المنافسين وتحليل النتائج وإعداد تقارير SEO.",
+    },
+    {
+      id: "tool-5",
+      title: "Moz Pro",
+      year: 2007,
+      url: "https://moz.com/products/pro",
+      note: "تحليل الكلمات المفتاحية والروابط ومتابعة الترتيب ومؤشرات الموقع، ومقارنة الأداء مع المنافسين.",
+    },
+    {
+      id: "tool-6",
+      title: "Semrush",
+      year: 2008,
+      url: "https://www.semrush.com/",
+      note: "بحث الكلمات المفتاحية وتحليل المنافسين ومتابعة ترتيب الكلمات وتدقيق المواقع واكتشاف فرص النمو العضوي.",
+    },
+    {
+      id: "tool-7",
+      title: "GTmetrix",
+      year: 2009,
+      url: "https://gtmetrix.com/",
+      note: "تحليل سرعة تحميل صفحات الموقع وأداء العناصر، وتحديد أسباب البطء ومتابعة التحسينات.",
+    },
+    {
+      id: "tool-8",
+      title: "Bing Webmaster Tools",
+      year: 2009,
+      url: "https://www.bing.com/webmasters/",
+      note: "تحليل أداء الموقع وفهرسته على محرك Bing، ومراجعة الكلمات والروابط ومشكلات الزحف.",
+    },
+    {
+      id: "tool-9",
+      title: "Google Sheets Apps Script",
+      year: 2009,
+      url: "https://developers.google.com/apps-script",
+      note: "أتمتة التقارير والمهام المتكررة داخل Google Workspace باستخدام JavaScript، مثل معالجة بيانات الكلمات المفتاحية وتحديث جداول العمل.",
+    },
+    {
+      id: "tool-10",
+      title: "Ahrefs",
+      year: 2010,
+      url: "https://ahrefs.com/",
+      note: "تحليل الروابط الخلفية والكلمات المفتاحية والمنافسين والصفحات الأعلى أداءً واكتشاف فرص Organic Search.",
+    },
+    {
+      id: "tool-11",
+      title: "Screaming Frog SEO Spider",
+      year: 2010,
+      url: "https://www.screamingfrog.co.uk/seo-spider/",
+      note: "فحص الصفحات والروابط والعناوين والوصف وStatus Codes وCanonical وRedirects، واكتشاف مشكلات الزحف والفهرسة.",
+    },
+    {
+      id: "tool-12",
+      title: "Yoast SEO",
+      year: 2010,
+      url: "https://yoast.com/",
+      note: "مساعدة محرري WordPress في إعدادات SEO الأساسية وMeta Data وXML Sitemap وتحسين عناصر الصفحات.",
+    },
+    {
+      id: "tool-13",
+      title: "Cloudflare",
+      year: 2010,
+      url: "https://www.cloudflare.com/",
+      note: "تقديم خدمات CDN والأمان وتحسين توصيل المحتوى، والمساعدة في تحسين الأداء وتقليل زمن تحميل الموارد حسب إعدادات الموقع.",
+    },
+    {
+      id: "tool-14",
+      title: "Google Keyword Planner",
+      year: 2013,
+      url: "https://ads.google.com/home/tools/keyword-planner/",
+      note: "اكتشاف الكلمات المفتاحية وتقدير أحجام البحث والمنافسة وتكلفة النقر، والاستفادة من البيانات في تخطيط الكلمات المستهدفة.",
+    },
+    {
+      id: "tool-15",
+      title: "Ubersuggest",
+      year: 2013,
+      url: "https://neilpatel.com/ubersuggest/",
+      note: "البحث عن الكلمات المفتاحية وتحليل المنافسين وأفكار المحتوى واكتشاف فرص تحسين الظهور العضوي.",
+    },
+    {
+      id: "tool-16",
+      title: "AnswerThePublic",
+      year: 2014,
+      url: "https://answerthepublic.com/",
+      note: "اكتشاف أسئلة المستخدمين والموضوعات المرتبطة بالكلمات المفتاحية، واستخراج أفكار للمقالات والمحتوى.",
+    },
+    {
+      id: "tool-17",
+      title: "Keyword Tool",
+      year: 2014,
+      url: "https://keywordtool.io/",
+      note: "استخراج أفكار الكلمات المفتاحية من محركات البحث والمنصات المختلفة، وتوسيع قوائم الكلمات المستهدفة.",
+    },
+    {
+      id: "tool-18",
+      title: "Google Search Console",
+      year: 2015,
+      url: "https://search.google.com/search-console/",
+      note: "متابعة ظهور الموقع والنقرات والانطباعات ومتوسط الترتيب والفهرسة، واكتشاف مشكلات البحث والأداء العضوي.",
+    },
+    {
+      id: "tool-19",
+      title: "Lighthouse",
+      year: 2016,
+      url: "https://developer.chrome.com/docs/lighthouse/",
+      note: "فحص الأداء وإمكانية الوصول وأفضل ممارسات صفحات الويب وSEO الأساسي، وتحديد المشكلات التقنية التي تحتاج إلى تحسين.",
+    },
+    {
+      id: "tool-20",
+      title: "Looker Studio",
+      year: 2016,
+      url: "https://lookerstudio.google.com/",
+      note: "إنشاء لوحات وتقارير SEO وربط مصادر البيانات مثل Search Console وGoogle Analytics لمتابعة الأداء.",
+    },
+    {
+      id: "tool-21",
+      title: "Google Colab",
+      year: 2017,
+      url: "https://colab.research.google.com/",
+      note: "تحليل بيانات SEO باستخدام Python، وتنفيذ عمليات تنظيف البيانات وتجميع الكلمات المفتاحية وتحليل ملفات كبيرة.",
+    },
+    {
+      id: "tool-22",
+      title: "Sitebulb",
+      year: 2017,
+      url: "https://sitebulb.com/",
+      note: "تحليل المواقع تقنيًا واكتشاف مشكلات الزحف والبنية الداخلية والروابط والفهرسة، مع تقارير مرئية تساعد على فهم الأخطاء.",
+    },
+    {
+      id: "tool-23",
+      title: "Rich Results Test",
+      year: 2017,
+      url: "https://search.google.com/test/rich-results",
+      note: "اختبار البيانات المنظمة ومعرفة أهلية الصفحات لبعض أنواع نتائج البحث الغنية، واكتشاف أخطاء Structured Data.",
+    },
+    {
+      id: "tool-24",
+      title: "URL Inspection Tool",
+      year: 2018,
+      url: "https://support.google.com/webmasters/answer/9012289",
+      note: "فحص حالة فهرسة صفحة محددة داخل Google Search Console، ومعرفة حالة الزحف والفهرسة وطلب إعادة الفهرسة عند الحاجة.",
+    },
+    {
+      id: "tool-25",
+      title: "Rank Math",
+      year: 2018,
+      url: "https://rankmath.com/",
+      note: "إدارة إعدادات SEO وSchema وSitemaps وMeta Data داخل WordPress، ومراجعة عناصر تحسين الصفحات.",
+    },
+    {
+      id: "tool-26",
+      title: "AlsoAsked",
+      year: 2019,
+      url: "https://alsoasked.com/",
+      note: "تحليل الأسئلة المرتبطة بعمليات البحث وبناء مجموعات المحتوى، وفهم العلاقات بين الأسئلة التي يطرحها المستخدمون.",
+    },
+    {
+      id: "tool-27",
+      title: "Schema Markup Validator",
+      year: 2021,
+      url: "https://validator.schema.org/",
+      note: "التحقق من صحة تركيب Schema Markup وفق مواصفات Schema.org. يختلف عن Rich Results Test الذي يختبر أهلية بعض البيانات لنتائج Google الغنية.",
+    },
+    {
+      id: "tool-28",
+      title: "Robots.txt Documentation",
+      year: 2010,
+      url: "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+      note: "مرجع Google لفهم قواعد Robots.txt وتأثيرها على الزحف. ليس أداة اختبار مستقلة؛ يمكن فحص القواعد باستخدام أدوات الزحف أو أدوات الاختبار المتخصصة.",
+    },
+  ],
 
-      {
-        id: "tool-3",
-        title: "Google Keyword Planner",
-        url: "https://ads.google.com/home/tools/keyword-planner/",
-        note: "اكتشاف الكلمات المفتاحية وتقدير أحجام البحث.",
-      },
-
-      {
-        id: "tool-4",
-        title: "Google Trends",
-        url: "https://trends.google.com/",
-        note: "تحليل اتجاهات البحث والموسمية والاهتمامات.",
-      },
-
-      {
-        id: "tool-5",
-        title: "Google PageSpeed Insights",
-        url: "https://pagespeed.web.dev/",
-        note: "قياس أداء الموقع ومؤشرات Core Web Vitals.",
-      },
-
-      {
-        id: "tool-6",
-        title: "Lighthouse",
-        url: "https://developer.chrome.com/docs/lighthouse",
-        note: "فحص الأداء وإمكانية الوصول وأفضل ممارسات صفحات الويب وSEO.",
-      },
-
-      {
-        id: "tool-7",
-        title: "Screaming Frog SEO Spider",
-        url: "https://www.screamingfrog.co.uk/seo-spider/",
-        note: "فحص الصفحات والروابط والعناوين والوصف وStatus Codes.",
-      },
-
-      {
-        id: "tool-8",
-        title: "Ahrefs",
-        url: "https://ahrefs.com/",
-        note: "تحليل الروابط الخلفية والكلمات المفتاحية والمنافسين والفرص العضوية.",
-      },
-
-      {
-        id: "tool-9",
-        title: "Semrush",
-        url: "https://www.semrush.com/",
-        note: "بحث الكلمات المفتاحية وتحليل المنافسين ومتابعة ترتيب الكلمات.",
-      },
-
-      {
-        id: "tool-10",
-        title: "Moz Pro",
-        url: "https://moz.com/products/pro",
-        note: "تحليل الكلمات المفتاحية والروابط ومؤشرات الموقع.",
-      },
-
-      {
-        id: "tool-11",
-        title: "Ubersuggest",
-        url: "https://neilpatel.com/ubersuggest/",
-        note: "البحث عن الكلمات المفتاحية وتحليل المنافسين وأفكار المحتوى.",
-      },
-
-      {
-        id: "tool-12",
-        title: "AnswerThePublic",
-        url: "https://answerthepublic.com/",
-        note: "اكتشاف أسئلة المستخدمين والموضوعات المرتبطة بالكلمات المفتاحية.",
-      },
-
-      {
-        id: "tool-13",
-        title: "AlsoAsked",
-        url: "https://alsoasked.com/",
-        note: "تحليل الأسئلة المرتبطة بعمليات البحث وبناء مجموعات المحتوى.",
-      },
-
-      {
-        id: "tool-14",
-        title: "Keyword Tool",
-        url: "https://keywordtool.io/",
-        note: "استخراج أفكار الكلمات المفتاحية من محركات ومنصات مختلفة.",
-      },
-
-      {
-        id: "tool-15",
-        title: "Rich Results Test",
-        url: "https://search.google.com/test/rich-results",
-        note: "اختبار البيانات المنظمة المؤهلة لنتائج البحث الغنية.",
-      },
-
-      {
-        id: "tool-16",
-        title: "Schema Markup Validator",
-        url: "https://validator.schema.org/",
-        note: "التحقق من صحة تركيب Schema Markup.",
-      },
-
-      {
-        id: "tool-17",
-        title: "Bing Webmaster Tools",
-        url: "https://www.bing.com/webmasters/",
-        note: "تحليل أداء الموقع وفهرسته على محرك Bing.",
-      },
-
-      {
-        id: "tool-18",
-        title: "Looker Studio",
-        url: "https://lookerstudio.google.com/",
-        note: "إنشاء لوحات وتقارير SEO وربط مصادر البيانات.",
-      },
-
-      {
-        id: "tool-19",
-        title: "Google Sheets",
-        url: "https://sheets.google.com/",
-        note: "تنظيم الكلمات المفتاحية وخطط المحتوى وتحليل البيانات.",
-      },
-
-      {
-        id: "tool-20",
-        title: "WordPress",
-        url: "https://wordpress.org/",
-        note: "إدارة المحتوى والصفحات وإعدادات تحسين محركات البحث.",
-      },
-
-      {
-        id: "tool-21",
-        title: "Yoast SEO",
-        url: "https://yoast.com/",
-        note: "مساعدة محرري WordPress في إعدادات SEO الأساسية.",
-      },
-
-      {
-        id: "tool-22",
-        title: "Rank Math",
-        url: "https://rankmath.com/",
-        note: "إدارة إعدادات SEO وSchema وSitemaps داخل WordPress.",
-      },
-
-      {
-        id: "tool-23",
-        title: "Sitebulb",
-        url: "https://sitebulb.com/",
-        note: "تحليل المواقع تقنيًا واكتشاف مشكلات الزحف والبنية الداخلية.",
-      },
-
-      {
-        id: "tool-24",
-        title: "GTmetrix",
-        url: "https://gtmetrix.com/",
-        note: "تحليل سرعة تحميل صفحات الموقع وأدائها.",
-      },
-
-      {
-        id: "tool-25",
-        title: "Cloudflare",
-        url: "https://www.cloudflare.com/",
-        note: "خدمات CDN والأمان وتحسين توصيل المحتوى.",
-      },
-
-      {
-        id: "tool-26",
-        title: "ChatGPT",
-        url: "https://chatgpt.com/",
-        note: "المساعدة في تجميع الكلمات المفتاحية وتصنيف نية البحث وتحليل البيانات وتخطيط المحتوى ومراجعة الأفكار.",
-      },
-
-      {
-        id: "tool-27",
-        title: "Google Colab",
-        url: "https://colab.research.google.com/",
-        note: "تحليل بيانات SEO باستخدام Python وتنفيذ عمليات معالجة البيانات.",
-      },
-
-      {
-        id: "tool-28",
-        title: "Google Sheets Apps Script",
-        url: "https://developers.google.com/apps-script",
-        note: "أتمتة التقارير والمهام المتكررة باستخدام JavaScript.",
-      },
-
-      {
-        id: "tool-29",
-        title: "URL Inspection Tool",
-        url: "https://support.google.com/webmasters/answer/9012289",
-        note: "فحص حالة فهرسة صفحات محددة داخل Google Search Console.",
-      },
-
-      {
-        id: "tool-30",
-        title: "Robots.txt Tester Documentation",
-        url: "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
-        note: "فهم قواعد Robots.txt وتأثيرها على الزحف.",
-      },
-      {
-        id: "tool-31",
-        title: "Organic Clicks",
-        formula: "Total clicks from organic search",
-        note: `عدد النقرات القادمة من نتائج البحث المجانية.`,
-      },
-
-      {
-        id: "tool-32",
-        title: "Organic Impressions",
-        formula: "Total organic search impressions",
-        note: `عدد مرات ظهور الموقع في نتائج البحث.
-          formula:Total organic search impressions.
-        for example, if a page appears in the search results for multiple queries or multiple times for the same query, each appearance counts as an impression.
-        ده معناه لو الصفحة ظهرت في نتائج البحث لأكثر من استعلام أو أكثر من مرة لنفس الاستعلام، كل ظهور بيحسب كـ Impression.
-        ده يعتبر مؤشر مهم لقياس مدى انتشار الموقع في نتائج البحث وكمية الظهور اللي بيحصل للصفحات المختلفة.
-        ده يعتبر metric مهم جدًا لمتابعة أداء SEO ومعرفة مدى وصول المحتوى للجمهور المستهدف.`,
-      },
-
-      {
-        id: "tool-33",
-        title: "Organic CTR",
-        formula: "(Clicks / Impressions) * 100",
-        note: `نسبة النقرات إلى مرات الظهور.
-          formula:(Clicks / Impressions) * 100.
-          for example, if a page has 1000 Impressions and 50 Clicks, then CTR = (50 / 1000) * 100 = 5%.
-        ده معناه لو حصل 1000 Impression و50 Click، يبقى CTR = (50 / 1000) * 100 = 5%.
-        CTR ده مؤشر مهم جدًا لقياس مدى جاذبية العناوين والأوصاف في نتائج البحث.
-        لو CTR منخفض، ده ممكن يكون معناه إن العنوان أو الوصف مش جذاب كفاية أو مش واضح للمستخدمين.
-        لازم نتابع CTR لكل صفحة أو لكل استعلام ونقارنها بالمتوسطات الصناعية أو المنافسين عشان نعرف إذا محتاجين تحسينات.
-        ده يعتبر metric مهم جدًا لتحسين أداء SEO وزيادة عدد الزيارات العضوية للموقع.`,
-      },
-
-      {
-        id: "tool-34",
-        title: "Average Position",
-        formula: "Average search result position",
-        note: `متوسط موضع ظهور الموقع للكلمات والاستعلامات في Google.
-          formula:Average search result position.
-          for example, if a page appears in the search results for multiple queries, each query has a specific position, and the average calculates the mean of those positions.
-        ده معناه لو الصفحة ظهرت في نتائج البحث لمجموعة من الاستعلامات، كل استعلام له موضع معين، المتوسط ده بيحسب متوسط المواضع دي.
-        لو المتوسط أقل من 10، ده معناه إن الموقع غالبًا بيظهر في الصفحة الأولى لنتائج البحث.
-        لو المتوسط أكبر من 10، ده معناه إن الموقع غالبًا بيظهر في الصفحات الثانية أو الثالثة.
-        لازم نتابع Average Position لكل صفحة ولكل استعلام ونقارنها بالمتوسطات الصناعية أو المنافسين عشان نعرف إذا محتاجين تحسينات.
-        ده يعتبر metric مهم جدًا لتحسين ترتيب الموقع وزيادة الظهور في نتائج البحث.`,
-      },
-
-      {
-        id: "tool-35",
-        title: "Organic Sessions",
-        formula: "Sessions from Organic Search",
-        note: `عدد جلسات الزيارات القادمة من البحث العضوي.
-          formula:Sessions from Organic Search.
-          for example, if a user visits a website from organic search results, each visit is counted as an organic session.
-        ده معناه عدد المرات اللي المستخدمين دخلوا فيها الموقع من نتائج البحث المجانية.
-        لو المستخدم دخل الموقع أكتر من مرة، كل مرة بتحسب كجلسة جديدة.
-        لازم نتابع Organic Sessions بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في الزيارات العضوية.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى جذب الموقع للزوار من محركات البحث.`,
-      },
-
-      {
-        id: "tool-36",
-        title: "Organic Users",
-        formula: "Users from Organic Search",
-        note: `عدد المستخدمين القادمين من البحث العضوي.
-          formula:Users from Organic Search.
-          for example, if a user visits a website from organic search results, each visit is counted as an organic user.
-        ده معناه عدد المستخدمين اللي دخلوا على الموقع من نتائج البحث المجانية.
-        لازم نتابع Organic Users بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في الزيارات العضوية.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى جذب الموقع للزوار من محركات البحث.`,
-      },
-
-      {
-        id: "tool-37",
-        title: "Organic Conversion Rate",
-        formula: "(Organic Conversions / Organic Sessions) * 100",
-        note: `نسبة التحويلات الناتجة عن جلسات البحث العضوي.
-          formula:(Organic Conversions / Organic Sessions) * 100.
-        for example, if a website has 1000 Organic Sessions and 50 Organic Conversions, then Organic Conversion Rate = (50 / 1000) * 100 = 5%.
-        ده معناه لو حصل 1000 Organic Sessions و50 Organic Conversions، يبقى Organic Conversion Rate = (50 / 1000) * 100 = 5%.
-        لازم نتابع Organic Conversion Rate بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في التحويلات العضوية.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية الموقع في تحويل الزوار العضويين لعملاء أو مشتركين.`,
-      },
-
-      {
-        id: "tool-38",
-        title: "Organic Leads",
-        formula: "Total qualified organic leads",
-        note: `عدد العملاء المحتملين الناتجين عن البحث العضوي.
-          formula:Total qualified organic leads.
-          for example, if a website has 1000 qualified organic leads, then Total qualified organic leads = 1000.
-        ده معناه عدد العملاء المحتملين اللي تم جمعهم من خلال زيارات البحث العضوي.
-        لازم نتابع Organic Leads بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في العملاء المحتملين العضويين.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية الموقع في جذب العملاء المحتملين من محركات البحث.`,
-      },
-
-      {
-        id: "tool-39",
-        title: "Organic Revenue (EGP)",
-        formula: "Total attributed organic revenue",
-        note: `إجمالي الإيرادات المنسوبة للبحث العضوي بالجنيه المصري.
-          formula:Total attributed organic revenue.
-        for example, if a website has generated 10000 EGP in revenue from organic search, then Total attributed organic revenue = 10000 EGP.
-        ده معناه إجمالي الإيرادات اللي تم الحصول عليها من خلال الزيارات العضوية.
-        لازم نتابع Organic Revenue بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في الإيرادات العضوية.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية الموقع في جذب الإيرادات من محركات البحث.`,
-      },
-
-      {
-        id: "tool-40",
-        title: "SEO ROI",
-        formula: "((Organic Revenue - SEO Investment) / SEO Investment) * 100",
-        note: `العائد على الاستثمار في SEO.
-          formula:((Organic Revenue - SEO Investment) / SEO Investment) * 100.
-        for example, if a website has generated 10000 EGP in Organic Revenue and spent 2000 EGP on SEO Investment, then SEO ROI = ((10000 - 2000) / 2000) * 100 = 400%.
-        ده معناه العائد الذي حصل عليه الموقع من خلال الاستثمار في SEO.
-        لازم نتابع SEO ROI بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في العائد على الاستثمار.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية الاستثمار في SEO.`,
-      },
-
-      {
-        id: "tool-41",
-        title: "Cost Per Organic Lead (EGP)",
-        formula: "Total SEO Investment / Organic Leads",
-        note: `متوسط الاستثمار المحسوب لكل عميل محتمل من SEO.
-          formula:Total SEO Investment / Organic Leads.
-          for example, if a website has spent 2000 EGP on SEO Investment and generated 100 Organic Leads, then Cost Per Organic Lead = 2000 / 100 = 20 EGP.
-        ده معناه متوسط الاستثمار الذي يتم إنفاقه لكل عميل محتمل جُمع من خلال الزيارات العضوية.
-        لازم نتابع Cost Per Organic Lead بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في تكلفة جذب العملاء المحتملين العضويين.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية الاستثمار في جذب العملاء المحتملين من محركات البحث.`,
-      },
-
-      {
-        id: "tool-42",
-        title: "Organic Traffic Growth",
-        formula:
-          "((Current Traffic - Previous Traffic) / Previous Traffic) * 100",
-        note: `معدل نمو الزيارات العضوية مقارنة بالفترة السابقة.
-          formula:((Current Traffic - Previous Traffic) / Previous Traffic) * 100.
-        for example, if a website had 1000 Organic Sessions in the previous month and 1500 Organic Sessions in the current month, then Organic Traffic Growth = ((1500 - 1000) / 1000) * 100 = 50%.
-        ده معناه لو كان عندنا 1000 زيارة عضوية في الشهر الماضي و1500 زيارة عضوية في الشهر الحالي، يبقى Organic Traffic Growth = ((1500 - 1000) / 1000) * 100 = 50%.
-        لازم نتابع Organic Traffic Growth بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في الزيارات العضوية.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية الموقع في جذب الزيارات العضوية من محركات البحث.`,
-      },
-
-      {
-        id: "tool-43",
-        title: "Organic Traffic Share",
-        formula: "(Organic Sessions / Total Sessions) * 100",
-        note: `نسبة الزيارات العضوية من إجمالي زيارات الموقع.
-          formula:(Organic Sessions / Total Sessions) * 100.
-        for example, if a website has 1500 Organic Sessions and 5000 Total Sessions, then Organic Traffic Share = (1500 / 5000) * 100 = 30%.
-        ده معناه نسبة الزيارات العضوية من إجمالي زيارات الموقع.
-        لازم نتابع Organic Traffic Share بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في الزيارات العضوية.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية الموقع في جذب الزيارات العضوية من محركات البحث.`,
-      },
-
-      {
-        id: "tool-44",
-        title: "Revenue Per Organic Session",
-        formula: "Organic Revenue / Organic Sessions",
-        note: `متوسط الإيرادات بالجنيه المصري لكل جلسة عضوية.
-          formula:Organic Revenue / Organic Sessions.
-        for example, if a website has generated 10000 EGP in Organic Revenue and had 2000 Organic Sessions, then Revenue Per Organic Session = 10000 / 2000 = 5 EGP.
-        ده معناه متوسط الإيرادات اللي يتم كسبها من كل جلسة عضوية.
-        لازم نتابع Revenue Per Organic Session بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في الإيرادات العضوية.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية الموقع في جذب الإيرادات من محركات البحث.`,
-      },
-
-      {
-        id: "tool-45",
-        title: "Keyword Ranking Improvement",
-        formula: "Previous Position - Current Position",
-        note: `مقدار التحسن في ترتيب الكلمة المفتاحية، مع مراعاة أن الرقم الأقل أفضل.
-          formula:Previous Position - Current Position.
-        for example, if a keyword was ranked 10 in the previous month and is ranked 5 in the current month, then Keyword Ranking Improvement = 10 - 5 = 5.
-        ده معناه لو كانت الكلمة المفتاحية في الشهر الماضي في المركز 10 وفي الشهر الحالي في المركز 5، يبقى Keyword Ranking Improvement = 10 - 5 = 5.
-        لازم نتابع Keyword Ranking Improvement بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في ترتيب الكلمات المفتاحية.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية الموقع في تحسين ترتيب الكلمات المفتاحية في محركات البحث.`,
-      },
-
-      {
-        id: "tool-46",
-        title: "Indexed Pages",
-        formula: "Total indexed eligible URLs",
-        note: `عدد صفحات الموقع المفهرسة.
-          formula:Total indexed eligible URLs.
-          for example, if a website has 1000 eligible pages and 800 of them are indexed by search engines, then Indexed Pages = 800.
-        ده معناه عدد الصفحات اللي تم فهرستها بواسطة محركات البحث.
-        لازم نتابع Indexed Pages بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في عدد الصفحات المفهرسة.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية الموقع في تحسين فهرسة الصفحات في محركات البحث.`,
-      },
-
-      {
-        id: "tool-47",
-        title: "Indexation Rate",
-        formula: "(Indexed Eligible Pages / Total Eligible Pages) * 100",
-        note: `نسبة الصفحات المؤهلة التي تمت فهرستها.
-          formula:(Indexed Eligible Pages / Total Eligible Pages) * 100.
-        for example, if a website has 1000 eligible pages and 800 of them are indexed by search engines, then Indexation Rate = (800 / 1000) * 100 = 80%.
-        ده معناه نسبة الصفحات المؤهلة التي تمت فهرستها من إجمالي الصفحات المؤهلة.
-        لازم نتابع Indexation Rate بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في فهرسة الصفحات.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية الموقع في تحسين فهرسة الصفحات في محركات البحث.`,
-      },
-
-      {
-        id: "tool-48",
-        title: "Backlinks",
-        formula: "Total discovered backlinks",
-        note: `إجمالي الروابط الخلفية التي ترصدها أداة التحليل.
-        formula:Total discovered backlinks.
-        for example, if a website has 500 discovered backlinks, then Backlinks = 500.
-        ده معناه عدد الروابط الخلفية اللي تم اكتشافها بواسطة أدوات التحليل.
-        لازم نتابع Backlinks بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في عدد الروابط الخلفية.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية الموقع في جذب الروابط الخلفية من مواقع أخرى.`,
-      },
-
-      {
-        id: "tool-49",
-        title: "Referring Domains",
-        formula: "Total unique referring domains",
-        note: `عدد النطاقات المختلفة التي تشير إلى الموقع.
-        formula:Total unique referring domains.
-        for example, if a website has 100 unique referring domains, then Referring Domains = 100.
-        ده معناه عدد النطاقات المختلفة اللي تشير إلى الموقع من خلال الروابط الخلفية.
-        لازم نتابع Referring Domains بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في عدد النطاقات المرجعية.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية الموقع في جذب الروابط الخلفية من نطاقات مختلفة.`,
-      },
-
-      {
-        id: "tool-50",
-        title: "Engagement Rate",
-        formula: "(Engaged Sessions / Total Sessions) * 100",
-        note: `نسبة الجلسات المتفاعلة وفق تعريف Google Analytics 4.
-        formula:(Engaged Sessions / Total Sessions) * 100.
-        for example, if a website has 1000 Total Sessions and 600 Engaged Sessions, then Engagement Rate = (600 / 1000) * 100 = 60%.
-        ده معناه نسبة الجلسات اللي فيها تفاعل من إجمالي الجلسات.
-        لازم نتابع Engagement Rate بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في التفاعل مع الموقع.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية الموقع في جذب التفاعل من الزوار العضويين.`,
-      },
-
-      {
-        id: "tool-51",
-        title: "Non-Branded Organic Clicks",
-        formula: "Organic clicks excluding brand queries",
-        note: `النقرات الناتجة عن الكلمات غير المرتبطة باسم العلامة التجارية.
-        formula:Organic clicks excluding brand queries.
-        for example, if a website has 1000 Organic Clicks and 200 of them are from brand queries, then Non-Branded Organic Clicks = 1000 - 200 = 800.
-        ده معناه عدد النقرات اللي جاية من البحث العضوي للكلمات المفتاحية اللي مش مرتبطة باسم الشركة أو العلامة التجارية.
-        لازم نتابع Non-Branded Organic Clicks بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في النقرات العضوية غير المرتبطة بالعلامة التجارية.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية الموقع في جذب الزوار العضويين من البحث غير المرتبط بالعلامة التجارية.`,
-      },
-
-      {
-        id: "tool-52",
-        title: "Branded Organic Clicks",
-        formula: "Organic clicks from brand queries",
-        note: `النقرات الناتجة عن البحث باسم الشركة أو العلامة التجارية.
-        formula:Organic clicks from brand queries.
-        for example, if a website has 1000 Organic Clicks and 200 of them are from brand queries, then Branded Organic Clicks = 200.
-        ده معناه عدد النقرات اللي جاية من البحث العضوي باسم الشركة أو العلامة التجارية.
-        لازم نتابع Branded Organic Clicks بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في النقرات العضوية المرتبطة بالعلامة التجارية.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية الموقع في جذب الزوار العضويين من البحث المرتبط بالعلامة التجارية.`,
-      },
-
-      {
-        id: "tool-53",
-        title: "Local SEO Actions",
-        formula: "Calls + Website Clicks + Direction Requests",
-        note: `التفاعلات مع ملف النشاط التجاري المحلي، بحسب البيانات المتاحة.
-        formula:Calls + Website Clicks + Direction Requests.
-        for example, if a local business profile received 50 Calls, 100 Website Clicks, and 30 Direction Requests, then Local SEO Actions = 50 + 100 + 30 = 180.
-        ده معناه عدد التفاعلات اللي حصلت مع ملف النشاط التجاري المحلي على Google، زي المكالمات، والنقرات على الموقع، وطلبات الاتجاهات.
-        لازم نتابع Local SEO Actions بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في التفاعلات مع النشاط التجاري المحلي.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية النشاط التجاري المحلي في جذب العملاء المحتملين من البحث المحلي.`,
-      },
-
-      {
-        id: "tool-54",
-        title: "Core Web Vitals",
-        formula: "LCP + INP + CLS",
-        note: `متابعة مؤشرات تجربة المستخدم الأساسية وفق قياسات Google.
-        formula:LCP + INP + CLS.
-        for example, if a website has LCP = 2.5s, INP = 100ms, and CLS = 0.1, then Core Web Vitals = LCP + INP + CLS.
-        ده معناه متابعة مؤشرات تجربة المستخدم الأساسية زي Largest Contentful Paint (LCP)، وInteraction to Next Paint (INP)، وCumulative Layout Shift (CLS).
-        لازم نتابع Core Web Vitals بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في جودة تجربة المستخدم على الموقع.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية الموقع في تقديم تجربة مستخدم جيدة للزوار العضويين.`,
-      },
-
-      {
-        id: "tool-55",
-        title: "Cost of SEO (EGP)",
-        formula: "Content + Technical + Tools + Labor + Other Costs",
-        note: `إجمالي تكلفة أنشطة SEO بالجنيه المصري.
-        formula:Content + Technical + Tools + Labor + Other Costs.
-        for example, if a website spent 1000 EGP on Content, 500 EGP on Technical, 200 EGP on Tools, 300 EGP on Labor, and 100 EGP on Other Costs, then Cost of SEO = 1000 + 500 + 200 + 300 + 100 = 2100 EGP.
-        ده معناه إجمالي تكلفة أنشطة SEO بما في ذلك المحتوى، والجوانب التقنية، والأدوات، والعمالة، والتكاليف الأخرى.
-        لازم نتابع Cost of SEO بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في تكلفة أنشطة SEO.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية الاستثمار في تحسين محركات البحث.`,
-      },
-
-      {
-        id: "tool-56",
-        title: "Organic Sales",
-        formula: "Total sales attributed to organic search",
-        note: `عدد عمليات البيع المنسوبة إلى البحث العضوي.
-        formula:Total sales attributed to organic search.
-        for example, if a website generated 10000 EGP in Organic Revenue and had 2000 Organic Sessions, then Revenue Per Organic Session = 10000 / 2000 = 5 EGP.
-        ده معناه عدد عمليات البيع اللي مرتبطه بالبحث العضوي.
-        لازم نتابع Organic Sales بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في المبيعات العضوية.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية الموقع في تحويل الزوار العضويين إلى عملاء.`,
-      },
-
-      {
-        id: "tool-57",
-        title: "Organic Lead Growth",
-        formula: "((Current Leads - Previous Leads) / Previous Leads) * 100",
-        note: `معدل نمو العملاء المحتملين من البحث العضوي.
-        formula:((Current Leads - Previous Leads) / Previous Leads) * 100.
-        for example, if a website had 100 Organic Leads in the previous month and 150 Organic Leads in the current month, then Organic Lead Growth = ((150 - 100) / 100) * 100 = 50%.
-        ده معناه لو كان عندنا 100 عميل محتمل عضوي في الشهر الماضي و150 عميل محتمل عضوي في الشهر الحالي، يبقى Organic Lead Growth = ((150 - 100) / 100) * 100 = 50%.
-        لازم نتابع Organic Lead Growth بشكل دوري ونقارنها بالفترات السابقة عشان نعرف إذا فيه نمو أو انخفاض في العملاء المحتملين العضويين.
-        ده يعتبر metric مهم جدًا لقياس أداء SEO ومعرفة مدى فعالية الموقع في جذب العملاء المحتملين من محركات البحث.`,
-      },
-    ],
+  ai: [
+    {
+      id: "ai-1",
+      title: "ChatGPT",
+      year: 2022,
+      url: "https://chatgpt.com/",
+      note: "المساعدة في تجميع الكلمات المفتاحية وتصنيف Search Intent وتحليل ملفات SEO وتخطيط المحتوى ومراجعة أفكار التحسين. يجب التحقق من البيانات والنتائج وعدم الاعتماد عليه كمصدر مباشر لأحجام البحث أو الترتيب.",
+    },
+  ],
+},
     /* -------------------------------------------------------
      * PRACTICE
      * التطبيق العملي والمشاريع
@@ -1212,79 +1211,6 @@
           note: "تجميع بيانات الزيارات العضوية والنقرات والانطباعات والكلمات المفتاحية.",
         },
       ],
-
-      mid: [
-        {
-          id: "mid-day-1",
-          title: "تحليل أداء الموقع العضوي",
-          url: "https://search.google.com/search-console/",
-          note: "تحليل الأداء حسب الاستعلامات والصفحات والأجهزة والدول ومقارنة الفترات.",
-        },
-
-        {
-          id: "mid-day-2",
-          title: "تطوير Keyword Strategy",
-          url: "https://www.semrush.com/",
-          note: "تطوير مجموعات الكلمات المفتاحية وربطها بأهداف الصفحات ورحلة العميل.",
-        },
-
-        {
-          id: "mid-day-3",
-          title: "إدارة Content Strategy",
-          url: "https://ahrefs.com/",
-          note: "تحديد أولويات الموضوعات وبناء Topic Clusters وتطوير خطة المحتوى.",
-        },
-
-        {
-          id: "mid-day-4",
-          title: "تنفيذ Technical SEO Audit",
-          url: "https://www.screamingfrog.co.uk/seo-spider/",
-          note: "تحليل الزحف والفهرسة والروابط الداخلية وCanonical وRedirects.",
-        },
-
-        {
-          id: "mid-day-5",
-          title: "تحسين Internal Linking",
-          url: "https://www.screamingfrog.co.uk/seo-spider/",
-          note: "تحديد الصفحات المهمة والصفحات المعزولة وفرص الربط السياقي.",
-        },
-
-        {
-          id: "mid-day-6",
-          title: "تحليل Backlink Profile",
-          url: "https://ahrefs.com/",
-          note: "متابعة النطاقات المرجعية والروابط المكتسبة والمفقودة وفرص العلاقات الرقمية.",
-        },
-
-        {
-          id: "mid-day-7",
-          title: "مراجعة Core Web Vitals",
-          url: "https://pagespeed.web.dev/",
-          note: "تحليل مؤشرات الأداء وتجربة المستخدم والتنسيق مع فريق التطوير.",
-        },
-
-        {
-          id: "mid-day-8",
-          title: "تحليل المنافسين والفجوات",
-          url: "https://www.semrush.com/",
-          note: "اكتشاف فرص الكلمات والموضوعات والصفحات غير المغطاة.",
-        },
-
-        {
-          id: "mid-day-9",
-          title: "تحليل التحويلات العضوية",
-          url: "https://analytics.google.com/",
-          note: "مراجعة أداء الزيارات العضوية من حيث العملاء المحتملين والمبيعات والإيرادات.",
-        },
-
-        {
-          id: "mid-day-10",
-          title: "إعداد تقارير الأداء",
-          url: "https://lookerstudio.google.com/",
-          note: "إنشاء تقارير توضح تقدم الأهداف والمشكلات والأولويات وخطة العمل.",
-        },
-      ],
-
       senior: [
         {
           id: "senior-day-1",
@@ -1370,6 +1296,501 @@
           note: "توزيع المهام ومراجعة جودة التنفيذ وتطوير مهارات الفريق وتقييم الأداء.",
         },
       ],
+
+      /* -------------------------------------------------------
+       * AI-ASSISTED SEO SPECIALIST
+       * ----------------------------------------------------- */
+
+      aiAssisted: {
+        research: {
+          title: "AI-Assisted SEO Research",
+          description: "استخدام AI في البحث عن الكلمات المفتاحية وفهم نية البحث وتحليل المنافسين واكتشاف فرص التحسين.",
+          days: [
+            {
+              id: "seo-specialist-ai-research-1",
+              title: "AI-Powered Keyword Research",
+              url: "https://ahrefs.com/keyword-generator",
+              note: "استخدام أدوات Keyword Research مع AI لتوسيع قوائم الكلمات وتجميعها حسب الموضوع وSearch Intent ودرجة الصلة بالبيزنس.",
+            },
+            {
+              id: "seo-specialist-ai-research-2",
+              title: "Search Intent Analysis",
+              url: "https://chatgpt.com/",
+              note: "تحليل نتائج SERP والأسئلة المرتبطة بالكلمات المفتاحية، وتصنيف نية البحث إلى Informational وNavigational وCommercial وTransactional.",
+            },
+            {
+              id: "seo-specialist-ai-research-3",
+              title: "Competitor SEO Research",
+              url: "https://www.semrush.com/",
+              note: "تحليل كلمات المنافسين وصفحاتهم ومحتواهم، واستخدام AI لتلخيص الفجوات والفرص التي يمكن استهدافها.",
+            },
+            {
+              id: "seo-specialist-ai-research-4",
+              title: "SERP & Content Opportunity Research",
+              url: "https://www.google.com/",
+              note: "تحليل شكل نتائج البحث والـ Featured Snippets وPeople Also Ask والصفحات المتصدرة، لتحديد نوع المحتوى الذي يلبي نية البحث.",
+            },
+            {
+              id: "seo-specialist-ai-research-5",
+              title: "Topic Clustering",
+              url: "https://www.chatgpt.com/",
+              note: "تجميع الكلمات المفتاحية المتشابهة في Topic Clusters وتحديد الكلمات التي يمكن استهدافها بصفحة واحدة والكلمات التي تحتاج صفحات منفصلة.",
+            },
+            {
+              id: "seo-specialist-ai-research-6",
+              title: "Backlink Prospect Research",
+              url: "https://ahrefs.com/",
+              note: "البحث عن المواقع ذات الصلة وفرص Digital PR والروابط المكتسبة لدى المنافسين، وتجهيز قائمة مواقع محتملة للمراجعة.",
+            },
+            {
+              id: "seo-specialist-ai-research-7",
+              title: "Local & International Search Research",
+              url: "https://trends.google.com/",
+              note: "مقارنة الطلب على الكلمات حسب الدول والمناطق واللغات، واكتشاف الاختلافات في سلوك البحث والمصطلحات المحلية.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "AI-Assisted SEO Analysis",
+          description: "تحليل بيانات الموقع واكتشاف المشكلات والفرص وتحويل النتائج إلى إجراءات تحسين.",
+          days: [
+            {
+              id: "seo-specialist-ai-analysis-1",
+              title: "Search Console Performance Analysis",
+              url: "https://search.google.com/search-console/",
+              note: "تحليل بيانات Queries وPages وClicks وImpressions وCTR وPosition، واستخدام AI لتفسير التغيرات وتحديد الصفحات التي تحتاج إلى تحقيق.",
+            },
+            {
+              id: "seo-specialist-ai-analysis-2",
+              title: "Technical SEO Crawl Analysis",
+              url: "https://www.screamingfrog.co.uk/seo-spider/",
+              note: "تحليل ملفات Crawl Exports باستخدام AI لاكتشاف أنماط Broken Links وRedirect Chains وDuplicate Titles وMissing Metadata ومشكلات الفهرسة.",
+            },
+            {
+              id: "seo-specialist-ai-analysis-3",
+              title: "On-Page SEO Analysis",
+              url: "https://chatgpt.com/",
+              note: "مراجعة Title Tags وMeta Descriptions وHeadings وContent Structure وInternal Links، واقتراح تحسينات مرتبطة بنية البحث.",
+            },
+            {
+              id: "seo-specialist-ai-analysis-4",
+              title: "Content Quality & Search Intent Audit",
+              url: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+              note: "تحليل مدى تغطية الصفحة لاحتياجات المستخدم ودقة المعلومات ووضوح الإجابة، واكتشاف الفقرات الناقصة أو غير المفيدة.",
+            },
+            {
+              id: "seo-specialist-ai-analysis-5",
+              title: "Keyword Cannibalization Investigation",
+              url: "https://search.google.com/search-console/",
+              note: "تحليل الاستعلامات التي تظهر لأكثر من URL، ومراجعة الصفحات لتحديد ما إذا كان هناك تنافس فعلي على نفس نية البحث أم مجرد ظهور طبيعي لأكثر من صفحة.",
+            },
+            {
+              id: "seo-specialist-ai-analysis-6",
+              title: "Core Web Vitals Diagnosis",
+              url: "https://pagespeed.web.dev/",
+              note: "تحليل LCP وINP وCLS وبيانات PageSpeed، واستخدام AI لتفسير تقارير الأداء وتجهيز قائمة إصلاحات لفريق التطوير.",
+            },
+            {
+              id: "seo-specialist-ai-analysis-7",
+              title: "Backlink Profile Analysis",
+              url: "https://ahrefs.com/",
+              note: "تحليل الروابط المكتسبة والمفقودة وReferring Domains والـ Anchor Text، واكتشاف الأنماط غير الطبيعية التي تستحق مراجعة بشرية.",
+            },
+            {
+              id: "seo-specialist-ai-analysis-8",
+              title: "Organic Conversion Analysis",
+              url: "https://analytics.google.com/",
+              note: "تحليل سلوك المستخدم القادم من Organic Search ومراجعة Leads وPurchases وConversion Rate وربط أداء الصفحات بالأهداف التجارية.",
+            },
+          ],
+        },
+
+        production: {
+          title: "AI-Assisted SEO Production",
+          description: "استخدام AI لإنتاج مخرجات SEO اليومية وتحسين جودة التنفيذ وتسريع إعداد التسليمات.",
+          days: [
+            {
+              id: "seo-specialist-ai-production-1",
+              title: "SEO Content Brief Creation",
+              url: "https://chatgpt.com/",
+              note: "إنشاء Content Brief يتضمن Primary Keyword وSecondary Keywords وSearch Intent والعناوين المقترحة والأسئلة والمصادر ونقاط التغطية المطلوبة.",
+            },
+            {
+              id: "seo-specialist-ai-production-2",
+              title: "SEO Metadata Optimization",
+              url: "https://chatgpt.com/",
+              note: "إنشاء ومراجعة Title Tags وMeta Descriptions بناءً على محتوى الصفحة ونية البحث، مع مراجعة وضوح العنوان وتجنب التكرار والحشو.",
+            },
+            {
+              id: "seo-specialist-ai-production-3",
+              title: "Content Optimization & Refresh",
+              url: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+              note: "إعداد توصيات لتحديث المقالات القديمة وإضافة المعلومات الناقصة وتحسين هيكل المحتوى والروابط الداخلية دون إضافة معلومات غير موثقة.",
+            },
+            {
+              id: "seo-specialist-ai-production-4",
+              title: "Internal Linking Recommendations",
+              url: "https://www.screamingfrog.co.uk/seo-spider/",
+              note: "تحليل الصفحات والروابط الداخلية واقتراح روابط سياقية مناسبة باستخدام محتوى الصفحات الفعلي والـ Anchor Text الملائم.",
+            },
+            {
+              id: "seo-specialist-ai-production-5",
+              title: "Structured Data & Schema Assistance",
+              url: "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+              note: "تجهيز مسودات JSON-LD المناسبة لنوع الصفحة، ومراجعة مطابقة البيانات المنظمة للمحتوى الظاهر وسياسات Google.",
+            },
+            {
+              id: "seo-specialist-ai-production-6",
+              title: "SEO Audit Documentation",
+              url: "https://chatgpt.com/",
+              note: "تحويل نتائج الفحص إلى SEO Audit Report يشمل المشكلة والدليل والصفحات المتأثرة والتأثير المحتمل والحل المقترح والأولوية.",
+            },
+            {
+              id: "seo-specialist-ai-production-7",
+              title: "SEO Reporting & Presentation",
+              url: "https://lookerstudio.google.com/",
+              note: "إعداد ملخصات أداء ورسوم وتقارير توضح النتائج والتغيرات والمهام المنفذة والمشكلات التي تحتاج إلى متابعة.",
+            },
+            {
+              id: "seo-specialist-ai-production-8",
+              title: "E-commerce SEO Content Optimization",
+              url: "https://developers.google.com/search/docs/specialty/ecommerce",
+              note: "إعداد توصيات لتحسين صفحات المنتجات والتصنيفات وأوصاف المنتجات وبيانات Product Structured Data بما يتوافق مع محتوى المتجر الحقيقي.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "AI-Assisted SEO Automation",
+          description: "أتمتة جمع البيانات والفحوصات والتقارير ومتابعة المهام المتكررة.",
+          days: [
+            {
+              id: "seo-specialist-ai-automation-1",
+              title: "Automated Keyword Data Collection",
+              url: "https://n8n.io/",
+              note: "إنشاء Workflow يجمع بيانات الكلمات من مصادر وأدوات متصلة عبر APIs، ثم ينظمها ويصنفها في Google Sheets.",
+            },
+            {
+              id: "seo-specialist-ai-automation-2",
+              title: "Automated Technical SEO Checks",
+              url: "https://n8n.io/",
+              note: "ربط نتائج Crawling الدورية بـ Workflow يكتشف المشكلات الجديدة والمتكررة ويرسل تنبيهات للفريق المسؤول.",
+            },
+            {
+              id: "seo-specialist-ai-automation-3",
+              title: "SEO Performance Reporting Automation",
+              url: "https://lookerstudio.google.com/",
+              note: "أتمتة تحديث بيانات الأداء وإنشاء ملخصات دورية من Search Console وGA4 وإرسالها إلى الفريق.",
+            },
+            {
+              id: "seo-specialist-ai-automation-4",
+              title: "Content Optimization Workflow",
+              url: "https://n8n.io/",
+              note: "إنشاء Workflow يستقبل رابط المقال وبياناته، ويجهز تقريرًا عن الكلمات والروابط الداخلية والمحتوى الذي يحتاج إلى مراجعة.",
+            },
+            {
+              id: "seo-specialist-ai-automation-5",
+              title: "Broken Link Monitoring",
+              url: "https://www.screamingfrog.co.uk/seo-spider/",
+              note: "جدولة فحوصات الروابط ومقارنة النتائج وإرسال قائمة بالروابط المعطلة والصفحات المتأثرة.",
+            },
+            {
+              id: "seo-specialist-ai-automation-6",
+              title: "SEO Task Creation & Follow-up",
+              url: "https://n8n.io/",
+              note: "إنشاء مهام تلقائية في أداة إدارة المشروعات بناءً على نتائج الفحص، مع إضافة وصف المشكلة والأولوية والرابط المسؤول عنها.",
+            },
+            {
+              id: "seo-specialist-ai-automation-7",
+              title: "SEO Alert & Anomaly Detection",
+              url: "https://n8n.io/",
+              note: "مراقبة مؤشرات الأداء واكتشاف التغيرات غير المعتادة وإرسال إشعارات عند تجاوز حدود محددة، مع ضرورة التحقق من البيانات قبل اعتبار التغير مشكلة فعلية.",
+            },
+          ],
+        },
+
+        appBuilder: {
+          title: "AI-Powered SEO Specialist Apps",
+          description: "بناء أدوات صغيرة مخصصة لتسهيل مهام SEO المتكررة وتحليل البيانات.",
+          days: [
+            {
+              id: "seo-specialist-ai-app-1",
+              title: "Keyword Research & Clustering Tool",
+              url: "https://lovable.dev/",
+              note: "بناء أداة تستقبل قائمة كلمات مفتاحية وتجمع الكلمات المتشابهة حسب الموضوع ونية البحث، مع إمكانية تصدير النتائج.",
+            },
+            {
+              id: "seo-specialist-ai-app-2",
+              title: "SEO Content Brief Generator",
+              url: "https://bolt.new/",
+              note: "بناء تطبيق لإنشاء Content Brief من الكلمة المفتاحية وبيانات SERP والمصادر، مع حقول للمراجعة والاعتماد.",
+            },
+            {
+              id: "seo-specialist-ai-app-3",
+              title: "On-Page SEO Checker",
+              url: "https://replit.com/",
+              note: "بناء أداة تستقبل URL أو محتوى HTML وتراجع عناصر On-Page مثل Title وDescription وHeadings وCanonical وImage Alt.",
+            },
+            {
+              id: "seo-specialist-ai-app-4",
+              title: "Technical SEO Audit Dashboard",
+              url: "https://lovable.dev/",
+              note: "بناء Dashboard تستورد نتائج Screaming Frog وتعرض المشكلات حسب نوعها وعدد الصفحات المتأثرة والأولوية.",
+            },
+            {
+              id: "seo-specialist-ai-app-5",
+              title: "Internal Link Suggestion Tool",
+              url: "https://replit.com/",
+              note: "بناء أداة تقارن محتوى الصفحات وتكتشف فرص الربط الداخلي، مع عرض الصفحة المصدر والصفحة المستهدفة والـ Anchor Text المقترح.",
+            },
+            {
+              id: "seo-specialist-ai-app-6",
+              title: "SEO Performance Analyzer",
+              url: "https://lovable.dev/",
+              note: "بناء تطبيق يستقبل بيانات Search Console وGA4 ويعرض تغيرات الأداء والصفحات المتراجعة وفرص التحسين.",
+            },
+            {
+              id: "seo-specialist-ai-app-7",
+              title: "SEO Audit Report Generator",
+              url: "https://bolt.new/",
+              note: "بناء أداة تحول نتائج التدقيق إلى تقرير منظم يتضمن المشكلة والدليل والتوصية والأولوية والمسؤول عن التنفيذ.",
+            },
+          ],
+        },
+      },
+
+      /* -------------------------------------------------------
+       * AI AGENT-BASED SEO SPECIALIST
+       * ----------------------------------------------------- */
+
+      aiAgent: {
+        singleAgent: {
+          title: "AI SEO Specialist Agent",
+          description: "وكيل SEO ينفذ سلسلة من المهام المترابطة من جمع البيانات والتحليل إلى تجهيز التوصيات والتقارير، باستخدام الأدوات والصلاحيات المتاحة له.",
+          days: [
+            {
+              id: "seo-specialist-agent-single-1",
+              title: "Keyword Research Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "يجمع الكلمات المفتاحية من المصادر المتصلة ويصنفها حسب الموضوع ونية البحث ويجهز Keyword Research Sheet.",
+            },
+            {
+              id: "seo-specialist-agent-single-2",
+              title: "SERP Analysis Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "يحلل نتائج البحث المتاحة ويحدد نوع الصفحات المتصدرة والأسئلة والموضوعات التي يجب تغطيتها.",
+            },
+            {
+              id: "seo-specialist-agent-single-3",
+              title: "On-Page SEO Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "يفحص عناصر الصفحة ويجهز توصيات لتحسين العناوين والـ Metadata والـ Headings والمحتوى والروابط الداخلية.",
+            },
+            {
+              id: "seo-specialist-agent-single-4",
+              title: "Technical SEO Audit Agent",
+              url: "https://www.screamingfrog.co.uk/seo-spider/",
+              note: "يحلل ملفات الزحف وتقارير الفهرسة ويصنف المشكلات التقنية ويجهز قائمة إصلاحات للمراجعة.",
+            },
+            {
+              id: "seo-specialist-agent-single-5",
+              title: "Content Optimization Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "يراجع المحتوى مقابل Search Intent وContent Brief ويقترح التحديثات والفقرات والروابط التي تحتاج إلى تحسين.",
+            },
+            {
+              id: "seo-specialist-agent-single-6",
+              title: "Internal Linking Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "يفحص الصفحات المتاحة ويحدد فرص الربط الداخلي ويجهز اقتراحات Anchor Text مع روابط الصفحات المقترحة.",
+            },
+            {
+              id: "seo-specialist-agent-single-7",
+              title: "Backlink Monitoring Agent",
+              url: "https://ahrefs.com/",
+              note: "يراجع بيانات الروابط المتاحة ويرصد الروابط الجديدة والمفقودة والتغيرات المهمة ويجهز تقريرًا للمراجعة.",
+            },
+            {
+              id: "seo-specialist-agent-single-8",
+              title: "SEO Performance Reporting Agent",
+              url: "https://lookerstudio.google.com/",
+              note: "يجمع مؤشرات الأداء ويقارن الفترات ويجهز ملخصًا يوضح التغيرات والصفحات والكلمات التي تحتاج إلى اهتمام.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "Multi-Agent SEO Execution System",
+          description: "مجموعة وكلاء متخصصين يتعاونون لتنفيذ مهام SEO، مع وكيل منسق يجمع النتائج ويراجع التعارضات قبل تسليمها للمتخصص المسؤول.",
+          agents: {
+            keywordResearchAgent: {
+              title: "Keyword Research Agent",
+              description: "مسؤول عن اكتشاف الكلمات المفتاحية وتصنيفها وتجميعها.",
+              days: [
+                {
+                  id: "seo-specialist-agent-keyword-1",
+                  title: "Keyword Discovery",
+                  url: "https://ahrefs.com/keyword-generator",
+                  note: "يجمع أفكار الكلمات المفتاحية ويحدد الفرص المرتبطة بموضوع الموقع.",
+                },
+                {
+                  id: "seo-specialist-agent-keyword-2",
+                  title: "Keyword Clustering",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يجمع الكلمات المتقاربة ويصنفها حسب الموضوع ونية البحث والصفحة المناسبة.",
+                },
+              ],
+            },
+
+            serpAnalysisAgent: {
+              title: "SERP & Search Intent Agent",
+              description: "مسؤول عن فهم نتائج البحث ونية المستخدم.",
+              days: [
+                {
+                  id: "seo-specialist-agent-serp-1",
+                  title: "SERP Competitor Analysis",
+                  url: "https://www.semrush.com/",
+                  note: "يحلل الصفحات المتصدرة وأنواع النتائج والمنافسين لكل مجموعة كلمات.",
+                },
+                {
+                  id: "seo-specialist-agent-serp-2",
+                  title: "Search Intent Classification",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يصنف نية البحث ويحدد نوع الصفحة والمعلومات التي يتوقع المستخدم العثور عليها.",
+                },
+              ],
+            },
+
+            technicalSEOAgent: {
+              title: "Technical SEO Agent",
+              description: "مسؤول عن فحص الموقع واكتشاف المشكلات التقنية.",
+              days: [
+                {
+                  id: "seo-specialist-agent-technical-1",
+                  title: "Website Crawl Analysis",
+                  url: "https://www.screamingfrog.co.uk/seo-spider/",
+                  note: "يفحص نتائج الزحف ويحدد أخطاء الروابط والـ Status Codes والـ Metadata والـ Canonicals.",
+                },
+                {
+                  id: "seo-specialist-agent-technical-2",
+                  title: "Indexation & Core Web Vitals Review",
+                  url: "https://search.google.com/search-console/",
+                  note: "يراجع بيانات الفهرسة وتقارير الأداء ويجهز قائمة بالمشكلات التي تحتاج إلى تدخل تقني.",
+                },
+              ],
+            },
+
+            contentOptimizationAgent: {
+              title: "Content Optimization Agent",
+              description: "مسؤول عن مراجعة المحتوى وتحسينه وفق نية البحث.",
+              days: [
+                {
+                  id: "seo-specialist-agent-content-1",
+                  title: "Content Gap Analysis",
+                  url: "https://ahrefs.com/",
+                  note: "يقارن محتوى الموقع بالمنافسين ويكتشف الموضوعات والنقاط غير المغطاة.",
+                },
+                {
+                  id: "seo-specialist-agent-content-2",
+                  title: "Content Refresh Recommendations",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يراجع المقالات الحالية ويقترح تحديثات وتحسينات مدعومة بمصادر ومعلومات قابلة للتحقق.",
+                },
+              ],
+            },
+
+            internalLinkingAgent: {
+              title: "Internal Linking Agent",
+              description: "مسؤول عن تحليل بنية الروابط الداخلية واكتشاف فرص الربط.",
+              days: [
+                {
+                  id: "seo-specialist-agent-linking-1",
+                  title: "Internal Link Opportunity Discovery",
+                  url: "https://www.screamingfrog.co.uk/seo-spider/",
+                  note: "يكتشف الصفحات المعزولة والصفحات المهمة التي تحتاج إلى روابط داخلية إضافية.",
+                },
+                {
+                  id: "seo-specialist-agent-linking-2",
+                  title: "Anchor Text Recommendations",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يقترح Anchor Text طبيعيًا ومرتبطًا بسياق الصفحة المستهدفة، مع تجنب التكرار المفرط.",
+                },
+              ],
+            },
+
+            offPageSEOAgent: {
+              title: "Off-Page SEO Agent",
+              description: "مسؤول عن مراقبة الروابط الخارجية وتحليل فرص Digital PR.",
+              days: [
+                {
+                  id: "seo-specialist-agent-offpage-1",
+                  title: "Backlink Profile Monitoring",
+                  url: "https://ahrefs.com/",
+                  note: "يراقب الروابط المكتسبة والمفقودة والنطاقات المرجعية ويحدد التغيرات المهمة.",
+                },
+                {
+                  id: "seo-specialist-agent-offpage-2",
+                  title: "Link Prospect Discovery",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يجهز قائمة بمواقع وناشرين محتملين ذوي صلة بالموضوع، للمراجعة قبل أي تواصل أو طلب روابط.",
+                },
+              ],
+            },
+
+            analyticsAgent: {
+              title: "SEO Analytics Agent",
+              description: "مسؤول عن قياس أداء SEO واكتشاف التغيرات.",
+              days: [
+                {
+                  id: "seo-specialist-agent-analytics-1",
+                  title: "Organic Traffic Analysis",
+                  url: "https://analytics.google.com/",
+                  note: "يحلل الزيارات العضوية والتفاعل والتحويلات ويحدد الصفحات التي تغير أداؤها.",
+                },
+                {
+                  id: "seo-specialist-agent-analytics-2",
+                  title: "Search Performance Reporting",
+                  url: "https://search.google.com/search-console/",
+                  note: "يقارن بيانات Search Console عبر الفترات ويجهز تقارير عن Queries وPages وCTR وPosition.",
+                },
+              ],
+            },
+
+            supervisorAgent: {
+              title: "SEO Supervisor & Orchestrator Agent",
+              description: "ينسق بين الوكلاء المتخصصين ويتحقق من اكتمال النتائج ويجهز خطة التنفيذ.",
+              days: [
+                {
+                  id: "seo-specialist-agent-supervisor-1",
+                  title: "SEO Task Distribution",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يستقبل مهمة SEO ويقسمها إلى مهام بحث وتحليل تقني ومحتوى وقياس، ثم يوزعها على الوكلاء.",
+                },
+                {
+                  id: "seo-specialist-agent-supervisor-2",
+                  title: "Cross-Agent Result Validation",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يقارن نتائج الوكلاء ويتحقق من وجود أدلة وروابط ومصادر، ويكشف التناقضات قبل تجميع التقرير.",
+                },
+                {
+                  id: "seo-specialist-agent-supervisor-3",
+                  title: "SEO Action Plan Generation",
+                  url: "https://asana.com/",
+                  note: "يحول التوصيات المعتمدة إلى مهام مرتبة حسب الأولوية والجهد والتأثير والمسؤول عن التنفيذ.",
+                },
+                {
+                  id: "seo-specialist-agent-supervisor-4",
+                  title: "Final SEO Quality Review",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يراجع اكتمال التسليمات ويحدد ما يحتاج إلى تحقق أو موافقة بشرية قبل النشر أو تعديل الموقع.",
+                },
+              ],
+            },
+          },
+        },
+      },
+
     },
 
     /* =======================================================

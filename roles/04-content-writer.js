@@ -605,209 +605,233 @@
      * الأدوات والمنصات
      * ----------------------------------------------------- */
 
-    tools: [
-      /* =====================================================
-       * 1. AI WRITING & RESEARCH
-       * أدوات الذكاء الاصطناعي والبحث
-       * =================================================== */
+    tools: {
+      beforeSoftware: [
+        {
+          id: "before-1",
+          title: "Library and Reference Research",
+          year: "قبل انتشار الإنترنت",
+          url: "",
+          note: "البحث عن المعلومات من الكتب والمراجع والموسوعات والمجلات المتخصصة، وجمع الحقائق والاقتباسات قبل كتابة المقالات والمواد التحريرية.",
+        },
+        {
+          id: "before-2",
+          title: "Manual Copywriting",
+          year: "قبل انتشار برامج الكتابة",
+          url: "",
+          note: "كتابة المقالات والإعلانات والعناوين والمسودات يدويًا، وتجربة أكثر من صياغة للرسالة قبل اعتماد النسخة النهائية.",
+        },
+        {
+          id: "before-3",
+          title: "Printed Dictionaries and Thesauruses",
+          year: "قبل انتشار الأدوات الرقمية",
+          url: "",
+          note: "استخدام القواميس الورقية للبحث عن معاني الكلمات والتهجئة الصحيحة، واستخدام المرادفات لتحسين اختيار المفردات وتجنب التكرار.",
+        },
+        {
+          id: "before-4",
+          title: "Manual Proofreading and Editing",
+          year: "قبل انتشار برامج التدقيق",
+          url: "",
+          note: "مراجعة النصوص المطبوعة أو المكتوبة يدويًا لاكتشاف الأخطاء الإملائية والنحوية وعلامات الترقيم، ووضع علامات التحرير لتصحيح النسخة.",
+        },
+        {
+          id: "before-5",
+          title: "Newspaper and Magazine Clipping Files",
+          year: "القرن العشرين",
+          url: "",
+          note: "جمع قصاصات الصحف والمجلات وتصنيفها حسب الموضوع والاحتفاظ بها كمراجع للأبحاث والمقالات والأفكار التحريرية.",
+        },
+      ],
 
-      {
-        id: "tool-1",
-        title: "ChatGPT",
-        url: "https://chatgpt.com/",
-        note: "البحث الأولي وتوليد أفكار المحتوى وإعداد Outlines وكتابة المسودات وتحسين الصياغة وتطوير Headlines وCTAs.",
-      },
+      beforeAI: [
+        {
+          id: "tool-1",
+          title: "Microsoft Word",
+          year: 1983,
+          url: "https://www.microsoft.com/microsoft-365/word",
+          note: "كتابة المستندات وتنسيق المقالات وإجراء المراجعات والتعديلات والتعاون على النصوص باستخدام التعليقات وتتبع التغييرات.",
+        },
+        {
+          id: "tool-2",
+          title: "LanguageTool",
+          year: 2003,
+          url: "https://languagetool.org/",
+          note: "التدقيق الإملائي والنحوي وعلامات الترقيم بعدة لغات، ومنها العربية والإنجليزية بدرجات دعم مختلفة.",
+        },
+        {
+          id: "tool-3",
+          title: "Google Trends",
+          year: 2006,
+          url: "https://trends.google.com/",
+          note: "اكتشاف الموضوعات الرائجة ومقارنة الاهتمام بالكلمات المفتاحية حسب المنطقة والفترة الزمنية لاختيار موضوعات المقالات.",
+        },
+        {
+          id: "tool-4",
+          title: "Google Docs",
+          year: 2006,
+          url: "https://docs.google.com/",
+          note: "كتابة المحتوى ومشاركته مع فريق العمل وإضافة التعليقات وتتبع التعديلات ومراجعة المقالات قبل النشر.",
+        },
+        {
+          id: "tool-5",
+          title: "Google Sheets",
+          year: 2006,
+          url: "https://sheets.google.com/",
+          note: "تنظيم Content Calendar وجداول الكلمات المفتاحية ومتابعة حالة المقالات ومواعيد التسليم والنشر.",
+        },
+        {
+          id: "tool-6",
+          title: "Semrush",
+          year: 2008,
+          url: "https://www.semrush.com/",
+          note: "تحليل الكلمات المفتاحية والمنافسين واكتشاف فرص المحتوى وإجراء Topic Research وتحليل أداء المحتوى في نتائج البحث.",
+        },
+        {
+          id: "tool-7",
+          title: "Grammarly",
+          year: 2009,
+          url: "https://www.grammarly.com/",
+          note: "مراجعة القواعد والإملاء والأسلوب والوضوح في الكتابة الإنجليزية، وتحسين جودة المقالات والنصوص قبل النشر.",
+        },
+        {
+          id: "tool-8",
+          title: "Ahrefs",
+          year: 2010,
+          url: "https://ahrefs.com/",
+          note: "إجراء Keyword Research وتحليل المنافسين والروابط الخلفية واكتشاف الكلمات والموضوعات التي يمكن استهدافها بالمحتوى.",
+        },
+        {
+          id: "tool-9",
+          title: "Yoast SEO",
+          year: 2010,
+          url: "https://yoast.com/",
+          note: "المساعدة في تحسين عناصر SEO للمقالات وصفحات WordPress، مثل العناوين والوصف التعريفي ووضوح المحتوى والروابط الداخلية.",
+        },
+        {
+          id: "tool-10",
+          title: "Trello",
+          year: 2011,
+          url: "https://trello.com/",
+          note: "إدارة مراحل إنتاج المقالات باستخدام Boards وCards، من مرحلة الفكرة والبحث والكتابة إلى المراجعة والنشر.",
+        },
+        {
+          id: "tool-11",
+          title: "Google Keyword Planner",
+          year: 2013,
+          url: "https://ads.google.com/home/tools/keyword-planner/",
+          note: "البحث عن الكلمات المفتاحية والحصول على تقديرات حجم البحث والمنافسة، واكتشاف عبارات يمكن استخدامها في تخطيط المقالات.",
+        },
+        {
+          id: "tool-12",
+          title: "Hemingway Editor",
+          year: 2013,
+          url: "https://hemingwayapp.com/",
+          note: "تحسين Readability وتبسيط الجمل الطويلة وتقليل التعقيد في النصوص الإنجليزية لتسهيل القراءة والفهم.",
+        },
+        {
+          id: "tool-13",
+          title: "AnswerThePublic",
+          year: 2014,
+          url: "https://answerthepublic.com/",
+          note: "اكتشاف أسئلة الجمهور والموضوعات المرتبطة بالكلمات المفتاحية، وتحويل استفسارات المستخدمين إلى أفكار للمقالات.",
+        },
+        {
+          id: "tool-14",
+          title: "Google Search Console",
+          year: 2015,
+          url: "https://search.google.com/search-console/",
+          note: "تحليل الكلمات التي تجلب الزيارات للموقع ومتابعة Clicks وImpressions وCTR ومتوسط الترتيب، واكتشاف فرص تحسين المقالات.",
+        },
+        {
+          id: "tool-15",
+          title: "Notion",
+          year: 2016,
+          url: "https://www.notion.com/",
+          note: "إنشاء Content Calendar ومكتبة الأفكار وقواعد البيانات وتنظيم المشاريع والمراجع وContent Briefs.",
+        },
+        {
+          id: "tool-16",
+          title: "QuillBot",
+          year: 2017,
+          url: "https://quillbot.com/",
+          note: "إعادة صياغة النصوص وتلخيصها وتحسين الكتابة الإنجليزية، مع ضرورة مراجعة المعنى النهائي وعدم الاعتماد على إعادة الصياغة دون تدقيق.",
+        },
+        {
+          id: "tool-17",
+          title: "ClickUp",
+          year: 2017,
+          url: "https://clickup.com/",
+          note: "إدارة مشاريع المحتوى والمهام والمراجعات ومواعيد التسليم وسير العمل بين الكاتب والمحرر وفريق النشر.",
+        },
+        {
+          id: "tool-18",
+          title: "Rank Math",
+          year: 2018,
+          url: "https://rankmath.com/",
+          note: "إدارة إعدادات SEO وتحسين المقالات وصفحات المواقع المبنية على WordPress، ومراجعة العناوين والوصف والبيانات المنظمة.",
+        },
+        {
+          id: "tool-19",
+          title: "AlsoAsked",
+          year: 2019,
+          url: "https://alsoasked.com/",
+          note: "اكتشاف الأسئلة المرتبطة بموضوعات البحث وفهم العلاقات بين استفسارات المستخدمين، واستخدامها لبناء هيكل المقالات والأقسام.",
+        },
+      ],
 
-      {
-        id: "tool-2",
-        title: "Google Gemini",
-        url: "https://gemini.google.com/",
-        note: "المساعدة في البحث وتلخيص المعلومات وتحليل النصوص وتوليد الأفكار والمسودات.",
-      },
-
-      {
-        id: "tool-3",
-        title: "Claude",
-        url: "https://claude.ai/",
-        note: "تحليل المستندات الطويلة وتحرير النصوص وتطوير المقالات والكتابة المنظمة.",
-      },
-
-      {
-        id: "tool-4",
-        title: "Perplexity",
-        url: "https://www.perplexity.ai/",
-        note: "البحث عن المعلومات ومراجعة المصادر والوصول إلى مراجع تساعد في إعداد المحتوى.",
-      },
-
-      {
-        id: "tool-5",
-        title: "Jasper AI",
-        url: "https://www.jasper.ai/",
-        note: "إنتاج المحتوى التسويقي وتطوير Brand Voice وإنشاء الحملات والرسائل التسويقية.",
-      },
-
-      {
-        id: "tool-6",
-        title: "Copy.ai",
-        url: "https://www.copy.ai/",
-        note: "إنشاء النصوص التسويقية وأفكار الحملات ومواد التسويق والمبيعات.",
-      },
-
-      {
-        id: "tool-7",
-        title: "Writesonic",
-        url: "https://writesonic.com/",
-        note: "المساعدة في كتابة المقالات والمحتوى التسويقي وتحسين المحتوى.",
-      },
-
-      /* =====================================================
-       * 2. GRAMMAR & EDITING
-       * أدوات التدقيق والتحرير
-       * =================================================== */
-
-      {
-        id: "tool-8",
-        title: "Grammarly",
-        url: "https://www.grammarly.com/",
-        note: "مراجعة القواعد والإملاء والأسلوب والوضوح في الكتابة الإنجليزية.",
-      },
-
-      {
-        id: "tool-9",
-        title: "LanguageTool",
-        url: "https://languagetool.org/",
-        note: "التدقيق الإملائي والنحوي وعلامات الترقيم بعدة لغات، ومنها العربية والإنجليزية بدرجات دعم مختلفة.",
-      },
-
-      {
-        id: "tool-10",
-        title: "Hemingway Editor",
-        url: "https://hemingwayapp.com/",
-        note: "تحسين Readability وتبسيط الجمل الطويلة وتقليل التعقيد في النصوص الإنجليزية.",
-      },
-
-      {
-        id: "tool-11",
-        title: "QuillBot",
-        url: "https://quillbot.com/",
-        note: "إعادة صياغة النصوص وتلخيصها وتحسين الكتابة الإنجليزية، مع ضرورة مراجعة المعنى النهائي.",
-      },
-
-      {
-        id: "tool-12",
-        title: "Microsoft Word",
-        url: "https://www.microsoft.com/microsoft-365/word",
-        note: "كتابة المستندات وتنسيق المقالات وإجراء المراجعات والتعديلات والتعاون على النصوص.",
-      },
-
-      {
-        id: "tool-13",
-        title: "Google Docs",
-        url: "https://docs.google.com/",
-        note: "كتابة المحتوى ومشاركته مع فريق العمل وإضافة التعليقات وتتبع التعديلات.",
-      },
-
-      /* =====================================================
-       * 3. KEYWORD RESEARCH & SEO
-       * أدوات البحث عن الكلمات المفتاحية وتحسين المحتوى
-       * =================================================== */
-
-      {
-        id: "tool-14",
-        title: "Google Keyword Planner",
-        url: "https://ads.google.com/home/tools/keyword-planner/",
-        note: "البحث عن الكلمات المفتاحية والحصول على تقديرات حجم البحث والمنافسة.",
-      },
-
-      {
-        id: "tool-15",
-        title: "Google Trends",
-        url: "https://trends.google.com/",
-        note: "اكتشاف الموضوعات الرائجة ومقارنة الاهتمام بالكلمات المفتاحية حسب المنطقة والفترة الزمنية.",
-      },
-
-      {
-        id: "tool-16",
-        title: "Google Search Console",
-        url: "https://search.google.com/search-console/",
-        note: "تحليل الكلمات التي تجلب الزيارات للموقع ومتابعة Clicks وImpressions وCTR ومتوسط الترتيب.",
-      },
-
-      {
-        id: "tool-17",
-        title: "Ahrefs",
-        url: "https://ahrefs.com/",
-        note: "Keyword Research وتحليل المنافسين والروابط الخلفية وفرص المحتوى.",
-      },
-
-      {
-        id: "tool-18",
-        title: "Semrush",
-        url: "https://www.semrush.com/",
-        note: "تحليل الكلمات المفتاحية وTopic Research والمنافسين وتحسين المحتوى لمحركات البحث.",
-      },
-
-      {
-        id: "tool-19",
-        title: "AnswerThePublic",
-        url: "https://answerthepublic.com/",
-        note: "اكتشاف أسئلة الجمهور والموضوعات المرتبطة بالكلمات المفتاحية.",
-      },
-
-      {
-        id: "tool-20",
-        title: "AlsoAsked",
-        url: "https://alsoasked.com/",
-        note: "اكتشاف الأسئلة المرتبطة بموضوعات البحث وفهم العلاقات بين استفسارات المستخدمين.",
-      },
-
-      {
-        id: "tool-21",
-        title: "Yoast SEO",
-        url: "https://yoast.com/",
-        note: "المساعدة في تحسين عناصر SEO للمقالات وصفحات WordPress.",
-      },
-
-      {
-        id: "tool-22",
-        title: "Rank Math",
-        url: "https://rankmath.com/",
-        note: "إدارة إعدادات SEO وتحسين المقالات وصفحات المواقع المبنية على WordPress.",
-      },
-
-      /* =====================================================
-       * 4. CONTENT PLANNING & PROJECT MANAGEMENT
-       * تخطيط المحتوى وإدارة المهام
-       * =================================================== */
-
-      {
-        id: "tool-23",
-        title: "Notion",
-        url: "https://www.notion.com/",
-        note: "إنشاء Content Calendar ومكتبة الأفكار وقواعد البيانات وتنظيم المشاريع والمراجع.",
-      },
-
-      {
-        id: "tool-24",
-        title: "Trello",
-        url: "https://trello.com/",
-        note: "إدارة مراحل إنتاج المحتوى باستخدام Boards وCards وDeadlines.",
-      },
-
-      {
-        id: "tool-25",
-        title: "ClickUp",
-        url: "https://clickup.com/",
-        note: "إدارة مشاريع المحتوى والمهام والمراجعات ومواعيد التسليم وسير العمل.",
-      },
-
-      {
-        id: "tool-26",
-        title: "Asana",
-        url: "https://asana.com/",
-        note: "تنظيم مهام الكتابة والمراجعة والنشر والتنسيق بين أعضاء الفريق.",
-      },
-    ],
+      ai: [
+        {
+          id: "ai-1",
+          title: "Copy.ai",
+          year: 2020,
+          url: "https://www.copy.ai/",
+          note: "إنشاء النصوص التسويقية وأفكار الحملات ورسائل البريد الإلكتروني ومواد التسويق والمبيعات، وتطوير مسودات أولية قابلة للتحرير.",
+        },
+        {
+          id: "ai-2",
+          title: "Writesonic",
+          year: 2020,
+          url: "https://writesonic.com/",
+          note: "المساعدة في كتابة المقالات والمحتوى التسويقي وتطوير المسودات وتحسين المحتوى، مع مراجعة المعلومات والمصادر قبل النشر.",
+        },
+        {
+          id: "ai-3",
+          title: "Jasper AI",
+          year: 2021,
+          url: "https://www.jasper.ai/",
+          note: "إنتاج المحتوى التسويقي وتطوير Brand Voice وإنشاء الحملات والرسائل التسويقية والحفاظ على أسلوب موحد للمحتوى.",
+        },
+        {
+          id: "ai-4",
+          title: "ChatGPT",
+          year: 2022,
+          url: "https://chatgpt.com/",
+          note: "البحث الأولي وتوليد أفكار المحتوى وإعداد Outlines وكتابة المسودات وتحسين الصياغة وتطوير Headlines وCTAs، مع التحقق من الحقائق والمراجع.",
+        },
+        {
+          id: "ai-5",
+          title: "Perplexity",
+          year: 2022,
+          url: "https://www.perplexity.ai/",
+          note: "البحث عن المعلومات ومراجعة المصادر والوصول إلى مراجع تساعد في إعداد المقالات، ومقارنة المعلومات قبل استخدامها في المحتوى.",
+        },
+        {
+          id: "ai-6",
+          title: "Claude",
+          year: 2023,
+          url: "https://claude.ai/",
+          note: "تحليل المستندات الطويلة وتحرير النصوص وتطوير المقالات والكتابة المنظمة، ومراجعة المسودات وتحسين ترابط الأفكار.",
+        },
+        {
+          id: "ai-7",
+          title: "Google Gemini",
+          year: 2023,
+          url: "https://gemini.google.com/",
+          note: "المساعدة في البحث وتلخيص المعلومات وتحليل النصوص وتوليد الأفكار والمسودات، والتعامل مع الملفات والمحتوى متعدد الوسائط.",
+        },
+      ],
+    },
     /* -------------------------------------------------------
      * PRACTICE
      * التطبيق العملي والمشاريع
@@ -1464,6 +1488,468 @@
           note: "مراجعة نتائج الشهر السابق وتحديد أهداف الشهر الجديد وتوزيع الموضوعات والموارد ومواعيد الإنتاج والنشر.",
         },
       ],
+      /* =====================================================
+       * AI-ASSISTED CONTENT WRITING
+       * =================================================== */
+
+      aiAssisted: {
+        research: {
+          title: "AI-Assisted Content Research",
+          description:
+            "استخدام AI في البحث عن المعلومات والكلمات المفتاحية والمصادر وفهم الجمهور قبل كتابة المحتوى، مع التحقق من المعلومات من مصادرها الأصلية.",
+          days: [
+            {
+              id: "ai-research-1",
+              title: "يوم البحث عن موضوع المقال",
+              url: "https://www.perplexity.ai/",
+              note: "استخدام Perplexity للبحث عن الموضوع وجمع المعلومات من مصادر متعددة واستخراج النقاط المهمة التي يحتاج الكاتب إلى تغطيتها في المقال.",
+            },
+            {
+              id: "ai-research-2",
+              title: "يوم اكتشاف Search Intent",
+              url: "https://chatgpt.com/",
+              note: "تحليل الكلمات المفتاحية ونتائج البحث لفهم ما يريده المستخدم فعليًا: معلومات أم مقارنة أم شراء أم الوصول إلى خدمة، ثم تحديد نوع المحتوى المناسب.",
+            },
+            {
+              id: "ai-research-3",
+              title: "يوم بناء Article Outline",
+              url: "https://chatgpt.com/",
+              note: "إدخال الـ Content Brief والكلمات المفتاحية إلى AI لإنشاء هيكل المقال والعناوين الرئيسية والفرعية والأسئلة التي يجب الإجابة عنها.",
+            },
+            {
+              id: "ai-research-4",
+              title: "يوم تحليل المنافسين",
+              url: "https://www.semrush.com/",
+              note: "تحليل المقالات المنافسة والكلمات المفتاحية والموضوعات التي تغطيها، واستخدام AI لاكتشاف المعلومات الناقصة والزوايا التي يمكن تقديم قيمة إضافية من خلالها.",
+            },
+            {
+              id: "ai-research-5",
+              title: "يوم التحقق من المعلومات والمصادر",
+              url: "https://www.perplexity.ai/",
+              note: "استخدام AI للوصول إلى الدراسات والإحصائيات والمصادر المرتبطة بالمقال، ثم فتح الروابط الأصلية ومراجعة دقة الأرقام والاقتباسات قبل الكتابة.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "AI-Assisted Content Analysis",
+          description:
+            "استخدام AI لتحليل النصوص والمقالات وتقييم جودتها ووضوحها وملاءمتها للجمهور ومحركات البحث.",
+          days: [
+            {
+              id: "ai-analysis-1",
+              title: "يوم تحليل جودة المقال",
+              url: "https://chatgpt.com/",
+              note: "إدخال المقال إلى AI لمراجعة وضوح الفكرة وتسلسل الفقرات واكتمال الموضوع وتحديد الأجزاء التي تحتاج إلى شرح أو أمثلة إضافية.",
+            },
+            {
+              id: "ai-analysis-2",
+              title: "يوم تحليل Readability",
+              url: "https://www.grammarly.com/",
+              note: "مراجعة سهولة القراءة وطول الجمل واختيار الكلمات والنبرة والأسلوب، وتحديد الجمل المعقدة التي تحتاج إلى إعادة صياغة.",
+            },
+            {
+              id: "ai-analysis-3",
+              title: "يوم تحليل Keyword Coverage",
+              url: "https://ahrefs.com/",
+              note: "مراجعة الكلمات المفتاحية والموضوعات المرتبطة بها داخل المقال، وتحديد النقاط المهمة التي لم يتم تناولها دون حشو الكلمات المفتاحية.",
+            },
+            {
+              id: "ai-analysis-4",
+              title: "يوم تحليل Brand Voice",
+              url: "https://chatgpt.com/",
+              note: "مقارنة المقال مع Brand Voice Guidelines وعينات الكتابة السابقة، واكتشاف الاختلافات في النبرة والمصطلحات وطريقة مخاطبة الجمهور.",
+            },
+            {
+              id: "ai-analysis-5",
+              title: "يوم تحليل أداء المقالات",
+              url: "https://search.google.com/search-console/",
+              note: "تحليل بيانات Impressions وClicks وCTR ومتوسط ترتيب الكلمات المفتاحية، واستخدام AI لتفسير النتائج واقتراح المقالات التي تحتاج إلى تحديث.",
+            },
+          ],
+        },
+
+        production: {
+          title: "AI-Assisted Content Production",
+          description:
+            "استخدام AI لإنتاج المسودات النصية وتحريرها وتحويل المحتوى إلى صيغ مختلفة، مع الحفاظ على الأصالة ودقة المعلومات والتحرير البشري.",
+          days: [
+            {
+              id: "ai-production-1",
+              title: "يوم كتابة Blog Post باستخدام AI",
+              url: "https://chatgpt.com/",
+              note: "إعداد مسودة مقال كاملة بناءً على Content Brief وArticle Outline والمصادر المعتمدة، ثم إعادة الكتابة والتحرير وإضافة الخبرة والأمثلة والقيمة الأصلية.",
+            },
+            {
+              id: "ai-production-2",
+              title: "يوم إعادة صياغة المحتوى",
+              url: "https://www.grammarly.com/ai-writing-assistant",
+              note: "استخدام Grammarly AI لتحسين صياغة الجمل وتعديل النبرة وتقليل التكرار وزيادة الوضوح، دون تغيير المعنى أو إضافة معلومات غير صحيحة.",
+            },
+            {
+              id: "ai-production-3",
+              title: "يوم كتابة SEO Titles وMeta Descriptions",
+              url: "https://chatgpt.com/",
+              note: "إنشاء اقتراحات لعناوين SEO ووصف Meta Description بناءً على Search Intent والكلمة المفتاحية، ثم اختيار الصياغة الأكثر وضوحًا وجاذبية للمستخدم.",
+            },
+            {
+              id: "ai-production-4",
+              title: "يوم كتابة Product Descriptions",
+              url: "https://chatgpt.com/",
+              note: "تحويل مواصفات المنتجات ومميزاتها المؤكدة إلى أوصاف واضحة تبرز الفوائد والاستخدامات وتجيب عن أسئلة العملاء، مع تجنب اختراع مواصفات غير موجودة.",
+            },
+            {
+              id: "ai-production-5",
+              title: "يوم كتابة Email Copy",
+              url: "https://www.mailchimp.com/",
+              note: "استخدام AI لاقتراح Subject Lines وEmail Body وCTAs لرسائل الترحيب والعروض والمتابعة، ثم تعديل الرسائل حسب مرحلة العميل والهدف التسويقي.",
+            },
+            {
+              id: "ai-production-6",
+              title: "يوم كتابة Landing Page Copy",
+              url: "https://chatgpt.com/",
+              note: "تجهيز مسودات Hero Headlines وValue Propositions وBenefits وFAQs وCTAs لصفحات الهبوط، مع التأكد من وضوح العرض ومصداقية الوعود التسويقية.",
+            },
+            {
+              id: "ai-production-7",
+              title: "يوم تحويل المقال إلى محتوى متعدد",
+              url: "https://chatgpt.com/",
+              note: "تحويل مقال طويل إلى LinkedIn Posts وSocial Captions وEmail Newsletter وShort Video Scripts مع تكييف الرسالة لكل منصة بدل نسخ النص نفسه.",
+            },
+            {
+              id: "ai-production-8",
+              title: "يوم إنتاج المحتوى متعدد اللغات",
+              url: "https://www.deepl.com/write",
+              note: "استخدام DeepL Write وأدوات الترجمة لتحسين الصياغة وإعداد نسخ بلغات مختلفة، ثم مراجعة المصطلحات والسياق الثقافي بواسطة شخص يجيد اللغة المستهدفة.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "AI Content Writing Automation",
+          description:
+            "أتمتة مراحل استقبال طلبات الكتابة والبحث وتجهيز المسودات والمراجعة والتسليم باستخدام AI وربط التطبيقات.",
+          days: [
+            {
+              id: "ai-automation-1",
+              title: "يوم أتمتة استقبال Content Briefs",
+              url: "https://n8n.io/",
+              note: "إنشاء Workflow يستقبل طلبات كتابة المحتوى من Form أو Project Management Tool، ويستخرج نوع المحتوى والموضوع والجمهور والموعد ثم ينظم الطلبات في قائمة العمل.",
+            },
+            {
+              id: "ai-automation-2",
+              title: "يوم أتمتة البحث وتجهيز Outline",
+              url: "https://n8n.io/",
+              note: "ربط مصادر البحث بنموذج AI لتجميع المعلومات وتجهيز Article Outline أولي، ثم حفظ النتائج وروابط المصادر في مستند للمراجعة.",
+            },
+            {
+              id: "ai-automation-3",
+              title: "يوم أتمتة إنشاء مسودات المقالات",
+              url: "https://www.make.com/",
+              note: "إنشاء Workflow يستقبل Brief معتمدًا ويرسله إلى AI لإعداد المسودة الأولى، ثم يحفظ المستند ويرسل إشعارًا للكاتب لمراجعته وتحريره.",
+            },
+            {
+              id: "ai-automation-4",
+              title: "يوم أتمتة Content Quality Checks",
+              url: "https://n8n.io/",
+              note: "إنشاء خطوات مراجعة تلقائية للأخطاء اللغوية والتنسيق والعناوين والروابط والكلمات المفتاحية، وإرسال قائمة بالملاحظات إلى الكاتب قبل التسليم.",
+            },
+            {
+              id: "ai-automation-5",
+              title: "يوم أتمتة نشر المقالات",
+              url: "https://wordpress.org/",
+              note: "ربط مستندات المحتوى المعتمدة بـ WordPress لإنشاء Drafts تتضمن العنوان والمحتوى والتصنيفات وبيانات SEO، مع إبقاء النشر النهائي تحت موافقة المحرر.",
+            },
+            {
+              id: "ai-automation-6",
+              title: "يوم أتمتة تحديث المحتوى القديم",
+              url: "https://n8n.io/",
+              note: "تجميع المقالات التي تحتاج إلى مراجعة بناءً على تاريخ التحديث وبيانات الأداء، ثم استخدام AI لإعداد قائمة بالمعلومات والروابط والأجزاء التي تحتاج إلى تحديث.",
+            },
+          ],
+        },
+
+        appBuilder: {
+          title: "AI Writing Apps & Tools Building",
+          description:
+            "بناء تطبيقات مساعدة للكتّاب والمحررين باستخدام أدوات AI لبناء واجهات وأنظمة صغيرة لتنظيم الكتابة ومراجعة المحتوى.",
+          days: [
+            {
+              id: "ai-app-1",
+              title: "يوم بناء AI Article Writer",
+              url: "https://lovable.dev/",
+              note: "بناء تطبيق يستقبل الموضوع والكلمات المفتاحية والجمهور والـ Content Brief، ثم يساعد الكاتب في إنشاء Outline ومسودة أولية قابلة للتحرير.",
+            },
+            {
+              id: "ai-app-2",
+              title: "يوم بناء SEO Content Assistant",
+              url: "https://bolt.new/",
+              note: "إنشاء أداة تستقبل المقال والكلمات المفتاحية وتعرض العناوين وMeta Description والموضوعات الفرعية والأسئلة التي تحتاج إلى تغطية.",
+            },
+            {
+              id: "ai-app-3",
+              title: "يوم بناء Brand Voice Checker",
+              url: "https://replit.com/",
+              note: "تطوير أداة تقارن النصوص مع قواعد نبرة العلامة التجارية وعينات الكتابة المعتمدة، وتعرض الجمل التي تحتاج إلى تعديل مع أسباب الملاحظات.",
+            },
+            {
+              id: "ai-app-4",
+              title: "يوم بناء Content Brief Generator",
+              url: "https://lovable.dev/",
+              note: "إنشاء تطبيق يحول فكرة المقال وبيانات الجمهور والكلمات المفتاحية إلى Content Brief منظم يتضمن الهدف والرسالة والـ Search Intent والعناوين المقترحة.",
+            },
+            {
+              id: "ai-app-5",
+              title: "يوم بناء Content Repurposing Tool",
+              url: "https://bolt.new/",
+              note: "بناء أداة تحول المقال الواحد إلى عدة صيغ مثل Social Posts وEmail Copy وLinkedIn Posts وVideo Scripts، مع إمكانية تعديل كل مخرج بصورة مستقلة.",
+            },
+          ],
+        },
+      },
+
+      /* =====================================================
+       * AI AGENT CONTENT WRITING
+       * =================================================== */
+
+      aiAgent: {
+        singleAgent: {
+          title: "AI Content Writing Agent",
+          description:
+            "وكيل ذكاء اصطناعي ينفذ مهام الكتابة من استلام الـ Brief والبحث وتجهيز الهيكل إلى كتابة المسودة ومراجعتها وتسليمها، باستخدام المصادر والأدوات المصرح بها.",
+          days: [
+            {
+              id: "ai-agent-single-1",
+              title: "يوم تشغيل Content Research Agent",
+              url: "https://developers.openai.com/learn/agents",
+              note: "استقبال موضوع المقال والبحث في المصادر المحددة وجمع المعلومات والإحصائيات والاقتباسات، ثم تسليم ملخص منظم يتضمن روابط المصادر ونقاط التحقق.",
+            },
+            {
+              id: "ai-agent-single-2",
+              title: "يوم تشغيل SEO Brief Agent",
+              url: "https://developers.openai.com/learn/agents",
+              note: "تحليل الكلمة المفتاحية وSearch Intent والموضوعات المرتبطة بها، ثم تجهيز Content Brief يشمل الجمهور والهدف والعناوين والأسئلة المقترحة.",
+            },
+            {
+              id: "ai-agent-single-3",
+              title: "يوم تشغيل Article Writing Agent",
+              url: "https://developers.openai.com/learn/agents",
+              note: "تنفيذ خطوات كتابة المقال من الـ Outline إلى المسودة الكاملة، مع الالتزام بطول المحتوى وأسلوب الكتابة والمصادر والتعليمات المحددة.",
+            },
+            {
+              id: "ai-agent-single-4",
+              title: "يوم تشغيل Copywriting Agent",
+              url: "https://developers.openai.com/learn/agents",
+              note: "إعداد نسخ متعددة للعناوين الإعلانية والـ Headlines والـ CTAs وصفحات الهبوط، مع توضيح الاختلاف بين كل نسخة والهدف الذي تخدمه.",
+            },
+            {
+              id: "ai-agent-single-5",
+              title: "يوم تشغيل Content Editor Agent",
+              url: "https://developers.openai.com/learn/agents",
+              note: "مراجعة المسودة لاكتشاف التكرار والأخطاء اللغوية وضعف الترابط والمعلومات غير المدعومة، ثم اقتراح تعديلات مع الحفاظ على المعنى الأصلي.",
+            },
+            {
+              id: "ai-agent-single-6",
+              title: "يوم تشغيل Content Update Agent",
+              url: "https://developers.openai.com/learn/agents",
+              note: "مراجعة المقالات القديمة وتحديد المعلومات التي قد تكون تغيرت والروابط التي تحتاج إلى فحص، ثم تجهيز مقترح تحديث للكاتب أو المحرر.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "Multi-Agent Content Writing System",
+          description:
+            "منظومة من الوكلاء المتخصصين تتعاون لإنتاج المحتوى؛ كل Agent مسؤول عن مرحلة محددة، بينما يتولى Supervisor تنسيق انتقال المهام وتجميع المخرجات، ويعتمد الكاتب أو المحرر النتائج النهائية.",
+          agents: {
+            researchAgent: {
+              title: "Content Research Agent",
+              description:
+                "مسؤول عن جمع المعلومات والمصادر والبيانات المرتبطة بموضوع المحتوى.",
+              days: [
+                {
+                  id: "ai-agent-research-1",
+                  title: "يوم جمع المعلومات والمصادر",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يبحث Agent في المصادر المسموح بها ويجمع الحقائق والإحصائيات والدراسات والروابط ذات الصلة، مع تسجيل مصدر كل معلومة.",
+                },
+                {
+                  id: "ai-agent-research-2",
+                  title: "يوم اكتشاف الأسئلة والموضوعات الفرعية",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يحلل Agent أسئلة الجمهور ونتائج البحث لاستخراج الموضوعات الفرعية والأسئلة التي يجب أن يجيب عنها المقال.",
+                },
+              ],
+            },
+
+            seoAgent: {
+              title: "SEO Research Agent",
+              description:
+                "مسؤول عن تحليل الكلمات المفتاحية وSearch Intent والفرص الموضوعية للمحتوى.",
+              days: [
+                {
+                  id: "ai-agent-seo-1",
+                  title: "يوم تحليل Keyword Opportunities",
+                  url: "https://ahrefs.com/",
+                  note: "يحلل Agent بيانات الكلمات المفتاحية المتاحة ويصنفها حسب Search Intent والصلة بالموضوع والفرصة المحتملة، ثم يعرض النتائج على الكاتب.",
+                },
+                {
+                  id: "ai-agent-seo-2",
+                  title: "يوم إعداد SEO Content Brief",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يحول Agent نتائج البحث إلى Brief يتضمن الكلمة الأساسية والموضوعات المرتبطة والعناوين المقترحة والأسئلة والروابط الداخلية المحتملة.",
+                },
+              ],
+            },
+
+            outlineAgent: {
+              title: "Content Outline Agent",
+              description:
+                "مسؤول عن بناء هيكل المحتوى وتنظيم الأفكار والعناوين قبل بدء الكتابة.",
+              days: [
+                {
+                  id: "ai-agent-outline-1",
+                  title: "يوم بناء Article Structure",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "ينظم Agent نتائج البحث في Introduction وH2 وH3 وConclusion، ويتأكد من وجود تسلسل منطقي يغطي احتياجات القارئ.",
+                },
+                {
+                  id: "ai-agent-outline-2",
+                  title: "يوم مراجعة Content Brief",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يقارن Agent الـ Outline مع أهداف الـ Brief والجمهور والكلمات المفتاحية، ويحدد الأجزاء الناقصة أو الخارجة عن نطاق الموضوع.",
+                },
+              ],
+            },
+
+            writingAgent: {
+              title: "Content Writing Agent",
+              description:
+                "مسؤول عن كتابة المسودات والمقالات والنصوص التسويقية وفق الـ Brief والهيكل المعتمد.",
+              days: [
+                {
+                  id: "ai-agent-writing-1",
+                  title: "يوم كتابة المقالات",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يحول Agent الـ Outline والمصادر المعتمدة إلى مسودة مقال متكاملة، مع شرح الأفكار وإضافة الأمثلة وتجنب تكرار المعلومات.",
+                },
+                {
+                  id: "ai-agent-writing-2",
+                  title: "يوم كتابة Marketing Copy",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يكتب Agent نسخًا تسويقية للمنتجات والخدمات ورسائل البريد وصفحات الهبوط بناءً على Value Proposition والجمهور والهدف المطلوب.",
+                },
+              ],
+            },
+
+            brandVoiceAgent: {
+              title: "Brand Voice Agent",
+              description:
+                "مسؤول عن التأكد من اتساق النصوص مع شخصية العلامة التجارية وأسلوبها التحريري.",
+              days: [
+                {
+                  id: "ai-agent-brand-1",
+                  title: "يوم فحص Tone of Voice",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يقارن Agent النص مع Brand Voice Guidelines ويحدد الاختلافات في النبرة والمصطلحات ومستوى الرسمية وطريقة مخاطبة الجمهور.",
+                },
+                {
+                  id: "ai-agent-brand-2",
+                  title: "يوم توحيد المصطلحات التحريرية",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يراجع Agent استخدام أسماء المنتجات والمصطلحات والعبارات المعتمدة داخل المقالات المختلفة، ويكشف التناقضات التي تحتاج إلى تصحيح.",
+                },
+              ],
+            },
+
+            editorAgent: {
+              title: "Content Editor Agent",
+              description:
+                "مسؤول عن التحرير اللغوي والأسلوبي وتحسين ترابط النصوص وجودتها.",
+              days: [
+                {
+                  id: "ai-agent-editor-1",
+                  title: "يوم التدقيق اللغوي",
+                  url: "https://www.grammarly.com/",
+                  note: "يراجع Agent الأخطاء الإملائية والنحوية وعلامات الترقيم والجمل غير الواضحة، ويقترح تعديلات لغوية مناسبة.",
+                },
+                {
+                  id: "ai-agent-editor-2",
+                  title: "يوم تحسين Readability",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يحدد Agent الفقرات الطويلة والتكرار والانتقالات الضعيفة، ويقترح إعادة ترتيب الجمل والفقرات لتحسين تجربة القراءة.",
+                },
+              ],
+            },
+
+            factCheckingAgent: {
+              title: "Fact-Checking Agent",
+              description:
+                "مسؤول عن فحص الادعاءات والأرقام والاقتباسات والروابط والتحقق من وجود مصادر تدعم المعلومات.",
+              days: [
+                {
+                  id: "ai-agent-fact-1",
+                  title: "يوم التحقق من الحقائق",
+                  url: "https://www.perplexity.ai/",
+                  note: "يفحص Agent الادعاءات والأرقام والأسماء والتواريخ الواردة في المقال ويقارنها بالمصادر الأصلية، ويضع علامة على المعلومات غير المؤكدة.",
+                },
+                {
+                  id: "ai-agent-fact-2",
+                  title: "يوم مراجعة المصادر والاقتباسات",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يتأكد Agent من وجود مصدر لكل معلومة تحتاج إلى توثيق، ويراجع ارتباط الاقتباس بالمصدر وسياقه، ثم يجهز قائمة بالملاحظات للمحرر.",
+                },
+              ],
+            },
+
+            seoOptimizationAgent: {
+              title: "SEO Content Optimization Agent",
+              description:
+                "مسؤول عن مراجعة عناصر SEO داخل المقال بعد اكتمال المسودة والتحرير.",
+              days: [
+                {
+                  id: "ai-agent-seo-opt-1",
+                  title: "يوم مراجعة On-Page SEO",
+                  url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+                  note: "يراجع Agent العنوان الرئيسي والعناوين الفرعية وMeta Description والروابط الداخلية ووضوح بنية المقال، ويقترح تحسينات تخدم القارئ.",
+                },
+                {
+                  id: "ai-agent-seo-opt-2",
+                  title: "يوم مراجعة Helpful Content",
+                  url: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+                  note: "يقيم Agent مدى تقديم المقال لمعلومات مفيدة وأصلية وإجابة واضحة عن احتياج القارئ، ويحدد الأجزاء التي تكتفي بتكرار ما نشره المنافسون دون إضافة قيمة.",
+                },
+              ],
+            },
+
+            supervisorAgent: {
+              title: "Content Workflow Supervisor Agent",
+              description:
+                "مسؤول عن توزيع مهام الكتابة بين الوكلاء ومتابعة المراحل وتجميع النسخة النهائية للمراجعة البشرية.",
+              days: [
+                {
+                  id: "ai-agent-supervisor-1",
+                  title: "يوم إدارة دورة كتابة المقال",
+                  url: "https://developers.openai.com/api/docs/guides/agents/orchestration",
+                  note: "يستقبل Supervisor طلب المقال ويوزعه على Research وSEO وOutline وWriting Agents، ويتأكد من اكتمال كل مرحلة قبل الانتقال للمرحلة التالية.",
+                },
+                {
+                  id: "ai-agent-supervisor-2",
+                  title: "يوم حل التعارضات بين الوكلاء",
+                  url: "https://developers.openai.com/api/docs/guides/agents/orchestration",
+                  note: "يجمع ملاحظات الوكلاء ويكتشف التعارض بين متطلبات SEO وأسلوب العلامة التجارية ودقة المعلومات، ثم يطلب مراجعة النقاط المتعارضة قبل تجميع المسودة.",
+                },
+                {
+                  id: "ai-agent-supervisor-3",
+                  title: "يوم تسليم المقال للمراجعة النهائية",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يجمع المسودة وملاحظات التحرير والتحقق من الحقائق وSEO في ملف واحد، ويعرض حالة كل مرحلة على Content Writer أو Editor لاعتماد النسخة النهائية.",
+                },
+              ],
+            },
+          },
+        },
+      },
     },
     /* -------------------------------------------------------
      * ROLE SKILLS

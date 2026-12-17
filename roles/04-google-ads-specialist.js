@@ -182,147 +182,401 @@
      * TOOLS
      * ===================================================== */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "Google Ads",
-        url: "https://ads.google.com/",
-        note: "إنشاء وإدارة وتحسين الحملات الإعلانية على Google.",
-      },
+    tools: {
+      beforeSoftware: [
+        {
+          id: "before-1",
+          title: "Campaign Structure",
+          year: null,
+          url: "",
+          note: "فهم هيكل الحملة الإعلانية وتقسيمها إلى Campaign وAd Groups وAds، وتنظيم الكلمات المفتاحية والإعلانات والميزانيات حسب المنتجات والخدمات وأهداف النشاط التجاري.",
+        },
+        {
+          id: "before-2",
+          title: "Campaign Objectives",
+          year: null,
+          url: "",
+          note: "تحديد الهدف من الحملة، مثل Sales وLeads وWebsite Traffic وBrand Awareness، واختيار نوع الحملة المناسب للنتيجة التجارية المطلوبة.",
+        },
+        {
+          id: "before-3",
+          title: "Keyword Research",
+          year: null,
+          url: "",
+          note: "دراسة الكلمات التي يستخدمها العملاء عند البحث عن المنتجات والخدمات، وتصنيفها حسب نية البحث Search Intent ومدى ارتباطها بالعرض التجاري.",
+        },
+        {
+          id: "before-4",
+          title: "Keyword Match Types",
+          year: null,
+          url: "",
+          note: "فهم أنواع مطابقة الكلمات المفتاحية: Broad Match وPhrase Match وExact Match، وكيف يؤثر كل نوع على نطاق عمليات البحث التي يمكن أن تعرض الإعلان.",
+        },
+        {
+          id: "before-5",
+          title: "Negative Keywords",
+          year: null,
+          url: "",
+          note: "تحديد الكلمات غير المناسبة وإضافتها ككلمات مستبعدة لمنع ظهور الإعلانات في عمليات بحث لا تتوافق مع المنتج أو الخدمة، وتقليل الإنفاق غير المفيد.",
+        },
+        {
+          id: "before-6",
+          title: "Search Terms Analysis",
+          year: null,
+          url: "",
+          note: "تحليل عبارات البحث الفعلية التي أدت إلى ظهور الإعلانات أو النقر عليها، واكتشاف الكلمات ذات الأداء الجيد والبحث غير المرتبط وإضافته إلى استراتيجية الكلمات المفتاحية.",
+        },
+        {
+          id: "before-7",
+          title: "Audience Research",
+          year: null,
+          url: "",
+          note: "دراسة الجمهور المستهدف واحتياجاته ومشكلاته ودوافع الشراء والموقع الجغرافي واللغة والسلوك الشرائي، لتحديد الرسائل والعروض المناسبة.",
+        },
+        {
+          id: "before-8",
+          title: "Campaign Types",
+          year: null,
+          url: "",
+          note: "فهم أنواع الحملات في Google Ads مثل Search وDisplay وVideo وShopping وDemand Gen وPerformance Max، واختيار النوع بناءً على هدف النشاط التجاري والجمهور.",
+        },
+        {
+          id: "before-9",
+          title: "Ad Copywriting",
+          year: null,
+          url: "",
+          note: "كتابة Headlines وDescriptions للإعلانات، مع إبراز القيمة التي يحصل عليها العميل واستخدام الكلمات المناسبة وCall To Action واضح ومتوافق مع سياسات Google.",
+        },
+        {
+          id: "before-10",
+          title: "Responsive Search Ads",
+          year: null,
+          url: "",
+          note: "تجهيز عدة عناوين وأوصاف داخل الإعلان المتجاوب، ليقوم Google بتجربة تركيبات مختلفة وتحديد العناصر المناسبة لعمليات البحث المختلفة.",
+        },
+        {
+          id: "before-11",
+          title: "Ad Assets",
+          year: null,
+          url: "",
+          note: "استخدام عناصر الإعلان الإضافية مثل Sitelinks وCallouts وStructured Snippets وCall Assets وImage Assets، لإضافة معلومات وروابط وطرق تواصل تساعد الإعلان.",
+        },
+        {
+          id: "before-12",
+          title: "Quality Score",
+          year: null,
+          url: "",
+          note: "فهم مؤشر جودة الكلمات المفتاحية في Search Campaigns، والذي يعتمد على Expected CTR وAd Relevance وLanding Page Experience. يُستخدم كمؤشر تشخيصي وليس هدفًا تجاريًا بحد ذاته.",
+        },
+        {
+          id: "before-13",
+          title: "Ad Rank",
+          year: null,
+          url: "",
+          note: "فهم كيفية تحديد أهلية الإعلان وموقعه في المزاد بناءً على عوامل متعددة، منها المزايدة وجودة الإعلان والصفحة المقصودة وسياق البحث وتأثير عناصر الإعلان.",
+        },
+        {
+          id: "before-14",
+          title: "Bidding Strategies",
+          year: null,
+          url: "",
+          note: "اختيار استراتيجية المزايدة المناسبة، مثل Manual CPC وMaximize Clicks وMaximize Conversions وTarget CPA وTarget ROAS، حسب هدف الحملة وكمية بيانات التحويل المتاحة.",
+        },
+        {
+          id: "before-15",
+          title: "Conversion Tracking",
+          year: null,
+          url: "",
+          note: "إعداد وتتبع الإجراءات المهمة للنشاط التجاري مثل Purchases وForm Submissions وPhone Calls وSign-ups، والتأكد من تسجيل التحويلات بشكل صحيح قبل تقييم أداء الحملات.",
+        },
+        {
+          id: "before-16",
+          title: "Attribution",
+          year: null,
+          url: "",
+          note: "فهم كيفية إسناد قيمة التحويل إلى التفاعلات الإعلانية المختلفة، ومراجعة Attribution Models وConversion Windows والفرق بين بيانات Google Ads وGoogle Analytics.",
+        },
+        {
+          id: "before-17",
+          title: "Landing Page Optimization",
+          year: null,
+          url: "",
+          note: "تحسين الصفحة المقصودة من حيث سرعة التحميل ووضوح العرض وتوافق المحتوى مع الإعلان وسهولة إتمام الشراء أو إرسال البيانات، ومراجعة تجربة الموبايل.",
+        },
+        {
+          id: "before-18",
+          title: "Budget Optimization",
+          year: null,
+          url: "",
+          note: "توزيع الميزانية بين الحملات والمجموعات الإعلانية وفق الأولوية والأداء وحجم الطلب، ومراقبة الإنفاق اليومي والشهري وتجنب استنزاف الميزانية على نتائج ضعيفة.",
+        },
+        {
+          id: "before-19",
+          title: "A/B Testing",
+          year: null,
+          url: "",
+          note: "اختبار عناصر مختلفة مثل الكلمات المفتاحية والعناوين والعروض وصفحات الهبوط واستراتيجيات المزايدة، ومقارنة النتائج بناءً على بيانات كافية بدل الاعتماد على الانطباعات.",
+        },
+        {
+          id: "before-20",
+          title: "Campaign Scaling",
+          year: null,
+          url: "",
+          note: "توسيع الحملات التي تحقق نتائج جيدة من خلال زيادة الميزانية أو توسيع الكلمات والجمهور أو إضافة حملات جديدة، مع مراقبة تكلفة التحويل والعائد والربحية.",
+        },
+        {
+          id: "before-21",
+          title: "Impression Share",
+          year: null,
+          url: "",
+          note: "قياس نسبة مرات ظهور الإعلان الفعلية إلى إجمالي مرات الظهور المؤهلة التي كان يمكن أن يحصل عليها، ومراجعة Lost Impression Share بسبب الميزانية أو ترتيب الإعلان.",
+        },
+        {
+          id: "before-22",
+          title: "CPM",
+          year: null,
+          url: "",
+          note: "Cost Per 1,000 Impressions: تكلفة ألف ظهور. Formula: (Ad Spend / Impressions) * 1000. مثال: إنفاق 50 دولارًا مقابل 10,000 ظهور يعني CPM = 5 دولارات.",
+        },
+        {
+          id: "before-23",
+          title: "CPC",
+          year: null,
+          url: "",
+          note: "Cost Per Click: متوسط تكلفة النقرة. Formula: Ad Spend / Clicks. مثال: إنفاق 50 دولارًا مقابل 100 نقرة يعني CPC = 0.50 دولار.",
+        },
+        {
+          id: "before-24",
+          title: "CTR",
+          year: null,
+          url: "",
+          note: "Click-Through Rate: نسبة النقر إلى الظهور. Formula: (Clicks / Impressions) * 100. مثال: 50 نقرة من 1,000 ظهور تعني CTR = 5%.",
+        },
+        {
+          id: "before-25",
+          title: "CPA",
+          year: null,
+          url: "",
+          note: "Cost Per Acquisition: متوسط تكلفة الحصول على تحويل أو عميل حسب تعريف الهدف. Formula: Ad Spend / Number of Conversions. مثال: إنفاق 100 دولار مقابل 10 تحويلات يعني CPA = 10 دولارات.",
+        },
+        {
+          id: "before-26",
+          title: "CPL",
+          year: null,
+          url: "",
+          note: "Cost Per Lead: متوسط تكلفة الحصول على عميل محتمل. Formula: Ad Spend / Number of Leads. مثال: إنفاق 100 دولار مقابل 20 Lead يعني CPL = 5 دولارات.",
+        },
+        {
+          id: "before-27",
+          title: "ROAS",
+          year: null,
+          url: "",
+          note: "Return On Ad Spend: الإيرادات المنسوبة للإعلانات مقارنة بالإنفاق الإعلاني. Formula: Conversion Value / Ad Spend. مثال: إيرادات 500 دولار مقابل إنفاق 100 دولار تعني ROAS = 5x. لا يمثل صافي الربح.",
+        },
+        {
+          id: "before-28",
+          title: "ROI",
+          year: null,
+          url: "",
+          note: "Return On Investment: العائد على الاستثمار بعد احتساب الربح والتكاليف. Formula: ((Net Profit - Investment Cost) / Investment Cost) * 100. يجب تحديد جميع التكاليف الداخلة في الحساب.",
+        },
+        {
+          id: "before-29",
+          title: "CVR",
+          year: null,
+          url: "",
+          note: "Conversion Rate: معدل التحويل. Formula: (Conversions / Clicks) * 100. مثال: 20 عملية شراء من 400 نقرة تعني CVR = 5%. يمكن استخدام الزوار بدل النقرات حسب تعريف التقرير.",
+        },
+        {
+          id: "before-30",
+          title: "Cost Per Result",
+          year: null,
+          url: "",
+          note: "متوسط تكلفة النتيجة المطلوبة من الحملة. Formula: Ad Spend / Number of Results. نوع النتيجة يعتمد على هدف الحملة، مثل النقرات أو المكالمات أو عمليات الشراء.",
+        },
+        {
+          id: "before-31",
+          title: "Conversion Value",
+          year: null,
+          url: "",
+          note: "القيمة المالية التي يتم تسجيلها للتحويلات، مثل قيمة الطلبات والمشتريات. تُستخدم في تحليل الإيرادات وحساب ROAS وتحسين الحملات التي تعتمد على قيمة التحويل.",
+        },
+      ],
 
-      {
-        id: "tool-2",
-        title: "Google Ads Editor",
-        url: "https://ads.google.com/home/tools/ads-editor/",
-        note: "إدارة الحملات بشكل جماعي وتعديل الحسابات دون العمل على كل عنصر منفردًا.",
-      },
+      beforeAI: [
+        {
+          id: "tool-1",
+          title: "Microsoft Excel",
+          year: 1985,
+          url: "https://www.microsoft.com/microsoft-365/excel",
+          note: "تحليل بيانات الحملات والكلمات المفتاحية باستخدام المعادلات والجداول المحورية Pivot Tables، ومقارنة الأداء وإعداد تقارير الميزانيات والتحويلات.",
+        },
+        {
+          id: "tool-2",
+          title: "Google Ads",
+          year: 2000,
+          url: "https://ads.google.com/",
+          note: "المنصة الأساسية لإنشاء وإدارة وتحسين الحملات الإعلانية على Google Search وDisplay وYouTube وShopping وDemand Gen وPerformance Max، ومتابعة الإنفاق والتحويلات.",
+        },
+        {
+          id: "tool-3",
+          title: "Google Ads Editor",
+          year: 2006,
+          url: "https://ads.google.com/home/tools/ads-editor/",
+          note: "تطبيق سطح مكتب لإدارة الحسابات والحملات بشكل جماعي، وتعديل الكلمات المفتاحية والإعلانات والمزايدات والميزانيات، والعمل دون اتصال ثم نشر التعديلات.",
+        },
+        {
+          id: "tool-4",
+          title: "Google Analytics",
+          year: 2005,
+          url: "https://analytics.google.com/",
+          note: "تحليل زيارات الموقع وسلوك المستخدم ومصادر الزيارات والتحويلات، وربط بيانات الحملات بسلوك العملاء. الإصدار المستخدم حاليًا هو Google Analytics 4.",
+        },
+        {
+          id: "tool-5",
+          title: "Google Trends",
+          year: 2006,
+          url: "https://trends.google.com/",
+          note: "تحليل اتجاهات البحث والاهتمام بالموضوعات والمنتجات عبر الزمن والمناطق الجغرافية، واكتشاف التغيرات الموسمية والفرص التسويقية.",
+        },
+        {
+          id: "tool-6",
+          title: "Google Sheets",
+          year: 2006,
+          url: "https://sheets.google.com/",
+          note: "تنظيم بيانات الحملات والكلمات المفتاحية والميزانيات، وإنشاء تقارير مشتركة مع الفريق وحساب مؤشرات الأداء باستخدام المعادلات.",
+        },
+        {
+          id: "tool-7",
+          title: "Google Search Console",
+          year: 2006,
+          url: "https://search.google.com/search-console/",
+          note: "متابعة أداء الموقع في نتائج البحث العضوي، وتحليل النقرات ومرات الظهور والكلمات المفتاحية والفهرسة. بدأ باسم Google Webmaster Tools قبل تغيير اسمه.",
+        },
+        {
+          id: "tool-8",
+          title: "Google Merchant Center",
+          year: 2010,
+          url: "https://merchants.google.com/",
+          note: "إدارة بيانات المنتجات من خلال Product Feed، ومراجعة الأسعار والمخزون والصور وسياسات المنتجات، وتجهيز المنتجات للظهور في Google Shopping وربطها بالحملات.",
+        },
+        {
+          id: "tool-9",
+          title: "Semrush",
+          year: 2008,
+          url: "https://www.semrush.com/",
+          note: "تحليل الكلمات المفتاحية والمنافسين وحركة البحث العضوي والإعلانات، واكتشاف فرص الكلمات التي يستهدفها المنافسون وتحليل صفحاتهم ومصادر الزيارات.",
+        },
+        {
+          id: "tool-10",
+          title: "Ahrefs",
+          year: 2010,
+          url: "https://ahrefs.com/",
+          note: "تحليل الكلمات المفتاحية والمنافسين والروابط الخلفية وأداء البحث العضوي، واكتشاف فرص الكلمات والموضوعات التي يمكن الاستفادة منها في الحملات.",
+        },
+        {
+          id: "tool-11",
+          title: "Google Ads Scripts",
+          year: 2012,
+          url: "https://developers.google.com/google-ads/scripts",
+          note: "استخدام JavaScript لأتمتة مهام إدارة الحملات، مثل مراقبة الميزانيات وإيقاف الإعلانات وفق شروط محددة وإنشاء تقارير وتنبيهات مخصصة.",
+        },
+        {
+          id: "tool-12",
+          title: "Google Tag Manager",
+          year: 2012,
+          url: "https://tagmanager.google.com/",
+          note: "إدارة Tags وTriggers وVariables لتتبع أحداث الموقع والتحويلات، وربط Google Ads وGA4 وأدوات التحليل دون الحاجة إلى تعديل الكود في كل مرة.",
+        },
+        {
+          id: "tool-13",
+          title: "Google Keyword Planner",
+          year: 2013,
+          url: "https://ads.google.com/home/tools/keyword-planner/",
+          note: "اكتشاف أفكار الكلمات المفتاحية وتحليل متوسط حجم البحث وتقديرات عروض الأسعار والمنافسة، وإنشاء خطط كلمات لحملات Search.",
+        },
+        {
+          id: "tool-14",
+          title: "Google PageSpeed Insights",
+          year: 2013,
+          url: "https://pagespeed.web.dev/",
+          note: "قياس أداء صفحات الهبوط على الموبايل والكمبيوتر، ومراجعة Core Web Vitals ومشكلات التحميل وتجربة المستخدم التي قد تؤثر على فعالية الحملات.",
+        },
+        {
+          id: "tool-15",
+          title: "Hotjar",
+          year: 2014,
+          url: "https://www.hotjar.com/",
+          note: "تحليل سلوك المستخدم داخل صفحات الهبوط باستخدام Heatmaps وتسجيلات الجلسات والاستبيانات، واكتشاف أسباب مغادرة الزوار قبل إتمام التحويل.",
+        },
+        {
+          id: "tool-16",
+          title: "Canva",
+          year: 2013,
+          url: "https://www.canva.com/",
+          note: "إنشاء المواد البصرية للإعلانات مثل الصور والبنرات وتصميمات Display وYouTube، وتجهيز مقاسات متعددة للحملات المختلفة.",
+        },
+        {
+          id: "tool-17",
+          title: "Looker Studio",
+          year: 2016,
+          url: "https://lookerstudio.google.com/",
+          note: "إنشاء Dashboards وتقارير تفاعلية لمتابعة الإنفاق والنقرات والتحويلات وROAS، وربط مصادر البيانات المتاحة في لوحة واحدة.",
+        },
+        {
+          id: "tool-18",
+          title: "Google Ads API",
+          year: 2018,
+          url: "https://developers.google.com/google-ads/api",
+          note: "واجهة برمجية لإدارة حسابات وحملات Google Ads واستخراج التقارير والبيانات وإنشاء عمليات أتمتة وتكاملات مخصصة باستخدام لغات البرمجة.",
+        },
+        {
+          id: "tool-19",
+          title: "Google Ads Transparency Center",
+          year: 2023,
+          url: "https://adstransparency.google.com/",
+          note: "البحث عن الإعلانات التي يعرضها المعلنون عبر منصات Google، ومراجعة الرسائل الإعلانية والتصميمات والبلدان التي تظهر فيها الإعلانات، لأغراض دراسة المنافسين.",
+        },
+      ],
 
-      {
-        id: "tool-3",
-        title: "Google Keyword Planner",
-        url: "https://ads.google.com/home/tools/keyword-planner/",
-        note: "اكتشاف الكلمات المفتاحية وتحليل حجم البحث وتقدير التكلفة.",
-      },
-
-      {
-        id: "tool-4",
-        title: "Google Analytics 4",
-        url: "https://analytics.google.com/",
-        note: "تحليل الزيارات والتحويلات وسلوك المستخدم.",
-      },
-
-      {
-        id: "tool-5",
-        title: "Google Tag Manager",
-        url: "https://tagmanager.google.com/",
-        note: "إدارة Tags وTriggers وVariables وتتبع الأحداث.",
-      },
-
-      {
-        id: "tool-6",
-        title: "Google Merchant Center",
-        url: "https://merchants.google.com/",
-        note: "إدارة بيانات المنتجات وربطها بحملات Shopping.",
-      },
-
-      {
-        id: "tool-7",
-        title: "Looker Studio",
-        url: "https://lookerstudio.google.com/",
-        note: "إنشاء تقارير ولوحات أداء الحملات الإعلانية.",
-      },
-
-      {
-        id: "tool-8",
-        title: "Google Search Console",
-        url: "https://search.google.com/search-console/",
-        note: "تحليل ظهور الموقع في البحث العضوي ومقارنة الأداء المدفوع بالعضوي.",
-      },
-
-      {
-        id: "tool-9",
-        title: "Google Trends",
-        url: "https://trends.google.com/",
-        note: "تحليل اتجاهات البحث والاهتمام بالموضوعات والمنتجات.",
-      },
-
-      {
-        id: "tool-10",
-        title: "Google Ads Transparency Center",
-        url: "https://adstransparency.google.com/",
-        note: "البحث عن الإعلانات ومراجعة الأنشطة الإعلانية للمعلنين.",
-      },
-
-      {
-        id: "tool-11",
-        title: "Google Sheets",
-        url: "https://sheets.google.com/",
-        note: "تنظيم بيانات الحملات وتحليل الكلمات المفتاحية وإعداد التقارير.",
-      },
-
-      {
-        id: "tool-12",
-        title: "Microsoft Excel",
-        url: "https://www.microsoft.com/microsoft-365/excel",
-        note: "تحليل البيانات وإعداد الجداول والتقارير المتقدمة.",
-      },
-
-      {
-        id: "tool-13",
-        title: "Semrush",
-        url: "https://www.semrush.com/",
-        note: "تحليل الكلمات المفتاحية والمنافسين وفرص البحث.",
-      },
-
-      {
-        id: "tool-14",
-        title: "Ahrefs",
-        url: "https://ahrefs.com/",
-        note: "تحليل الكلمات المفتاحية والمنافسين والبحث العضوي.",
-      },
-
-      {
-        id: "tool-15",
-        title: "Google PageSpeed Insights",
-        url: "https://pagespeed.web.dev/",
-        note: "قياس سرعة الموقع وتجربة المستخدم والأداء التقني.",
-      },
-
-      {
-        id: "tool-16",
-        title: "Hotjar",
-        url: "https://www.hotjar.com/",
-        note: "تحليل سلوك المستخدم داخل صفحات الهبوط.",
-      },
-
-      {
-        id: "tool-17",
-        title: "Canva",
-        url: "https://www.canva.com/",
-        note: "إنشاء المواد البصرية للإعلانات والصور التسويقية.",
-      },
-
-      {
-        id: "tool-18",
-        title: "ChatGPT",
-        url: "https://chatgpt.com/",
-        note: "المساعدة في تحليل الكلمات المفتاحية وكتابة الإعلانات والأفكار والتقارير.",
-      },
-
-      {
-        id: "tool-19",
-        title: "Google Ads Scripts",
-        url: "https://developers.google.com/google-ads/scripts",
-        note: "أتمتة مهام إدارة الحملات وإنشاء تنبيهات وتقارير مخصصة.",
-      },
-
-      {
-        id: "tool-20",
-        title: "Google Ads API",
-        url: "https://developers.google.com/google-ads/api",
-        note: "استخراج البيانات وإدارة الحسابات الإعلانية برمجيًا.",
-      },
-    ],
+      ai: [
+        {
+          id: "ai-1",
+          title: "Performance Max",
+          year: 2021,
+          url: "https://support.google.com/google-ads/answer/10724817",
+          note: "نوع حملات يعتمد على الذكاء الاصطناعي والأتمتة للوصول إلى العملاء عبر قنوات Google المختلفة، مثل Search وYouTube وDisplay وDiscover وGmail وMaps، باستخدام أهداف التحويل والميزانية والـ Assets التي يقدمها المعلن.",
+        },
+        {
+          id: "ai-2",
+          title: "ChatGPT",
+          year: 2022,
+          url: "https://chatgpt.com/",
+          note: "تحليل الكلمات المفتاحية وتجميعها حسب Search Intent، واقتراح Negative Keywords، وكتابة Headlines وDescriptions، وإعداد أفكار الإعلانات وتحليل تقارير الحملات واستخلاص فرص التحسين.",
+        },
+        {
+          id: "ai-3",
+          title: "Google Gemini",
+          year: 2023,
+          url: "https://gemini.google.com/",
+          note: "تحليل ملفات وتقارير الحملات والكلمات المفتاحية، وتلخيص أبحاث المنافسين، واقتراح نصوص إعلانية وأفكار للـ Assets، والمساعدة في إعداد تقارير وتوصيات تسويقية.",
+        },
+        {
+          id: "ai-4",
+          title: "Claude",
+          year: 2023,
+          url: "https://claude.ai/",
+          note: "تحليل تقارير Google Ads الطويلة وملفات CSV، ومراجعة أداء الحملات والكلمات المفتاحية، وتجهيز خطط الاختبار وتحليل البيانات وكتابة Scripts وأفكار الأتمتة.",
+        },
+        {
+          id: "ai-5",
+          title: "AI Max for Search Campaigns",
+          year: 2025,
+          url: "https://support.google.com/google-ads/answer/15910366",
+          note: "مجموعة تحسينات مدعومة بـ Google AI داخل حملات Search، تشمل توسيع مطابقة عمليات البحث وتحسين النصوص الإعلانية وتوسيع الصفحات النهائية للوصول إلى استعلامات وعملاء محتملين إضافيين. ليست نوع حملة مستقلًا، بل طبقة تحسين داخل Search Campaigns.",
+        },
+      ],
+    },
     /* =======================================================
      * PRACTICAL PROJECTS
      * ===================================================== */
@@ -704,65 +958,6 @@
           note: "مراجعة المنتجات المرفوضة وأخطاء البيانات في Merchant Center.",
         },
       ],
-
-      mid: [
-        {
-          id: "mid-day-1",
-          title: "تحليل أداء الحملات",
-          url: "https://ads.google.com/",
-          note: "تحليل نتائج Search وDisplay وPerformance Max وتحديد فرص التحسين.",
-        },
-
-        {
-          id: "mid-day-2",
-          title: "تحسين استراتيجية الكلمات المفتاحية",
-          url: "https://ads.google.com/home/tools/keyword-planner/",
-          note: "تطوير مجموعات الكلمات وتحليل نية البحث وإدارة الكلمات السلبية.",
-        },
-
-        {
-          id: "mid-day-3",
-          title: "إدارة استراتيجيات المزايدة",
-          url: "https://support.google.com/google-ads/",
-          note: "تقييم Manual CPC وMaximize Conversions وTarget CPA وTarget ROAS حسب الهدف.",
-        },
-
-        {
-          id: "mid-day-4",
-          title: "تحليل المنافسين",
-          url: "https://adstransparency.google.com/",
-          note: "متابعة الرسائل الإعلانية والعروض واستراتيجيات المنافسين.",
-        },
-
-        {
-          id: "mid-day-5",
-          title: "تحسين صفحات الهبوط",
-          url: "https://pagespeed.web.dev/",
-          note: "مراجعة سرعة الصفحات وتجربة المستخدم ومعدل التحويل.",
-        },
-
-        {
-          id: "mid-day-6",
-          title: "مراجعة إعدادات القياس",
-          url: "https://analytics.google.com/",
-          note: "مراجعة GA4 وGoogle Ads Conversion Tracking وGoogle Tag Manager.",
-        },
-
-        {
-          id: "mid-day-7",
-          title: "إدارة اختبارات الحملات",
-          url: "https://support.google.com/google-ads/",
-          note: "اختبار الإعلانات والمزايدات واستراتيجيات الحملات.",
-        },
-
-        {
-          id: "mid-day-8",
-          title: "إعداد تقارير الأداء",
-          url: "https://lookerstudio.google.com/",
-          note: "إنشاء تقارير تشمل الإنفاق والتحويلات والتكلفة والعائد.",
-        },
-      ],
-
       senior: [
         {
           id: "senior-day-1",
@@ -834,6 +1029,526 @@
           note: "تطوير مهارات الفريق ومراجعة جودة العمل ووضع معايير الأداء.",
         },
       ],
+      aiAssisted: {
+        research: {
+          title: "AI-Assisted Google Ads Research",
+          description:
+            "استخدام AI في أبحاث الكلمات المفتاحية وسلوك البحث والمنافسين وفرص الظهور الإعلاني على Google.",
+          days: [
+            {
+              id: "ai-research-1",
+              title: "Keyword Research and Search Intent Analysis",
+              url: "https://ads.google.com/home/tools/keyword-planner/",
+              note: "يستخدم AI للمساعدة في تجميع الكلمات المفتاحية وتصنيفها حسب Search Intent، مثل Transactional وCommercial وInformational، ثم يراجع حجم البحث والمنافسة والتكلفة التقديرية.",
+            },
+            {
+              id: "ai-research-2",
+              title: "Search Terms and Customer Language Research",
+              url: "https://ads.google.com/",
+              note: "يحلل عبارات البحث الفعلية لاكتشاف طريقة تعبير العملاء عن احتياجاتهم والمنتجات التي يبحثون عنها، ويستخرج فرصًا لكلمات جديدة وسلبية.",
+            },
+            {
+              id: "ai-research-3",
+              title: "Competitor Search Ads Research",
+              url: "https://adstransparency.google.com/",
+              note: "يبحث في إعلانات المعلنين المنافسين على Google ويحلل الرسائل والعروض والصفحات المقصودة وأنماط الإعلانات لاكتشاف فرص التميز.",
+            },
+            {
+              id: "ai-research-4",
+              title: "Search Trend and Demand Research",
+              url: "https://trends.google.com/",
+              note: "يحلل اتجاهات البحث والموسمية والاهتمام بالمنتجات والخدمات عبر المناطق والفترات الزمنية لتحديد فرص الحملات وتوقيت إطلاقها.",
+            },
+            {
+              id: "ai-research-5",
+              title: "Google Ads Campaign Opportunity Research",
+              url: "https://chatgpt.com/",
+              note: "يحلل بيانات النشاط التجاري والجمهور والكلمات المفتاحية لاكتشاف فرص استخدام Search وShopping وDisplay وYouTube وDemand Gen وPerformance Max حسب أهداف الحملة.",
+            },
+            {
+              id: "ai-research-6",
+              title: "Shopping Product and Search Demand Research",
+              url: "https://merchants.google.com/",
+              note: "يبحث في المنتجات وخصائصها والطلب عليها وفرص ظهورها في Shopping، ويربط احتياجات البحث بجودة بيانات المنتجات والأسعار والتوفر.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "AI-Assisted Google Ads Analysis",
+          description:
+            "استخدام AI لتحليل أداء حملات Google Ads والكلمات المفتاحية والمزايدات والتحويلات وقيمة المبيعات.",
+          days: [
+            {
+              id: "ai-analysis-1",
+              title: "Google Ads Campaign Performance Analysis",
+              url: "https://ads.google.com/",
+              note: "يحلل Impressions وClicks وCTR وCPC وConversions وCPA وROAS، ويقارن الأداء بين الحملات والفترات لتحديد التغيرات والفرص.",
+            },
+            {
+              id: "ai-analysis-2",
+              title: "Search Terms and Negative Keywords Analysis",
+              url: "https://ads.google.com/",
+              note: "يحلل Search Terms لتحديد الكلمات التي تحقق تحويلات والكلمات التي تستهلك الميزانية دون نتائج مناسبة، ويقترح Negative Keywords مع مراجعتها قبل الإضافة.",
+            },
+            {
+              id: "ai-analysis-3",
+              title: "Keyword and Search Intent Performance Analysis",
+              url: "https://ads.google.com/home/tools/keyword-planner/",
+              note: "يقارن أداء الكلمات المفتاحية حسب نية البحث ونوع المطابقة والـ Ad Groups، ويساعد في اكتشاف الكلمات التي تجذب زيارات غير مؤهلة.",
+            },
+            {
+              id: "ai-analysis-4",
+              title: "Smart Bidding Performance Analysis",
+              url: "https://support.google.com/google-ads/answer/11095984",
+              note: "يحلل نتائج استراتيجيات Smart Bidding مثل Maximize Conversions وMaximize Conversion Value وTarget CPA وTarget ROAS، ويربط التغيرات بأهداف التحويل والميزانية.",
+            },
+            {
+              id: "ai-analysis-5",
+              title: "Search Impression Share Analysis",
+              url: "https://ads.google.com/",
+              note: "يحلل Search Impression Share وLost IS بسبب الميزانية أو ترتيب الإعلان، لتحديد ما إذا كانت فرص الظهور الضائعة مرتبطة بالإنفاق أو المنافسة أو جودة الإعلان.",
+            },
+            {
+              id: "ai-analysis-6",
+              title: "Conversion Funnel and Landing Page Analysis",
+              url: "https://analytics.google.com/",
+              note: "يربط النقرات الإعلانية بسلوك المستخدم داخل الموقع ومراحل التحويل، ويبحث عن أسباب انخفاض معدلات التحويل بين الإعلان والصفحة المقصودة وإتمام الإجراء.",
+            },
+            {
+              id: "ai-analysis-7",
+              title: "Performance Max Asset Group Analysis",
+              url: "https://ads.google.com/",
+              note: "يراجع أداء Asset Groups والأصول الإعلانية وإشارات الجمهور ونتائج القنوات المتاحة، ويحدد فرص تحسين الصور والفيديوهات والعناوين والأوصاف.",
+            },
+            {
+              id: "ai-analysis-8",
+              title: "Shopping Product Performance Analysis",
+              url: "https://merchants.google.com/",
+              note: "يحلل أداء المنتجات حسب Brand وCategory وProduct Type وPrice وConversion Value، ويحدد المنتجات التي تستحق تحسين بياناتها أو تخصيص حملات لها.",
+            },
+            {
+              id: "ai-analysis-9",
+              title: "Conversion Tracking and Attribution Analysis",
+              url: "https://tagmanager.google.com/",
+              note: "يحلل بيانات التحويلات القادمة من Google Ads وGA4 وGoogle Tag Manager، ويبحث عن التحويلات المكررة أو المفقودة واختلافات الإسناد بين الأنظمة.",
+            },
+          ],
+        },
+
+        production: {
+          title: "AI-Assisted Google Ads Production",
+          description:
+            "استخدام الذكاء الاصطناعي في إنتاج الإعلانات النصية والبصرية والفيديوهات والأصول اللازمة لحملات Google.",
+          days: [
+            {
+              id: "ai-production-1",
+              title: "Responsive Search Ads Copywriting",
+              url: "https://chatgpt.com/",
+              note: "يجهز Headlines وDescriptions متعددة لإعلانات Responsive Search Ads، مع مراعاة نية البحث والكلمات المفتاحية ومميزات العرض وحدود أحرف الإعلان.",
+            },
+            {
+              id: "ai-production-2",
+              title: "Search Ad Variations Generation",
+              url: "https://ads.google.com/",
+              note: "ينشئ نسخًا إعلانية مختلفة تختبر Value Propositions وCTAs والرسائل التسويقية، مع تنظيم الأصول لتقييم أدائها داخل الحملة.",
+            },
+            {
+              id: "ai-production-3",
+              title: "Display Ad Creative Production",
+              url: "https://www.adobe.com/products/firefly.html",
+              note: "ينشئ أفكارًا وصورًا إعلانية مناسبة لحملات Display، مع تجهيز نسخ بصرية تتوافق مع المنتج والهوية البصرية ومراجعة حقوق الاستخدام.",
+            },
+            {
+              id: "ai-production-4",
+              title: "YouTube Video Ad Production",
+              url: "https://runwayml.com/",
+              note: "يستخدم AI في تطوير أفكار الفيديوهات الإعلانية والـ Storyboards والمشاهد الأولية، مع تجهيز نسخ تناسب أهداف YouTube Ads المختلفة.",
+            },
+            {
+              id: "ai-production-5",
+              title: "Performance Max Asset Creation",
+              url: "https://www.adobe.com/products/firefly.html",
+              note: "يجهز أصول Performance Max مثل الصور والعناوين والأوصاف والأفكار البصرية والفيديوهات، مع مراعاة متطلبات Asset Groups وهوية العلامة التجارية.",
+            },
+            {
+              id: "ai-production-6",
+              title: "Shopping Product Feed Optimization",
+              url: "https://merchants.google.com/",
+              note: "يستخدم AI للمساعدة في تحسين عناوين المنتجات وأوصافها وتصنيفها وخصائصها داخل Product Feed، مع الحفاظ على دقة بيانات المنتج وعدم اختلاق مواصفات.",
+            },
+            {
+              id: "ai-production-7",
+              title: "Landing Page Content Optimization",
+              url: "https://chatgpt.com/",
+              note: "يجهز اقتراحات لتحسين عناوين صفحات الهبوط والأوصاف والعروض والـ CTAs بما يتوافق مع نية البحث والرسالة الإعلانية.",
+            },
+            {
+              id: "ai-production-8",
+              title: "Campaign Localization",
+              url: "https://www.deepl.com/",
+              note: "يجهز نسخًا إعلانية بلغات وأسواق مختلفة مع مراعاة المصطلحات المحلية وسلوك البحث وطبيعة العروض، ثم يراجعها مختص باللغة والسوق.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "Google Ads Automation",
+          description:
+            "أتمتة مراقبة الحسابات الإعلانية والتقارير والكلمات المفتاحية والتحويلات وربط بيانات Google Ads بالأنظمة الأخرى.",
+          days: [
+            {
+              id: "ai-automation-1",
+              title: "Automated Google Ads Reporting",
+              url: "https://lookerstudio.google.com/",
+              note: "يربط بيانات Google Ads وGA4 بمصادر التقارير لإعداد Dashboards محدثة تلقائيًا تعرض الإنفاق والنقرات والتحويلات وقيمة المبيعات.",
+            },
+            {
+              id: "ai-automation-2",
+              title: "Google Ads Scripts Automation",
+              url: "https://developers.google.com/google-ads/scripts",
+              note: "يستخدم Google Ads Scripts لأتمتة المهام داخل الحساب مثل التقارير والتنبيهات ومراجعة الكلمات المفتاحية ومراقبة الميزانيات وفق قواعد محددة.",
+            },
+            {
+              id: "ai-automation-3",
+              title: "Automated Budget Monitoring",
+              url: "https://n8n.io/",
+              note: "ينشئ Workflow لمتابعة الإنفاق اليومي ومقارنته بالميزانية المخططة، ويرسل تنبيهات عند تجاوز الحدود أو حدوث تغيرات غير معتادة.",
+            },
+            {
+              id: "ai-automation-4",
+              title: "Search Terms Review Workflow",
+              url: "https://n8n.io/",
+              note: "يسحب تقارير Search Terms المتاحة ويصنفها بمساعدة AI إلى كلمات ذات صلة وكلمات غير مناسبة وفرص جديدة، ثم يجهز قائمة للمراجعة قبل تعديل الحساب.",
+            },
+            {
+              id: "ai-automation-5",
+              title: "Automated Conversion Data Integration",
+              url: "https://developers.google.com/google-ads/api/docs/conversions/overview",
+              note: "يربط بيانات التحويلات من أنظمة الموقع أو CRM بمصادر Google Ads وفق طريقة التكامل المناسبة، لدعم قياس العملاء المحتملين والمبيعات الفعلية.",
+            },
+            {
+              id: "ai-automation-6",
+              title: "Merchant Center Feed Monitoring",
+              url: "https://merchants.google.com/",
+              note: "يتابع حالة Product Feed وأخطاء المنتجات والرفض وتغيرات التوفر والأسعار، ويرسل تنبيهات للفريق عند ظهور مشكلات تؤثر على ظهور المنتجات.",
+            },
+            {
+              id: "ai-automation-7",
+              title: "Automated Campaign Performance Alerts",
+              url: "https://n8n.io/",
+              note: "يراقب مؤشرات CPA وROAS وConversions وSearch Impression Share ويرسل إشعارات عند تحقق شروط محددة مسبقًا.",
+            },
+            {
+              id: "ai-automation-8",
+              title: "CRM Lead and Offline Conversion Integration",
+              url: "https://developers.google.com/google-ads/api/docs/conversions/overview",
+              note: "يربط نتائج العملاء المحتملين داخل CRM بمصادر Google Ads لاستيراد بيانات المبيعات أو مراحل تأهيل العملاء المؤهلين، وفق متطلبات الخصوصية والموافقة وإعدادات القياس.",
+            },
+          ],
+        },
+
+        appBuilder: {
+          title: "AI Google Ads App Builder",
+          description:
+            "استخدام منصات بناء التطبيقات بالذكاء الاصطناعي لإنشاء أدوات داخلية لإدارة حسابات Google Ads وتحليل الحملات والمنتجات.",
+          days: [
+            {
+              id: "ai-app-1",
+              title: "Google Ads Performance Dashboard Builder",
+              url: "https://lovable.dev/",
+              note: "يبني Dashboard تجمع بيانات الحملات وتعرض CPC وCTR وCPA وROAS وConversion Value مع فلاتر حسب الحملة والكلمة المفتاحية والفترة الزمنية.",
+            },
+            {
+              id: "ai-app-2",
+              title: "Keyword Research and Clustering Tool",
+              url: "https://bolt.new/",
+              note: "ينشئ أداة لتجميع الكلمات المفتاحية حسب الموضوع وSearch Intent والمرحلة الشرائية، مع تصنيف الكلمات السلبية والفرص الجديدة.",
+            },
+            {
+              id: "ai-app-3",
+              title: "Search Terms Analyzer",
+              url: "https://replit.com/",
+              note: "يبني تطبيقًا يرفع تقارير Search Terms ويحللها ويصنفها إلى كلمات مناسبة وغير مناسبة وكلمات تحتاج إلى مراجعة.",
+            },
+            {
+              id: "ai-app-4",
+              title: "Google Ads Budget Planner",
+              url: "https://lovable.dev/",
+              note: "ينشئ أداة لتخطيط الميزانية وتوزيع الإنفاق بين الحملات، ومقارنة سيناريوهات مختلفة بناءً على CPA وROAS والنتائج التاريخية.",
+            },
+            {
+              id: "ai-app-5",
+              title: "Google Shopping Feed Audit Tool",
+              url: "https://replit.com/",
+              note: "يبني أداة لفحص بيانات المنتجات مثل العناوين والأسعار والتوفر والتصنيفات والحقول الناقصة قبل إرسالها إلى Merchant Center.",
+            },
+            {
+              id: "ai-app-6",
+              title: "Campaign Experiment Tracker",
+              url: "https://bolt.new/",
+              note: "ينشئ تطبيقًا لتوثيق تجارب الإعلانات والكلمات المفتاحية والمزايدات والصفحات المقصودة، ومقارنة النتائج بالفرضيات الأصلية.",
+            },
+          ],
+        },
+      },
+
+      aiAgent: {
+        singleAgent: {
+          title: "AI Google Ads Agent",
+          description:
+            "وكيل ذكي يساعد متخصص Google Ads في البحث وتحليل الحسابات ومراقبة الحملات والكلمات المفتاحية والتحويلات، مع إمكانية تنفيذ إجراءات محددة عبر Google Ads API أو أدوات التكامل المصرح بها.",
+          days: [
+            {
+              id: "ai-agent-single-1",
+              title: "Keyword Research Agent",
+              url: "https://ads.google.com/home/tools/keyword-planner/",
+              note: "يجمع الكلمات المفتاحية ويصنفها حسب Search Intent والموضوع والمرحلة الشرائية، ويقترح مجموعات كلمات وNegative Keywords للمراجعة.",
+            },
+            {
+              id: "ai-agent-single-2",
+              title: "Search Terms Optimization Agent",
+              url: "https://ads.google.com/",
+              note: "يراجع Search Terms ويحدد الكلمات التي تحقق نتائج والكلمات غير المرتبطة بهدف الحملة، ويجهز توصيات بإضافتها أو استبعادها.",
+            },
+            {
+              id: "ai-agent-single-3",
+              title: "Google Ads Campaign Analyst Agent",
+              url: "https://ads.google.com/",
+              note: "يحلل مؤشرات الحساب والحملات ويحدد التغيرات في الإنفاق والنقرات والتحويلات والتكلفة والعائد، ويشرح المشكلات المحتملة.",
+            },
+            {
+              id: "ai-agent-single-4",
+              title: "Smart Bidding Optimization Agent",
+              url: "https://support.google.com/google-ads/answer/11095984",
+              note: "يراجع أداء استراتيجيات Smart Bidding وأهداف CPA وROAS، ويقترح تعديلات مبنية على بيانات التحويلات والميزانيات ودورة اتخاذ القرار.",
+            },
+            {
+              id: "ai-agent-single-5",
+              title: "Ad Copy Generation Agent",
+              url: "https://chatgpt.com/",
+              note: "يجهز نسخ Responsive Search Ads وعناوين وأوصاف بديلة وفق الكلمات المفتاحية والصفحة المقصودة وعروض النشاط التجاري.",
+            },
+            {
+              id: "ai-agent-single-6",
+              title: "Performance Max Monitoring Agent",
+              url: "https://ads.google.com/",
+              note: "يراجع أداء Performance Max وAsset Groups والأصول والإشارات المتاحة، ويقترح تحسينات على المواد الإعلانية وهيكل الحملة.",
+            },
+            {
+              id: "ai-agent-single-7",
+              title: "Conversion Tracking Diagnostic Agent",
+              url: "https://tagmanager.google.com/",
+              note: "يفحص إعدادات التحويلات والـ Tags وبيانات GA4 المتاحة، ويحدد احتمالات فقدان الأحداث أو تكرارها أو اختلاف القيم المسجلة.",
+            },
+            {
+              id: "ai-agent-single-8",
+              title: "Google Merchant Center Agent",
+              url: "https://merchants.google.com/",
+              note: "يراجع بيانات المنتجات وحالة الموافقة والأخطاء داخل Merchant Center، ويحدد المنتجات التي تحتاج إلى تعديل في الـ Feed.",
+            },
+            {
+              id: "ai-agent-single-9",
+              title: "Google Ads Reporting Agent",
+              url: "https://lookerstudio.google.com/",
+              note: "يجمع نتائج الحساب ويعد تقارير يومية وأسبوعية توضح الأداء والإنفاق والتحويلات والفرص والمشكلات التي تحتاج إلى مراجعة.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "Multi-Agent Google Ads System",
+          description:
+            "نظام من وكلاء متخصصين يتعاونون في البحث والتخطيط وإنتاج الإعلانات وإدارة الحملات والتحويلات وتحليل النتائج، تحت إشراف وكيل رئيسي.",
+          agents: {
+            keywordResearchAgent: {
+              title: "Keyword Research Agent",
+              description:
+                "مسؤول عن البحث عن الكلمات المفتاحية وتحليل نية البحث وبناء مجموعات الكلمات.",
+              days: [
+                {
+                  id: "ai-agent-keyword-1",
+                  title: "Keyword Discovery and Clustering",
+                  url: "https://ads.google.com/home/tools/keyword-planner/",
+                  note: "يستخرج الكلمات المفتاحية ويجمع الكلمات المتقاربة في مجموعات وفق الموضوع ونية البحث والمنتج المستهدف.",
+                },
+                {
+                  id: "ai-agent-keyword-2",
+                  title: "Negative Keyword Identification",
+                  url: "https://ads.google.com/",
+                  note: "يحلل Search Terms ويحدد الكلمات غير المرتبطة بالحملة أو التي تجذب زيارات غير مؤهلة، ويجهز قائمة Negative Keywords.",
+                },
+              ],
+            },
+
+            competitorAgent: {
+              title: "Competitor Research Agent",
+              description:
+                "مسؤول عن دراسة إعلانات المنافسين وعروضهم ورسائلهم وصفحاتهم المقصودة.",
+              days: [
+                {
+                  id: "ai-agent-competitor-1",
+                  title: "Competitor Search Ad Analysis",
+                  url: "https://adstransparency.google.com/",
+                  note: "يجمع إعلانات المنافسين المتاحة ويقارن العناوين والرسائل والعروض وأشكال الإعلان لاكتشاف فرص التميز.",
+                },
+                {
+                  id: "ai-agent-competitor-2",
+                  title: "Competitor Landing Page Analysis",
+                  url: "https://chatgpt.com/",
+                  note: "يحلل الصفحات المقصودة للمنافسين من حيث العرض والرسالة وتجربة المستخدم والـ CTA، ويجهز ملاحظات لتحسين صفحات العميل.",
+                },
+              ],
+            },
+
+            strategyAgent: {
+              title: "Google Ads Strategy Agent",
+              description:
+                "مسؤول عن تحويل أهداف النشاط التجاري وبيانات البحث إلى هيكل حملات وميزانيات واستراتيجيات مزايدة.",
+              days: [
+                {
+                  id: "ai-agent-strategy-1",
+                  title: "Campaign Structure Planning",
+                  url: "https://ads.google.com/",
+                  note: "يقترح تقسيم الحملات والـ Ad Groups والكلمات المفتاحية وفق المنتجات والخدمات والميزانية وأهداف التحويل.",
+                },
+                {
+                  id: "ai-agent-strategy-2",
+                  title: "Bidding and Budget Strategy",
+                  url: "https://support.google.com/google-ads/answer/11095984",
+                  note: "يقارن استراتيجيات المزايدة ويقترح أهداف CPA أو ROAS وتوزيع الميزانية بناءً على بيانات الأداء والهدف التجاري.",
+                },
+              ],
+            },
+
+            creativeAgent: {
+              title: "Google Ads Creative Agent",
+              description:
+                "مسؤول عن كتابة الإعلانات وتجهيز الرسائل والأصول الإبداعية لحملات Google.",
+              days: [
+                {
+                  id: "ai-agent-creative-1",
+                  title: "Responsive Search Ads Generation",
+                  url: "https://chatgpt.com/",
+                  note: "ينشئ عناوين وأوصاف متعددة لإعلانات Search ويطابقها مع نية البحث والكلمات المفتاحية والعروض والصفحة المقصودة.",
+                },
+                {
+                  id: "ai-agent-creative-2",
+                  title: "Display and YouTube Creative Briefs",
+                  url: "https://www.canva.com/",
+                  note: "يجهز Creative Briefs للصور والفيديوهات الإعلانية مع تحديد الرسالة والـ Format والجمهور والـ CTA المطلوب.",
+                },
+              ],
+            },
+
+            campaignManagementAgent: {
+              title: "Campaign Management Agent",
+              description:
+                "مسؤول عن متابعة الحملات والإعدادات والميزانيات وتنفيذ التعديلات المصرح بها.",
+              days: [
+                {
+                  id: "ai-agent-campaign-1",
+                  title: "Campaign Configuration Review",
+                  url: "https://ads.google.com/",
+                  note: "يراجع إعدادات الحملات من حيث المناطق واللغات والجداول الزمنية والميزانيات والأهداف الإعلانية، ويكتشف الإعدادات غير المتوافقة مع الخطة.",
+                },
+                {
+                  id: "ai-agent-campaign-2",
+                  title: "Campaign Change Execution",
+                  url: "https://developers.google.com/google-ads/api/docs/start",
+                  note: "ينفذ تغييرات محددة مسبقًا في الحملات عبر Google Ads API عند توافر الصلاحيات والموافقات، ويسجل التعديلات ونتائج تنفيذها.",
+                },
+              ],
+            },
+
+            performanceAgent: {
+              title: "Google Ads Performance Agent",
+              description:
+                "مسؤول عن مراقبة مؤشرات الأداء وتحليل أسباب تراجع النتائج وفرص تحسين الحساب.",
+              days: [
+                {
+                  id: "ai-agent-performance-1",
+                  title: "Campaign KPI Monitoring",
+                  url: "https://ads.google.com/",
+                  note: "يراقب CTR وCPC وCPA وROAS وConversions وImpression Share ويقارنها بالأهداف والحدود المحددة.",
+                },
+                {
+                  id: "ai-agent-performance-2",
+                  title: "Optimization Recommendations Review",
+                  url: "https://developers.google.com/google-ads/api/docs/recommendations",
+                  note: "يجمع توصيات Google Ads ويصنفها حسب نوع التحسين وتأثيره المتوقع، ويعرضها للمختص للمراجعة قبل التطبيق.",
+                },
+              ],
+            },
+
+            trackingAgent: {
+              title: "Conversion Tracking Agent",
+              description:
+                "مسؤول عن مراقبة سلامة قياس التحويلات والتكامل مع GA4 وGoogle Tag Manager وCRM.",
+              days: [
+                {
+                  id: "ai-agent-tracking-1",
+                  title: "Conversion Events Monitoring",
+                  url: "https://tagmanager.google.com/",
+                  note: "يراجع إعدادات Tags وأحداث التحويلات ويتحقق من وصول البيانات المطلوبة إلى أنظمة القياس.",
+                },
+                {
+                  id: "ai-agent-tracking-2",
+                  title: "Offline Conversion Import Monitoring",
+                  url: "https://developers.google.com/google-ads/api/docs/conversions/overview",
+                  note: "يتابع عمليات استيراد التحويلات غير المتصلة من CRM أو أنظمة المبيعات، ويراجع أخطاء الرفع وحالة تسجيل التحويلات.",
+                },
+              ],
+            },
+
+            shoppingAgent: {
+              title: "Google Shopping and Merchant Center Agent",
+              description:
+                "مسؤول عن متابعة بيانات المنتجات وأداء Shopping وPerformance Max للتجارة الإلكترونية.",
+              days: [
+                {
+                  id: "ai-agent-shopping-1",
+                  title: "Product Feed Quality Review",
+                  url: "https://merchants.google.com/",
+                  note: "يفحص عناوين المنتجات والأسعار والتوفر والتصنيفات والخصائص المطلوبة، ويحدد الأخطاء التي قد تؤدي إلى رفض المنتجات.",
+                },
+                {
+                  id: "ai-agent-shopping-2",
+                  title: "Shopping Product Performance Analysis",
+                  url: "https://developers.google.com/google-ads/api/fields/v22/shopping_performance_view",
+                  note: "يحلل أداء المنتجات حسب العلامة التجارية والفئة ونوع المنتج والقيمة والتحويلات، ويحدد فرص تحسين الـ Feed والحملات.",
+                },
+              ],
+            },
+
+            supervisorAgent: {
+              title: "Google Ads Supervisor Agent",
+              description:
+                "الوكيل الرئيسي الذي ينسق عمل الوكلاء ويجمع نتائج البحث والتحليل والتشغيل في تقرير واحد.",
+              days: [
+                {
+                  id: "ai-agent-supervisor-1",
+                  title: "Google Ads Task Coordination",
+                  url: "https://n8n.io/",
+                  note: "يستقبل هدف الحملة ويقسم العمل إلى بحث كلمات ومنافسين واستراتيجية وإنتاج ومتابعة وتحليل، ثم يوزع المهام على الوكلاء المتخصصين.",
+                },
+                {
+                  id: "ai-agent-supervisor-2",
+                  title: "Account Performance Decision Report",
+                  url: "https://lookerstudio.google.com/",
+                  note: "يجمع نتائج الوكلاء في تقرير موحد يوضح أداء الحساب والميزانية والتحويلات والفرص والمشكلات والتوصيات ذات الأولوية.",
+                },
+                {
+                  id: "ai-agent-supervisor-3",
+                  title: "Campaign Change Approval",
+                  url: "https://developers.google.com/google-ads/api/",
+                  note: "يراجع التغييرات المقترحة على الكلمات والميزانيات والمزايدات والإعلانات، ويطلب موافقة المختص قبل تنفيذ التعديلات التي قد تؤثر على الإنفاق أو نتائج الحساب.",
+                },
+              ],
+            },
+          },
+        },
+      },
     },
 
     /* =======================================================
@@ -885,7 +1600,6 @@
       "Marketing Automation",
       "Competitor Analysis",
     ],
-
   };
   /* =======================================================
    * ROLE UI — ARABIC & ENGLISH

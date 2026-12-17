@@ -422,287 +422,485 @@
      * الأدوات والمنصات التقنية
      * ----------------------------------------------------- */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "Shopify Admin",
-        url: "https://admin.shopify.com/",
-        note: "لوحة التحكم الأساسية لإدارة المتاجر والمنتجات والطلبات والعملاء والمخزون والإعدادات.",
-      },
+    tools: {
+      beforeSoftware: [
+        {
+          id: "before-1",
+          title: "Paper-Based Inventory Records",
+          year: 1950,
+          url: "https://www.shopify.com/retail/inventory-management",
+          note: "قبل أنظمة التجارة الإلكترونية، كانت المتاجر تسجل المنتجات والكميات والمخزون يدويًا في دفاتر وجداول ورقية، وتراجع الكميات المتاحة وحركة البيع وإعادة الطلب بنفسها.",
+        },
+        {
+          id: "before-2",
+          title: "Handwritten Sales and Order Records",
+          year: 1960,
+          url: "https://www.shopify.com/retail",
+          note: "تسجيل طلبات العملاء والمبيعات والمدفوعات يدويًا في سجلات المتجر، ومتابعة حالة كل طلب والتأكد من تسليمه وتحصيل قيمته دون نظام إلكتروني لإدارة الطلبات.",
+        },
+        {
+          id: "before-3",
+          title: "Paper Store Layout Sketches",
+          year: 1970,
+          url: "https://www.figma.com/",
+          note: "رسم تخطيطات واجهات العرض وترتيب المنتجات والأقسام على الورق قبل ظهور أدوات UI Design، وهي ممارسة تشبه رسم Wireframes الأولية لتحديد شكل تجربة التسوق.",
+        },
+        {
+          id: "before-4",
+          title: "Manual HTML and CSS Coding",
+          year: 1995,
+          url: "https://developer.mozilla.org/en-US/docs/Web",
+          note: "إنشاء صفحات المتاجر يدويًا باستخدام HTML وCSS وJavaScript، وكتابة كل صفحة وتنسيقاتها وسلوكها دون الاعتماد على منصات جاهزة مثل Shopify أو أدوات إدارة المتاجر.",
+        },
+        {
+          id: "before-5",
+          title: "FTP-Based Website Publishing",
+          year: 1996,
+          url: "https://filezilla-project.org/",
+          note: "رفع ملفات المواقع إلى خادم الاستضافة باستخدام FTP، واستبدال ملفات المتجر يدويًا عند إجراء التعديلات بدلًا من استخدام Theme Deployment وCI/CD Workflows.",
+        },
+        {
+          id: "before-6",
+          title: "Manual Browser Compatibility Testing",
+          year: 1998,
+          url: "https://developer.mozilla.org/en-US/docs/Web",
+          note: "فتح صفحات المتجر يدويًا على متصفحات وإصدارات مختلفة للتحقق من ظهور المنتجات والقوائم والصور والنماذج بصورة صحيحة، واكتشاف اختلافات HTML وCSS وJavaScript.",
+        },
+      ],
 
-      {
-        id: "tool-2",
-        title: "Shopify Partners Dashboard",
-        url: "https://www.shopify.com/partners",
-        note: "إدارة التطبيقات والمتاجر التجريبية ومشروعات العملاء وأعمال تطوير Shopify.",
-      },
+      beforeAI: [
+        {
+          id: "tool-1",
+          title: "HTML",
+          year: 1991,
+          url: "https://developer.mozilla.org/en-US/docs/Web/HTML",
+          note: "لغة بناء هيكل صفحات المتجر، وتُستخدم داخل Shopify Themes لإنشاء أقسام المنتجات والقوائم والنماذج والمحتوى والعناصر التي يتعامل معها المستخدم.",
+        },
+        {
+          id: "tool-2",
+          title: "CSS",
+          year: 1996,
+          url: "https://developer.mozilla.org/en-US/docs/Web/CSS",
+          note: "تنسيق واجهات Shopify Themes والتحكم في الألوان والخطوط والمسافات والتخطيطات وResponsive Design، مع تخصيص شكل صفحات المنتجات والسلة والـ Checkout حسب الإمكانيات المتاحة.",
+        },
+        {
+          id: "tool-3",
+          title: "JavaScript",
+          year: 1995,
+          url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+          note: "إضافة التفاعلات إلى Shopify Themes مثل Product Variants وCart Drawers وImage Galleries وDynamic Filters والتعامل مع Storefront APIs.",
+        },
+        {
+          id: "tool-4",
+          title: "Shopify Admin",
+          year: 2006,
+          url: "https://admin.shopify.com/",
+          note: "لوحة التحكم الأساسية لإدارة المتاجر والمنتجات والطلبات والعملاء والمخزون والخصومات والإعدادات، ومراجعة إعدادات المتجر قبل وبعد تنفيذ التعديلات البرمجية.",
+        },
+        {
+          id: "tool-5",
+          title: "Shopify Liquid",
+          year: 2006,
+          url: "https://shopify.dev/docs/api/liquid",
+          note: "لغة القوالب الأساسية في Shopify Themes، وتُستخدم لعرض بيانات المنتجات والمجموعات والعملاء والسلة، وإنشاء Sections وSnippets وTemplates باستخدام Objects وTags وFilters.",
+        },
+        {
+          id: "tool-6",
+          title: "Shopify Theme Store",
+          year: 2009,
+          url: "https://themes.shopify.com/",
+          note: "استكشاف قوالب Shopify ومراجعة تصميماتها وإمكانيات التخصيص وطريقة تنظيم صفحات المنتجات والمجموعات والصفحة الرئيسية، والاستفادة منها كمراجع قبل تطوير Theme مخصص.",
+        },
+        {
+          id: "tool-7",
+          title: "Shopify Partners Dashboard",
+          year: 2010,
+          url: "https://www.shopify.com/partners",
+          note: "إدارة أعمال المطورين والشركاء ومشروعات العملاء والمتاجر التجريبية والتطبيقات، ومتابعة الجوانب المرتبطة بتطوير حلول Shopify للعملاء.",
+        },
+        {
+          id: "tool-8",
+          title: "Git",
+          year: 2005,
+          url: "https://git-scm.com/",
+          note: "إدارة إصدارات ملفات Themes وApps وتتبع التغييرات وإنشاء Branches وMerges والرجوع إلى إصدارات سابقة عند حدوث مشكلة.",
+        },
+        {
+          id: "tool-9",
+          title: "Shopify GraphiQL App",
+          year: 2015,
+          url: "https://shopify.dev/docs/apps/build/graphql/basics",
+          note: "استكشاف GraphQL Queries وMutations وتجربة عمليات القراءة والتعديل على بيانات Shopify APIs، مع استخدام صلاحيات الوصول المناسبة للتطبيق.",
+        },
+        {
+          id: "tool-10",
+          title: "Shopify Polaris",
+          year: 2017,
+          url: "https://polaris.shopify.com/",
+          note: "نظام تصميم ومكونات لبناء واجهات تطبيقات Shopify، مع أنماط UI ومكونات تساعد في إنشاء تجربة متناسقة مع Shopify Admin.",
+        },
+        {
+          id: "tool-11",
+          title: "Node.js",
+          year: 2009,
+          url: "https://nodejs.org/",
+          note: "بيئة تشغيل JavaScript المستخدمة في Shopify CLI وتطوير التطبيقات والخدمات الخلفية وأدوات البناء وإدارة Dependencies.",
+        },
+        {
+          id: "tool-12",
+          title: "npm",
+          year: 2010,
+          url: "https://www.npmjs.com/",
+          note: "إدارة وتثبيت JavaScript Packages وDependencies المستخدمة في تطوير Shopify Apps وThemes وHydrogen Storefronts.",
+        },
+        {
+          id: "tool-13",
+          title: "GitHub",
+          year: 2008,
+          url: "https://github.com/",
+          note: "استضافة أكواد Shopify Themes وApps وإدارة Repositories وPull Requests ومراجعة التعديلات والتعاون مع المطورين.",
+        },
+        {
+          id: "tool-14",
+          title: "Visual Studio Code",
+          year: 2015,
+          url: "https://code.visualstudio.com/",
+          note: "محرر الأكواد الأساسي لتطوير Liquid وHTML وCSS وJavaScript وReact، مع دعم Terminal وGit وExtensions وتصحيح الأخطاء.",
+        },
+        {
+          id: "tool-15",
+          title: "Shopify Liquid VS Code Extension",
+          year: 2020,
+          url: "https://marketplace.visualstudio.com/items?itemName=Shopify.theme-check-vscode",
+          note: "إضافة VS Code لتحسين تجربة كتابة Liquid، وتوفير Syntax Highlighting وفحص ملفات القوالب والتنبيه إلى بعض الأخطاء أثناء التطوير.",
+        },
+        {
+          id: "tool-16",
+          title: "Shopify CLI",
+          year: 2019,
+          url: "https://shopify.dev/docs/api/shopify-cli",
+          note: "أداة سطر الأوامر الرسمية لإنشاء وتشغيل واختبار وإدارة Shopify Themes وApps وHydrogen Storefronts، مع معاينة التعديلات محليًا ورفعها إلى متاجر التطوير.",
+        },
+        {
+          id: "tool-17",
+          title: "Shopify Theme Check",
+          year: 2020,
+          url: "https://shopify.dev/docs/storefronts/themes/tools/theme-check",
+          note: "أداة Static Analysis لفحص ملفات Shopify Themes واكتشاف أخطاء Liquid ومشكلات الأداء والممارسات البرمجية غير الموصى بها قبل نشر القالب.",
+        },
+        {
+          id: "tool-18",
+          title: "React",
+          year: 2013,
+          url: "https://react.dev/",
+          note: "مكتبة JavaScript لبناء واجهات Shopify Apps وHeadless Storefronts باستخدام Components وHooks وState Management.",
+        },
+        {
+          id: "tool-19",
+          title: "Postman",
+          year: 2012,
+          url: "https://www.postman.com/",
+          note: "اختبار Shopify REST وGraphQL APIs وإرسال Requests ومراجعة Responses وإدارة Collections وAuthentication وEnvironments أثناء تطوير التكاملات.",
+        },
+        {
+          id: "tool-20",
+          title: "Insomnia",
+          year: 2014,
+          url: "https://insomnia.rest/",
+          note: "اختبار REST وGraphQL APIs ومراجعة Requests وResponses وتجربة التكامل مع Shopify APIs والخدمات الخارجية.",
+        },
+        {
+          id: "tool-21",
+          title: "Shopify App Store",
+          year: 2009,
+          url: "https://apps.shopify.com/",
+          note: "استكشاف تطبيقات Shopify ومراجعة الوظائف والتكاملات المتاحة، وتحديد ما إذا كانت احتياجات العميل يمكن تنفيذها بتطبيق جاهز أو تحتاج إلى تطوير مخصص.",
+        },
+        {
+          id: "tool-22",
+          title: "Figma",
+          year: 2016,
+          url: "https://www.figma.com/",
+          note: "تصميم واجهات المتاجر وصفحات المنتجات وتجهيز Wireframes وPrototypes وDesign Systems قبل تحويل التصميم إلى Shopify Theme أو Headless Storefront.",
+        },
+        {
+          id: "tool-23",
+          title: "Canva",
+          year: 2013,
+          url: "https://www.canva.com/",
+          note: "إعداد بعض العناصر البصرية وصور الحملات والمواد التسويقية المستخدمة في المتاجر الإلكترونية، وتجهيز أصول التصميم قبل إضافتها إلى صفحات المتجر.",
+        },
+        {
+          id: "tool-24",
+          title: "Chrome DevTools",
+          year: 2008,
+          url: "https://developer.chrome.com/docs/devtools/",
+          note: "فحص عناصر المتجر وCSS وJavaScript وNetwork Requests، وتصحيح الأخطاء وتحليل تحميل الصور والملفات ومشكلات Rendering والأداء.",
+        },
+        {
+          id: "tool-25",
+          title: "Google Lighthouse",
+          year: 2016,
+          url: "https://developer.chrome.com/docs/lighthouse/",
+          note: "تدقيق أداء صفحات المتجر وإمكانية الوصول وSEO وأفضل الممارسات، وتحديد المشكلات التي تؤثر على سرعة التحميل وتجربة المستخدم.",
+        },
+        {
+          id: "tool-26",
+          title: "Google PageSpeed Insights",
+          year: 2013,
+          url: "https://pagespeed.web.dev/",
+          note: "تحليل سرعة صفحات المتجر ومؤشرات Core Web Vitals باستخدام بيانات المستخدمين الفعلية وبيانات الاختبار المعملي، وتحديد فرص تحسين الأداء.",
+        },
+        {
+          id: "tool-27",
+          title: "GTmetrix",
+          year: 2010,
+          url: "https://gtmetrix.com/",
+          note: "تحليل سرعة تحميل صفحات Shopify ومراجعة Waterfall وملفات الصور والسكريبتات والعناصر التي تؤثر على أداء المتجر.",
+        },
+        {
+          id: "tool-28",
+          title: "Google Search Console",
+          year: 2006,
+          url: "https://search.google.com/search-console/",
+          note: "متابعة ظهور متجر Shopify في نتائج البحث ومراجعة الفهرسة والزحف وتقارير Core Web Vitals ومشكلات الصفحات وبيانات Sitemap.",
+        },
+        {
+          id: "tool-29",
+          title: "Google Analytics 4",
+          year: 2020,
+          url: "https://analytics.google.com/",
+          note: "تحليل زيارات المتجر وسلوك المستخدمين ومصادر الزيارات وعمليات الشراء، ومراجعة Ecommerce Events لفهم أداء صفحات المنتجات ومسار التحويل.",
+        },
+        {
+          id: "tool-30",
+          title: "Google Tag Manager",
+          year: 2012,
+          url: "https://tagmanager.google.com/",
+          note: "إدارة أكواد التتبع وأحداث التجارة الإلكترونية وربط أدوات التحليل والتسويق، مع اختبار Tags وTriggers وData Layer قبل نشر التعديلات.",
+        },
+        {
+          id: "tool-31",
+          title: "Google Merchant Center",
+          year: 2010,
+          url: "https://merchants.google.com/",
+          note: "إدارة بيانات المنتجات ومزامنتها مع خدمات Google Shopping، ومراجعة Product Feeds والأسعار والتوفر وسياسات عرض المنتجات.",
+        },
+        {
+          id: "tool-32",
+          title: "Shopify Dev Dashboard",
+          year: 2024,
+          url: "https://dev.shopify.com/dashboard",
+          note: "لوحة المطورين الحالية لإدارة تطبيقات Shopify وإعداداتها وبيئات التطوير وعمليات التطوير والنشر، ومتابعة إعدادات التطبيق بدل الاعتماد على واجهات الشركاء القديمة لكل المهام.",
+        },
+        {
+          id: "tool-33",
+          title: "Shopify API Documentation",
+          year: 2009,
+          url: "https://shopify.dev/docs/api",
+          note: "المرجع الرسمي لفهم Shopify Admin API وStorefront API وGraphQL وREST والمصادقة والصلاحيات والموارد المتاحة للتطبيقات.",
+        },
+        {
+          id: "tool-34",
+          title: "Shopify Liquid Documentation",
+          year: 2006,
+          url: "https://shopify.dev/docs/api/liquid",
+          note: "المرجع الرسمي للغة Liquid، ويُستخدم لفهم Objects وTags وFilters وTheme Architecture وطرق عرض بيانات المتجر داخل القوالب.",
+        },
+        {
+          id: "tool-35",
+          title: "Shopify Hydrogen",
+          year: 2021,
+          url: "https://shopify.dev/docs/storefronts/headless/hydrogen",
+          note: "إطار Shopify لبناء Headless Commerce Storefronts باستخدام React، مع مكونات وأدوات للتعامل مع بيانات المنتجات والسلة والـ Storefront API.",
+        },
+        {
+          id: "tool-36",
+          title: "Shopify Oxygen",
+          year: 2022,
+          url: "https://shopify.dev/docs/storefronts/headless/hydrogen/deployments",
+          note: "منصة Shopify لاستضافة ونشر Hydrogen Storefronts وإدارة بيئات النشر المرتبطة بتطبيقات Headless Commerce.",
+        },
+        {
+          id: "tool-37",
+          title: "Remix",
+          year: 2021,
+          url: "https://remix.run/",
+          note: "إطار React ارتبط بتطوير Shopify Apps، لكن المسار الحديث للمشروعات الجديدة يعتمد على React Router Framework Mode؛ لذلك يُهم فهم Remix عند صيانة المشروعات القائمة ومراجعة القوالب القديمة.",
+        },
+        {
+          id: "tool-38",
+          title: "React Router",
+          year: 2014,
+          url: "https://reactrouter.com/",
+          note: "إدارة Routing والتنقل والـ Loaders وActions داخل تطبيقات React، ويُستخدم في قوالب Shopify App الحديثة المبنية على React Router.",
+        },
+        {
+          id: "tool-39",
+          title: "Docker",
+          year: 2013,
+          url: "https://www.docker.com/",
+          note: "إنشاء بيئات تطوير واختبار معزولة لمشروعات Shopify Apps والخدمات الخلفية، وتوحيد إعدادات التشغيل بين أجهزة المطورين وبيئات النشر.",
+        },
+        {
+          id: "tool-40",
+          title: "Cloudflare",
+          year: 2009,
+          url: "https://www.cloudflare.com/",
+          note: "استخدام خدمات DNS والأمان والأداء في البنية التقنية المناسبة، خصوصًا للخدمات الخارجية وواجهات التطبيقات والنطاقات المخصصة. لا يحل محل استضافة Shopify الأساسية للمتجر.",
+        },
+        {
+          id: "tool-41",
+          title: "Vercel",
+          year: 2015,
+          url: "https://vercel.com/",
+          note: "نشر واستضافة تطبيقات الويب والواجهات المخصصة وHeadless Commerce، مع Preview Deployments وEnvironment Variables وربط Git Repositories.",
+        },
+        {
+          id: "tool-42",
+          title: "Netlify",
+          year: 2014,
+          url: "https://www.netlify.com/",
+          note: "نشر واستضافة واجهات الويب والمواقع المخصصة ومشروعات التجارة الإلكترونية، مع Build Pipelines وDeploy Previews وإدارة Environment Variables.",
+        },
+        {
+          id: "tool-43",
+          title: "Sentry",
+          year: 2012,
+          url: "https://sentry.io/",
+          note: "مراقبة أخطاء JavaScript والتطبيقات واكتشاف Exceptions ومشكلات الأداء بعد النشر، مع تتبع تفاصيل الخطأ والبيئة التي ظهر فيها.",
+        },
+        {
+          id: "tool-44",
+          title: "Jest",
+          year: 2014,
+          url: "https://jestjs.io/",
+          note: "اختبار وظائف JavaScript والتحقق من صحة منطق التطبيقات والمكونات البرمجية، وكتابة Unit Tests وIntegration Tests.",
+        },
+        {
+          id: "tool-45",
+          title: "Playwright",
+          year: 2020,
+          url: "https://playwright.dev/",
+          note: "تنفيذ اختبارات End-to-End للتأكد من عمل صفحات المتجر وسيناريوهات البحث والتنقل واختيار المنتجات وإضافتها إلى السلة، مع دعم متصفحات متعددة.",
+        },
+        {
+          id: "tool-46",
+          title: "Shopify CLI Theme Development",
+          year: 2020,
+          url: "https://shopify.dev/docs/storefronts/themes/tools/cli",
+          note: "استخدام Shopify CLI لتشغيل Theme محليًا ومعاينة التغييرات على Development Theme واختبار التعديلات ورفع القالب إلى المتجر دون نشره مباشرة على العملاء.",
+        },
+        {
+          id: "tool-47",
+          title: "Shopify Changelog",
+          year: 2020,
+          url: "https://shopify.dev/changelog",
+          note: "متابعة تحديثات Shopify APIs وميزات المنصة والتغييرات التي قد تؤثر على مشروعات Themes وApps وHydrogen، ومراجعة التغييرات قبل تحديث التطبيقات.",
+        },
+      ],
 
-      {
-        id: "tool-3",
-        title: "Shopify Dev Dashboard",
-        url: "https://dev.shopify.com/dashboard",
-        note: "إدارة تطبيقات Shopify وإعداداتها وعمليات التطوير والنشر.",
-      },
-
-      {
-        id: "tool-4",
-        title: "Shopify CLI",
-        url: "https://shopify.dev/docs/api/shopify-cli",
-        note: "أداة سطر الأوامر لإنشاء وتشغيل واختبار مشروعات Shopify Themes وApps.",
-      },
-
-      {
-        id: "tool-5",
-        title: "Shopify Theme Check",
-        url: "https://shopify.dev/docs/storefronts/themes/tools/theme-check",
-        note: "فحص ملفات القوالب واكتشاف أخطاء Liquid والمشكلات البرمجية وممارسات التطوير غير الموصى بها.",
-      },
-
-      {
-        id: "tool-6",
-        title: "Shopify Liquid Documentation",
-        url: "https://shopify.dev/docs/api/liquid",
-        note: "المرجع الرسمي للغة Liquid المستخدمة في تطوير وتخصيص Shopify Themes.",
-      },
-
-      {
-        id: "tool-7",
-        title: "Shopify API Explorer",
-        url: "https://shopify.dev/docs/api",
-        note: "استكشاف توثيق APIs وتجربة وفهم إمكانيات التكامل البرمجي مع Shopify.",
-      },
-
-      {
-        id: "tool-8",
-        title: "Shopify GraphiQL App",
-        url: "https://shopify.dev/docs/apps/build/graphql/basics",
-        note: "استكشاف GraphQL Queries وMutations واختبار عمليات التكامل مع Shopify APIs باستخدام الأدوات المدعومة.",
-      },
-
-      {
-        id: "tool-9",
-        title: "Shopify Polaris",
-        url: "https://polaris.shopify.com/",
-        note: "مكتبة التصميم والمكونات المستخدمة لبناء واجهات تطبيقات Shopify.",
-      },
-
-      {
-        id: "tool-10",
-        title: "Shopify Theme Store",
-        url: "https://themes.shopify.com/",
-        note: "استكشاف قوالب Shopify الرسمية والتعرف على إمكانيات التصميم والتخصيص.",
-      },
-
-      {
-        id: "tool-11",
-        title: "Visual Studio Code",
-        url: "https://code.visualstudio.com/",
-        note: "محرر الأكواد المستخدم في تطوير ملفات Liquid وHTML وCSS وJavaScript ومشروعات Shopify.",
-      },
-
-      {
-        id: "tool-12",
-        title: "GitHub",
-        url: "https://github.com/",
-        note: "إدارة الأكواد والإصدارات والتعاون مع المطورين ومتابعة التعديلات البرمجية.",
-      },
-
-      {
-        id: "tool-13",
-        title: "Git",
-        url: "https://git-scm.com/",
-        note: "إدارة إصدارات ملفات القوالب والتطبيقات ومتابعة التغييرات والرجوع إلى الإصدارات السابقة.",
-      },
-
-      {
-        id: "tool-14",
-        title: "Node.js",
-        url: "https://nodejs.org/",
-        note: "بيئة تشغيل JavaScript المستخدمة في تطوير تطبيقات Shopify وأدوات التطوير الخلفية.",
-      },
-
-      {
-        id: "tool-15",
-        title: "React",
-        url: "https://react.dev/",
-        note: "مكتبة JavaScript لبناء واجهات تطبيقات Shopify والتطبيقات المخصصة.",
-      },
-
-      {
-        id: "tool-16",
-        title: "Remix",
-        url: "https://remix.run/",
-        note: "إطار عمل لتطوير تطبيقات الويب باستخدام React، ويمكن استخدامه ضمن مشروعات Shopify المدعومة.",
-      },
-
-      {
-        id: "tool-17",
-        title: "Hydrogen",
-        url: "https://shopify.dev/docs/storefronts/headless/hydrogen",
-        note: "إطار Shopify الرسمي لبناء واجهات Headless Commerce باستخدام React.",
-      },
-
-      {
-        id: "tool-18",
-        title: "Oxygen",
-        url: "https://shopify.dev/docs/storefronts/headless/hydrogen/deployments",
-        note: "منصة Shopify لاستضافة ونشر واجهات المتاجر المبنية باستخدام Hydrogen.",
-      },
-
-      {
-        id: "tool-19",
-        title: "Postman",
-        url: "https://www.postman.com/",
-        note: "اختبار طلبات APIs ومراجعة Responses وإدارة عمليات التكامل مع الخدمات الخارجية.",
-      },
-
-      {
-        id: "tool-20",
-        title: "Insomnia",
-        url: "https://insomnia.rest/",
-        note: "أداة لاختبار REST وGraphQL APIs ومراجعة طلبات وبيانات التكامل.",
-      },
-
-      {
-        id: "tool-21",
-        title: "Chrome DevTools",
-        url: "https://developer.chrome.com/docs/devtools/",
-        note: "فحص عناصر المتجر وCSS وJavaScript وNetwork Requests ومشكلات الأداء.",
-      },
-
-      {
-        id: "tool-22",
-        title: "Google PageSpeed Insights",
-        url: "https://pagespeed.web.dev/",
-        note: "تحليل سرعة صفحات المتجر ومؤشرات Core Web Vitals وتحديد فرص تحسين الأداء.",
-      },
-
-      {
-        id: "tool-23",
-        title: "Google Lighthouse",
-        url: "https://developer.chrome.com/docs/lighthouse/",
-        note: "تدقيق أداء صفحات المتجر وإمكانية الوصول وأفضل الممارسات وSEO.",
-      },
-
-      {
-        id: "tool-24",
-        title: "GTmetrix",
-        url: "https://gtmetrix.com/",
-        note: "تحليل سرعة تحميل صفحات Shopify وتحديد الملفات والعناصر التي تؤثر على الأداء.",
-      },
-
-      {
-        id: "tool-25",
-        title: "Figma",
-        url: "https://www.figma.com/",
-        note: "تصميم واجهات المتاجر وصفحات المنتجات وتجهيز النماذج الأولية قبل تنفيذها برمجيًا.",
-      },
-
-      {
-        id: "tool-26",
-        title: "Canva",
-        url: "https://www.canva.com/",
-        note: "إعداد بعض العناصر البصرية والصور والمواد المستخدمة في تصميم المتاجر الإلكترونية.",
-      },
-
-      {
-        id: "tool-27",
-        title: "Shopify App Store",
-        url: "https://apps.shopify.com/",
-        note: "استكشاف تطبيقات Shopify والتكاملات المتاحة ومقارنة الوظائف التي يمكن إضافتها للمتاجر.",
-      },
-
-      {
-        id: "tool-28",
-        title: "Shopify Theme Store",
-        url: "https://themes.shopify.com/",
-        note: "استكشاف القوالب التجارية ومراجعة إمكانيات التخصيص وبنية التصميم.",
-      },
-
-      {
-        id: "tool-29",
-        title: "Google Search Console",
-        url: "https://search.google.com/search-console/",
-        note: "متابعة ظهور متجر Shopify في نتائج البحث ومراجعة الفهرسة والزحف ومشكلات الصفحات.",
-      },
-
-      {
-        id: "tool-30",
-        title: "Google Analytics 4",
-        url: "https://analytics.google.com/",
-        note: "تحليل زيارات المتجر وسلوك المستخدمين ومصادر الزيارات وعمليات الشراء.",
-      },
-
-      {
-        id: "tool-31",
-        title: "Google Tag Manager",
-        url: "https://tagmanager.google.com/",
-        note: "إدارة أكواد التتبع وأحداث التجارة الإلكترونية وربط أدوات التحليل والتسويق.",
-      },
-
-      {
-        id: "tool-32",
-        title: "Google Merchant Center",
-        url: "https://merchants.google.com/",
-        note: "إدارة بيانات المنتجات ومزامنتها مع خدمات Google Shopping وفق متطلبات المنصة.",
-      },
-
-      {
-        id: "tool-33",
-        title: "Cloudflare",
-        url: "https://www.cloudflare.com/",
-        note: "استخدام خدمات DNS والأمان والأداء في حالات التكامل المناسبة مع البنية التقنية للمتجر.",
-      },
-
-      {
-        id: "tool-34",
-        title: "Docker",
-        url: "https://www.docker.com/",
-        note: "إنشاء بيئات تطوير واختبار معزولة لمشروعات التطبيقات والخدمات المرتبطة بـ Shopify.",
-      },
-
-      {
-        id: "tool-35",
-        title: "Vercel",
-        url: "https://vercel.com/",
-        note: "نشر واستضافة تطبيقات الويب والواجهات المخصصة ومشروعات Headless Commerce.",
-      },
-
-      {
-        id: "tool-36",
-        title: "Netlify",
-        url: "https://www.netlify.com/",
-        note: "نشر واستضافة واجهات الويب والمواقع المخصصة ومشروعات التجارة الإلكترونية.",
-      },
-
-      {
-        id: "tool-37",
-        title: "Sentry",
-        url: "https://sentry.io/",
-        note: "مراقبة أخطاء JavaScript والتطبيقات واكتشاف المشكلات البرمجية بعد النشر.",
-      },
-
-      {
-        id: "tool-38",
-        title: "Jest",
-        url: "https://jestjs.io/",
-        note: "اختبار وظائف JavaScript والتحقق من صحة منطق التطبيقات والمكونات البرمجية.",
-      },
-
-      {
-        id: "tool-39",
-        title: "Playwright",
-        url: "https://playwright.dev/",
-        note: "تنفيذ اختبارات End-to-End للتأكد من عمل صفحات المتجر وسيناريوهات الشراء والتنقل.",
-      },
-
-      {
-        id: "tool-40",
-        title: "Shopify Changelog",
-        url: "https://shopify.dev/changelog",
-        note: "متابعة تحديثات Shopify APIs وميزات المنصة والتغييرات التي قد تؤثر على مشروعات التطوير.",
-      },
-    ],
+      ai: [
+        {
+          id: "ai-1",
+          title: "ChatGPT",
+          year: 2022,
+          url: "https://chatgpt.com/",
+          note: "مساعد AI لتحليل متطلبات المتجر وكتابة Liquid وJavaScript وCSS وGraphQL، وشرح Shopify APIs واقتراح حلول لمشكلات Themes وApps، وإنشاء Test Cases لسيناريوهات الشراء. يجب مراجعة الكود واختباره على Development Store قبل نشره.",
+        },
+        {
+          id: "ai-2",
+          title: "Claude",
+          year: 2023,
+          url: "https://claude.ai/",
+          note: "تحليل ملفات Shopify Theme وLiquid وJavaScript، ومراجعة بنية المشروعات الكبيرة واقتراح تعديلات على Sections وSnippets وAPI Integrations، وشرح الأخطاء البرمجية وتوثيق الحلول.",
+        },
+        {
+          id: "ai-3",
+          title: "Gemini",
+          year: 2023,
+          url: "https://gemini.google.com/",
+          note: "مساعد AI لتحليل توثيق Shopify وLiquid وواجهات APIs، وكتابة الأكواد وتوليد أفكار لتحسين تجربة المتجر ومراجعة مشكلات الأداء والـ SEO.",
+        },
+        {
+          id: "ai-4",
+          title: "GitHub Copilot",
+          year: 2021,
+          url: "https://github.com/features/copilot",
+          note: "مساعد برمجي داخل IDE لاقتراح Liquid وJavaScript وReact وGraphQL، وكتابة Functions وTests وشرح الأكواد وإكمال التعديلات أثناء تطوير Themes وApps.",
+        },
+        {
+          id: "ai-5",
+          title: "Cursor",
+          year: 2023,
+          url: "https://cursor.com/",
+          note: "AI Code Editor يفهم ملفات Shopify Project ويبحث داخل Theme أو App Repository ويقترح تعديلات متعددة الملفات، ويساعد في بناء Sections وSnippets وAPI Integrations وتشغيل أوامر الاختبار.",
+        },
+        {
+          id: "ai-6",
+          title: "Shopify Magic",
+          year: 2023,
+          url: "https://www.shopify.com/magic",
+          note: "مجموعة إمكانيات AI مدمجة في Shopify تساعد في إنشاء محتوى المنتجات والصور وبعض عناصر المتجر والتسويق، وتفيد المطور في فهم الإمكانيات التي يمكن أن يستفيد منها التاجر داخل لوحة التحكم.",
+        },
+        {
+          id: "ai-7",
+          title: "Shopify Sidekick",
+          year: 2024,
+          url: "https://help.shopify.com/en/manual/ai-powered-tools/sidekick",
+          note: "مساعد AI مدمج في Shopify Admin لفهم بيانات المتجر والإجابة عن الأسئلة ومساعدة التاجر في تنفيذ مهام إدارية وإنشاء بعض التطبيقات والـ Workflows. هو بالأساس مساعد للتاجر وليس بديلًا عن بيئة تطوير Shopify Themes.",
+        },
+        {
+          id: "ai-8",
+          title: "Shopify AI Toolkit",
+          year: 2026,
+          url: "https://shopify.dev/docs/api/ai-toolkit",
+          note: "أداة Shopify الرسمية لربط AI Coding Agents بتوثيق المطورين وAPI Schemas وShopify CLI وعمليات التحقق من Liquid وGraphQL وExtensions. تساعد الـAgent على كتابة كود متوافق مع Shopify بدل الاعتماد على معلومات قديمة أو تخمينات.",
+        },
+        {
+          id: "ai-9",
+          title: "Claude Code + Shopify AI Toolkit",
+          year: 2026,
+          url: "https://code.claude.com/",
+          note: "Coding Agent يعمل من Terminal ويفهم Shopify Repository، ويمكن ربطه بـ Shopify AI Toolkit للوصول إلى التوثيق الرسمي وAPI Schemas والتحقق من الكود، وتنفيذ تعديلات على Themes وApps وتشغيل أوامر الاختبار.",
+        },
+        {
+          id: "ai-10",
+          title: "OpenAI Codex + Shopify AI Toolkit",
+          year: 2026,
+          url: "https://openai.com/codex/",
+          note: "Coding Agent لتنفيذ مهام تطوير Shopify داخل Codebase، مثل إنشاء Theme Sections وكتابة Liquid وGraphQL وتعديل ملفات التطبيقات وتشغيل الاختبارات. يمكن ربطه بـ Shopify AI Toolkit للحصول على سياق Shopify الرسمي والتحقق من التنفيذ.",
+        },
+        {
+          id: "ai-11",
+          title: "Cursor + Shopify AI Toolkit",
+          year: 2026,
+          url: "https://cursor.com/",
+          note: "استخدام Cursor مع Shopify AI Toolkit لفهم المشروع والوصول إلى وثائق Shopify وAPI Schemas والتحقق من Liquid وGraphQL، ثم تنفيذ التعديلات ومراجعتها داخل IDE.",
+        },
+        {
+          id: "ai-12",
+          title: "Antigravity + Shopify AI Toolkit",
+          year: 2026,
+          url: "https://antigravity.google/",
+          note: "بيئة تطوير مدعومة بـAI Agents يمكن ربطها بـShopify AI Toolkit لمساعدة المطور في بناء Shopify Apps وThemes، وفهم توثيق المنصة وتشغيل مهام التطوير والتحقق من النتائج.",
+        },
+        {
+          id: "ai-13",
+          title: "Visual Studio Code Agent Mode + Shopify AI Toolkit",
+          year: 2026,
+          url: "https://code.visualstudio.com/",
+          note: "استخدام Agent Mode داخل VS Code مع Shopify AI Toolkit لتحليل ملفات المشروع وتنفيذ تغييرات متعددة الملفات وكتابة الأكواد والبحث في توثيق Shopify والتحقق من بعض أخطاء التنفيذ.",
+        },
+        {
+          id: "ai-14",
+          title: "Shopify AI Toolkit Skills",
+          year: 2026,
+          url: "https://github.com/Shopify/shopify-ai-toolkit",
+          note: "مجموعة Shopify-specific Skills تساعد Coding Agents على اتباع إرشادات تطوير Themes وApps واستخدام APIs وCLI بصورة صحيحة. تُستخدم مع أدوات AI المدعومة بدل كتابة تعليمات Shopify من الصفر في كل مهمة.",
+        },
+      ],
+    },
 
     /* -------------------------------------------------------
      * PRACTICE
@@ -1532,6 +1730,637 @@
           note: "توثيق بنية المشروعات والتكاملات وإجراءات النشر وحلول المشكلات لتسهيل الصيانة ونقل المعرفة.",
         },
       ],
+
+      aiAssisted: {
+        research: {
+          title: "AI Shopify Development Research",
+          description:
+            "استخدام AI للبحث في Shopify Ecosystem وفهم Themes وLiquid وApps وAdmin GraphQL API وHydrogen وCheckout Extensibility وShopify Functions واختيار الحلول المناسبة للمشروع.",
+          days: [
+            {
+              id: "ai-research-1",
+              title: "Research Shopify Development Architecture",
+              url: "https://chatgpt.com/",
+              note: "يستخدم ChatGPT أوClaude لتحليل متطلبات المشروع وتحديد هل الحل يحتاج إلى Shopify Theme Customization أوCustom App أوThird-Party App Integration أوHeadless Commerce، مع تحديد المكونات التقنية المطلوبة.",
+            },
+            {
+              id: "ai-research-2",
+              title: "Research Shopify Liquid & Theme Architecture",
+              url: "https://shopify.dev/docs/api/liquid",
+              note: "يستخدم AI لفهم Liquid Objects وTags وFilters وSections وBlocks وTemplates وJSON Templates، والبحث عن الطرق الصحيحة لعرض بيانات المنتجات والمجموعات والصفحات داخل Shopify Theme.",
+            },
+            {
+              id: "ai-research-3",
+              title: "Research Shopify Theme Development",
+              url: "https://shopify.dev/docs/storefronts/themes",
+              note: "يستخدم AI للبحث في Theme Architecture وDawn Theme وTheme Editor وSection Schema وTheme Settings وShopify CLI، وتحديد أفضل طريقة لتنفيذ التخصيصات المطلوبة.",
+            },
+            {
+              id: "ai-research-4",
+              title: "Research Shopify Admin GraphQL API",
+              url: "https://shopify.dev/docs/api/admin-graphql",
+              note: "يستخدم AI للبحث في Admin GraphQL API وQueries وMutations وWebhooks وPagination وRate Limits، وفهم كيفية إدارة Products وOrders وCustomers وInventory وMetafields.",
+            },
+            {
+              id: "ai-research-5",
+              title: "Research Shopify App Development",
+              url: "https://shopify.dev/docs/apps",
+              note: "يستخدم Perplexity أوChatGPT للبحث في Shopify App Architecture وApp Extensions وEmbedded Apps وApp Configuration وOAuth، ومقارنة طرق بناء Custom Apps حسب احتياجات التاجر.",
+            },
+            {
+              id: "ai-research-6",
+              title: "Research Hydrogen & Headless Commerce",
+              url: "https://shopify.dev/docs/storefronts/headless/hydrogen",
+              note: "يستخدم AI لفهم Hydrogen وReact Router وStorefront API وOxygen وHeadless Architecture، ومقارنة بناء Storefront باستخدام Shopify Themes مقابل واجهة Frontend مستقلة.",
+            },
+            {
+              id: "ai-research-7",
+              title: "Research Shopify Checkout Extensibility",
+              url: "https://shopify.dev/docs/apps/build/checkout",
+              note: "يستخدم AI للبحث في Checkout UI Extensions وCheckout Branding وCustomer Account Extensions والقيود الخاصة بتخصيص Checkout، واختيار الحلول المتوافقة مع Shopify Platform.",
+            },
+            {
+              id: "ai-research-8",
+              title: "Research Shopify Functions",
+              url: "https://shopify.dev/docs/api/functions",
+              note: "يستخدم AI لفهم Shopify Functions واستخداماتها في Discounts وDelivery Customization وCart and Checkout Validation وPayment Customization، وتحديد متى تكون Function مناسبة بدلًا من App Backend Logic.",
+            },
+            {
+              id: "ai-research-9",
+              title: "Research Shopify AI Development Tools",
+              url: "https://shopify.dev/docs/api/ai-toolkit",
+              note: "يستخدم AI للبحث في Shopify AI Toolkit وDev MCP Server وAgent Skills، وفهم كيفية ربط Coding Agents بوثائق Shopify وAPI Schemas وCLI وCode Validation.",
+            },
+            {
+              id: "ai-research-10",
+              title: "Research AI-Powered Shopify Store Management",
+              url: "https://help.shopify.com/en/manual/ai-powered-tools/sidekick",
+              note: "يبحث في Shopify Sidekick وShopify Magic لفهم إمكانيات إنشاء المحتوى وتحليل بيانات المتجر وتنفيذ المهام الإدارية وتخصيص بعض إعدادات المتجر باستخدام اللغة الطبيعية، مع التمييز بين أدوات التاجر وأدوات تطوير البرمجيات.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "AI-Powered Shopify Development Analysis",
+          description:
+            "استخدام AI لتحليل Shopify Themes وLiquid Code وApps وGraphQL Requests وCheckout Extensions وPerformance وSecurity واكتشاف المشكلات التقنية.",
+          days: [
+            {
+              id: "ai-analysis-1",
+              title: "Analyze Shopify Theme Codebase",
+              url: "https://www.cursor.com/",
+              note: "يستخدم Cursor لتحليل ملفات Shopify Theme وفهم Liquid Templates وSections وSnippets وAssets وJSON Templates وTheme Settings، وتحديد الملفات المرتبطة بالوظائف المطلوب تعديلها.",
+            },
+            {
+              id: "ai-analysis-2",
+              title: "Analyze Liquid Code & Theme Errors",
+              url: "https://shopify.dev/docs/storefronts/themes/tools/theme-check",
+              note: "يستخدم AI لتحليل Liquid Code وTheme Check Results واكتشاف أخطاء Syntax وDeprecated Patterns ومشكلات Theme Architecture، واقتراح إصلاحات متوافقة مع Shopify Theme Standards.",
+            },
+            {
+              id: "ai-analysis-3",
+              title: "Analyze Storefront UI & UX",
+              url: "https://chatgpt.com/",
+              note: "يستخدم AI لتحليل صور صفحات المتجر ومقارنتها بتصميمات Figma، واكتشاف مشكلات Product Cards وNavigation وCollection Pages وCart وResponsive Layout وRTL وVisual Consistency.",
+            },
+            {
+              id: "ai-analysis-4",
+              title: "Analyze Shopify GraphQL Requests",
+              url: "https://shopify.dev/docs/api/admin-graphql",
+              note: "يستخدم AI لتحليل GraphQL Queries وMutations وVariables وResponse Errors، واكتشاف مشكلات Invalid Fields وMissing Scopes وPagination وRate Limits وData Mapping.",
+            },
+            {
+              id: "ai-analysis-5",
+              title: "Analyze Shopify App Architecture",
+              url: "https://www.cursor.com/",
+              note: "يستخدم Cursor لتحليل App Routes وBackend Services وDatabase Models وApp Extensions وAuthentication Flow وDependencies، وتحديد نقاط الضعف في Architecture وMaintainability.",
+            },
+            {
+              id: "ai-analysis-6",
+              title: "Analyze Shopify App Security",
+              url: "https://shopify.dev/docs/apps/build/security",
+              note: "يستخدم AI لمراجعة OAuth وSession Tokens وAccess Scopes وWebhook Verification وCustomer Data Access وSecrets Management، واكتشاف مخاطر Authentication وAuthorization وSensitive Data Exposure.",
+            },
+            {
+              id: "ai-analysis-7",
+              title: "Analyze Checkout Extension Behavior",
+              url: "https://shopify.dev/docs/apps/build/checkout",
+              note: "يستخدم AI لتحليل Checkout UI Extension Code وExtension Targets وAPI Availability وValidation Rules، والتأكد من أن الوظائف المطلوبة متوافقة مع Checkout Extensibility.",
+            },
+            {
+              id: "ai-analysis-8",
+              title: "Analyze Shopify Store Performance",
+              url: "https://pagespeed.web.dev/",
+              note: "يستخدم AI لتحليل Lighthouse Reports وCore Web Vitals وJavaScript Execution وImage Loading وThird-Party Scripts وApp Impact، وتحديد أسباب بطء المتجر وأولويات التحسين.",
+            },
+            {
+              id: "ai-analysis-9",
+              title: "Analyze Hydrogen Storefront",
+              url: "https://shopify.dev/docs/storefronts/headless/hydrogen",
+              note: "يستخدم AI لتحليل React Components وLoaders وActions وStorefront API Requests وCaching وRendering، واكتشاف مشكلات الأداء والبيانات والتنقل في Headless Storefront.",
+            },
+            {
+              id: "ai-analysis-10",
+              title: "Analyze Shopify Production Errors",
+              url: "https://sentry.io/",
+              note: "يستخدم Sentry مع AI لتحليل JavaScript Exceptions وBackend Errors وFailed API Requests وStack Traces، وتحديد Root Causes وتأثير الأخطاء على تجربة التسوق.",
+            },
+          ],
+        },
+
+        production: {
+          title: "AI-Assisted Shopify Development",
+          description:
+            "استخدام AI لتطوير Shopify Themes وLiquid Components وCustom Apps وGraphQL Integrations وHydrogen Storefronts وCheckout Extensions والاختبارات.",
+          days: [
+            {
+              id: "ai-production-1",
+              title: "Generate Shopify Liquid Sections",
+              url: "https://www.cursor.com/",
+              note: "يستخدم Cursor أوGitHub Copilot لإنشاء Liquid Sections وBlocks وSchema Settings قابلة للتحكم من Shopify Theme Editor، مثل Hero Banners وProduct Grids وTestimonials وCustom Content Sections.",
+            },
+            {
+              id: "ai-production-2",
+              title: "Generate Shopify Theme Components",
+              url: "https://shopify.dev/docs/storefronts/themes",
+              note: "يستخدم AI لتطوير Snippets وTemplates وJSON Templates وTheme Assets وReusable Components، مع الالتزام ببنية Shopify Theme وتنظيم الكود بطريقة تسهل صيانته.",
+            },
+            {
+              id: "ai-production-3",
+              title: "Generate Product Page Customizations",
+              url: "https://shopify.dev/docs/storefronts/themes/architecture/templates/product",
+              note: "يستخدم AI لإنشاء Product Page Components لعرض Product Media وVariants وPricing وMetafields وProduct Recommendations وPurchase Controls، مع مراعاة Shopify Product Data Structure.",
+            },
+            {
+              id: "ai-production-4",
+              title: "Generate Shopify Cart Functionality",
+              url: "https://shopify.dev/docs/api/ajax/reference/cart",
+              note: "يستخدم AI لكتابة JavaScript وLiquid Code للتعامل مع Cart Operations مثل Add to Cart وUpdate Quantity وRemove Items وCart Drawer وCart Notifications باستخدام Shopify Cart API.",
+            },
+            {
+              id: "ai-production-5",
+              title: "Generate Shopify Admin GraphQL Integrations",
+              url: "https://shopify.dev/docs/api/admin-graphql",
+              note: "يستخدم Claude Code أوCursor لإنشاء GraphQL Queries وMutations للتعامل مع Products وOrders وCustomers وInventory وMetafields، مع مراجعة API Version وScopes وResponse Handling.",
+            },
+            {
+              id: "ai-production-6",
+              title: "Generate Shopify Custom App Backend",
+              url: "https://shopify.dev/docs/apps",
+              note: "يستخدم AI لإنشاء Backend Modules لإدارة Shopify Sessions وAuthentication وDatabase Models وBusiness Logic وAdmin API Clients وWebhook Processing داخل Custom App.",
+            },
+            {
+              id: "ai-production-7",
+              title: "Generate Shopify App Extensions",
+              url: "https://shopify.dev/docs/apps/build",
+              note: "يستخدم AI لإنشاء App Extensions حسب نوع الوظيفة المطلوبة، مثل Admin UI Extensions وCustomer Account Extensions وCheckout UI Extensions وTheme App Extensions، مع الالتزام بواجهات Shopify Extension APIs.",
+            },
+            {
+              id: "ai-production-8",
+              title: "Generate Shopify Functions Logic",
+              url: "https://shopify.dev/docs/api/functions",
+              note: "يستخدم AI للمساعدة في كتابة Shopify Functions لمنطق Discounts وCart and Checkout Validation وDelivery Customization، مع مراجعة Function Input وOutput Schemas واختبار النتائج قبل النشر.",
+            },
+            {
+              id: "ai-production-9",
+              title: "Generate Hydrogen React Components",
+              url: "https://shopify.dev/docs/storefronts/headless/hydrogen",
+              note: "يستخدم AI لتطوير React Components وRoutes وLoaders وActions وStorefront API Integrations لبناء Headless Storefronts باستخدام Hydrogen وReact Router.",
+            },
+            {
+              id: "ai-production-10",
+              title: "Generate Shopify Checkout Extensions",
+              url: "https://shopify.dev/docs/apps/build/checkout",
+              note: "يستخدم AI لإنشاء Checkout UI Extensions وواجهة تفاعلية للوظائف المسموح بها داخل Checkout، مع مراجعة Extension Targets وAvailable APIs وCompatibility Requirements.",
+            },
+            {
+              id: "ai-production-11",
+              title: "Generate Shopify Automated Tests",
+              url: "https://playwright.dev/",
+              note: "يستخدم AI لإنشاء Playwright Tests لاختبار Storefront Navigation وProduct Variants وCart وCheckout Entry Points وSearch وUser Journeys، مع استخدام Test Store وبيانات اختبار مناسبة.",
+            },
+            {
+              id: "ai-production-12",
+              title: "Generate Shopify App Documentation",
+              url: "https://shopify.dev/docs/apps",
+              note: "يستخدم AI لإعداد Technical Documentation تشمل App Architecture وAPI Integrations وOAuth Scopes وWebhook Events وExtension Configuration وDeployment Instructions، مع مراجعة المعلومات مقابل التنفيذ الفعلي.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "Shopify Development Automation",
+          description:
+            "ربط AI مع Shopify CLI وGitHub وCI/CD وGraphQL وWebhooks وMonitoring Tools لأتمتة الاختبارات ومراجعة الكود وإدارة الإصدارات والتكاملات.",
+          days: [
+            {
+              id: "ai-automation-1",
+              title: "Automate Shopify Code Reviews",
+              url: "https://www.coderabbit.ai/",
+              note: "يستخدم CodeRabbit لمراجعة Pull Requests الخاصة بـLiquid وJavaScript وTypeScript وReact وGraphQL، واكتشاف Bugs وSecurity Issues وCode Duplication ومشكلات Maintainability قبل دمج التعديلات.",
+            },
+            {
+              id: "ai-automation-2",
+              title: "Automate Shopify Theme Validation",
+              url: "https://shopify.dev/docs/storefronts/themes/tools/theme-check",
+              note: "يربط Theme Check مع GitHub Actions لفحص Liquid Templates وTheme Files تلقائيًا عند كل Pull Request، واكتشاف أخطاء القوالب والممارسات غير المتوافقة قبل النشر.",
+            },
+            {
+              id: "ai-automation-3",
+              title: "Automate Shopify Theme Deployment",
+              url: "https://shopify.dev/docs/storefronts/themes/tools/cli",
+              note: "يستخدم Shopify CLI وGitHub Actions لتنظيم Theme Validation وBuild Checks وDevelopment Theme Previews، وتجهيز نشر التعديلات بعد موافقة الفريق.",
+            },
+            {
+              id: "ai-automation-4",
+              title: "Automate Shopify App Testing",
+              url: "https://docs.github.com/en/actions",
+              note: "يربط GitHub Actions مع Unit Tests وIntegration Tests وPlaywright Tests لتشغيل الاختبارات تلقائيًا عند تحديث App Code أوExtensions أوBackend Services.",
+            },
+            {
+              id: "ai-automation-5",
+              title: "Automate Shopify GraphQL Testing",
+              url: "https://www.postman.com/",
+              note: "يستخدم Postman أوGraphQL Test Scripts لتشغيل Queries وMutations واختبار Authentication وScopes وResponse Schemas وPagination وError Handling بصورة متكررة.",
+            },
+            {
+              id: "ai-automation-6",
+              title: "Automate Shopify Webhook Workflows",
+              url: "https://shopify.dev/docs/apps/build/webhooks",
+              note: "يربط Shopify Webhooks مع Backend Workers أوn8n لتنفيذ Workflows عند حدوث Order Events وProduct Updates وCustomer Events، مع التحقق من Webhook Signatures وتنفيذ Idempotency ومعالجة Retries.",
+            },
+            {
+              id: "ai-automation-7",
+              title: "Automate Shopify Store Integrations",
+              url: "https://n8n.io/",
+              note: "يستخدم n8n لربط Shopify مع CRM وERP وEmail Marketing وShipping Systems وInventory Platforms، ومزامنة البيانات باستخدام APIs وWebhooks ومراقبة فشل عمليات التكامل.",
+            },
+            {
+              id: "ai-automation-8",
+              title: "Automate Shopify Performance Monitoring",
+              url: "https://sentry.io/",
+              note: "يربط Sentry وPerformance Monitoring مع Shopify Apps وHeadless Storefronts لمتابعة Errors وSlow Transactions وFailed API Requests، وإرسال تنبيهات عند ظهور مشكلات مؤثرة.",
+            },
+            {
+              id: "ai-automation-9",
+              title: "Automate Shopify App Security Checks",
+              url: "https://github.com/features/security",
+              note: "يستخدم Dependabot وGitHub Code Security لمراجعة Dependencies وVulnerabilities داخل Shopify App وHydrogen Projects، وتجهيز Security Updates لمراجعتها قبل الدمج.",
+            },
+            {
+              id: "ai-automation-10",
+              title: "Automate Shopify Release Documentation",
+              url: "https://github.com/features/actions",
+              note: "يربط GitHub Actions مع GitHub API وLLM APIs لتجميع Commits وPull Requests وTest Results وإعداد Release Notes وDeployment Reports، مع مراجعة المطور قبل اعتمادها.",
+            },
+            {
+              id: "ai-automation-11",
+              title: "Automate Shopify App Quality Review",
+              url: "https://shopify.dev/docs/api/ai-toolkit",
+              note: "يستخدم Shopify AI Toolkit لمساعدة Coding Agents في مراجعة Shopify App Code مقابل متطلبات App Store، والتحقق من بعض إعدادات Extensions وAPI Schemas قبل إرسال التطبيق للمراجعة الرسمية.",
+            },
+            {
+              id: "ai-automation-12",
+              title: "Automate Shopify Merchant Workflows",
+              url: "https://help.shopify.com/en/manual/shopify-flow",
+              note: "يستخدم Shopify Flow وSidekick لبناء Workflows لأتمتة عمليات المتجر مثل Order Tagging وNotifications وFulfillment Tasks، مع اختبار الشروط والإجراءات قبل تفعيلها.",
+            },
+          ],
+        },
+
+        appBuilder: {
+          title: "AI Shopify Store & App Builders",
+          description:
+            "استخدام AI Builders لإنشاء Shopify Storefronts وReact Interfaces وCustom Apps وAdmin Dashboards وHeadless Commerce Prototypes، ثم ربطها رسميًا بمنصة Shopify.",
+          days: [
+            {
+              id: "ai-builder-1",
+              title: "Build Shopify Storefront UI with v0",
+              url: "https://v0.app/",
+              note: "يستخدم v0 لتوليد React وNext.js Interfaces مثل Homepage وProduct Details وCollection Pages وCart Interfaces، ثم يحول المطور التصميم إلى Shopify Theme باستخدام Liquid أويبني Headless Storefront وفقًا للمشروع.",
+            },
+            {
+              id: "ai-builder-2",
+              title: "Build Shopify Companion Apps with Lovable",
+              url: "https://lovable.dev/",
+              note: "يستخدم Lovable لإنشاء React Applications وMerchant Dashboards وAdmin Interfaces وIntegration Prototypes، ويمكن ربط التطبيق بـShopify باستخدام Backend APIs وOAuth وAdmin GraphQL API بعد مراجعة الأمان والصلاحيات.",
+            },
+            {
+              id: "ai-builder-3",
+              title: "Build Shopify Apps with Bolt",
+              url: "https://bolt.new/",
+              note: "يستخدم Bolt.new لتوليد Full Stack Web App Prototypes تشمل React UI وBackend Logic وDatabase Models، ثم يخصص المطور Shopify App Configuration وOAuth وAdmin API Integrations وWebhook Processing.",
+            },
+            {
+              id: "ai-builder-4",
+              title: "Build Shopify Apps with Replit Agent",
+              url: "https://replit.com/ai",
+              note: "يستخدم Replit Agent لإنشاء تطبيقات ويب أولية تشمل Merchant Dashboards وProduct Management Interfaces وReporting Tools وBackend Services، ثم يضيف المطور Shopify Authentication وGraphQL Integrations ويختبر التطبيق على Development Store.",
+            },
+            {
+              id: "ai-builder-5",
+              title: "Build Shopify Themes with Cursor",
+              url: "https://www.cursor.com/",
+              note: "يستخدم Cursor Agent لإنشاء وتعديل Shopify Theme Files من خلال Prompts مرتبطة بملفات المشروع، وتنفيذ Liquid Sections وSnippets وTheme Settings وJavaScript Interactions مع تشغيل Theme Locally ومراجعة النتائج.",
+            },
+            {
+              id: "ai-builder-6",
+              title: "Build Shopify Projects with Shopify AI Toolkit",
+              url: "https://shopify.dev/docs/api/ai-toolkit",
+              note: "يربط Shopify AI Toolkit أدوات مثل Claude Code وCodex وCursor بوثائق Shopify وAPI Schemas وCLI وValidation Tools، ويستخدمها لإنشاء Themes وApps وExtensions وGraphQL Integrations مع مراجعة الكود والنتائج.",
+            },
+            {
+              id: "ai-builder-7",
+              title: "Build Hydrogen Headless Storefronts",
+              url: "https://shopify.dev/docs/storefronts/headless/hydrogen",
+              note: "يستخدم Claude Code أوCursor مع Shopify AI Toolkit لإنشاء Hydrogen Storefronts باستخدام React وReact Router وStorefront API، وبناء Product Pages وCollections وCart وCustomer Experiences.",
+            },
+            {
+              id: "ai-builder-8",
+              title: "Build Shopify Merchant Admin Dashboards",
+              url: "https://polaris.shopify.com/",
+              note: "يستخدم AI Coding Agents مع Shopify Polaris لبناء Embedded Admin Interfaces وSettings Pages وReports وMerchant Tools، مع استخدام Polaris Components وShopify App Bridge بما يتوافق مع تجربة Shopify Admin.",
+            },
+            {
+              id: "ai-builder-9",
+              title: "Build Shopify Checkout Extensions",
+              url: "https://shopify.dev/docs/apps/build/checkout",
+              note: "يستخدم Shopify AI Toolkit مع Coding Agents لتوليد Checkout UI Extension Prototypes، وتنفيذ الوظائف المسموح بها داخل Checkout باستخدام Extension APIs وReact، ثم اختبارها على Development Store.",
+            },
+            {
+              id: "ai-builder-10",
+              title: "Build Shopify Integration Workflows",
+              url: "https://n8n.io/",
+              note: "يستخدم n8n لبناء Integration Workflows تربط Shopify مع CRM وERP وShipping وMarketing Services، وتنفذ عمليات Data Synchronization وNotifications وOrder Processing باستخدام APIs وWebhooks.",
+            },
+            {
+              id: "ai-builder-11",
+              title: "Build Shopify Store Management Workflows with Sidekick",
+              url: "https://help.shopify.com/en/manual/ai-powered-tools/sidekick",
+              note: "يستخدم التاجر Sidekick للمساعدة في إدارة المتجر وتحليل بياناته وإنشاء محتوى وتنفيذ بعض التعديلات والمهام الإدارية باللغة الطبيعية، بينما يحدد Shopify Developer متى يحتاج الطلب إلى Theme Code أوCustom App بدلًا من إعداد إداري.",
+            },
+            {
+              id: "ai-builder-12",
+              title: "Test AI-Generated Shopify Applications",
+              url: "https://playwright.dev/",
+              note: "يستخدم Playwright لاختبار Storefront UI وMerchant Dashboards وProduct Workflows وCart وNavigation وEmbedded App Interfaces، بالإضافة إلى Postman لاختبار GraphQL وREST Integrations قبل تسليم التطبيق.",
+            },
+          ],
+        },
+      },
+
+      aiAgent: {
+        singleAgent: {
+          title: "AI Shopify Development Agent",
+          description:
+            "استخدام Coding Agent لديه صلاحية قراءة ملفات المشروع وتعديلها وتشغيل Terminal وShopify CLI وTests، مع Shopify AI Toolkit لتوفير سياق موثوق حول Shopify APIs وLiquid وExtensions.",
+          days: [
+            {
+              id: "ai-agent-single-1",
+              title: "Configure Shopify AI Coding Agent",
+              url: "https://shopify.dev/docs/api/ai-toolkit",
+              note: "يثبت Shopify AI Toolkit داخل Claude Code أوCodex أوCursor، ويربط Coding Agent بوثائق Shopify وAPI Schemas وCLI وCode Validation، ثم يختبر قدرته على البحث في التوثيق قبل تنفيذ المهام.",
+            },
+            {
+              id: "ai-agent-single-2",
+              title: "Delegate Shopify Theme Analysis",
+              url: "https://www.anthropic.com/claude-code",
+              note: "يفوض Claude Code أوCursor Agent بقراءة Theme Files وتحليل Liquid Templates وSections وSnippets وAssets وTheme Settings، وتجهيز قائمة بالملفات والتبعيات المتأثرة بالمهمة.",
+            },
+            {
+              id: "ai-agent-single-3",
+              title: "Delegate Complete Shopify Theme Customization",
+              url: "https://www.cursor.com/",
+              note: "يطلب من Coding Agent تنفيذ Theme Customization تشمل Liquid Sections وJSON Templates وCSS وJavaScript وProduct Page Components، ثم تشغيل Shopify CLI لمراجعة القالب محليًا واختبار التعديلات.",
+            },
+            {
+              id: "ai-agent-single-4",
+              title: "Delegate Shopify App Development",
+              url: "https://shopify.dev/docs/apps",
+              note: "يفوض Claude Code أوCodex بإنشاء Shopify App باستخدام Shopify CLI، وتنفيذ App Routes وBackend Services وDatabase Models وAdmin API Clients وEmbedded Admin UI.",
+            },
+            {
+              id: "ai-agent-single-5",
+              title: "Delegate Admin GraphQL Integration",
+              url: "https://shopify.dev/docs/api/admin-graphql",
+              note: "يطلب من Agent إنشاء GraphQL Queries وMutations لإدارة Products وOrders وCustomers وInventory وMetafields، مع التحقق من Schema وAPI Version وRequired Scopes.",
+            },
+            {
+              id: "ai-agent-single-6",
+              title: "Delegate OAuth & Webhook Implementation",
+              url: "https://shopify.dev/docs/apps/build/security",
+              note: "يفوض Coding Agent بتنفيذ Authentication وSession Management وWebhook Handlers وSignature Verification وIdempotency، مع حفظ Credentials بصورة آمنة واختبار حالات فشل الاتصال.",
+            },
+            {
+              id: "ai-agent-single-7",
+              title: "Delegate Shopify Functions Development",
+              url: "https://shopify.dev/docs/api/functions",
+              note: "يطلب من Agent إنشاء Shopify Functions للخصومات أوالشحن أوالتحقق من الطلبات، ومراجعة Input وOutput Schemas وتشغيل الاختبارات المحلية قبل نشر الوظائف.",
+            },
+            {
+              id: "ai-agent-single-8",
+              title: "Delegate Hydrogen Storefront Development",
+              url: "https://shopify.dev/docs/storefronts/headless/hydrogen",
+              note: "يفوض Agent بإنشاء Hydrogen Routes وReact Components وLoaders وActions وStorefront API Integrations، ثم تشغيل الاختبارات وتحليل Rendering وCaching وPerformance.",
+            },
+            {
+              id: "ai-agent-single-9",
+              title: "Delegate Shopify App Extensions",
+              url: "https://shopify.dev/docs/apps/build",
+              note: "يطلب من Agent إنشاء Extension Scaffolding وExtension Components وConfiguration Files حسب نوع Extension المطلوب، والتحقق من توافق التنفيذ مع Shopify Extension APIs.",
+            },
+            {
+              id: "ai-agent-single-10",
+              title: "Delegate Shopify Testing & Debugging",
+              url: "https://playwright.dev/",
+              note: "يفوض Agent بتحليل Browser Errors وLiquid Errors وGraphQL Responses وBackend Logs، وإصلاح المشكلات وإنشاء Playwright Tests وUnit Tests وتشغيل Regression Testing.",
+            },
+            {
+              id: "ai-agent-single-11",
+              title: "Delegate Shopify Release Preparation",
+              url: "https://shopify.dev/docs/api/shopify-cli",
+              note: "يطلب من Coding Agent مراجعة Theme Check وApp Configuration وExtension Builds وTests وDocumentation وGit Changes، وتجهيز Release Checklist دون تنفيذ Production Deployment أوتغيير بيانات حساسة دون موافقة المطور.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "Multi-Agent Shopify Development Team",
+          description:
+            "تقسيم Shopify Development بين Agents متخصصة في البحث والتحليل والتنفيذ والمراجعة، وتنسيق العمل باستخدام LangGraph أوOrchestration Framework مشابه، مع الاستفادة من Shopify AI Toolkit لتقليل أخطاء التنفيذ الناتجة عن نقص معلومات المنصة.",
+          agents: {
+            researchAgent: {
+              title: "Shopify Research Agent",
+              description:
+                "مسؤول عن تحليل متطلبات المشروع والبحث في Shopify Documentation وAPI Schemas وTheme Architecture وApp Extensions وتجهيز المراجع التقنية لفريق التنفيذ.",
+              days: [
+                {
+                  id: "multi-research-1",
+                  title: "Research Shopify Project Requirements",
+                  url: "https://www.perplexity.ai/",
+                  note: "يحلل متطلبات العميل ويحدد هل الحل يحتاج إلى Theme Customization أوCustom App أوHydrogen Storefront أوThird-Party Integration، ويجهز قائمة بالوظائف والقيود التقنية.",
+                },
+                {
+                  id: "multi-research-2",
+                  title: "Research Shopify Theme Architecture",
+                  url: "https://shopify.dev/docs/storefronts/themes",
+                  note: "يبحث في Shopify Documentation عن Liquid وSections وSnippets وTemplates وTheme Settings وTheme Check، ويحدد طرق التنفيذ المتوافقة مع بنية القالب.",
+                },
+                {
+                  id: "multi-research-3",
+                  title: "Research Shopify Apps & APIs",
+                  url: "https://shopify.dev/docs/api",
+                  note: "يجمع المعلومات المتعلقة بـAdmin GraphQL API وStorefront API وOAuth وWebhooks وScopes وRate Limits، ويحدد الـAPI Surfaces المناسبة لكل وظيفة.",
+                },
+                {
+                  id: "multi-research-4",
+                  title: "Research Hydrogen & Extensions",
+                  url: "https://shopify.dev/docs/storefronts/headless/hydrogen",
+                  note: "يبحث في Hydrogen وCheckout Extensibility وShopify Functions وApp Extensions، ويجهز Technical References توضح متطلبات التنفيذ والقيود الخاصة بكل مسار.",
+                },
+                {
+                  id: "multi-research-5",
+                  title: "Research Shopify AI Toolkit",
+                  url: "https://shopify.dev/docs/api/ai-toolkit",
+                  note: "يحدد كيفية استخدام Shopify AI Toolkit وDev MCP Server وAgent Skills داخل بيئة التطوير، ويجهز تعليمات للـCoding Agents لاستخدام Shopify Documentation وSchema Validation.",
+                },
+              ],
+            },
+
+            analysisAgent: {
+              title: "Shopify Analysis Agent",
+              description:
+                "مسؤول عن تحليل Source Code وAPI Contracts وTheme Architecture وSecurity وPerformance وتحديد Dependencies والمخاطر قبل تنفيذ التعديلات.",
+              days: [
+                {
+                  id: "multi-analysis-1",
+                  title: "Analyze Shopify Theme Codebase",
+                  url: "https://www.cursor.com/",
+                  note: "يفحص Liquid Templates وSections وSnippets وAssets وJSON Templates وTheme Settings، ويحدد التغييرات المطلوبة والملفات المتأثرة ومخاطر التعديل.",
+                },
+                {
+                  id: "multi-analysis-2",
+                  title: "Analyze Shopify App Architecture",
+                  url: "https://shopify.dev/docs/apps",
+                  note: "يحلل App Structure وBackend Modules وDatabase Models وAuthentication وApp Extensions وExternal Dependencies، ويجهز Architecture Recommendations قبل بدء التنفيذ.",
+                },
+                {
+                  id: "multi-analysis-3",
+                  title: "Analyze GraphQL Contracts & Scopes",
+                  url: "https://shopify.dev/docs/api/admin-graphql",
+                  note: "يراجع Queries وMutations وGraphQL Schemas وRequired Scopes وAPI Version وRate Limits، ويحدد أخطاء التصميم أوالصلاحيات أوالبيانات المتوقعة.",
+                },
+                {
+                  id: "multi-analysis-4",
+                  title: "Analyze Checkout & Functions Requirements",
+                  url: "https://shopify.dev/docs/apps/build/checkout",
+                  note: "يحلل متطلبات Checkout Customization وShopify Functions وExtension Targets، ويتأكد من أن الوظائف المطلوبة متاحة ضمن Shopify Extensibility Model.",
+                },
+                {
+                  id: "multi-analysis-5",
+                  title: "Analyze Security & Performance Risks",
+                  url: "https://owasp.org/www-project-api-security/",
+                  note: "يحلل OAuth وWebhook Verification وCustomer Data Access وThird-Party Scripts وStorefront Performance، ويحدد المخاطر والأولويات التي تحتاج إلى معالجة.",
+                },
+              ],
+            },
+
+            executionAgent: {
+              title: "Shopify Execution Agent",
+              description:
+                "مسؤول عن تنفيذ Theme Customization وCustom Apps وGraphQL Integrations وHydrogen Storefronts وExtensions والاختبارات بناءً على نتائج البحث والتحليل.",
+              days: [
+                {
+                  id: "multi-execution-1",
+                  title: "Build Shopify Theme Components",
+                  url: "https://www.cursor.com/",
+                  note: "ينفذ Liquid Sections وSnippets وJSON Templates وTheme Settings وJavaScript Interactions، ويختبر المكونات داخل Shopify Development Theme.",
+                },
+                {
+                  id: "multi-execution-2",
+                  title: "Build Shopify Custom App",
+                  url: "https://shopify.dev/docs/apps",
+                  note: "ينشئ App Structure وBackend Services وDatabase Models وEmbedded Admin UI وMerchant Workflows باستخدام Shopify CLI والتقنيات المعتمدة للمشروع.",
+                },
+                {
+                  id: "multi-execution-3",
+                  title: "Implement GraphQL & Webhook Integrations",
+                  url: "https://shopify.dev/docs/api/admin-graphql",
+                  note: "ينفذ GraphQL Queries وMutations وWebhook Handlers للتعامل مع Products وOrders وCustomers وInventory، مع التحقق من الصلاحيات وصحة الأحداث ومنع تكرار المعالجة.",
+                },
+                {
+                  id: "multi-execution-4",
+                  title: "Build Shopify Checkout Extensions",
+                  url: "https://shopify.dev/docs/apps/build/checkout",
+                  note: "ينفذ Checkout UI Extensions وCustomer Account Extensions حسب متطلبات المشروع، ويختبر المكونات باستخدام Extension Development Environment.",
+                },
+                {
+                  id: "multi-execution-5",
+                  title: "Build Hydrogen Storefront",
+                  url: "https://shopify.dev/docs/storefronts/headless/hydrogen",
+                  note: "ينفذ React Routes وStorefront API Integrations وProduct Pages وCart Workflows وCaching Strategies داخل Hydrogen Headless Storefront.",
+                },
+                {
+                  id: "multi-execution-6",
+                  title: "Implement Automated Tests",
+                  url: "https://playwright.dev/",
+                  note: "ينشئ Playwright وUnit وIntegration Tests لاختبار Storefront وApp Interfaces وAPI Integrations وCritical User Journeys، ويجهز Test Reports للمرحلة التالية.",
+                },
+              ],
+            },
+
+            supervisorAgent: {
+              title: "Shopify Development Supervisor Agent",
+              description:
+                "مسؤول عن تنسيق Agents ومراجعة توافق التنفيذ مع Shopify Documentation وAPI Schemas وSecurity Requirements وTest Results قبل اعتماد التعديلات.",
+              days: [
+                {
+                  id: "multi-supervisor-1",
+                  title: "Coordinate Multi-Agent Shopify Workflow",
+                  url: "https://www.langchain.com/langgraph",
+                  note: "يستخدم LangGraph لتنسيق Research وAnalysis وExecution Agents، وتمرير Technical Requirements وAPI References وImplementation Tasks وTest Results بين المراحل.",
+                },
+                {
+                  id: "multi-supervisor-2",
+                  title: "Validate Shopify Documentation Compliance",
+                  url: "https://shopify.dev/docs/api/ai-toolkit",
+                  note: "يراجع تنفيذ Agents باستخدام Shopify AI Toolkit وDeveloper Documentation وAPI Schema Validation، ويتأكد من عدم الاعتماد على Liquid Features أوGraphQL Fields أوExtension APIs غير مدعومة.",
+                },
+                {
+                  id: "multi-supervisor-3",
+                  title: "Review Shopify Theme Implementation",
+                  url: "https://shopify.dev/docs/storefronts/themes/tools/theme-check",
+                  note: "يراجع Liquid Code وSections وTemplates وTheme Settings وTheme Check Results وResponsive Behavior، ويطلب إصلاح المخالفات قبل دمج التغييرات.",
+                },
+                {
+                  id: "multi-supervisor-4",
+                  title: "Review Shopify App Security",
+                  url: "https://shopify.dev/docs/apps/build/security",
+                  note: "يراجع OAuth وSession Management وAccess Scopes وWebhook Verification وCustomer Data Handling، ويتأكد من عدم كشف Secrets أوالسماح بوصول غير مصرح به.",
+                },
+                {
+                  id: "multi-supervisor-5",
+                  title: "Validate Shopify API Integrations",
+                  url: "https://shopify.dev/docs/api/admin-graphql",
+                  note: "يراجع GraphQL Requests وMutations وWebhook Events وAPI Responses وError Handling، ويتأكد من أن عمليات قراءة وتحديث بيانات المتاجر تنفذ وفقًا للصلاحيات المطلوبة.",
+                },
+                {
+                  id: "multi-supervisor-6",
+                  title: "Review Automated Test Results",
+                  url: "https://playwright.dev/",
+                  note: "يراجع Unit وIntegration وPlaywright Reports وScreenshots وLogs، ويتأكد من تغطية الوظائف الأساسية وعدم وجود Regression Failures غير معالجة.",
+                },
+                {
+                  id: "multi-supervisor-7",
+                  title: "Approve Shopify Release Readiness",
+                  url: "https://shopify.dev/docs/api/shopify-cli",
+                  note: "يجمع نتائج Theme Check وApp Build وAutomated Tests وSecurity Review وPerformance Analysis، ويجهز Release Checklist وتوصية للمطور المسؤول قبل تنفيذ النشر.",
+                },
+              ],
+            },
+          },
+        },
+      },
     },
 
     /* -------------------------------------------------------

@@ -458,427 +458,478 @@
      * الأدوات والمنصات المستخدمة في صناعة المحتوى
      * ----------------------------------------------------- */
 
-    tools: [
-      /* =====================================================
-       * 1. CONTENT PLANNING & ORGANIZATION
-       * تخطيط وتنظيم المحتوى
-       * =================================================== */
+    tools: {
+      beforeSoftware: [
+        {
+          id: "before-1",
+          title: "Manual Editorial Planning",
+          year: "قبل انتشار الحوسبة",
+          url: "",
+          note: "تخطيط موضوعات المقالات والحملات ومواعيد النشر يدويًا باستخدام دفاتر وسجلات ورقية، وتحديد مسؤوليات فريق المحتوى ومراحل الإنتاج.",
+        },
+        {
+          id: "before-2",
+          title: "Handwritten Copywriting",
+          year: "قبل انتشار الحوسبة",
+          url: "",
+          note: "كتابة العناوين والإعلانات والسيناريوهات والمسودات يدويًا، ثم مراجعتها وتعديلها قبل تجهيزها للطباعة أو النشر.",
+        },
+        {
+          id: "before-3",
+          title: "Storyboarding and Scriptwriting",
+          year: "القرن العشرين",
+          url: "",
+          note: "تجهيز سيناريو الفيديو وتقسيمه إلى مشاهد ولقطات، وتحديد الحوار وتسلسل الأحداث وزوايا التصوير قبل بدء الإنتاج.",
+        },
+        {
+          id: "before-4",
+          title: "Film Photography",
+          year: "القرن العشرين",
+          url: "",
+          note: "تصوير المنتجات والأشخاص والمشاهد باستخدام الكاميرات الفيلمية، ثم تحميض الصور واختيار اللقطات المناسبة للمحتوى الإعلاني والتحريري.",
+        },
+        {
+          id: "before-5",
+          title: "Manual Video Editing",
+          year: "منتصف القرن العشرين",
+          url: "",
+          note: "قص وترتيب لقطات الفيديو فعليًا على أشرطة أو أفلام، وإضافة الانتقالات والصوت للوصول إلى النسخة النهائية قبل ظهور برامج المونتاج الرقمية.",
+        },
+        {
+          id: "before-6",
+          title: "Printed Content Calendars",
+          year: "القرن العشرين",
+          url: "",
+          note: "إعداد جداول ورقية لتوزيع مواعيد المقالات والإعلانات والمواد التحريرية ومتابعة حالة كل قطعة محتوى قبل نشرها.",
+        },
+      ],
 
-      {
-        id: "tool-1",
-        title: "Notion",
-        url: "https://www.notion.com/",
-        note: "تنظيم الأفكار وإعداد Content Calendar وContent Briefs وإدارة مهام الإنتاج.",
-      },
-      {
-        id: "tool-2",
-        title: "Trello",
-        url: "https://trello.com/",
-        note: "إدارة مراحل إنتاج المحتوى من الفكرة حتى النشر.",
-      },
-      {
-        id: "tool-3",
-        title: "ClickUp",
-        url: "https://clickup.com/",
-        note: "إدارة مشروعات المحتوى وتوزيع المهام ومتابعة الإنتاج.",
-      },
-      {
-        id: "tool-4",
-        title: "Asana",
-        url: "https://asana.com/",
-        note: "تنظيم فريق المحتوى ومواعيد التسليم ومراحل تنفيذ المشروعات.",
-      },
-      {
-        id: "tool-5",
-        title: "Airtable",
-        url: "https://www.airtable.com/",
-        note: "إنشاء قواعد بيانات للأفكار والمحتوى والأصول الرقمية.",
-      },
-      {
-        id: "tool-6",
-        title: "Google Sheets",
-        url: "https://sheets.google.com/",
-        note: "إعداد جداول النشر ومتابعة الإنتاج وتحليل أداء المحتوى.",
-      },
-      {
-        id: "tool-7",
-        title: "Google Drive",
-        url: "https://drive.google.com/",
-        note: "تخزين وتنظيم ومشاركة ملفات المحتوى والتصميم والفيديو.",
-      },
+      beforeAI: [
+        {
+          id: "tool-1",
+          title: "Microsoft Word",
+          year: 1983,
+          url: "https://www.microsoft.com/microsoft-365/word",
+          note: "كتابة وتنسيق المقالات والمستندات والسيناريوهات والمحتوى الطويل، ومراجعة النصوص وإعداد الملفات قبل تسليمها أو نشرها.",
+        },
+        {
+          id: "tool-2",
+          title: "Adobe Illustrator",
+          year: 1987,
+          url: "https://www.adobe.com/products/illustrator.html",
+          note: "تصميم الشعارات والأيقونات والرسومات المتجهة والعناصر البصرية المستخدمة في المنشورات والحملات والمحتوى التسويقي.",
+        },
+        {
+          id: "tool-3",
+          title: "Adobe Photoshop",
+          year: 1990,
+          url: "https://www.adobe.com/products/photoshop.html",
+          note: "تحرير الصور وتصميم الإعلانات والصور المصغرة ومعالجة صور المنتجات وتجهيز العناصر البصرية للمحتوى.",
+        },
+        {
+          id: "tool-4",
+          title: "Adobe Premiere Pro",
+          year: 1991,
+          url: "https://www.adobe.com/products/premiere.html",
+          note: "مونتاج الفيديوهات وتحرير المشاهد وإضافة الصوت والنصوص والانتقالات وتجهيز النسخ النهائية للنشر.",
+        },
+        {
+          id: "tool-5",
+          title: "Adobe After Effects",
+          year: 1993,
+          url: "https://www.adobe.com/products/aftereffects.html",
+          note: "إنشاء Motion Graphics والأنيميشن والمؤثرات البصرية وتحريك العناصر المستخدمة في الفيديوهات والإعلانات.",
+        },
+        {
+          id: "tool-6",
+          title: "Final Cut Pro",
+          year: 1999,
+          url: "https://www.apple.com/final-cut-pro/",
+          note: "تحرير الفيديوهات الاحترافية على أجهزة Mac وتنظيم اللقطات والصوت وتنفيذ المونتاج للمحتوى الطويل والقصير.",
+        },
+        {
+          id: "tool-7",
+          title: "DaVinci Resolve",
+          year: 2004,
+          url: "https://www.blackmagicdesign.com/products/davinciresolve",
+          note: "تحرير الفيديو وتصحيح الألوان ومعالجة الصوت وإنتاج النسخ النهائية للمحتوى المرئي.",
+        },
+        {
+          id: "tool-8",
+          title: "Reddit",
+          year: 2005,
+          url: "https://www.reddit.com/",
+          note: "متابعة المجتمعات والمناقشات والأسئلة والمشكلات التي يتحدث عنها الجمهور لاكتشاف أفكار محتوى حقيقية.",
+        },
+        {
+          id: "tool-9",
+          title: "Google Docs",
+          year: 2006,
+          url: "https://docs.google.com/",
+          note: "كتابة المقالات والمنشورات والسيناريوهات والتعاون مع المحررين وأعضاء الفريق في مراجعة النصوص.",
+        },
+        {
+          id: "tool-10",
+          title: "Google Sheets",
+          year: 2006,
+          url: "https://sheets.google.com/",
+          note: "إعداد Content Calendars وجداول النشر ومتابعة حالة الإنتاج وتحليل أداء المحتوى وتنظيم بيانات الحملات.",
+        },
+        {
+          id: "tool-11",
+          title: "Google Trends",
+          year: 2006,
+          url: "https://trends.google.com/trends/",
+          note: "اكتشاف الموضوعات الرائجة ومقارنة الاهتمامات البحثية عبر الزمن والمناطق الجغرافية لاختيار موضوعات المحتوى.",
+        },
+        {
+          id: "tool-12",
+          title: "Hootsuite",
+          year: 2008,
+          url: "https://www.hootsuite.com/",
+          note: "إدارة الحسابات الاجتماعية وجدولة المنشورات ومتابعة التفاعل والرسائل من لوحة تحكم موحدة.",
+        },
+        {
+          id: "tool-13",
+          title: "Asana",
+          year: 2008,
+          url: "https://asana.com/",
+          note: "تنظيم فريق المحتوى ومواعيد التسليم وتوزيع المهام ومتابعة مراحل تنفيذ المشروعات والحملات.",
+        },
+        {
+          id: "tool-14",
+          title: "Grammarly",
+          year: 2009,
+          url: "https://www.grammarly.com/",
+          note: "مراجعة القواعد والإملاء والوضوح والأسلوب باللغة الإنجليزية، وتحسين جودة النصوص قبل النشر.",
+        },
+        {
+          id: "tool-15",
+          title: "Quora",
+          year: 2009,
+          url: "https://www.quora.com/",
+          note: "اكتشاف الأسئلة الشائعة والمشكلات التي يناقشها الجمهور، واستخدامها كمصدر لأفكار المقالات والمنشورات.",
+        },
+        {
+          id: "tool-16",
+          title: "Buffer",
+          year: 2010,
+          url: "https://buffer.com/",
+          note: "جدولة المنشورات وتنظيم المحتوى عبر المنصات الاجتماعية ومتابعة مواعيد النشر.",
+        },
+        {
+          id: "tool-17",
+          title: "Freepik",
+          year: 2010,
+          url: "https://www.freepik.com/",
+          note: "البحث عن الصور والقوالب والرسومات والعناصر البصرية التي تساعد في إنتاج المنشورات والتصميمات، مع مراجعة تراخيص الاستخدام.",
+        },
+        {
+          id: "tool-18",
+          title: "Google Fonts",
+          year: 2010,
+          url: "https://fonts.google.com/",
+          note: "اختيار الخطوط العربية والإنجليزية المناسبة للتصميمات والمنشورات والصور المصغرة.",
+        },
+        {
+          id: "tool-19",
+          title: "Pinterest",
+          year: 2010,
+          url: "https://www.pinterest.com/",
+          note: "اكتشاف الإلهام البصري وتجميع المراجع والأفكار وإنشاء Moodboards للمحتوى والتصميمات.",
+        },
+        {
+          id: "tool-20",
+          title: "Trello",
+          year: 2011,
+          url: "https://trello.com/",
+          note: "إدارة مراحل إنتاج المحتوى من الفكرة والكتابة والتصميم والمراجعة حتى النشر، باستخدام Boards وCards.",
+        },
+        {
+          id: "tool-21",
+          title: "Snapseed",
+          year: 2011,
+          url: "https://support.google.com/snapseed/",
+          note: "تحرير الصور على الهاتف وضبط الإضاءة والألوان والتفاصيل وتجهيز الصور للنشر على المنصات الاجتماعية.",
+        },
+        {
+          id: "tool-22",
+          title: "Airtable",
+          year: 2012,
+          url: "https://www.airtable.com/",
+          note: "إنشاء قواعد بيانات للأفكار والمحتوى والأصول الرقمية وتنظيم جداول الإنتاج والنشر باستخدام Views وRelations.",
+        },
+        {
+          id: "tool-23",
+          title: "Google Drive",
+          year: 2012,
+          url: "https://drive.google.com/",
+          note: "تخزين وتنظيم ومشاركة ملفات المحتوى والتصميم والفيديو والمستندات بين أعضاء فريق الإنتاج.",
+        },
+        {
+          id: "tool-24",
+          title: "Pinterest Business",
+          year: 2012,
+          url: "https://business.pinterest.com/",
+          note: "إدارة حسابات Pinterest ونشر المحتوى البصري ومتابعة مؤشرات الأداء واكتشاف اهتمامات الجمهور.",
+        },
+        {
+          id: "tool-25",
+          title: "Canva",
+          year: 2013,
+          url: "https://www.canva.com/",
+          note: "تصميم منشورات السوشيال ميديا والقصص والإعلانات والصور المصغرة والعروض التقديمية باستخدام القوالب والعناصر الجاهزة.",
+        },
+        {
+          id: "tool-26",
+          title: "Unsplash",
+          year: 2013,
+          url: "https://unsplash.com/",
+          note: "الحصول على صور فوتوغرافية عالية الجودة لاستخدامها في المراجع البصرية والمقالات والتصميمات وفق شروط الترخيص.",
+        },
+        {
+          id: "tool-27",
+          title: "Photopea",
+          year: 2013,
+          url: "https://www.photopea.com/",
+          note: "تحرير الصور والتصميمات من خلال المتصفح، وفتح ملفات PSD والعمل على الطبقات والأقنعة دون تثبيت برنامج تصميم.",
+        },
+        {
+          id: "tool-28",
+          title: "Hemingway Editor",
+          year: 2013,
+          url: "https://hemingwayapp.com/",
+          note: "تحسين وضوح النصوص الإنجليزية واكتشاف الجمل المعقدة والعبارات التي يصعب قراءتها.",
+        },
+        {
+          id: "tool-29",
+          title: "Pexels",
+          year: 2014,
+          url: "https://www.pexels.com/",
+          note: "الحصول على صور وفيديوهات للمشروعات الإبداعية والمنشورات والمحتوى المرئي وفق شروط المنصة.",
+        },
+        {
+          id: "tool-30",
+          title: "Coolors",
+          year: 2014,
+          url: "https://coolors.co/",
+          note: "إنشاء لوحات ألوان متناسقة واختيار تركيبات لونية مناسبة للمنشورات والهوية البصرية.",
+        },
+        {
+          id: "tool-31",
+          title: "AnswerThePublic",
+          year: 2014,
+          url: "https://answerthepublic.com/",
+          note: "اكتشاف الأسئلة والعبارات التي يبحث عنها الجمهور حول موضوع معين، وتحويلها إلى أفكار للمقالات والفيديوهات والمنشورات.",
+        },
+        {
+          id: "tool-32",
+          title: "Later",
+          year: 2014,
+          url: "https://later.com/",
+          note: "تخطيط وجدولة محتوى Instagram وTikTok والمنصات الأخرى، وتنظيم شكل المنشورات ومواعيد النشر.",
+        },
+        {
+          id: "tool-33",
+          title: "Metricool",
+          year: 2015,
+          url: "https://metricool.com/",
+          note: "جدولة المنشورات وتحليل الحسابات الاجتماعية ومقارنة أداء المحتوى ومتابعة مؤشرات التفاعل.",
+        },
+        {
+          id: "tool-34",
+          title: "Figma",
+          year: 2016,
+          url: "https://www.figma.com/",
+          note: "تصميم العناصر البصرية والتعاون مع فرق التصميم وتجهيز أفكار المنشورات والواجهات والمحتوى الرقمي.",
+        },
+        {
+          id: "tool-35",
+          title: "Adobe Express",
+          year: 2016,
+          url: "https://www.adobe.com/express/",
+          note: "إنشاء التصميمات والمنشورات والفيديوهات باستخدام القوالب وأدوات التصميم السريعة.",
+        },
+        {
+          id: "tool-36",
+          title: "Notion",
+          year: 2016,
+          url: "https://www.notion.com/",
+          note: "تنظيم الأفكار وإعداد Content Calendar وContent Briefs وإدارة مهام الإنتاج وتوثيق خطط المحتوى.",
+        },
+        {
+          id: "tool-37",
+          title: "DeepL",
+          year: 2017,
+          url: "https://www.deepl.com/",
+          note: "ترجمة النصوص وإعداد نسخ متعددة اللغات للمقالات والمنشورات والمحتوى التسويقي، مع مراجعة الصياغة والسياق قبل النشر.",
+        },
+        {
+          id: "tool-38",
+          title: "ClickUp",
+          year: 2017,
+          url: "https://clickup.com/",
+          note: "إدارة مشروعات المحتوى وتوزيع المهام ومتابعة الإنتاج والمواعيد النهائية والتعاون بين أعضاء الفريق.",
+        },
+        {
+          id: "tool-39",
+          title: "LanguageTool",
+          year: 2003,
+          url: "https://languagetool.org/",
+          note: "اكتشاف الأخطاء الإملائية واللغوية والنحوية في النصوص، ومراجعة الكتابة بلغات متعددة.",
+        },
+        {
+          id: "tool-40",
+          title: "Meta Business Suite",
+          year: 2020,
+          url: "https://business.facebook.com/",
+          note: "إدارة Facebook وInstagram وجدولة المنشورات ومتابعة الرسائل والتعليقات وتحليل أداء المحتوى.",
+        },
+        {
+          id: "tool-41",
+          title: "CapCut",
+          year: 2020,
+          url: "https://www.capcut.com/",
+          note: "مونتاج الفيديوهات القصيرة وإضافة الترجمة والمؤثرات والانتقالات والموسيقى وتجهيز Reels وTikTok وShorts.",
+        },
+        {
+          id: "tool-42",
+          title: "Blackmagic Camera",
+          year: 2023,
+          url: "https://www.blackmagicdesign.com/products/blackmagiccamera",
+          note: "التحكم في إعدادات تصوير الفيديو على الأجهزة المدعومة، مثل معدل الإطارات والتعريض والتركيز، للحصول على لقطات أكثر تحكمًا.",
+        },
+        {
+          id: "tool-43",
+          title: "TikTok Studio",
+          year: 2023,
+          url: "https://www.tiktok.com/tiktokstudio/",
+          note: "إدارة محتوى TikTok ومراجعة أداء الفيديوهات والجمهور وتحليل مؤشرات الحساب.",
+        },
+        {
+          id: "tool-44",
+          title: "YouTube Studio",
+          year: 2008,
+          url: "https://studio.youtube.com/",
+          note: "إدارة قناة YouTube ورفع الفيديوهات وجدولة النشر ومتابعة المشاهدات والاحتفاظ بالجمهور وأداء المحتوى.",
+        },
+        {
+          id: "tool-45",
+          title: "BuzzSumo",
+          year: 2014,
+          url: "https://buzzsumo.com/",
+          note: "تحليل المحتوى الأكثر مشاركة واكتشاف الموضوعات الرائجة ومقارنة أداء المحتوى والمنافسين.",
+        },
+        {
+          id: "tool-46",
+          title: "Exploding Topics",
+          year: 2019,
+          url: "https://explodingtopics.com/",
+          note: "اكتشاف الموضوعات والاتجاهات الصاعدة قبل انتشارها على نطاق واسع، واستخدامها في تخطيط أفكار المحتوى.",
+        },
+        {
+          id: "tool-47",
+          title: "Social Blade",
+          year: 2008,
+          url: "https://socialblade.com/",
+          note: "متابعة وتحليل إحصائيات الحسابات والقنوات على YouTube ومنصات اجتماعية أخرى، ومقارنة نمو الجمهور.",
+        },
+        {
+          id: "tool-48",
+          title: "NoxInfluencer",
+          year: 2016,
+          url: "https://www.noxinfluencer.com/",
+          note: "تحليل أداء صناع المحتوى والمؤثرين ومراجعة بيانات القنوات ومقارنة مؤشرات النمو والتفاعل.",
+        },
+      ],
 
-      /* =====================================================
-       * 2. WRITING & COPYWRITING
-       * الكتابة وصناعة النصوص
-       * =================================================== */
-
-      {
-        id: "tool-8",
-        title: "Google Docs",
-        url: "https://docs.google.com/",
-        note: "كتابة المقالات والمنشورات والسيناريوهات والتعاون في مراجعتها.",
-      },
-      {
-        id: "tool-9",
-        title: "Microsoft Word",
-        url: "https://www.microsoft.com/microsoft-365/word",
-        note: "كتابة وتنسيق المستندات والسيناريوهات والمحتوى الطويل.",
-      },
-      {
-        id: "tool-10",
-        title: "Grammarly",
-        url: "https://www.grammarly.com/",
-        note: "مراجعة القواعد والإملاء والوضوح والأسلوب باللغة الإنجليزية.",
-      },
-      {
-        id: "tool-11",
-        title: "LanguageTool",
-        url: "https://languagetool.org/",
-        note: "اكتشاف الأخطاء الإملائية واللغوية في النصوص.",
-      },
-      {
-        id: "tool-12",
-        title: "Hemingway Editor",
-        url: "https://hemingwayapp.com/",
-        note: "تحسين وضوح النصوص وتقليل الجمل المعقدة باللغة الإنجليزية.",
-      },
-      {
-        id: "tool-13",
-        title: "QuillBot",
-        url: "https://quillbot.com/",
-        note: "إعادة صياغة النصوص وتلخيصها وتحسين أسلوب الكتابة.",
-      },
-      {
-        id: "tool-14",
-        title: "DeepL",
-        url: "https://www.deepl.com/",
-        note: "ترجمة النصوص وإعداد نسخ متعددة اللغات.",
-      },
-
-      /* =====================================================
-       * 3. GRAPHIC DESIGN
-       * التصميم الجرافيكي
-       * =================================================== */
-
-      {
-        id: "tool-15",
-        title: "Canva",
-        url: "https://www.canva.com/",
-        note: "تصميم منشورات السوشيال ميديا والقصص والإعلانات والصور المصغرة.",
-      },
-      {
-        id: "tool-16",
-        title: "Adobe Photoshop",
-        url: "https://www.adobe.com/products/photoshop.html",
-        note: "تحرير الصور وتصميم الإعلانات ومعالجة صور المنتجات.",
-      },
-      {
-        id: "tool-17",
-        title: "Adobe Illustrator",
-        url: "https://www.adobe.com/products/illustrator.html",
-        note: "تصميم الشعارات والأيقونات والرسومات المتجهة.",
-      },
-      {
-        id: "tool-18",
-        title: "Adobe Express",
-        url: "https://www.adobe.com/express/",
-        note: "إنشاء التصميمات والمنشورات والفيديوهات باستخدام القوالب.",
-      },
-      {
-        id: "tool-19",
-        title: "Figma",
-        url: "https://www.figma.com/",
-        note: "تصميم العناصر البصرية والتعاون مع فرق التصميم.",
-      },
-      {
-        id: "tool-20",
-        title: "Photopea",
-        url: "https://www.photopea.com/",
-        note: "تحرير الصور والتصميمات من خلال المتصفح.",
-      },
-      {
-        id: "tool-21",
-        title: "Freepik",
-        url: "https://www.freepik.com/",
-        note: "البحث عن الصور والقوالب والرسومات والعناصر البصرية.",
-      },
-      {
-        id: "tool-22",
-        title: "Unsplash",
-        url: "https://unsplash.com/",
-        note: "الحصول على صور فوتوغرافية عالية الجودة.",
-      },
-      {
-        id: "tool-23",
-        title: "Pexels",
-        url: "https://www.pexels.com/",
-        note: "الحصول على صور وفيديوهات للمشروعات الإبداعية.",
-      },
-      {
-        id: "tool-24",
-        title: "Coolors",
-        url: "https://coolors.co/",
-        note: "إنشاء لوحات ألوان متناسقة للهوية البصرية.",
-      },
-      {
-        id: "tool-25",
-        title: "Google Fonts",
-        url: "https://fonts.google.com/",
-        note: "اختيار الخطوط العربية والإنجليزية المناسبة للتصميم.",
-      },
-
-      /* =====================================================
-       * 4. VIDEO EDITING
-       * المونتاج وتحرير الفيديو
-       * =================================================== */
-
-      {
-        id: "tool-26",
-        title: "CapCut",
-        url: "https://www.capcut.com/",
-        note: "مونتاج الفيديوهات القصيرة وإضافة الترجمة والمؤثرات والانتقالات.",
-      },
-      {
-        id: "tool-27",
-        title: "Adobe Premiere Pro",
-        url: "https://www.adobe.com/products/premiere.html",
-        note: "مونتاج الفيديوهات الاحترافية وإضافة الصوت والنصوص والمؤثرات.",
-      },
-      {
-        id: "tool-28",
-        title: "DaVinci Resolve",
-        url: "https://www.blackmagicdesign.com/products/davinciresolve",
-        note: "تحرير الفيديو وتصحيح الألوان ومعالجة الصوت.",
-      },
-      {
-        id: "tool-29",
-        title: "Adobe After Effects",
-        url: "https://www.adobe.com/products/aftereffects.html",
-        note: "إنشاء Motion Graphics والأنيميشن والمؤثرات البصرية.",
-      },
-      {
-        id: "tool-30",
-        title: "Final Cut Pro",
-        url: "https://www.apple.com/final-cut-pro/",
-        note: "تحرير الفيديوهات الاحترافية على أجهزة Mac.",
-      },
-      {
-        id: "tool-31",
-        title: "Descript",
-        url: "https://www.descript.com/",
-        note: "تحرير الفيديو والصوت اعتماداً على النصوص والتفريغ الصوتي.",
-      },
-      {
-        id: "tool-32",
-        title: "VEED",
-        url: "https://www.veed.io/",
-        note: "تحرير الفيديو عبر الإنترنت وإضافة الترجمة والنصوص.",
-      },
-
-      /* =====================================================
-       * 5. PHOTOGRAPHY
-       * التصوير ومعالجة الصور
-       * =================================================== */
-
-      {
-        id: "tool-33",
-        title: "Adobe Lightroom",
-        url: "https://www.adobe.com/products/photoshop-lightroom.html",
-        note: "تحرير الصور وضبط الإضاءة والألوان وإنشاء Presets.",
-      },
-      {
-        id: "tool-34",
-        title: "Snapseed",
-        url: "https://support.google.com/snapseed/",
-        note: "تحرير الصور على الهاتف وضبط الألوان والتفاصيل.",
-      },
-      {
-        id: "tool-35",
-        title: "Blackmagic Camera",
-        url: "https://www.blackmagicdesign.com/products/blackmagiccamera",
-        note: "التحكم في إعدادات تصوير الفيديو على الأجهزة المدعومة.",
-      },
-      {
-        id: "tool-36",
-        title: "Remove.bg",
-        url: "https://www.remove.bg/",
-        note: "إزالة خلفيات الصور وتجهيز صور المنتجات.",
-      },
-
-      /* =====================================================
-       * 6. AI CONTENT CREATION
-       * الذكاء الاصطناعي وصناعة المحتوى
-       * =================================================== */
-
-      {
-        id: "tool-37",
-        title: "ChatGPT",
-        url: "https://chatgpt.com/",
-        note: "توليد الأفكار وكتابة المسودات والسيناريوهات والعناوين وخطط المحتوى.",
-      },
-      {
-        id: "tool-38",
-        title: "Google Gemini",
-        url: "https://gemini.google.com/",
-        note: "البحث وتطوير الأفكار وتحليل المحتوى والمساعدة في الكتابة.",
-      },
-      {
-        id: "tool-39",
-        title: "Claude",
-        url: "https://claude.ai/",
-        note: "كتابة وتحليل النصوص الطويلة وتطوير الأفكار الإبداعية.",
-      },
-      {
-        id: "tool-40",
-        title: "Adobe Firefly",
-        url: "https://firefly.adobe.com/",
-        note: "توليد وتعديل الصور والعناصر البصرية بالذكاء الاصطناعي.",
-      },
-      {
-        id: "tool-41",
-        title: "Runway",
-        url: "https://runwayml.com/",
-        note: "إنشاء وتعديل الفيديو والمشاهد باستخدام الذكاء الاصطناعي.",
-      },
-      {
-        id: "tool-42",
-        title: "ElevenLabs",
-        url: "https://elevenlabs.io/",
-        note: "إنشاء التعليق الصوتي وتحويل النصوص إلى كلام.",
-      },
-      {
-        id: "tool-43",
-        title: "HeyGen",
-        url: "https://www.heygen.com/",
-        note: "إنشاء فيديوهات باستخدام شخصيات افتراضية.",
-      },
-      {
-        id: "tool-44",
-        title: "Synthesia",
-        url: "https://www.synthesia.io/",
-        note: "إنشاء فيديوهات تعليمية وتوضيحية باستخدام مقدمي محتوى افتراضيين.",
-      },
-      {
-        id: "tool-45",
-        title: "OpusClip",
-        url: "https://www.opus.pro/",
-        note: "تحويل الفيديوهات الطويلة إلى مقاطع قصيرة.",
-      },
-      {
-        id: "tool-46",
-        title: "Suno",
-        url: "https://suno.com/",
-        note: "إنشاء موسيقى ومقاطع صوتية باستخدام الذكاء الاصطناعي.",
-      },
-
-      /* =====================================================
-       * 7. SOCIAL MEDIA MANAGEMENT
-       * إدارة منصات التواصل الاجتماعي
-       * =================================================== */
-
-      {
-        id: "tool-47",
-        title: "Meta Business Suite",
-        url: "https://business.facebook.com/",
-        note: "إدارة Facebook وInstagram وجدولة المنشورات ومتابعة الرسائل والأداء.",
-      },
-      {
-        id: "tool-48",
-        title: "Buffer",
-        url: "https://buffer.com/",
-        note: "جدولة المنشورات وإدارة المحتوى عبر المنصات الاجتماعية.",
-      },
-      {
-        id: "tool-49",
-        title: "Hootsuite",
-        url: "https://www.hootsuite.com/",
-        note: "إدارة الحسابات الاجتماعية وجدولة المحتوى ومتابعة التفاعل.",
-      },
-      {
-        id: "tool-50",
-        title: "Later",
-        url: "https://later.com/",
-        note: "تخطيط وجدولة محتوى Instagram وTikTok والمنصات الأخرى.",
-      },
-      {
-        id: "tool-51",
-        title: "Metricool",
-        url: "https://metricool.com/",
-        note: "جدولة المنشورات وتحليل الحسابات ومقارنة أداء المحتوى.",
-      },
-      {
-        id: "tool-52",
-        title: "TikTok Studio",
-        url: "https://www.tiktok.com/tiktokstudio/",
-        note: "إدارة محتوى TikTok وتحليل أداء الفيديوهات والجمهور.",
-      },
-      {
-        id: "tool-53",
-        title: "YouTube Studio",
-        url: "https://studio.youtube.com/",
-        note: "إدارة قناة YouTube ورفع الفيديوهات وجدولة النشر وتحليل المشاهدات.",
-      },
-      {
-        id: "tool-54",
-        title: "Pinterest Business",
-        url: "https://business.pinterest.com/",
-        note: "إدارة حسابات Pinterest ونشر المحتوى البصري وتحليل الأداء.",
-      },
-
-      /* =====================================================
-       * 8. CONTENT RESEARCH & TREND DISCOVERY
-       * البحث واكتشاف الأفكار والترندات
-       * =================================================== */
-
-      {
-        id: "tool-55",
-        title: "Google Trends",
-        url: "https://trends.google.com/trends/",
-        note: "اكتشاف الموضوعات الرائجة ومقارنة الاهتمامات البحثية.",
-      },
-      {
-        id: "tool-56",
-        title: "AnswerThePublic",
-        url: "https://answerthepublic.com/",
-        note: "توليد أفكار المحتوى بناءً على أسئلة الجمهور ومشكلاته.",
-      },
-      {
-        id: "tool-57",
-        title: "BuzzSumo",
-        url: "https://buzzsumo.com/",
-        note: "تحليل المحتوى الرائج والمنافسين واكتشاف الأفكار الجديدة.",
-      },
-      {
-        id: "tool-58",
-        title: "Exploding Topics",
-        url: "https://explodingtopics.com/",
-        note: "اكتشاف الترندات والمواضيع الصاعدة في مختلف المجالات.",
-      },
-      {
-        id: "tool-59",
-        title: "Reddit",
-        url: "https://www.reddit.com/",
-        note: "متابعة المجتمعات والمواضيع الرائجة ومناقشة الأفكار.",
-      },
-      {
-        id: "tool-60",
-        title: "Quora",
-        url: "https://www.quora.com/",
-        note: "اكتشاف الأسئلة الشائعة ومناقشة المواضيع مع الجمهور.",
-      },
-      {
-        id: "tool-61",
-        title: "Social Blade",
-        url: "https://socialblade.com/",
-        note: "تحليل أداء الحسابات على YouTube وInstagram وTikTok.",
-      },
-      {
-        id: "tool-62",
-        title: "Noxinfluencer",
-        url: "https://www.noxinfluencer.com/",
-        note: "تحليل أداء صناع المحتوى واكتشاف الترندات على المنصات الاجتماعية.",
-      },
-    ],
+      ai: [
+        {
+          id: "ai-1",
+          title: "Descript",
+          year: 2017,
+          url: "https://www.descript.com/",
+          note: "تحرير الفيديو والصوت اعتمادًا على النص والتفريغ الصوتي، وحذف أجزاء من التسجيل عن طريق تعديل Transcript واستخدام أدوات AI للصوت والفيديو.",
+        },
+        {
+          id: "ai-2",
+          title: "Synthesia",
+          year: 2017,
+          url: "https://www.synthesia.io/",
+          note: "إنشاء فيديوهات تعليمية وتوضيحية باستخدام شخصيات افتراضية وأصوات مولدة بالذكاء الاصطناعي دون الحاجة إلى تصوير مقدم محتوى في كل مرة.",
+        },
+        {
+          id: "ai-3",
+          title: "Remove.bg",
+          year: 2018,
+          url: "https://www.remove.bg/",
+          note: "إزالة خلفيات الصور تلقائيًا باستخدام AI وتجهيز صور الأشخاص والمنتجات لاستخدامها في التصميمات والإعلانات.",
+        },
+        {
+          id: "ai-4",
+          title: "ChatGPT",
+          year: 2022,
+          url: "https://chatgpt.com/",
+          note: "توليد الأفكار وكتابة المسودات والسيناريوهات والعناوين وخطط المحتوى، وتحليل الجمهور وتطوير زوايا مختلفة للموضوع الواحد.",
+        },
+        {
+          id: "ai-5",
+          title: "ElevenLabs",
+          year: 2022,
+          url: "https://elevenlabs.io/",
+          note: "إنشاء التعليق الصوتي وتحويل النصوص إلى كلام بأصوات متعددة، واستخدام أدوات الصوت والدبلجة في إنتاج الفيديوهات.",
+        },
+        {
+          id: "ai-6",
+          title: "HeyGen",
+          year: 2022,
+          url: "https://www.heygen.com/",
+          note: "إنشاء فيديوهات باستخدام شخصيات افتراضية وتحويل النصوص إلى عروض مرئية، مع دعم ترجمة ودبلجة الفيديوهات.",
+        },
+        {
+          id: "ai-7",
+          title: "OpusClip",
+          year: 2022,
+          url: "https://www.opus.pro/",
+          note: "تحليل الفيديوهات الطويلة واقتراح وتحويل المقاطع المناسبة إلى فيديوهات قصيرة، مع إنشاء Captions وتجهيز نسخ للنشر على المنصات.",
+        },
+        {
+          id: "ai-8",
+          title: "Google Gemini",
+          year: 2023,
+          url: "https://gemini.google.com/",
+          note: "البحث وتطوير الأفكار وتحليل المحتوى والمساعدة في الكتابة وتلخيص المعلومات والتعامل مع الصور والملفات.",
+        },
+        {
+          id: "ai-9",
+          title: "Claude",
+          year: 2023,
+          url: "https://claude.ai/",
+          note: "كتابة وتحليل النصوص الطويلة وتطوير الأفكار الإبداعية ومراجعة السيناريوهات وContent Briefs والحفاظ على سياق المشروعات.",
+        },
+        {
+          id: "ai-10",
+          title: "Adobe Firefly",
+          year: 2023,
+          url: "https://firefly.adobe.com/",
+          note: "توليد وتعديل الصور والعناصر البصرية باستخدام AI، وتوسيع الصور وإزالة العناصر وإنشاء خلفيات ومفاهيم بصرية للمحتوى.",
+        },
+        {
+          id: "ai-11",
+          title: "Runway",
+          year: 2023,
+          url: "https://runwayml.com/",
+          note: "إنشاء وتعديل الفيديو والمشاهد باستخدام الذكاء الاصطناعي، وتحويل الصور والنصوص إلى لقطات مرئية وتجربة أفكار الفيديو قبل الإنتاج النهائي.",
+        },
+        {
+          id: "ai-12",
+          title: "Suno",
+          year: 2023,
+          url: "https://suno.com/",
+          note: "إنشاء موسيقى وأغانٍ ومقاطع صوتية باستخدام الذكاء الاصطناعي، وتجهيز أفكار موسيقية للمحتوى والفيديوهات مع مراعاة حقوق الاستخدام.",
+        },
+      ],
+    },
     /* -------------------------------------------------------
      * PRACTICE
      * التطبيق العملي والمشروعات
@@ -1618,6 +1669,462 @@
           note: "عرض نتائج المحتوى أمام الإدارة وتوضيح الإنجازات والتحديات والعائد التجاري والتوصيات الاستراتيجية.",
         },
       ],
+      /* =====================================================
+       * AI-ASSISTED CONTENT CREATION
+       * =================================================== */
+
+      aiAssisted: {
+        research: {
+          title: "AI-Assisted Content Research",
+          description:
+            "استخدام الذكاء الاصطناعي في اكتشاف الموضوعات وتحليل الجمهور والمنافسين وتجميع المعلومات قبل صناعة المحتوى، مع التحقق من المصادر والحقائق.",
+          days: [
+            {
+              id: "ai-research-1",
+              title: "يوم اكتشاف أفكار المحتوى",
+              url: "https://chatgpt.com/",
+              note: "استخدام ChatGPT لتوليد أفكار محتوى بناءً على مجال الشركة والجمهور المستهدف وأهداف التسويق، ثم تقييم الأفكار واختيار المناسب منها.",
+            },
+            {
+              id: "ai-research-2",
+              title: "يوم تحليل اتجاهات الجمهور",
+              url: "https://trends.google.com/trends/",
+              note: "استخدام Google Trends لاكتشاف الموضوعات التي يزداد الاهتمام بها، والاستعانة بأدوات AI لتجميع الاتجاهات وتحويلها إلى فرص محتوى قابلة للتنفيذ.",
+            },
+            {
+              id: "ai-research-3",
+              title: "يوم تحليل محتوى المنافسين",
+              url: "https://www.perplexity.ai/",
+              note: "استخدام Perplexity للبحث عن المنافسين ومراجعة المحتوى المنشور لديهم وتجميع المعلومات والمصادر التي تساعد في اكتشاف Content Gaps.",
+            },
+            {
+              id: "ai-research-4",
+              title: "يوم بناء Audience Personas",
+              url: "https://chatgpt.com/",
+              note: "تحليل بيانات الجمهور وأسئلته واحتياجاته لتحضير نماذج Audience Personas تشمل الاهتمامات والمشكلات والاعتراضات ودوافع الشراء، دون اختراع بيانات غير متاحة.",
+            },
+            {
+              id: "ai-research-5",
+              title: "يوم البحث عن مصادر موثوقة",
+              url: "https://www.perplexity.ai/",
+              note: "استخدام AI للوصول إلى الدراسات والتقارير والمقالات ذات الصلة بالموضوع، ثم فتح المصادر الأصلية والتحقق من المعلومات قبل استخدامها في المحتوى.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "AI-Assisted Content Analysis",
+          description:
+            "استخدام AI لتحليل جودة المحتوى ونتائج المنشورات وسلوك الجمهور، واستخراج توصيات تساعد في تحسين المحتوى القادم.",
+          days: [
+            {
+              id: "ai-analysis-1",
+              title: "يوم تحليل أداء المنشورات",
+              url: "https://chatgpt.com/",
+              note: "تصدير بيانات Reach وEngagement وViews وCTR وإدخالها إلى AI لاكتشاف المنشورات الأعلى أداءً والأنماط المشتركة بينها.",
+            },
+            {
+              id: "ai-analysis-2",
+              title: "يوم تحليل تعليقات الجمهور",
+              url: "https://www.notion.com/",
+              note: "تجميع التعليقات والرسائل وتصنيفها باستخدام AI إلى أسئلة وشكاوى واعتراضات واهتمامات واقتراحات، لاستخراج موضوعات محتوى جديدة.",
+            },
+            {
+              id: "ai-analysis-3",
+              title: "يوم تقييم جودة المحتوى",
+              url: "https://chatgpt.com/",
+              note: "مراجعة النصوص من حيث الوضوح وملاءمة الجمهور وقوة الـ Hook والـ CTA واتساق Brand Voice، ثم مقارنة الملاحظات بمعايير المحتوى المعتمدة.",
+            },
+            {
+              id: "ai-analysis-4",
+              title: "يوم تحليل نتائج Content Experiments",
+              url: "https://analytics.google.com/",
+              note: "مقارنة أداء نسخ مختلفة من العناوين والـ Hooks والـ Captions باستخدام بيانات الاختبارات الفعلية، والاستعانة بـ AI لتفسير النتائج دون اعتبار الارتباط دليلًا على السببية.",
+            },
+            {
+              id: "ai-analysis-5",
+              title: "يوم اكتشاف Content Gaps",
+              url: "https://www.semrush.com/",
+              note: "تحليل الموضوعات التي يغطيها المنافسون والموضوعات التي لم يتم تناولها بشكل كافٍ، واستخدام AI لترتيب فرص المحتوى حسب أهميتها للجمهور وأهداف الشركة.",
+            },
+          ],
+        },
+
+        production: {
+          title: "AI-Assisted Content Production",
+          description:
+            "استخدام أدوات الذكاء الاصطناعي في إنتاج النصوص والصور والفيديوهات والصوت والمسودات الإبداعية، مع مراجعة وتحرير النتائج قبل النشر.",
+          days: [
+            {
+              id: "ai-production-1",
+              title: "يوم كتابة المسودات التسويقية",
+              url: "https://chatgpt.com/",
+              note: "إنتاج مسودات Captions وHeadlines وHooks وCTAs ونسخ إعلانية متعددة، ثم تحريرها لتناسب الجمهور ونبرة العلامة التجارية.",
+            },
+            {
+              id: "ai-production-2",
+              title: "يوم صناعة الصور الإبداعية",
+              url: "https://www.adobe.com/products/firefly.html",
+              note: "استخدام Adobe Firefly لتوليد صور وخلفيات وعناصر بصرية تساعد في إعداد أفكار المنشورات والحملات، مع مراجعة دقة الصور وحقوق الاستخدام.",
+            },
+            {
+              id: "ai-production-3",
+              title: "يوم إنتاج الفيديوهات القصيرة",
+              url: "https://runwayml.com/",
+              note: "استخدام Runway لتوليد أو تعديل مقاطع فيديو وتجهيز لقطات أولية لـ Reels وShorts، ثم مراجعة المشاهد والمونتاج والرسالة النهائية.",
+            },
+            {
+              id: "ai-production-4",
+              title: "يوم تحويل الأفكار إلى فيديو",
+              url: "https://www.capcut.com/",
+              note: "استخدام أدوات AI داخل CapCut للمساعدة في إنشاء Captions تلقائية وإزالة الصمت وتحسين الصوت وتجهيز الفيديوهات القصيرة للنشر.",
+            },
+            {
+              id: "ai-production-5",
+              title: "يوم إنتاج المحتوى الصوتي",
+              url: "https://elevenlabs.io/",
+              note: "استخدام ElevenLabs لإنشاء Voiceovers أو تحويل النصوص إلى صوت لأغراض الفيديوهات التعليمية والإعلانية، مع مراجعة النطق واللهجة وحقوق الصوت.",
+            },
+            {
+              id: "ai-production-6",
+              title: "يوم إعادة استخدام المحتوى",
+              url: "https://www.opus.pro/",
+              note: "تحويل الفيديوهات الطويلة إلى مقاطع قصيرة قابلة للنشر، واستخراج اللحظات المهمة وإعداد نسخ متعددة تناسب منصات التواصل المختلفة.",
+            },
+            {
+              id: "ai-production-7",
+              title: "يوم تجهيز عروض المحتوى",
+              url: "https://gamma.app/",
+              note: "استخدام Gamma لتحويل الأفكار ونتائج البحث إلى عروض تقديمية وContent Proposals منظمة لعرضها على فريق التسويق أو العميل.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "AI Content Workflow Automation",
+          description:
+            "ربط أدوات البحث والكتابة والإنتاج والنشر والتقارير في Workflows تقلل المهام المتكررة، مع وجود نقاط مراجعة بشرية للمحتوى قبل اعتماده.",
+          days: [
+            {
+              id: "ai-automation-1",
+              title: "يوم أتمتة تجميع أفكار المحتوى",
+              url: "https://n8n.io/",
+              note: "إنشاء Workflow يجمع الموضوعات من مصادر محددة ويستخدم AI لتصنيفها حسب Content Pillar والأولوية، ثم يضيف الأفكار إلى Content Idea Bank.",
+            },
+            {
+              id: "ai-automation-2",
+              title: "يوم أتمتة إعداد Content Calendar",
+              url: "https://www.make.com/",
+              note: "ربط جدول المحتوى بمصادر الأفكار واستخدام AI لاقتراح نوع المحتوى والمنصة وتاريخ النشر، ثم إرسال الخطة للمراجعة والاعتماد.",
+            },
+            {
+              id: "ai-automation-3",
+              title: "يوم أتمتة مراجعة المسودات",
+              url: "https://n8n.io/",
+              note: "إنشاء Workflow يرسل المسودات إلى AI لمراجعة الأخطاء اللغوية والالتزام بـ Brand Voice ووجود CTA، ثم يعيد الملاحظات إلى المسؤول عن المحتوى.",
+            },
+            {
+              id: "ai-automation-4",
+              title: "يوم أتمتة تنظيم ملفات المحتوى",
+              url: "https://www.make.com/",
+              note: "تنظيم الصور والفيديوهات والنصوص تلقائيًا داخل مجلدات المشروع بناءً على اسم الحملة والمنصة وتاريخ الإنتاج، مع إضافة بيانات وصفية لتسهيل البحث.",
+            },
+            {
+              id: "ai-automation-5",
+              title: "يوم أتمتة تقارير الأداء",
+              url: "https://n8n.io/",
+              note: "جمع بيانات الأداء من المصادر المتاحة وإرسالها إلى Google Sheets أو Looker Studio، ثم استخدام AI لتلخيص النتائج واستخراج الملاحظات والتوصيات.",
+            },
+            {
+              id: "ai-automation-6",
+              title: "يوم أتمتة إعادة توزيع المحتوى",
+              url: "https://buffer.com/",
+              note: "تجهيز نسخ مختلفة من المحتوى للمنصات المختلفة وجدولتها بعد اعتمادها، مع الحفاظ على اختلاف أسلوب الكتابة ومتطلبات كل منصة.",
+            },
+          ],
+        },
+
+        appBuilder: {
+          title: "AI Content Apps & Tools Building",
+          description:
+            "استخدام أدوات AI لبناء تطبيقات داخلية تساعد فريق المحتوى في تنظيم الأفكار وإدارة الإنتاج ومراجعة النصوص وتحليل النتائج دون الحاجة إلى تطوير كل أداة من الصفر.",
+          days: [
+            {
+              id: "ai-app-1",
+              title: "يوم بناء Content Idea Generator",
+              url: "https://lovable.dev/",
+              note: "إنشاء تطبيق بسيط يستقبل مجال الشركة والجمهور والمنصة ويقترح أفكار محتوى وHooks وContent Angles باستخدام AI.",
+            },
+            {
+              id: "ai-app-2",
+              title: "يوم بناء Content Calendar App",
+              url: "https://bolt.new/",
+              note: "بناء واجهة لإدارة تقويم المحتوى تعرض الموضوعات والمنصات وحالة الإنتاج ومواعيد النشر، مع إمكانية إضافة خصائص AI لاقتراح الأفكار وتصنيفها.",
+            },
+            {
+              id: "ai-app-3",
+              title: "يوم بناء Brand Voice Assistant",
+              url: "https://replit.com/",
+              note: "تطوير تطبيق داخلي يستقبل إرشادات العلامة التجارية وعينات من كتاباتها، ثم يساعد الفريق في مراجعة النصوص واقتراح تعديلات تحافظ على أسلوب التواصل المعتمد.",
+            },
+            {
+              id: "ai-app-4",
+              title: "يوم بناء Content Repurposing Tool",
+              url: "https://lovable.dev/",
+              note: "إنشاء أداة تحول المقال أو الفيديو الطويل إلى مجموعة مخرجات مثل Social Posts وShort Video Scripts وEmail Drafts مع إمكانية تعديل كل نسخة.",
+            },
+            {
+              id: "ai-app-5",
+              title: "يوم بناء Content Performance Dashboard",
+              url: "https://www.streamlit.io/",
+              note: "إنشاء Dashboard لعرض بيانات المنشورات والمشاهدات والتفاعل والنمو، مع استخدام AI لتلخيص الأداء والإجابة عن أسئلة الفريق حول النتائج.",
+            },
+          ],
+        },
+      },
+
+      /* =====================================================
+       * AI AGENT CONTENT CREATION
+       * =================================================== */
+
+      aiAgent: {
+        singleAgent: {
+          title: "AI Content Agent",
+          description:
+            "وكيل ذكاء اصطناعي يستطيع تنفيذ سلسلة من مهام صناعة المحتوى، مثل البحث والتخطيط وإعداد المسودات وتحليل النتائج، باستخدام الأدوات والبيانات المسموح له بالوصول إليها، مع مراجعة بشرية قبل القرارات والنشر.",
+          days: [
+            {
+              id: "ai-agent-single-1",
+              title: "يوم تشغيل Content Research Agent",
+              url: "https://platform.openai.com/docs/guides/agents",
+              note: "تكليف Agent بالبحث عن موضوع معين وجمع المعلومات من مصادر محددة وتلخيص النتائج وإرفاق روابط المصادر، ثم مراجعة دقة المعلومات قبل اعتمادها.",
+            },
+            {
+              id: "ai-agent-single-2",
+              title: "يوم تشغيل Content Strategy Agent",
+              url: "https://platform.openai.com/docs/guides/agents",
+              note: "تزويد Agent بأهداف الشركة وبيانات الجمهور وخطة التسويق ليقترح Content Pillars وتوزيع الموضوعات على المنصات، مع اعتماد Content Creator للخطة النهائية.",
+            },
+            {
+              id: "ai-agent-single-3",
+              title: "يوم تشغيل Content Writing Agent",
+              url: "https://platform.openai.com/docs/guides/agents",
+              note: "تكليف Agent بإعداد مسودات المقالات والمنشورات والإعلانات وفق Brand Voice Guide وقواعد الكتابة المحددة، ثم إرسالها للمراجعة والتحرير البشري.",
+            },
+            {
+              id: "ai-agent-single-4",
+              title: "يوم تشغيل Content Repurposing Agent",
+              url: "https://www.langchain.com/",
+              note: "إعطاء Agent مقالًا أو فيديو طويلًا ليحلله ويستخرج أهم الأفكار ويجهز منها منشورات وScripts ونسخًا تناسب منصات متعددة.",
+            },
+            {
+              id: "ai-agent-single-5",
+              title: "يوم تشغيل Content Quality Agent",
+              url: "https://www.langchain.com/",
+              note: "تشغيل Agent لمراجعة المسودات وفق قائمة معايير تشمل وضوح الرسالة وصحة المعلومات وBrand Voice والـ CTA، ثم إعداد تقرير بالملاحظات دون اعتماد المحتوى تلقائيًا.",
+            },
+            {
+              id: "ai-agent-single-6",
+              title: "يوم تشغيل Content Performance Agent",
+              url: "https://platform.openai.com/docs/guides/agents",
+              note: "تزويد Agent ببيانات أداء المنشورات ليقارن النتائج ويحدد الأنماط المتكررة ويقترح تجارب للمحتوى القادم، مع عدم منحه صلاحية تغيير الاستراتيجية دون موافقة المسؤول.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "Multi-Agent Content Creation System",
+          description:
+            "نظام يتكون من عدة AI Agents متخصصة تتعاون في دورة صناعة المحتوى؛ يبدأ من البحث وتحليل الجمهور، ثم التخطيط والكتابة والإنتاج والمراجعة وتحليل الأداء، بينما يتولى Content Creator أو Content Lead الإشراف والموافقة على المخرجات.",
+          agents: {
+            researchAgent: {
+              title: "Content Research Agent",
+              description:
+                "مسؤول عن البحث وجمع المعلومات واكتشاف الموضوعات والاتجاهات وفرص المحتوى.",
+              days: [
+                {
+                  id: "ai-agent-research-1",
+                  title: "يوم البحث عن الموضوعات الرائجة",
+                  url: "https://platform.openai.com/docs/guides/agents",
+                  note: "يبحث Agent في المصادر المحددة عن الموضوعات الرائجة والأسئلة المتكررة والاتجاهات المرتبطة بمجال الشركة، ثم يقدم قائمة أفكار مدعومة بالمصادر.",
+                },
+                {
+                  id: "ai-agent-research-2",
+                  title: "يوم تحليل المنافسين",
+                  url: "https://www.perplexity.ai/",
+                  note: "يجمع Agent معلومات عن محتوى المنافسين ويصنف الموضوعات والتنسيقات المستخدمة ويعرض فرص Content Gaps التي يمكن للفريق استغلالها.",
+                },
+              ],
+            },
+
+            audienceAgent: {
+              title: "Audience Intelligence Agent",
+              description:
+                "مسؤول عن تحليل بيانات الجمهور وفهم احتياجاته وأسئلته ومشكلاته.",
+              days: [
+                {
+                  id: "ai-agent-audience-1",
+                  title: "يوم تحليل أسئلة الجمهور",
+                  url: "https://platform.openai.com/docs/guides/agents",
+                  note: "يحلل Agent التعليقات والرسائل والأسئلة المتاحة ويصنفها إلى احتياجات واعتراضات ومشكلات واهتمامات تساعد في تحديد أولويات المحتوى.",
+                },
+                {
+                  id: "ai-agent-audience-2",
+                  title: "يوم تحديث Audience Personas",
+                  url: "https://platform.openai.com/docs/guides/agents",
+                  note: "يستخدم Agent بيانات الجمهور الفعلية لتحديث نماذج العملاء المحتملين واستخراج اختلافات الاهتمامات بين الشرائح المختلفة، دون إضافة افتراضات غير مدعومة بالبيانات.",
+                },
+              ],
+            },
+
+            strategyAgent: {
+              title: "Content Strategy Agent",
+              description:
+                "مسؤول عن تحويل نتائج البحث وتحليل الجمهور إلى خطة محتوى منظمة مرتبطة بالأهداف التسويقية.",
+              days: [
+                {
+                  id: "ai-agent-strategy-1",
+                  title: "يوم بناء Content Pillars",
+                  url: "https://platform.openai.com/docs/guides/agents",
+                  note: "يستقبل نتائج البحث وبيانات الجمهور ويقترح Content Pillars مناسبة للعلامة التجارية، مع توضيح هدف كل محور ونوع الموضوعات التابعة له.",
+                },
+                {
+                  id: "ai-agent-strategy-2",
+                  title: "يوم إعداد Content Calendar",
+                  url: "https://n8n.io/",
+                  note: "يحول الخطة المعتمدة إلى جدول محتوى يتضمن الموضوع والمنصة والتنسيق والهدف والموعد وحالة التنفيذ، ثم يرسله للمراجعة.",
+                },
+              ],
+            },
+
+            writingAgent: {
+              title: "Content Writing Agent",
+              description:
+                "مسؤول عن إعداد المسودات النصية بمختلف أنواعها وفق استراتيجية المحتوى وهوية العلامة التجارية.",
+              days: [
+                {
+                  id: "ai-agent-writing-1",
+                  title: "يوم كتابة Social Media Posts",
+                  url: "https://platform.openai.com/docs/guides/agents",
+                  note: "ينتج Agent مسودات منشورات متعددة بناءً على Content Brief، ويقترح Hooks وCaptions وCTAs مختلفة لكل منصة.",
+                },
+                {
+                  id: "ai-agent-writing-2",
+                  title: "يوم كتابة Blog Articles",
+                  url: "https://platform.openai.com/docs/guides/agents",
+                  note: "يجهز Agent هيكل المقال والعناوين والمسودة الأولى بناءً على المصادر المعتمدة والكلمات المفتاحية، مع ضرورة التحقق من الحقائق والتحرير قبل النشر.",
+                },
+              ],
+            },
+
+            visualAgent: {
+              title: "Visual Content Agent",
+              description:
+                "مسؤول عن تحويل أفكار المحتوى إلى اتجاهات بصرية ومقترحات للصور والفيديوهات والمواد الإبداعية.",
+              days: [
+                {
+                  id: "ai-agent-visual-1",
+                  title: "يوم إعداد Visual Concepts",
+                  url: "https://www.adobe.com/products/firefly.html",
+                  note: "يحول Agent الـ Creative Brief إلى أفكار بصرية ومراجع ومقترحات للصور والألوان والتكوينات التي يمكن لفريق التصميم تطويرها.",
+                },
+                {
+                  id: "ai-agent-visual-2",
+                  title: "يوم تجهيز Video Production Ideas",
+                  url: "https://runwayml.com/",
+                  note: "يقترح Agent مشاهد الفيديو وتسلسل اللقطات والـ Visual References، ويمكنه تجهيز نماذج أولية بصرية تساعد فريق الإنتاج في تنفيذ الفكرة.",
+                },
+              ],
+            },
+
+            videoAgent: {
+              title: "Video Content Agent",
+              description:
+                "مسؤول عن تجهيز سيناريوهات الفيديو واستخراج المقاطع القصيرة وتحضير المواد الأولية للفيديوهات.",
+              days: [
+                {
+                  id: "ai-agent-video-1",
+                  title: "يوم إعداد Video Scripts",
+                  url: "https://platform.openai.com/docs/guides/agents",
+                  note: "يحول Agent فكرة المحتوى إلى Script يتضمن Hook والمشاهد والتعليق الصوتي والنصوص الظاهرة على الشاشة والـ CTA.",
+                },
+                {
+                  id: "ai-agent-video-2",
+                  title: "يوم استخراج Short Videos",
+                  url: "https://www.opus.pro/",
+                  note: "يحلل Agent الفيديوهات الطويلة ويقترح المقاطع المناسبة لإعادة النشر، مع تجهيز نسخ أولية تحتاج إلى مراجعة التوقيت والسياق وجودة المونتاج.",
+                },
+              ],
+            },
+
+            qualityAgent: {
+              title: "Content Quality Assurance Agent",
+              description:
+                "مسؤول عن مراجعة المحتوى قبل التسليم واكتشاف المشكلات التي قد تؤثر على الجودة أو هوية العلامة التجارية.",
+              days: [
+                {
+                  id: "ai-agent-quality-1",
+                  title: "يوم مراجعة Brand Voice",
+                  url: "https://platform.openai.com/docs/guides/agents",
+                  note: "يقارن Agent النصوص مع Brand Voice Guide وعينات المحتوى المعتمدة، ويحدد الاختلافات في الأسلوب والمصطلحات ونبرة التواصل.",
+                },
+                {
+                  id: "ai-agent-quality-2",
+                  title: "يوم مراجعة الحقائق والروابط",
+                  url: "https://www.perplexity.ai/",
+                  note: "يفحص Agent الادعاءات والمعلومات والروابط الموجودة في المحتوى ويحدد النقاط التي تحتاج إلى مصدر أو تحقق إضافي قبل النشر.",
+                },
+              ],
+            },
+
+            analyticsAgent: {
+              title: "Content Analytics Agent",
+              description:
+                "مسؤول عن متابعة نتائج المحتوى وتحليل الأداء واستخراج فرص التحسين.",
+              days: [
+                {
+                  id: "ai-agent-analytics-1",
+                  title: "يوم تحليل Content Performance",
+                  url: "https://analytics.google.com/",
+                  note: "يحلل Agent بيانات المشاهدات والتفاعل والنقرات والتحويلات المتاحة ويقارن النتائج بالأهداف المحددة لكل نوع محتوى.",
+                },
+                {
+                  id: "ai-agent-analytics-2",
+                  title: "يوم إعداد Content Insights Report",
+                  url: "https://lookerstudio.google.com/",
+                  note: "يجمع Agent أهم مؤشرات الأداء والنتائج والأنماط المكتشفة في تقرير مختصر يتضمن فرص التحسين والتجارب المقترحة للفترة القادمة.",
+                },
+              ],
+            },
+
+            supervisorAgent: {
+              title: "Content Workflow Supervisor Agent",
+              description:
+                "مسؤول عن تنسيق العمل بين الوكلاء ومتابعة انتقال المهام بين مراحل صناعة المحتوى وتجميع النتائج.",
+              days: [
+                {
+                  id: "ai-agent-supervisor-1",
+                  title: "يوم تنسيق دورة صناعة المحتوى",
+                  url: "https://n8n.io/",
+                  note: "يستقبل طلب المحتوى ويوزعه على Research وAudience وStrategy وWriting وVisual Agents، ويتابع اكتمال كل مرحلة قبل إرسال النتائج للمرحلة التالية.",
+                },
+                {
+                  id: "ai-agent-supervisor-2",
+                  title: "يوم مراجعة مخرجات الوكلاء",
+                  url: "https://platform.openai.com/docs/guides/agents",
+                  note: "يجمع نتائج الوكلاء ويكشف التعارضات أو المعلومات الناقصة ويعيد المهام التي تحتاج إلى تحسين، ثم يجهز نسخة موحدة لعرضها على Content Creator أو Content Lead.",
+                },
+                {
+                  id: "ai-agent-supervisor-3",
+                  title: "يوم إدارة الموافقات والنشر",
+                  url: "https://n8n.io/",
+                  note: "يتابع حالة المحتوى بين Draft وReview وApproved وScheduled، ويرسل طلبات الموافقة للمسؤولين، ولا ينفذ النشر النهائي إلا بعد الحصول على الإذن المحدد.",
+                },
+              ],
+            },
+          },
+        },
+      },
     },
 
     /* -------------------------------------------------------

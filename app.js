@@ -80,7 +80,7 @@ const departments = [
     career: 'Finance Manager → Financial Controller → Finance Director → CFO',
     groups: [
       { en: 'Accounting', ar: 'المحاسبة', roles: ['Junior Accountant', 'General Accountant', 'Senior Accountant', 'Accounting Manager'] },
-      { en: 'Financial Planning & Analysis', ar: 'التخطيط والتحليل المالي', roles: ['Financial Analyst', 'FP&A Analyst', 'Financial Controller'] },
+      { en: 'Financial Planning & Analysis', ar: 'التخطيط والتحليل المالي', roles: ['Financial Analyst', 'FPA Analyst', 'Financial Controller'] },
       { en: 'Treasury', ar: 'الخزينة', roles: ['Treasury Analyst', 'Treasury Manager'] },
       { en: 'Investment & Credit', ar: 'الاستثمار والائتمان', roles: ['Investment Analyst', 'Credit Analyst', 'Investment Manager'] }
     ]

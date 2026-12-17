@@ -424,248 +424,405 @@
      * الأدوات والمنصات التقنية
      * ----------------------------------------------------- */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "Linux",
-        url: "https://ubuntu.com/",
-        note: "نظام تشغيل أساسي لإدارة الخوادم والعمليات والخدمات والبيئات التشغيلية.",
-      },
-      {
-        id: "tool-2",
-        title: "Git",
-        url: "https://git-scm.com/",
-        note: "إدارة إصدارات الأكواد ومتابعة التغييرات والعمل على Branches.",
-      },
-      {
-        id: "tool-3",
-        title: "GitHub",
-        url: "https://github.com/",
-        note: "استضافة مستودعات الأكواد والتعاون وإدارة Pull Requests وGitHub Actions.",
-      },
-      {
-        id: "tool-4",
-        title: "GitLab",
-        url: "https://about.gitlab.com/",
-        note: "منصة متكاملة لإدارة الأكواد وCI/CD وDevSecOps ومراقبة دورة حياة التطبيقات.",
-      },
-      {
-        id: "tool-5",
-        title: "Jenkins",
-        url: "https://www.jenkins.io/",
-        note: "أتمتة عمليات Build وTesting وDeployment من خلال Pipelines.",
-      },
-      {
-        id: "tool-6",
-        title: "GitHub Actions",
-        url: "https://github.com/features/actions",
-        note: "إنشاء Workflows لأتمتة الاختبارات والبناء والنشر وربطها بمستودعات GitHub.",
-      },
-      {
-        id: "tool-7",
-        title: "Docker",
-        url: "https://www.docker.com/",
-        note: "إنشاء وإدارة Containers وImages وتشغيل التطبيقات داخل بيئات معزولة.",
-      },
-      {
-        id: "tool-8",
-        title: "Docker Compose",
-        url: "https://docs.docker.com/compose/",
-        note: "تشغيل وإدارة تطبيقات متعددة الحاويات باستخدام ملفات YAML.",
-      },
-      {
-        id: "tool-9",
-        title: "Kubernetes",
-        url: "https://kubernetes.io/",
-        note: "إدارة وتوزيع التطبيقات داخل Containers وتنظيم عمليات التشغيل والتوسع.",
-      },
-      {
-        id: "tool-10",
-        title: "Helm",
-        url: "https://helm.sh/",
-        note: "إدارة ونشر تطبيقات Kubernetes باستخدام Charts.",
-      },
-      {
-        id: "tool-11",
-        title: "Terraform",
-        url: "https://www.terraform.io/",
-        note: "إنشاء وإدارة البنية التحتية السحابية باستخدام Infrastructure as Code.",
-      },
-      {
-        id: "tool-12",
-        title: "Ansible",
-        url: "https://www.ansible.com/",
-        note: "أتمتة إعداد الخوادم وإدارة Configuration Management.",
-      },
-      {
-        id: "tool-13",
-        title: "AWS",
-        url: "https://aws.amazon.com/",
-        note: "منصة Cloud Computing لتشغيل الخوادم وإدارة التخزين والشبكات والخدمات السحابية.",
-      },
-      {
-        id: "tool-14",
-        title: "Microsoft Azure",
-        url: "https://azure.microsoft.com/",
-        note: "إدارة البنية التحتية والتطبيقات والخدمات السحابية باستخدام Microsoft Azure.",
-      },
-      {
-        id: "tool-15",
-        title: "Google Cloud Platform",
-        url: "https://cloud.google.com/",
-        note: "تشغيل وإدارة التطبيقات والبنية التحتية والخدمات السحابية.",
-      },
-      {
-        id: "tool-16",
-        title: "Prometheus",
-        url: "https://prometheus.io/",
-        note: "جمع Metrics ومراقبة أداء الأنظمة والخوادم والتطبيقات.",
-      },
-      {
-        id: "tool-17",
-        title: "Grafana",
-        url: "https://grafana.com/",
-        note: "إنشاء لوحات مراقبة وتحليل وعرض البيانات التشغيلية.",
-      },
-      {
-        id: "tool-18",
-        title: "ELK Stack",
-        url: "https://www.elastic.co/elastic-stack",
-        note: "جمع وتحليل والبحث في Logs باستخدام Elasticsearch وLogstash وKibana.",
-      },
-      {
-        id: "tool-19",
-        title: "OpenTelemetry",
-        url: "https://opentelemetry.io/",
-        note: "جمع وإدارة بيانات Observability مثل Traces وMetrics وLogs.",
-      },
-      {
-        id: "tool-20",
-        title: "Nginx",
-        url: "https://nginx.org/",
-        note: "إدارة Web Server وReverse Proxy وLoad Balancing.",
-      },
-      {
-        id: "tool-21",
-        title: "Apache HTTP Server",
-        url: "https://httpd.apache.org/",
-        note: "تشغيل وإدارة Web Servers واستضافة تطبيقات الويب.",
-      },
-      {
-        id: "tool-22",
-        title: "HashiCorp Vault",
-        url: "https://www.hashicorp.com/products/vault",
-        note: "إدارة الأسرار ومفاتيح API وCredentials والشهادات الرقمية.",
-      },
-      {
-        id: "tool-23",
-        title: "SonarQube",
-        url: "https://www.sonarsource.com/products/sonarqube/",
-        note: "تحليل جودة الأكواد واكتشاف المشكلات البرمجية ودمج Code Quality Checks في CI/CD.",
-      },
-      {
-        id: "tool-24",
-        title: "Trivy",
-        url: "https://trivy.dev/",
-        note: "فحص Images والاعتماديات وملفات الإعدادات بحثًا عن ثغرات ومشكلات أمنية.",
-      },
-      {
-        id: "tool-25",
-        title: "OWASP ZAP",
-        url: "https://www.zaproxy.org/",
-        note: "اختبار أمان تطبيقات الويب ودمج فحوصات أمنية مناسبة في دورة التطوير.",
-      },
-      {
-        id: "tool-26",
-        title: "Vagrant",
-        url: "https://developer.hashicorp.com/vagrant",
-        note: "إنشاء وإدارة بيئات تطوير افتراضية قابلة لإعادة الاستخدام.",
-      },
-      {
-        id: "tool-27",
-        title: "Packer",
-        url: "https://developer.hashicorp.com/packer",
-        note: "إنشاء Machine Images موحدة لتسهيل تجهيز بيئات التشغيل.",
-      },
-      {
-        id: "tool-28",
-        title: "Argo CD",
-        url: "https://argo-cd.readthedocs.io/",
-        note: "تنفيذ GitOps وإدارة عمليات نشر التطبيقات على Kubernetes.",
-      },
-      {
-        id: "tool-29",
-        title: "Flux CD",
-        url: "https://fluxcd.io/",
-        note: "أتمتة نشر التطبيقات وإدارة إعدادات Kubernetes باستخدام GitOps.",
-      },
-      {
-        id: "tool-30",
-        title: "Istio",
-        url: "https://istio.io/",
-        note: "إدارة الاتصال والمراقبة والأمان بين الخدمات في بيئات Microservices.",
-      },
-      {
-        id: "tool-31",
-        title: "Cloudflare",
-        url: "https://www.cloudflare.com/",
-        note: "إدارة DNS وCDN وCaching وحماية التطبيقات وتحسين الأداء.",
-      },
-      {
-        id: "tool-32",
-        title: "Postman",
-        url: "https://www.postman.com/",
-        note: "اختبار REST APIs وإدارة الطلبات والتكامل بين الخدمات.",
-      },
-      {
-        id: "tool-33",
-        title: "Python",
-        url: "https://www.python.org/",
-        note: "كتابة Scripts لأتمتة المهام وإدارة الأنظمة والتعامل مع APIs.",
-      },
-      {
-        id: "tool-34",
-        title: "Visual Studio Code",
-        url: "https://code.visualstudio.com/",
-        note: "كتابة وتحرير Scripts وConfiguration Files وInfrastructure as Code.",
-      },
-      {
-        id: "tool-35",
-        title: "AWS CloudWatch",
-        url: "https://aws.amazon.com/cloudwatch/",
-        note: "مراقبة موارد AWS وجمع Logs وMetrics وإنشاء Alerts.",
-      },
-      {
-        id: "tool-36",
-        title: "AWS CloudFormation",
-        url: "https://aws.amazon.com/cloudformation/",
-        note: "إدارة موارد AWS باستخدام Infrastructure as Code.",
-      },
-      {
-        id: "tool-37",
-        title: "Azure DevOps",
-        url: "https://azure.microsoft.com/en-us/products/devops",
-        note: "إدارة المشاريع البرمجية وRepositories وPipelines وTesting وDeployment.",
-      },
-      {
-        id: "tool-38",
-        title: "Google Cloud Build",
-        url: "https://cloud.google.com/build",
-        note: "أتمتة عمليات Build وTesting وDeployment للتطبيقات على Google Cloud.",
-      },
-      {
-        id: "tool-39",
-        title: "Loki",
-        url: "https://grafana.com/oss/loki/",
-        note: "تجميع وإدارة Logs وربطها مع Grafana لمراقبة الأنظمة.",
-      },
-      {
-        id: "tool-40",
-        title: "PagerDuty",
-        url: "https://www.pagerduty.com/",
-        note: "إدارة التنبيهات والحوادث التشغيلية وتنظيم الاستجابة لمشكلات الخدمات.",
-      },
-    ],
+    tools: {
+      beforeSoftware: [
+        {
+          title: "Manual Server Administration",
+          period: "1960s–1980s",
+          year: 1960,
+          url: "https://www.ibm.com/history",
+          note: "كانت إدارة البنية التحتية تتم يدويًا من خلال تجهيز الخوادم والأجهزة، وضبط إعدادات الشبكات، وتثبيت أنظمة التشغيل، ومتابعة الأعطال باستخدام سجلات التشغيل والفحص المباشر.",
+        },
+        {
+          title: "Manual Deployment and Release Management",
+          period: "1970s–1990s",
+          year: 1970,
+          url: "https://www.ibm.com/history",
+          note: "كان نشر التطبيقات يتم يدويًا عن طريق نقل الملفات وتجهيز بيئة التشغيل وتثبيت الاعتماديات وإجراء الاختبارات، مع توثيق خطوات الإصدار والرجوع للإصدار السابق عند حدوث مشكلة.",
+        },
+        {
+          title: "Shell Scripting and Batch Operations",
+          period: "1970s–1990s",
+          year: 1970,
+          url: "https://www.gnu.org/software/bash/",
+          note: "استخدم مسؤولو الأنظمة أوامر Terminal وملفات Shell Scripts وBatch Files لتنفيذ المهام المتكررة مثل النسخ الاحتياطي وتشغيل الخدمات وإدارة الملفات ومتابعة موارد الخوادم.",
+        },
+        {
+          title: "Manual Network and Infrastructure Monitoring",
+          period: "1980s–1990s",
+          year: 1980,
+          url: "https://www.ietf.org/",
+          note: "كانت متابعة الشبكات والخوادم تعتمد على فحص الأجهزة والاتصالات يدويًا، ومراجعة سجلات الأنظمة وقياس استهلاك الموارد، ثم تسجيل الأعطال وتصعيدها لفريق التشغيل.",
+        },
+      ],
+
+      beforeAI: [
+        {
+          title: "Linux",
+          year: 1991,
+          url: "https://ubuntu.com/",
+          note: "نظام تشغيل أساسي لإدارة الخوادم والعمليات والخدمات والبيئات التشغيلية.",
+        },
+        {
+          title: "Python",
+          year: 1991,
+          url: "https://www.python.org/",
+          note: "كتابة Scripts لأتمتة المهام وإدارة الأنظمة والتعامل مع APIs.",
+        },
+        {
+          title: "Apache HTTP Server",
+          year: 1995,
+          url: "https://httpd.apache.org/",
+          note: "تشغيل وإدارة Web Servers واستضافة تطبيقات الويب.",
+        },
+        {
+          title: "Git",
+          year: 2005,
+          url: "https://git-scm.com/",
+          note: "إدارة إصدارات الأكواد ومتابعة التغييرات والعمل على Branches.",
+        },
+        {
+          title: "Jenkins",
+          year: 2011,
+          url: "https://www.jenkins.io/",
+          note: "أتمتة عمليات Build وTesting وDeployment من خلال Pipelines.",
+        },
+        {
+          title: "Nginx",
+          year: 2004,
+          url: "https://nginx.org/",
+          note: "إدارة Web Server وReverse Proxy وLoad Balancing.",
+        },
+        {
+          title: "Vagrant",
+          year: 2010,
+          url: "https://developer.hashicorp.com/vagrant",
+          note: "إنشاء وإدارة بيئات تطوير افتراضية قابلة لإعادة الاستخدام.",
+        },
+        {
+          title: "Docker",
+          year: 2013,
+          url: "https://www.docker.com/",
+          note: "إنشاء وإدارة Containers وImages وتشغيل التطبيقات داخل بيئات معزولة.",
+        },
+        {
+          title: "GitHub",
+          year: 2008,
+          url: "https://github.com/",
+          note: "استضافة مستودعات الأكواد والتعاون وإدارة Pull Requests وGitHub Actions.",
+        },
+        {
+          title: "GitLab",
+          year: 2011,
+          url: "https://about.gitlab.com/",
+          note: "منصة متكاملة لإدارة الأكواد وCI/CD وDevSecOps ومراقبة دورة حياة التطبيقات.",
+        },
+        {
+          title: "Visual Studio Code",
+          year: 2015,
+          url: "https://code.visualstudio.com/",
+          note: "كتابة وتحرير Scripts وConfiguration Files وInfrastructure as Code.",
+        },
+        {
+          title: "Docker Compose",
+          year: 2014,
+          url: "https://docs.docker.com/compose/",
+          note: "تشغيل وإدارة تطبيقات متعددة الحاويات باستخدام ملفات YAML.",
+        },
+        {
+          title: "Kubernetes",
+          year: 2014,
+          url: "https://kubernetes.io/",
+          note: "إدارة وتوزيع التطبيقات داخل Containers وتنظيم عمليات التشغيل والتوسع.",
+        },
+        {
+          title: "Terraform",
+          year: 2014,
+          url: "https://www.terraform.io/",
+          note: "إنشاء وإدارة البنية التحتية السحابية باستخدام Infrastructure as Code.",
+        },
+        {
+          title: "Ansible",
+          year: 2012,
+          url: "https://www.ansible.com/",
+          note: "أتمتة إعداد الخوادم وإدارة Configuration Management.",
+        },
+        {
+          title: "AWS",
+          year: 2006,
+          url: "https://aws.amazon.com/",
+          note: "منصة Cloud Computing لتشغيل الخوادم وإدارة التخزين والشبكات والخدمات السحابية.",
+        },
+        {
+          title: "Microsoft Azure",
+          year: 2010,
+          url: "https://azure.microsoft.com/",
+          note: "إدارة البنية التحتية والتطبيقات والخدمات السحابية باستخدام Microsoft Azure.",
+        },
+        {
+          title: "Google Cloud Platform",
+          year: 2008,
+          url: "https://cloud.google.com/",
+          note: "تشغيل وإدارة التطبيقات والبنية التحتية والخدمات السحابية.",
+        },
+        {
+          title: "AWS CloudFormation",
+          year: 2011,
+          url: "https://aws.amazon.com/cloudformation/",
+          note: "إدارة موارد AWS باستخدام Infrastructure as Code.",
+        },
+        {
+          title: "GitHub Actions",
+          year: 2018,
+          url: "https://github.com/features/actions",
+          note: "إنشاء Workflows لأتمتة الاختبارات والبناء والنشر وربطها بمستودعات GitHub.",
+        },
+        {
+          title: "Azure DevOps",
+          year: 2018,
+          url: "https://azure.microsoft.com/en-us/products/devops",
+          note: "إدارة المشاريع البرمجية وRepositories وPipelines وTesting وDeployment.",
+        },
+        {
+          title: "Google Cloud Build",
+          year: 2018,
+          url: "https://cloud.google.com/build",
+          note: "أتمتة عمليات Build وTesting وDeployment للتطبيقات على Google Cloud.",
+        },
+        {
+          title: "Prometheus",
+          year: 2012,
+          url: "https://prometheus.io/",
+          note: "جمع Metrics ومراقبة أداء الأنظمة والخوادم والتطبيقات.",
+        },
+        {
+          title: "Grafana",
+          year: 2014,
+          url: "https://grafana.com/",
+          note: "إنشاء لوحات مراقبة وتحليل وعرض البيانات التشغيلية.",
+        },
+        {
+          title: "ELK Stack",
+          year: 2010,
+          url: "https://www.elastic.co/elastic-stack",
+          note: "جمع وتحليل والبحث في Logs باستخدام Elasticsearch وLogstash وKibana.",
+        },
+        {
+          title: "AWS CloudWatch",
+          year: 2009,
+          url: "https://aws.amazon.com/cloudwatch/",
+          note: "مراقبة موارد AWS وجمع Logs وMetrics وإنشاء Alerts.",
+        },
+        {
+          title: "HashiCorp Vault",
+          year: 2015,
+          url: "https://www.hashicorp.com/products/vault",
+          note: "إدارة الأسرار ومفاتيح API وCredentials والشهادات الرقمية.",
+        },
+        {
+          title: "SonarQube",
+          year: 2007,
+          url: "https://www.sonarsource.com/products/sonarqube/",
+          note: "تحليل جودة الأكواد واكتشاف المشكلات البرمجية ودمج Code Quality Checks في CI/CD.",
+        },
+        {
+          title: "Postman",
+          year: 2012,
+          url: "https://www.postman.com/",
+          note: "اختبار REST APIs وإدارة الطلبات والتكامل بين الخدمات.",
+        },
+        {
+          title: "Packer",
+          year: 2013,
+          url: "https://developer.hashicorp.com/packer",
+          note: "إنشاء Machine Images موحدة لتسهيل تجهيز بيئات التشغيل.",
+        },
+        {
+          title: "Helm",
+          year: 2015,
+          url: "https://helm.sh/",
+          note: "إدارة ونشر تطبيقات Kubernetes باستخدام Charts.",
+        },
+        {
+          title: "Cloudflare",
+          year: 2009,
+          url: "https://www.cloudflare.com/",
+          note: "إدارة DNS وCDN وCaching وحماية التطبيقات وتحسين الأداء.",
+        },
+        {
+          title: "Argo CD",
+          year: 2018,
+          url: "https://argo-cd.readthedocs.io/",
+          note: "تنفيذ GitOps وإدارة عمليات نشر التطبيقات على Kubernetes.",
+        },
+        {
+          title: "Flux CD",
+          year: 2017,
+          url: "https://fluxcd.io/",
+          note: "أتمتة نشر التطبيقات وإدارة إعدادات Kubernetes باستخدام GitOps.",
+        },
+        {
+          title: "Istio",
+          year: 2017,
+          url: "https://istio.io/",
+          note: "إدارة الاتصال والمراقبة والأمان بين الخدمات في بيئات Microservices.",
+        },
+        {
+          title: "OpenTelemetry",
+          year: 2019,
+          url: "https://opentelemetry.io/",
+          note: "جمع وإدارة بيانات Observability مثل Traces وMetrics وLogs.",
+        },
+        {
+          title: "Trivy",
+          year: 2019,
+          url: "https://trivy.dev/",
+          note: "فحص Images والاعتماديات وملفات الإعدادات بحثًا عن ثغرات ومشكلات أمنية.",
+        },
+        {
+          title: "OWASP ZAP",
+          year: 2010,
+          url: "https://www.zaproxy.org/",
+          note: "اختبار أمان تطبيقات الويب ودمج فحوصات أمنية مناسبة في دورة التطوير.",
+        },
+        {
+          title: "Loki",
+          year: 2018,
+          url: "https://grafana.com/oss/loki/",
+          note: "تجميع وإدارة Logs وربطها مع Grafana لمراقبة الأنظمة.",
+        },
+        {
+          title: "PagerDuty",
+          year: 2009,
+          url: "https://www.pagerduty.com/",
+          note: "إدارة التنبيهات والحوادث التشغيلية وتنظيم الاستجابة لمشكلات الخدمات.",
+        },
+      ],
+
+      ai: [
+        {
+          title: "GitHub Copilot",
+          year: 2021,
+          url: "https://github.com/features/copilot",
+          note: "مساعد برمجي يساعد مهندس DevOps في كتابة Scripts وTerraform وKubernetes YAML وملفات CI/CD، وشرح الأكواد واقتراح التعديلات والاختبارات.",
+        },
+        {
+          title: "Red Hat Ansible Lightspeed",
+          year: 2023,
+          url: "https://www.redhat.com/en/technologies/management/ansible/ansible-lightspeed",
+          note: "مساعد AI متخصص في Ansible يساعد على إنشاء Playbooks وشرح المهام وأتمتة إعداد الخوادم من خلال أوامر ووصف باللغة الطبيعية.",
+        },
+        {
+          title: "Amazon Q Developer",
+          year: 2023,
+          url: "https://aws.amazon.com/q/developer/",
+          note: "مساعد AI لفهم خدمات AWS وكتابة وتفسير Infrastructure as Code وCloudFormation وCDK، والمساعدة في استكشاف مشكلات التطبيقات والبنية التحتية.",
+        },
+        {
+          title: "GitLab Duo",
+          year: 2023,
+          url: "https://about.gitlab.com/gitlab-duo/",
+          note: "مجموعة مساعدات AI داخل GitLab لدعم مراجعة الأكواد وشرحها وتحليل مشكلات CI/CD والمساعدة في مهام DevSecOps ودورة تسليم البرمجيات.",
+        },
+        {
+          title: "PagerDuty Advance",
+          year: 2024,
+          url: "https://www.pagerduty.com/platform/ai/",
+          note: "قدرات AI لدعم Incident Response وتحليل التنبيهات والحوادث وتلخيص سياق المشكلة ومساعدة فرق التشغيل في تحديد الأولويات وتسريع الاستجابة.",
+        },
+        {
+          title: "Datadog Bits AI",
+          year: 2024,
+          url: "https://www.datadoghq.com/product/bits-ai/",
+          note: "مساعد ووكلاء AI لتحليل بيانات Metrics وLogs وTraces والتنبيهات، والتحقيق في الحوادث التشغيلية واقتراح الأسباب المحتملة للمشكلات.",
+        },
+        {
+          title: "Gemini Code Assist",
+          year: 2024,
+          url: "https://cloud.google.com/products/gemini/code-assist",
+          note: "مساعد AI لكتابة ومراجعة الأكواد وملفات Infrastructure as Code وScripts، مع دعم العمل داخل بيئات التطوير ومشروعات Google Cloud.",
+        },
+        {
+          title: "Claude Code",
+          year: 2025,
+          url: "https://www.anthropic.com/claude-code",
+          note: "Coding Agent يعمل من Terminal وبيئة التطوير، ويمكنه فهم مستودعات البنية التحتية وتعديل ملفات Terraform وDocker وKubernetes وCI/CD وتشغيل أوامر الفحص مع مراجعة المهندس للتغييرات.",
+        },
+        {
+          title: "OpenAI Codex",
+          year: 2025,
+          url: "https://openai.com/codex/",
+          note: "وكيل برمجي يساعد في تنفيذ مهام هندسة البنية التحتية داخل بيئة عمل معزولة، مثل تعديل Scripts وملفات الإعدادات وتحليل الأخطاء وتجهيز تغييرات قابلة للمراجعة.",
+        },
+        {
+          title: "Azure SRE Agent",
+          year: 2025,
+          url: "https://azure.microsoft.com/en-us/products/sre-agent",
+          note: "وكيل AI متخصص في Site Reliability Engineering يساعد على التحقيق في الحوادث وتحليل بيانات التشغيل وتحديد الأسباب المحتملة واقتراح إجراءات المعالجة داخل بيئات Azure.",
+        },
+        {
+          title: "Gemini Cloud Assist",
+          year: 2025,
+          url: "https://cloud.google.com/products/gemini/cloud-assist",
+          note: "مساعد AI لفرق Google Cloud يساعد في فهم البنية التحتية السحابية وتحليل الإعدادات واستكشاف الأعطال وتحسين العمليات والتكاليف التشغيلية.",
+        },
+
+        {
+          title: "AWS Ops Agent (formerly AWS DevOps Agent)",
+          year: 2026,
+          url: "https://aws.amazon.com/ops-agent/",
+          note: "وكيل AI متخصص في DevOps وSRE يعمل عبر AWS وبيئات Multi-Cloud وOn-Premises. يربط بيانات Metrics وLogs وTraces مع تغييرات الأكواد وعمليات النشر وCI/CD، ويحقق في الحوادث ويحدد الأسباب الجذرية ويقترح المعالجة، كما يراجع تغييرات الإصدارات وينشئ Custom Agents لتنفيذ مهام تشغيلية دورية أو مرتبطة بالأحداث.",
+        },
+        {
+          title: "Dynatrace Intelligence SRE Agent",
+          year: 2026,
+          url: "https://www.dynatrace.com/news/press-release/dynatrace-introduces-domain-specific-agents/",
+          note: "وكيل SRE مستقل يحلل بيانات Observability ومكونات الأنظمة واعتمادياتها للتحقيق في المشكلات التشغيلية، وتحديد الأسباب الجذرية واقتراح أو تنفيذ إجراءات المعالجة وفق الصلاحيات والسياسات المحددة. يعمل ضمن منظومة Dynatrace Intelligence لدعم Autonomous Operations.",
+        },
+        {
+          title: "Dynatrace Domain-Specific Agents",
+          year: 2026,
+          url: "https://www.dynatrace.com/news/press-release/dynatrace-introduces-domain-specific-agents/",
+          note: "مجموعة وكلاء AI متخصصين لدعم فرق SRE وDevelopment وSecurity، يتعامل كل وكيل مع مهام محددة مثل التحقيق في المشكلات وتحليل الأداء والمخاطر الأمنية وتنفيذ إجراءات تشغيلية، مع الاستفادة من بيانات Dynatrace اللحظية وضوابط الحوكمة.",
+        },
+        {
+          title: "Grafana Assistant",
+          year: 2025,
+          url: "https://grafana.com/docs/grafana-cloud/platform/grafana-assistant/introduction/",
+          note: "وكيل AI مدمج في Grafana يتيح لمهندس DevOps الاستعلام باللغة الطبيعية عن Metrics وLogs وTraces وProfiles، وإنشاء Dashboards وQueries، وفهم حالة الخدمات ومتابعة البنية التشغيلية دون الحاجة إلى كتابة الاستعلامات يدويًا.",
+        },
+        {
+          title: "Grafana Assistant Investigations",
+          year: 2026,
+          url: "https://grafana.com/blog/automatically-discover-and-remediate-root-causes-with-grafana-assistant-investigations/",
+          note: "وكيل تحقيق متعدد الخطوات يحلل بيانات المراقبة وبيئة التشغيل، ويربط Metrics وLogs وTraces وProfiles مع تغييرات الكود وعمليات النشر، ويختبر فرضيات أسباب الأعطال ويصدر تقارير بالنتائج والتوصيات وإجراءات المعالجة.",
+        },
+        {
+          title: "Grafana Assistant Automations",
+          year: 2026,
+          url: "https://grafana.com/press/2026/07/27/grafana-labs-ships-six-tools-that-power-agentic-operations-from-planning-to-production/",
+          note: "قدرات Agentic Automation داخل Grafana Cloud لإنشاء Workflows تشغيلية تنفذ مهام متكررة وتستجيب للأحداث، مثل متابعة حالة الخدمات وإجراء التحليلات الدورية وربط نتائج التحقيقات بإجراءات التشغيل والتنبيهات.",
+        },
+        {
+          title: "Grafana Assistant Watchers",
+          year: 2026,
+          url: "https://grafana.com/docs/grafana-cloud/platform/grafana-assistant/introduction/",
+          note: "وكلاء مراقبة يعملون وفق جدول زمني لمتابعة Telemetry ومؤشرات الخدمات، واكتشاف الأنماط غير المعتادة التي قد لا تلتقطها Alert Rules التقليدية، ثم إرسال تقارير عند ظهور مشكلة أو تغير يحتاج إلى تدخل.",
+        },
+        {
+          title: "New Relic Autopilot (formerly SRE Agent)",
+          year: 2026,
+          url: "https://docs.newrelic.com/docs/agentic-ai/autopilot/overview/",
+          note: "مساعد AI متخصص في عمليات SRE وإدارة الحوادث، يربط بيانات Telemetry وMetrics وEvents وLogs للتحقيق في مشكلات الإنتاج وفهم سلوك الأنظمة وتسريع التشخيص وتنسيق خطوات الاستجابة للحوادث.",
+        },
+        {
+          title: "Elastic nightshift AI SRE",
+          year: 2026,
+          url: "https://ir.elastic.co/News--Events/news/news-details/2026/Elastic-Introduces-Elastic-nightshift-AI-SRE-to-Investigate-with-the-Full-Context-Others-Cant-Afford-to-Keep/default.aspx",
+          note: "وكيل AI للتحقيق الاستباقي في مشكلات الأنظمة عبر كامل بيئة التشغيل، يراقب السياق التشغيلي ويختبر عدة فرضيات للأسباب الجذرية بالتوازي باستخدام Telemetry والبيانات المرتبطة بالخدمات، ويقدم نتائج مدعومة بالأدلة مع توضيح خطوات التحليل. أُعلن عنه في Private Preview.",
+        },
+      ],
+    },
 
     /* -------------------------------------------------------
      * PRACTICE
@@ -1222,6 +1379,420 @@
           note: "متابعة Deployment Frequency وLead Time for Changes وChange Failure Rate وFailed Deployment Recovery Time وتحليل فرص التحسين.",
         },
       ],
+      aiAssisted: {
+        research: {
+          title: "Research with AI",
+          description:
+            "استخدام أدوات الذكاء الاصطناعي للبحث في تقنيات DevOps وفهم التوثيق الرسمي ومقارنة الحلول قبل تنفيذها.",
+          days: [
+            {
+              id: "ai-research-1",
+              title: "Research Cloud Infrastructure Solutions",
+              url: "https://aws.amazon.com/architecture/",
+              note: "يستخدم مهندس DevOps أدوات ChatGPT أو Claude لمقارنة حلول AWS وAzure وGoogle Cloud واختيار الخدمات المناسبة لمتطلبات المشروع، ثم يراجع التوصيات من خلال التوثيق الرسمي لكل Cloud Provider.",
+            },
+            {
+              id: "ai-research-2",
+              title: "Research CI/CD Pipeline Improvements",
+              url: "https://docs.github.com/en/actions",
+              note: "يستخدم ChatGPT أو Claude لتحليل تصميم CI/CD Pipeline والبحث عن طرق تقليل Build Time وتحسين مراحل Testing وDeployment، ثم يتحقق من إمكانية تطبيق الاقتراحات باستخدام GitHub Actions Documentation.",
+            },
+            {
+              id: "ai-research-3",
+              title: "Research Kubernetes Configuration",
+              url: "https://kubernetes.io/docs/",
+              note: "يستخدم Claude أو ChatGPT لفهم Kubernetes Resources مثل Deployments وServices وIngress وConfigMaps ومقارنة طرق إعدادها، ثم يراجع الأمثلة والخصائص من Kubernetes Documentation.",
+            },
+            {
+              id: "ai-research-4",
+              title: "Research Infrastructure as Code Practices",
+              url: "https://developer.hashicorp.com/terraform/docs",
+              note: "يستخدم ChatGPT أو Claude لمقارنة Terraform Modules وRemote State وWorkspace Strategies وطرق تنظيم Infrastructure as Code، ثم يتحقق من صحة الإعدادات من Terraform Documentation.",
+            },
+            {
+              id: "ai-research-5",
+              title: "Research Infrastructure Security",
+              url: "https://owasp.org/www-project-cloud-native-application-security-top-10/",
+              note: "يستخدم Claude أو ChatGPT للبحث عن مخاطر Cloud Infrastructure وContainer Security وSecrets Management وIAM Misconfigurations، ثم يراجع المخاطر والإجراءات الوقائية بالرجوع إلى OWASP ومراجع مزود الخدمة.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "Analysis with AI",
+          description:
+            "استخدام أدوات AI لتحليل Logs وMetrics وInfrastructure Configurations واكتشاف المشكلات وتحسين أداء بيئة التشغيل.",
+          days: [
+            {
+              id: "ai-analysis-1",
+              title: "Analyze Server Logs and Errors",
+              url: "https://www.elastic.co/docs",
+              note: "يستخدم مهندس DevOps Elastic AI Assistant أو ChatGPT لتحليل سجلات السيرفرات والتطبيقات واكتشاف أنماط الأخطاء المتكررة، مع مراجعة النتائج داخل Kibana والتأكد من ارتباطها بالتوقيت والخدمات المتأثرة.",
+            },
+            {
+              id: "ai-analysis-2",
+              title: "Analyze Infrastructure Performance",
+              url: "https://grafana.com/docs/",
+              note: "يستخدم Grafana Assistant أو ChatGPT للمساعدة في تفسير Metrics الخاصة بـ CPU وMemory وDisk وNetwork Traffic، وتحديد مؤشرات الأداء غير الطبيعية، ثم يتحقق من النتائج باستخدام Grafana Dashboards ومصادر Metrics الأصلية.",
+            },
+            {
+              id: "ai-analysis-3",
+              title: "Analyze Kubernetes Cluster Issues",
+              url: "https://kubernetes.io/docs/tasks/debug/",
+              note: "يستخدم ChatGPT أو Claude لتحليل مخرجات kubectl describe وkubectl logs وأخطاء Pods وNodes، وتحديد أسباب محتملة مثل Resource Limits أوImage Pull Errors أوScheduling Problems، ثم يختبر التشخيص باستخدام Kubernetes CLI.",
+            },
+            {
+              id: "ai-analysis-4",
+              title: "Analyze Terraform Changes",
+              url: "https://developer.hashicorp.com/terraform/cli/commands/plan",
+              note: "يستخدم GitHub Copilot Chat أو Claude لتحليل Terraform Configuration ونتائج terraform plan واكتشاف التغييرات غير المتوقعة أو احتمالات حذف الموارد، ثم يراجع المهندس الخطة قبل تنفيذ أي Apply.",
+            },
+            {
+              id: "ai-analysis-5",
+              title: "Analyze CI/CD Failures",
+              url: "https://docs.github.com/en/actions/monitoring-and-troubleshooting-workflows",
+              note: "يستخدم GitHub Copilot Chat أو Claude لتحليل Workflow Logs وأخطاء Build وTest وDeployment، واقتراح أسباب فشل Pipeline، ثم يختبر الحل داخل بيئة Development قبل اعتماده.",
+            },
+          ],
+        },
+
+        production: {
+          title: "Production with AI",
+          description:
+            "استخدام أدوات AI للمساعدة في إنشاء إعدادات البنية التحتية وملفات النشر والاختبارات والسكريبتات التشغيلية.",
+          days: [
+            {
+              id: "ai-production-1",
+              title: "Generate Docker Configuration",
+              url: "https://docs.docker.com/build/",
+              note: "يستخدم GitHub Copilot أو Cursor لكتابة وتحسين Dockerfiles وDocker Compose Configurations، بما يشمل Multi-stage Builds وHealth Checks وتقليل Image Size، ثم ينفذ Build ويختبر Containers قبل اعتماد التغييرات.",
+            },
+            {
+              id: "ai-production-2",
+              title: "Create Terraform Infrastructure Modules",
+              url: "https://developer.hashicorp.com/terraform/language/modules",
+              note: "يستخدم GitHub Copilot أو Claude Code لإنشاء Terraform Modules لإدارة Compute وNetworking وStorage Resources، ثم يراجع الكود ويشغل terraform fmt وterraform validate وterraform plan قبل تطبيق التغييرات.",
+            },
+            {
+              id: "ai-production-3",
+              title: "Build CI/CD Pipeline Workflows",
+              url: "https://docs.github.com/en/actions/writing-workflows",
+              note: "يستخدم GitHub Copilot أو Cursor لإنشاء GitHub Actions Workflows تشمل Build وTesting وSecurity Scanning وDeployment، ثم يختبر الـ Workflow على Branch تجريبي ويتأكد من سلامة Secrets وPermissions.",
+            },
+            {
+              id: "ai-production-4",
+              title: "Create Ansible Automation Playbooks",
+              url: "https://docs.ansible.com/ansible/latest/playbook_guide/",
+              note: "يستخدم Claude Code أو GitHub Copilot لإنشاء Ansible Playbooks لأتمتة إعداد السيرفرات وتثبيت Packages وإدارة Services، ثم يشغل Ansible Syntax Check ويفحص التغييرات باستخدام Check Mode قبل التنفيذ الفعلي.",
+            },
+            {
+              id: "ai-production-5",
+              title: "Generate Kubernetes Manifests",
+              url: "https://kubernetes.io/docs/concepts/overview/working-with-objects/",
+              note: "يستخدم Cursor أو GitHub Copilot لإنشاء Kubernetes YAML Manifests الخاصة بـ Deployments وServices وConfigMaps وIngress، ثم يتحقق من صحة الملفات باستخدام kubectl apply --dry-run ويفحص الموارد قبل النشر.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "Automation with AI",
+          description:
+            "ربط أدوات AI بأنظمة DevOps لتنفيذ مهام متكررة ومعالجة التنبيهات وتنسيق العمليات التشغيلية.",
+          days: [
+            {
+              id: "ai-automation-1",
+              title: "Automate Incident Notifications",
+              url: "https://n8n.io/",
+              note: "يستخدم n8n لربط Monitoring Alerts من Grafana أو Alertmanager مع OpenAI API أو Claude API لتحليل وصف التنبيه وتلخيص الخدمة المتأثرة ودرجة الخطورة، ثم إرسال تقرير منظم إلى Slack أو Microsoft Teams.",
+            },
+            {
+              id: "ai-automation-2",
+              title: "Automate CI/CD Failure Reports",
+              url: "https://docs.github.com/en/actions",
+              note: "يربط GitHub Actions مع n8n وOpenAI API لتحليل Workflow Failures واستخراج ملخص للأخطاء وأسباب الفشل المحتملة، ثم إرسال التقرير إلى قناة الفريق مع رابط الـ Run الأصلي.",
+            },
+            {
+              id: "ai-automation-3",
+              title: "Automate Infrastructure Documentation",
+              url: "https://n8n.io/",
+              note: "يستخدم n8n مع GitHub API وClaude API لإنشاء مسودة توثيق عند تحديث Terraform Modules أو Kubernetes Manifests، ثم يرسل التغييرات إلى المهندس لمراجعتها قبل نشرها في مستندات المشروع.",
+            },
+            {
+              id: "ai-automation-4",
+              title: "Automate Cloud Resource Cost Reports",
+              url: "https://aws.amazon.com/aws-cost-management/",
+              note: "يربط n8n تقارير AWS Cost Explorer مع OpenAI API لتصنيف المصروفات وتلخيص الخدمات الأعلى استهلاكًا ومقارنة التغيرات بين الفترات، ثم يرسل تقريرًا دوريًا للفريق مع الاحتفاظ بالأرقام الأصلية للمراجعة.",
+            },
+            {
+              id: "ai-automation-5",
+              title: "Automate Infrastructure Security Checks",
+              url: "https://trivy.dev/latest/",
+              note: "يستخدم GitHub Actions لتشغيل Trivy على Container Images وInfrastructure Configuration Files، ثم يمرر نتائج الفحص إلى Claude API أو OpenAI API لتلخيص الثغرات وتصنيفها وإرسال تقرير للفريق دون السماح للأداة بتطبيق تغييرات أمنية تلقائيًا.",
+            },
+          ],
+        },
+        appBuilder: {
+          title: "AI DevOps Platform Builders",
+          description:
+            "استخدام منصات وأدوات AI لبناء DevOps Workflows وCI/CD Pipelines وContainerized Environments وDeployment Systems، وتحويل متطلبات التشغيل إلى إعدادات وأكواد قابلة للتنفيذ، مع اختبار الأمان والاعتمادية قبل اعتمادها.",
+          days: [
+            {
+              id: "ai-app-builder-1",
+              title: "Generate Complete CI/CD Pipelines",
+              url: "https://github.com/features/actions",
+              note: "يستخدم المهندس GitHub Copilot أو Claude Code لإنشاء CI/CD Pipeline من وصف خطوات العمل المطلوبة، مثل تشغيل Tests وBuilding Docker Images وPushing Images إلى Container Registry ثم Deployment إلى بيئة Staging أو Production. يراجع Workflow Jobs وDependencies وSecrets وPermissions وApproval Gates قبل تشغيل الـ Pipeline.",
+            },
+            {
+              id: "ai-app-builder-2",
+              title: "Build Dockerized Application Environments",
+              url: "https://docs.docker.com/",
+              note: "يستخدم المهندس Cursor أو Claude Code لتجهيز Dockerfiles وDocker Compose Configurations لتشغيل تطبيق كامل يتضمن Backend وFrontend وDatabase وRedis، مع إعداد Networks وVolumes وEnvironment Variables وHealth Checks. يختبر Containers ويتأكد من سلامة الاتصال بينها وعدم تضمين Secrets داخل Images.",
+            },
+            {
+              id: "ai-app-builder-3",
+              title: "Generate Kubernetes Deployment Platforms",
+              url: "https://helm.sh/docs/",
+              note: "يستخدم المهندس GitHub Copilot أو Claude Code لتوليد Kubernetes Manifests وHelm Charts لتشغيل التطبيقات على Kubernetes، بما يشمل Deployments وServices وIngress وConfigMaps وSecrets وAutoscaling. يراجع Resource Requests وLimits وReadiness Probes وLiveness Probes ثم يختبر الإعدادات قبل نشرها على Cluster.",
+            },
+            {
+              id: "ai-app-builder-4",
+              title: "Build Infrastructure as Code Projects",
+              url: "https://developer.hashicorp.com/terraform",
+              note: "يستخدم المهندس Claude Code أو GitHub Copilot لإنشاء Terraform Projects لتجهيز Cloud Resources وNetworking وCompute وStorage وIAM Roles، مع تقسيم الكود إلى Modules قابلة لإعادة الاستخدام. يشغل terraform fmt وterraform validate وterraform plan لمراجعة التغييرات قبل تطبيقها.",
+            },
+            {
+              id: "ai-app-builder-5",
+              title: "Generate Automated Deployment Environments",
+              url: "https://www.pulumi.com/",
+              note: "يستخدم المهندس Pulumi مع Coding Agents لإنشاء Development وStaging وProduction Environments باستخدام Infrastructure as Code، مع إعداد الموارد والإعدادات الخاصة بكل بيئة. يراجع Environment Isolation وSecrets Management وResource Dependencies، ويتأكد من أن نشر بيئة جديدة لا يؤثر على الموارد الموجودة.",
+            },
+            {
+              id: "ai-app-builder-6",
+              title: "Build GitOps Deployment Workflows",
+              url: "https://argo-cd.readthedocs.io/",
+              note: "يستخدم المهندس Claude Code أو GitHub Copilot لتجهيز GitOps Repository Structure وKubernetes Manifests وArgo CD Application Configurations، بحيث تتم إدارة Deployment من خلال Git Repositories ومزامنة الحالة الفعلية للـ Cluster مع الإعدادات المعتمدة. يراجع Sync Policies وRollback Options وAccess Permissions قبل تفعيل Automation.",
+            },
+            {
+              id: "ai-app-builder-7",
+              title: "Generate Monitoring and Observability Stack",
+              url: "https://grafana.com/docs/",
+              note: "يستخدم المهندس Claude Code أو GitHub Copilot لتجهيز Monitoring Stack باستخدام Prometheus وGrafana وAlertmanager، وإنشاء Metrics Scraping Configurations وDashboards وAlert Rules لمتابعة Application Health وInfrastructure Performance. يختبر التنبيهات باستخدام حالات تجريبية ويتأكد من اكتشاف الأعطال المهمة دون توليد تنبيهات زائدة.",
+            },
+            {
+              id: "ai-app-builder-8",
+              title: "Build Centralized Logging Infrastructure",
+              url: "https://www.elastic.co/elastic-stack",
+              note: "يستخدم المهندس AI Coding Tools لإنشاء إعدادات Centralized Logging باستخدام Elasticsearch وLogstash وKibana أو Elastic Agent، لتجميع Logs من Containers وServers وApplications في مكان واحد. يراجع Log Parsing وData Retention وAccess Controls، ويتأكد من إخفاء المعلومات الحساسة قبل تخزين السجلات.",
+            },
+            {
+              id: "ai-app-builder-9",
+              title: "Generate Automated Infrastructure Security Checks",
+              url: "https://www.checkov.io/",
+              note: "يستخدم المهندس Claude Code أو GitHub Copilot لتجهيز Security Scanning Workflows باستخدام Checkov وTrivy وtfsec، لفحص Terraform Files وDocker Images وKubernetes Configurations. يحدد السياسات المطلوبة مثل منع Public Storage وPrivileged Containers وUnpinned Images، ثم يربط نتائج الفحص بالـ CI/CD Pipeline لمنع التغييرات المخالفة.",
+            },
+            {
+              id: "ai-app-builder-10",
+              title: "Build Automated Infrastructure Testing",
+              url: "https://terratest.gruntwork.io/",
+              note: "يستخدم المهندس GitHub Copilot أو Claude Code لإنشاء Infrastructure Tests باستخدام Terratest وTerraform Test، للتحقق من أن الموارد التي تم إنشاؤها تعمل وفق المتطلبات، مثل Network Connectivity وSecurity Group Rules وDeployment Configuration. يشغل الاختبارات في بيئة منفصلة ويتأكد من تنظيف الموارد التجريبية بعد انتهاء الاختبار.",
+            },
+            {
+              id: "ai-app-builder-11",
+              title: "Create Automated Release Management Systems",
+              url: "https://docs.github.com/en/actions",
+              note: "يستخدم المهندس GitHub Copilot أو Claude Code لإنشاء Release Pipeline تقوم بتحديد الإصدارات وبناء Artifacts وتشغيل Tests ونشر Docker Images وإنشاء Release Tags، مع دعم Staging Deployment وManual Approval قبل Production Release. يراجع Versioning Strategy وRollback Procedures وArtifact Integrity قبل اعتماد النظام.",
+            },
+            {
+              id: "ai-app-builder-12",
+              title: "Build Internal Developer Platforms",
+              url: "https://backstage.io/",
+              note: "يستخدم المهندس Backstage مع Coding Agents مثل GitHub Copilot أو Claude Code لبناء Internal Developer Portal يوفر للمطورين قوالب جاهزة لإنشاء Services وRepositories وCI/CD Pipelines وDocumentation. يجهز Software Templates وCatalog Integrations وDeployment Workflows، ويضبط الصلاحيات بحيث يستطيع المطور إنشاء الموارد المعتمدة دون الوصول المباشر إلى كل إعدادات البنية التحتية.",
+            },
+          ],
+        },
+      },
+
+      aiAgent: {
+        singleAgent: {
+          title: "Single AI Agent Workflow",
+          description:
+            "وكيل ذكي ينفذ مهمة DevOps محددة باستخدام أدوات الوصول إلى الملفات والـ Terminal وواجهات الخدمات، مع مراجعة المهندس للعمليات المؤثرة على بيئة التشغيل.",
+          days: [
+            {
+              id: "single-agent-1",
+              title: "Investigate Infrastructure Issues",
+              url: "https://docs.anthropic.com/en/docs/claude-code/overview",
+              note: "يستخدم Claude Code كـ Coding Agent للوصول إلى ملفات المشروع وتشغيل أوامر الفحص المسموح بها وتحليل إعدادات السيرفرات وDocker وTerraform، ثم يجمع الأدلة ويقدم تقريرًا بالمشكلة وأسبابها المحتملة دون تعديل Production تلقائيًا.",
+            },
+            {
+              id: "single-agent-2",
+              title: "Repair CI/CD Pipeline Failures",
+              url: "https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent",
+              note: "يستخدم GitHub Copilot Coding Agent لفحص Repository وGitHub Actions Workflow Logs، وتحديد سبب فشل Pipeline، ثم اقتراح أو تنفيذ تعديلات داخل Branch منفصل وفتح Pull Request لمراجعة المهندس.",
+            },
+            {
+              id: "single-agent-3",
+              title: "Manage Terraform Infrastructure Changes",
+              url: "https://developer.hashicorp.com/terraform/cli",
+              note: "يستخدم Claude Code أو Cursor Agent لقراءة Terraform Files وتشغيل أوامر الفحص وإنشاء تعديلات على Infrastructure Modules، ثم يعرض terraform plan لمراجعة الموارد التي ستتم إضافتها أو تعديلها أو حذفها قبل موافقة المهندس.",
+            },
+            {
+              id: "single-agent-4",
+              title: "Troubleshoot Kubernetes Workloads",
+              url: "https://kubernetes.io/docs/tasks/debug/",
+              note: "يستخدم Claude Code مع Kubernetes CLI لتحليل حالة Pods وDeployments وEvents وLogs، وتشخيص مشكلات مثل CrashLoopBackOff وPending Pods، ثم يقترح تعديلات على Manifests ويختبرها في بيئة غير إنتاجية.",
+            },
+            {
+              id: "single-agent-5",
+              title: "Automate Server Configuration",
+              url: "https://docs.ansible.com/ansible/latest/",
+              note: "يستخدم Claude Code أو GitHub Copilot Agent لإنشاء Ansible Playbooks وتعديل Configuration Files وتنفيذ اختبارات Syntax وCheck Mode، ثم يجهز التغييرات لمراجعة المهندس قبل تشغيلها على السيرفرات الفعلية.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "Multi-Agent Team Workflow",
+          description:
+            "فريق من الوكلاء المتخصصين يتعاون في البحث والتحليل وتنفيذ مهام DevOps ومراجعة النتائج، تحت إشراف Agent منسق وبموافقة المهندس على العمليات الحساسة.",
+
+          agents: {
+            researchAgent: {
+              title: "Research Agent",
+              description:
+                "مسؤول عن جمع المعلومات من التوثيق الرسمي ومستودعات الكود وأنظمة المراقبة قبل اقتراح الحلول.",
+              days: [
+                {
+                  id: "research-agent-1",
+                  title: "Research Infrastructure Architecture",
+                  url: "https://docs.aws.amazon.com/",
+                  note: "يستخدم Research Agent مبنيًا باستخدام LangGraph مع Web Search وAWS Documentation Tools لجمع معلومات عن الخدمات السحابية ومتطلبات المشروع، ومقارنة البدائل وتسجيل المصادر الرسمية التي اعتمد عليها.",
+                },
+                {
+                  id: "research-agent-2",
+                  title: "Research CI/CD Pipeline Configuration",
+                  url: "https://docs.github.com/en/actions",
+                  note: "يستخدم Research Agent أدوات GitHub API وGitHub Repository Search لفحص Workflow Files ومراجعة التوثيق الرسمي لـ GitHub Actions، ثم يجمع معلومات عن أسباب فشل عمليات Build وDeployment.",
+                },
+                {
+                  id: "research-agent-3",
+                  title: "Collect Kubernetes Troubleshooting Information",
+                  url: "https://kubernetes.io/docs/tasks/debug/",
+                  note: "يستخدم Research Agent أدوات Kubernetes API وkubectl لجمع معلومات عن Pods وNodes وEvents وWorkloads، ويستعين بـ Claude API أو OpenAI API لتلخيص الأدلة وربطها بمراجع Kubernetes الرسمية.",
+                },
+                {
+                  id: "research-agent-4",
+                  title: "Collect Monitoring and Incident Data",
+                  url: "https://opentelemetry.io/docs/",
+                  note: "يستخدم Research Agent تكاملات Grafana وPrometheus وOpenTelemetry لجمع Metrics وLogs وTraces المرتبطة بالحادث، ثم ينظمها في تقرير زمني يوضح الخدمات والمؤشرات المتأثرة.",
+                },
+              ],
+            },
+
+            analysisAgent: {
+              title: "Analysis Agent",
+              description:
+                "مسؤول عن تحليل المعلومات التي جمعها Research Agent وتحديد أسباب الأعطال والمخاطر وتأثير التغييرات المقترحة.",
+              days: [
+                {
+                  id: "analysis-agent-1",
+                  title: "Analyze Infrastructure Architecture",
+                  url: "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+                  note: "يستخدم Analysis Agent نموذج Claude أو GPT مع نتائج Research Agent لمراجعة Cloud Architecture وتقييم Reliability وSecurity وScalability وCost، ثم يحدد نقاط الضعف والاعتماديات التي تحتاج إلى معالجة.",
+                },
+                {
+                  id: "analysis-agent-2",
+                  title: "Analyze Production Incidents",
+                  url: "https://sre.google/sre-book/managing-incidents/",
+                  note: "يستخدم Analysis Agent نموذج Claude أو GPT لتحليل Logs وMetrics وTraces وترتيب الأحداث زمنيًا، وتحديد Root Cause المحتمل للخدمة المتأثرة، مع الفصل بين الأدلة المؤكدة والفرضيات التي تحتاج إلى فحص.",
+                },
+                {
+                  id: "analysis-agent-3",
+                  title: "Analyze Terraform Change Impact",
+                  url: "https://developer.hashicorp.com/terraform/cli/commands/plan",
+                  note: "يستخدم Analysis Agent Claude API أو OpenAI API لتحليل Terraform Plan وتحديد الموارد التي ستتغير وتأثير ذلك على الشبكات والخدمات والاعتمادية والتكلفة، ثم يرفع المخاطر المحتملة إلى Supervisor Agent.",
+                },
+                {
+                  id: "analysis-agent-4",
+                  title: "Analyze Infrastructure Security Risks",
+                  url: "https://owasp.org/www-project-cloud-native-application-security-top-10/",
+                  note: "يستخدم Analysis Agent نتائج Trivy وCheckov وSecurity Scanning Tools مع Claude أو GPT لتصنيف الثغرات ومراجعة IAM Permissions وContainer Configurations وInfrastructure as Code، ثم يحدد أولويات المعالجة وفق مستوى الخطورة.",
+                },
+              ],
+            },
+
+            executionAgent: {
+              title: "Execution Agent",
+              description:
+                "مسؤول عن تنفيذ التغييرات التقنية التي تم تحليلها والموافقة عليها، وتشغيل الاختبارات وتجهيز النتائج للمراجعة.",
+              days: [
+                {
+                  id: "execution-agent-1",
+                  title: "Implement Infrastructure Changes",
+                  url: "https://developer.hashicorp.com/terraform",
+                  note: "يستخدم Execution Agent مثل Claude Code أو Cursor Agent لتعديل Terraform Modules وConfiguration Files وفق الخطة المعتمدة، ثم يشغل terraform fmt وterraform validate وterraform plan ويجهز Pull Request لمراجعة المهندس.",
+                },
+                {
+                  id: "execution-agent-2",
+                  title: "Repair CI/CD Workflows",
+                  url: "https://docs.github.com/en/actions",
+                  note: "يستخدم Execution Agent GitHub Copilot Coding Agent أو Claude Code لتعديل GitHub Actions Workflows وإصلاح أخطاء Build وTesting، ثم يشغل Workflow على Branch منفصل ويتحقق من نجاح الاختبارات قبل طلب المراجعة.",
+                },
+                {
+                  id: "execution-agent-3",
+                  title: "Update Kubernetes Configurations",
+                  url: "https://kubernetes.io/docs/concepts/overview/working-with-objects/",
+                  note: "يستخدم Execution Agent Claude Code مع Kubernetes CLI لتحديث Deployment وService وIngress Manifests، ثم ينفذ فحوصات YAML وKubernetes Dry Run ويختبر التغييرات في Staging قبل أي نشر إنتاجي.",
+                },
+                {
+                  id: "execution-agent-4",
+                  title: "Execute Infrastructure Automation",
+                  url: "https://docs.ansible.com/ansible/latest/playbook_guide/",
+                  note: "يستخدم Execution Agent Ansible CLI مع Claude Code لتجهيز Playbooks وتحديث إعدادات السيرفرات وتشغيل Syntax Checks وCheck Mode، ثم ينفذ المهام المسموح بها فقط بعد الحصول على موافقة المهندس.",
+                },
+              ],
+            },
+
+            supervisorAgent: {
+              title: "Supervisor Agent",
+              description:
+                "مسؤول عن توزيع المهام بين الوكلاء ومراجعة النتائج والتحقق من الاختبارات ومنع تنفيذ التغييرات الحساسة دون موافقة بشرية.",
+              days: [
+                {
+                  id: "supervisor-agent-1",
+                  title: "Coordinate DevOps Multi-Agent Tasks",
+                  url: "https://langchain-ai.github.io/langgraph/",
+                  note: "يستخدم Supervisor Agent المبني باستخدام LangGraph لتقسيم المهمة إلى Research وAnalysis وExecution، وتحديد المدخلات والمخرجات المطلوبة لكل Agent، ومتابعة انتقال العمل بين المراحل.",
+                },
+                {
+                  id: "supervisor-agent-2",
+                  title: "Verify Infrastructure Research",
+                  url: "https://docs.aws.amazon.com/",
+                  note: "يستخدم Supervisor Agent Claude API أو OpenAI API لمراجعة تقارير Research Agent والتحقق من وجود روابط رسمية تدعم التوصيات، وإعادة المهام التي تعتمد على معلومات غير مؤكدة أو إعدادات غير متوافقة مع بيئة المشروع.",
+                },
+                {
+                  id: "supervisor-agent-3",
+                  title: "Review Infrastructure Changes",
+                  url: "https://docs.github.com/en/pull-requests",
+                  note: "يستخدم Supervisor Agent GitHub API مع GitHub Copilot Code Review أو CodeRabbit لمراجعة Pull Requests والتغييرات في Terraform وDocker وKubernetes Files، ويقارن النتائج بمتطلبات المهمة قبل إرسالها للمراجعة البشرية.",
+                },
+                {
+                  id: "supervisor-agent-4",
+                  title: "Validate CI/CD and Deployment Results",
+                  url: "https://docs.github.com/en/actions/monitoring-and-troubleshooting-workflows",
+                  note: "يستخدم Supervisor Agent LangGraph مع GitHub Actions API لمتابعة نتائج Build وTests وSecurity Scans، وإذا فشلت الاختبارات يعيد تفاصيل الخطأ إلى Execution Agent لمعالجتها، دون تجاوز شروط الموافقة أو النشر.",
+                },
+                {
+                  id: "supervisor-agent-5",
+                  title: "Control Production Deployment Approval",
+                  url: "https://docs.github.com/en/actions/managing-workflow-runs/reviewing-deployments",
+                  note: "يستخدم Supervisor Agent LangGraph مع GitHub Actions Environments وRequired Reviewers للتأكد من اكتمال الاختبارات ومراجعة خطة النشر، ثم ينتظر موافقة مهندس DevOps المخول قبل السماح بتنفيذ Production Deployment.",
+                },
+              ],
+            },
+          },
+        },
+      },
     },
 
     /* -------------------------------------------------------

@@ -2,7 +2,7 @@
   "use strict";
 
   /* =========================================================
-   * 1. 3D Interactive Website Developer DATA
+   * 1. 3D Interactive Website developer DATA
    * ======================================================= */
 
   const data = {

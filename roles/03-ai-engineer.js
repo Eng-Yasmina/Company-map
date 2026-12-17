@@ -340,218 +340,324 @@
      * الأدوات والمنصات التقنية
      * ----------------------------------------------------- */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "Python",
-        url: "https://www.python.org/",
-        note: "لغة البرمجة الأساسية لتطوير نماذج الذكاء الاصطناعي والتعامل مع البيانات وبناء التطبيقات.",
-      },
-      {
-        id: "tool-2",
-        title: "Jupyter Notebook",
-        url: "https://jupyter.org/",
-        note: "تجربة الأكواد وتحليل البيانات وتنفيذ التجارب وتوثيق خطوات بناء النماذج.",
-      },
-      {
-        id: "tool-3",
-        title: "Google Colab",
-        url: "https://colab.research.google.com/",
-        note: "بيئة سحابية لتطوير وتجربة نماذج AI باستخدام Python وGPU.",
-      },
-      {
-        id: "tool-4",
-        title: "PyTorch",
-        url: "https://pytorch.org/",
-        note: "بناء وتدريب الشبكات العصبية ونماذج Deep Learning.",
-      },
-      {
-        id: "tool-5",
-        title: "TensorFlow",
-        url: "https://www.tensorflow.org/",
-        note: "تطوير نماذج Machine Learning وDeep Learning ونشرها.",
-      },
-      {
-        id: "tool-6",
-        title: "Keras",
-        url: "https://keras.io/",
-        note: "بناء وتدريب الشبكات العصبية بواجهة مبسطة ومرنة.",
-      },
-      {
-        id: "tool-7",
-        title: "Scikit-learn",
-        url: "https://scikit-learn.org/",
-        note: "تطبيق خوارزميات Machine Learning وتحليل البيانات وتقييم النماذج.",
-      },
-      {
-        id: "tool-8",
-        title: "Hugging Face",
-        url: "https://huggingface.co/",
-        note: "الوصول إلى النماذج الجاهزة وDatasets وTransformers ومشاركة نماذج AI.",
-      },
-      {
-        id: "tool-9",
-        title: "OpenAI API",
-        url: "https://platform.openai.com/",
-        note: "دمج النماذج اللغوية وقدرات توليد النصوص وتحليل البيانات في التطبيقات.",
-      },
-      {
-        id: "tool-10",
-        title: "Anthropic API",
-        url: "https://docs.anthropic.com/",
-        note: "دمج نماذج Claude في تطبيقات الذكاء الاصطناعي وبناء حلول تعتمد على LLMs.",
-      },
-      {
-        id: "tool-11",
-        title: "Google AI Studio",
-        url: "https://aistudio.google.com/",
-        note: "تجربة نماذج Gemini وتطوير تطبيقات الذكاء الاصطناعي التوليدي.",
-      },
-      {
-        id: "tool-12",
-        title: "LangChain",
-        url: "https://www.langchain.com/",
-        note: "بناء تطبيقات LLM وربط النماذج بالأدوات ومصادر البيانات والذاكرة.",
-      },
-      {
-        id: "tool-13",
-        title: "LlamaIndex",
-        url: "https://www.llamaindex.ai/",
-        note: "بناء تطبيقات RAG وربط النماذج بالمستندات ومصادر البيانات.",
-      },
-      {
-        id: "tool-14",
-        title: "Pinecone",
-        url: "https://www.pinecone.io/",
-        note: "إدارة قواعد البيانات المتجهية وتنفيذ عمليات Vector Search.",
-      },
-      {
-        id: "tool-15",
-        title: "Chroma",
-        url: "https://www.trychroma.com/",
-        note: "قاعدة بيانات متجهية لتخزين واسترجاع Embeddings داخل تطبيقات AI.",
-      },
-      {
-        id: "tool-16",
-        title: "FAISS",
-        url: "https://github.com/facebookresearch/faiss",
-        note: "تنفيذ عمليات البحث عن المتجهات المتشابهة بكفاءة.",
-      },
-      {
-        id: "tool-17",
-        title: "Weights & Biases",
-        url: "https://wandb.ai/",
-        note: "تتبع تجارب التدريب ومقارنة أداء النماذج ومراقبة نتائج التجارب.",
-      },
-      {
-        id: "tool-18",
-        title: "MLflow",
-        url: "https://mlflow.org/",
-        note: "إدارة تجارب Machine Learning وتسجيل النماذج ومتابعة دورة حياتها.",
-      },
-      {
-        id: "tool-19",
-        title: "DVC",
-        url: "https://dvc.org/",
-        note: "إدارة إصدارات البيانات والنماذج وتتبع التجارب في مشروعات AI.",
-      },
-      {
-        id: "tool-20",
-        title: "FastAPI",
-        url: "https://fastapi.tiangolo.com/",
-        note: "إنشاء APIs سريعة لربط نماذج الذكاء الاصطناعي بالتطبيقات.",
-      },
-      {
-        id: "tool-21",
-        title: "Docker",
-        url: "https://www.docker.com/",
-        note: "تغليف تطبيقات AI داخل Containers وتوحيد بيئات التشغيل.",
-      },
-      {
-        id: "tool-22",
-        title: "Kubernetes",
-        url: "https://kubernetes.io/",
-        note: "إدارة ونشر وتوسيع تطبيقات وخدمات الذكاء الاصطناعي في بيئات الإنتاج.",
-      },
-      {
-        id: "tool-23",
-        title: "AWS SageMaker",
-        url: "https://aws.amazon.com/sagemaker/",
-        note: "تطوير وتدريب ونشر وإدارة نماذج Machine Learning على AWS.",
-      },
-      {
-        id: "tool-24",
-        title: "Google Vertex AI",
-        url: "https://cloud.google.com/vertex-ai",
-        note: "منصة لبناء وتدريب ونشر ومراقبة تطبيقات ونماذج الذكاء الاصطناعي.",
-      },
-      {
-        id: "tool-25",
-        title: "Azure AI Foundry",
-        url: "https://ai.azure.com/",
-        note: "تطوير وإدارة تطبيقات AI واستخدام النماذج والخدمات على Microsoft Azure.",
-      },
-      {
-        id: "tool-26",
-        title: "Ollama",
-        url: "https://ollama.com/",
-        note: "تشغيل النماذج اللغوية محليًا وتجربة تطبيقات LLM على الأجهزة الشخصية والخوادم.",
-      },
-      {
-        id: "tool-27",
-        title: "vLLM",
-        url: "https://github.com/vllm-project/vllm",
-        note: "تشغيل وتقديم النماذج اللغوية الكبيرة بكفاءة وتحسين سرعة Inference.",
-      },
-      {
-        id: "tool-28",
-        title: "OpenCV",
-        url: "https://opencv.org/",
-        note: "معالجة الصور والفيديو وتطوير تطبيقات Computer Vision.",
-      },
-      {
-        id: "tool-29",
-        title: "Pandas",
-        url: "https://pandas.pydata.org/",
-        note: "تنظيف البيانات وتحليلها وتحويلها وتجهيزها لنماذج Machine Learning.",
-      },
-      {
-        id: "tool-30",
-        title: "NumPy",
-        url: "https://numpy.org/",
-        note: "تنفيذ العمليات الرياضية والمصفوفات والحسابات العددية المستخدمة في AI.",
-      },
-      {
-        id: "tool-31",
-        title: "Kaggle",
-        url: "https://www.kaggle.com/",
-        note: "الحصول على Datasets وتنفيذ التجارب والمشاركة في مسابقات Machine Learning.",
-      },
-      {
-        id: "tool-32",
-        title: "GitHub",
-        url: "https://github.com/",
-        note: "إدارة الأكواد ومشروعات AI والتعاون مع فرق التطوير ومراجعة التغييرات.",
-      },
-      {
-        id: "tool-33",
-        title: "PostgreSQL",
-        url: "https://www.postgresql.org/",
-        note: "تخزين وإدارة البيانات المستخدمة في تطبيقات الذكاء الاصطناعي.",
-      },
-      {
-        id: "tool-34",
-        title: "Redis",
-        url: "https://redis.io/",
-        note: "إدارة Cache والبيانات المؤقتة وتحسين أداء تطبيقات AI.",
-      },
-      {
-        id: "tool-35",
-        title: "Evidently AI",
-        url: "https://www.evidentlyai.com/",
-        note: "مراقبة جودة البيانات وأداء النماذج واكتشاف Data Drift وModel Drift.",
-      },
-    ],
+    tools: {
+      beforeSoftware: [
+        {
+          id: "before-1",
+          title: "Mathematical Modeling and Statistical Analysis",
+          year: "قبل انتشار الحوسبة",
+          url: "",
+          note: "كان الباحثون والمهندسون يعتمدون على المعادلات الرياضية والإحصاء والاحتمالات لحل المشكلات وبناء النماذج النظرية، قبل تنفيذها باستخدام الحاسوب.",
+        },
+        {
+          id: "before-2",
+          title: "Manual Data Collection and Annotation",
+          year: "قبل انتشار الحوسبة",
+          url: "",
+          note: "جمع البيانات وتصنيفها ومراجعتها يدويًا باستخدام الاستبيانات والسجلات والجداول الورقية، وهي عمليات ما زالت مهمة لفهم جودة البيانات المستخدمة في تدريب النماذج.",
+        },
+        {
+          id: "before-3",
+          title: "Research Papers and Scientific Journals",
+          year: "القرن العشرين",
+          url: "",
+          note: "الاعتماد على الأبحاث العلمية والمراجع الأكاديمية لفهم الخوارزميات والنظريات الرياضية وطرق تدريب النماذج وتقييمها.",
+        },
+        {
+          id: "before-4",
+          title: "Manual Experiment Logs",
+          year: "قبل انتشار أدوات MLOps",
+          url: "",
+          note: "تسجيل إعدادات التجارب ونتائجها وملاحظات التدريب يدويًا لمقارنة أداء النماذج ومعرفة تأثير تغيير البيانات أو الخوارزميات.",
+        },
+      ],
+
+      beforeAI: [
+        {
+          id: "tool-1",
+          title: "Python",
+          year: 1991,
+          url: "https://www.python.org/",
+          note: "لغة البرمجة الأساسية في AI Engineering، تُستخدم لمعالجة البيانات وبناء التطبيقات وكتابة الخوارزميات والتعامل مع مكتبات Machine Learning وDeep Learning.",
+        },
+        {
+          id: "tool-2",
+          title: "PostgreSQL",
+          year: 1996,
+          url: "https://www.postgresql.org/",
+          note: "قاعدة بيانات علائقية لتخزين بيانات التطبيقات والمستخدمين والنتائج. ويمكن استخدامها مع إضافات مثل pgvector لتخزين واسترجاع Embeddings.",
+        },
+        {
+          id: "tool-3",
+          title: "OpenCV",
+          year: 2000,
+          url: "https://opencv.org/",
+          note: "مكتبة Computer Vision لمعالجة الصور والفيديو، واكتشاف الأجسام واستخراج الخصائص وتجهيز الصور قبل تمريرها إلى نماذج الرؤية الحاسوبية.",
+        },
+        {
+          id: "tool-4",
+          title: "Git",
+          year: 2005,
+          url: "https://git-scm.com/",
+          note: "إدارة إصدارات الكود وتتبع التعديلات والعمل على Branches ومراجعة التغييرات أثناء تطوير مشروعات AI.",
+        },
+        {
+          id: "tool-5",
+          title: "NumPy",
+          year: 2006,
+          url: "https://numpy.org/",
+          note: "تنفيذ العمليات الرياضية والحسابات العددية والتعامل مع المصفوفات متعددة الأبعاد، وهي أساس لكثير من عمليات معالجة البيانات والحسابات العلمية.",
+        },
+        {
+          id: "tool-6",
+          title: "Pandas",
+          year: 2008,
+          url: "https://pandas.pydata.org/",
+          note: "تنظيف البيانات وتحليلها وتحويلها باستخدام DataFrames، ومعالجة القيم الناقصة والتكرارات وتجهيز البيانات قبل التدريب والتقييم.",
+        },
+        {
+          id: "tool-7",
+          title: "GitHub",
+          year: 2008,
+          url: "https://github.com/",
+          note: "استضافة مستودعات الكود وإدارة Pull Requests ومراجعة التغييرات والتعاون مع فرق AI وSoftware Engineering.",
+        },
+        {
+          id: "tool-8",
+          title: "Redis",
+          year: 2009,
+          url: "https://redis.io/",
+          note: "تخزين البيانات المؤقتة وإدارة Cache وQueues وبيانات الجلسات، لتقليل زمن الاستجابة وتحسين أداء خدمات وتطبيقات AI.",
+        },
+        {
+          id: "tool-9",
+          title: "Docker",
+          year: 2013,
+          url: "https://www.docker.com/",
+          note: "تغليف تطبيقات AI واعتمادياتها داخل Containers لضمان تشغيلها في بيئات التطوير والاختبار والإنتاج بنفس الإعدادات.",
+        },
+        {
+          id: "tool-10",
+          title: "Jupyter Notebook",
+          year: 2014,
+          url: "https://jupyter.org/",
+          note: "كتابة وتنفيذ Python بشكل تفاعلي، وتجربة الأكواد وتحليل البيانات ورسم النتائج وتوثيق خطوات التجارب داخل Notebooks.",
+        },
+        {
+          id: "tool-11",
+          title: "Kubernetes",
+          year: 2014,
+          url: "https://kubernetes.io/",
+          note: "إدارة وتشغيل وتوسيع الخدمات داخل Containers، ومفيد عند نشر نماذج AI وخدمات Inference على نطاق كبير.",
+        },
+        {
+          id: "tool-12",
+          title: "Visual Studio Code",
+          year: 2015,
+          url: "https://code.visualstudio.com/",
+          note: "محرر أكواد لتطوير تطبيقات Python وAI، مع دعم Debugging وGit والإضافات وإدارة ملفات المشروعات.",
+        },
+        {
+          id: "tool-13",
+          title: "FastAPI",
+          year: 2018,
+          url: "https://fastapi.tiangolo.com/",
+          note: "بناء REST APIs باستخدام Python لتحويل النماذج إلى خدمات يمكن للتطبيقات الأخرى استدعاؤها، مع دعم التحقق من البيانات والتوثيق التلقائي للواجهات.",
+        },
+      ],
+
+      ai: [
+        {
+          id: "ai-1",
+          title: "Scikit-learn",
+          year: 2007,
+          url: "https://scikit-learn.org/",
+          note: "مكتبة Machine Learning لتطبيق خوارزميات التصنيف والتنبؤ والتجميع، وتجهيز البيانات وتقسيمها وتقييم أداء النماذج التقليدية.",
+        },
+        {
+          id: "ai-2",
+          title: "TensorFlow",
+          year: 2015,
+          url: "https://www.tensorflow.org/",
+          note: "إطار عمل لبناء وتدريب ونشر نماذج Machine Learning وDeep Learning، مع أدوات لدعم التدريب على GPU وتطبيقات الإنتاج.",
+        },
+        {
+          id: "ai-3",
+          title: "Keras",
+          year: 2015,
+          url: "https://keras.io/",
+          note: "واجهة عالية المستوى لبناء وتدريب الشبكات العصبية، وتدعم حاليًا العمل مع TensorFlow وPyTorch وJAX من خلال Keras 3.",
+        },
+        {
+          id: "ai-4",
+          title: "Weights & Biases",
+          year: 2017,
+          url: "https://wandb.ai/",
+          note: "تتبع تجارب Machine Learning وتسجيل Hyperparameters وMetrics ومقارنة نتائج التدريب ومشاركة التجارب مع الفريق.",
+        },
+        {
+          id: "ai-5",
+          title: "Google Colab",
+          year: 2017,
+          url: "https://colab.research.google.com/",
+          note: "بيئة Jupyter Notebook سحابية لتطوير وتجربة نماذج AI باستخدام Python، مع إمكانية الاستفادة من موارد GPU وTPU حسب الخطة المتاحة.",
+        },
+        {
+          id: "ai-6",
+          title: "Amazon SageMaker",
+          year: 2017,
+          url: "https://aws.amazon.com/sagemaker/",
+          note: "منصة AWS لبناء وتدريب ونشر وإدارة نماذج Machine Learning، وتشغيل Workflows الخاصة بتطوير النماذج على البنية السحابية.",
+        },
+        {
+          id: "ai-7",
+          title: "FAISS",
+          year: 2017,
+          url: "https://github.com/facebookresearch/faiss",
+          note: "مكتبة للبحث السريع عن المتجهات المتشابهة، تُستخدم في بناء أنظمة Semantic Search وعمليات استرجاع المعلومات المعتمدة على Embeddings.",
+        },
+        {
+          id: "ai-8",
+          title: "DVC",
+          year: 2017,
+          url: "https://dvc.org/",
+          note: "إدارة إصدارات Datasets وModel Artifacts وتتبع تغييرات البيانات والتجارب، بما يساعد على إعادة تنفيذ نتائج التدريب ومراجعتها.",
+        },
+        {
+          id: "ai-9",
+          title: "Hugging Face",
+          year: 2018,
+          url: "https://huggingface.co/",
+          note: "منصة ومجتمع لنشر واستخدام نماذج Machine Learning وDatasets، مع مكتبات مثل Transformers وDatasets وPEFT لتطوير النماذج وتجربتها وFine-tuning.",
+        },
+        {
+          id: "ai-10",
+          title: "MLflow",
+          year: 2018,
+          url: "https://mlflow.org/",
+          note: "إدارة دورة حياة نماذج Machine Learning، من تتبع التجارب وتسجيل النماذج إلى تقييمها وإدارة إصداراتها ونشرها.",
+        },
+        {
+          id: "ai-11",
+          title: "PyTorch",
+          year: 2016,
+          url: "https://pytorch.org/",
+          note: "إطار عمل أساسي لبناء وتدريب الشبكات العصبية، وتنفيذ Deep Learning وFine-tuning للنماذج، مع دعم العمليات الحسابية على GPU.",
+        },
+        {
+          id: "ai-12",
+          title: "Pinecone",
+          year: 2019,
+          url: "https://www.pinecone.io/",
+          note: "خدمة Vector Database لإدارة Embeddings والبحث الدلالي واسترجاع المعلومات، وتُستخدم في تطبيقات RAG.",
+        },
+        {
+          id: "ai-13",
+          title: "Evidently AI",
+          year: 2020,
+          url: "https://www.evidentlyai.com/",
+          note: "تقييم ومراقبة جودة البيانات والنماذج، واكتشاف Data Drift وModel Drift ومتابعة مؤشرات الأداء بعد تشغيل النماذج.",
+        },
+        {
+          id: "ai-14",
+          title: "OpenAI API",
+          year: 2020,
+          url: "https://platform.openai.com/",
+          note: "دمج نماذج OpenAI في التطبيقات من خلال APIs، لبناء حلول توليد النصوص وتحليل المحتوى والصور والصوت واستخدام الأدوات والوظائف المدعومة.",
+        },
+        {
+          id: "ai-15",
+          title: "Google Vertex AI",
+          year: 2021,
+          url: "https://cloud.google.com/vertex-ai",
+          note: "منصة Google Cloud لتطوير وتدريب ونشر ومراقبة نماذج Machine Learning وتطبيقات Generative AI، مع إدارة النماذج والبيانات والتجارب.",
+        },
+        {
+          id: "ai-16",
+          title: "LangChain",
+          year: 2022,
+          url: "https://www.langchain.com/",
+          note: "إطار عمل لبناء تطبيقات LLM وربط النماذج بالأدوات ومصادر البيانات وواجهات APIs، وتنظيم خطوات تنفيذ التطبيقات المعتمدة على النماذج اللغوية.",
+        },
+        {
+          id: "ai-17",
+          title: "LlamaIndex",
+          year: 2022,
+          url: "https://www.llamaindex.ai/",
+          note: "إطار عمل لبناء تطبيقات تعتمد على بيانات خارجية، خصوصًا أنظمة RAG التي تربط LLM بالمستندات وقواعد البيانات ومصادر المعرفة.",
+        },
+        {
+          id: "ai-18",
+          title: "Chroma",
+          year: 2022,
+          url: "https://www.trychroma.com/",
+          note: "قاعدة بيانات متجهية لتخزين Embeddings وإجراء عمليات Similarity Search، وتوصيل نتائج البحث بتطبيقات RAG.",
+        },
+        {
+          id: "ai-19",
+          title: "Anthropic API",
+          year: 2023,
+          url: "https://docs.anthropic.com/",
+          note: "دمج نماذج Claude في التطبيقات، مع استخدام قدراتها في فهم النصوص وتحليل المستندات وتنفيذ المهام المعتمدة على الأدوات.",
+        },
+        {
+          id: "ai-20",
+          title: "Google AI Studio",
+          year: 2023,
+          url: "https://aistudio.google.com/",
+          note: "تجربة نماذج Gemini واختبار Prompts وإعدادات التوليد، والحصول على بداية عملية لدمج النماذج في التطبيقات باستخدام Gemini API.",
+        },
+        {
+          id: "ai-21",
+          title: "Ollama",
+          year: 2023,
+          url: "https://ollama.com/",
+          note: "تشغيل نماذج لغوية مفتوحة محليًا على الأجهزة أو الخوادم، وتجربة النماذج وربطها بتطبيقات AI دون الاعتماد الدائم على API سحابية.",
+        },
+        {
+          id: "ai-22",
+          title: "vLLM",
+          year: 2023,
+          url: "https://github.com/vllm-project/vllm",
+          note: "محرك Serving لتشغيل النماذج اللغوية الكبيرة بكفاءة، وتحسين Throughput وإدارة طلبات Inference عند تقديم النماذج للمستخدمين.",
+        },
+        {
+          id: "ai-23",
+          title: "LiteLLM",
+          year: 2023,
+          url: "https://www.litellm.ai/",
+          note: "توحيد الاتصال بعدد كبير من مزودي نماذج AI من خلال واجهة متوافقة مع OpenAI API، مع إدارة الطلبات والتكاليف ومراقبة الاستخدام.",
+        },
+        {
+          id: "ai-24",
+          title: "Ragas",
+          year: 2023,
+          url: "https://docs.ragas.io/",
+          note: "تقييم جودة تطبيقات RAG وLLM باستخدام مؤشرات مثل جودة الاسترجاع ومدى اعتماد الإجابة على السياق ودقة الإجابة.",
+        },
+        {
+          id: "ai-25",
+          title: "Azure AI Foundry",
+          year: 2024,
+          url: "https://ai.azure.com/",
+          note: "منصة Microsoft لبناء وإدارة وتقييم تطبيقات AI، واختيار النماذج وربطها بالبيانات والخدمات ونشرها على Azure.",
+        },
+        {
+          id: "ai-26",
+          title: "LangGraph",
+          year: 2024,
+          url: "https://www.langchain.com/langgraph",
+          note: "إطار عمل لبناء تطبيقات وAI Agents تعتمد على Workflows ذات حالات وخطوات مترابطة، مع دعم التحكم في التنفيذ والذاكرة والتوقف والاستكمال.",
+        },
+        {
+          id: "ai-27",
+          title: "Arize Phoenix",
+          year: 2024,
+          url: "https://phoenix.arize.com/",
+          note: "مراقبة وتتبع تطبيقات LLM وRAG من خلال Tracing وEvaluation، وتحليل خطوات التنفيذ ومصادر الأخطاء وجودة استجابات النماذج.",
+        },
+      ],
+    },
 
     /* -------------------------------------------------------
      * PRACTICE
@@ -1108,6 +1214,438 @@
           note: "تحديد أولويات مشروعات الذكاء الاصطناعي وتقدير الموارد والتكلفة والمخاطر ومتابعة التنفيذ مع الفرق المختلفة.",
         },
       ],
+      aiAssisted: {
+        research: {
+          title: "AI-Assisted Research",
+          description:
+            "استخدام أدوات الذكاء الاصطناعي للبحث عن النماذج والأبحاث والمكتبات والحلول الهندسية، ومقارنة الاختيارات التقنية قبل تنفيذها.",
+          days: [
+            {
+              id: "ai-research-1",
+              title: "البحث عن أحدث AI Models",
+              url: "https://huggingface.co/models",
+              note: "يستخدم Hugging Face للبحث عن نماذج مناسبة للمهمة، ومراجعة Model Cards والـ Benchmarks ومتطلبات التشغيل والترخيص قبل اختيار النموذج.",
+            },
+            {
+              id: "ai-research-2",
+              title: "مراجعة الأبحاث العلمية",
+              url: "https://arxiv.org/",
+              note: "يستخدم أدوات البحث والمساعدة بالذكاء الاصطناعي لفهم أبحاث Machine Learning وDeep Learning وLLMs واستخراج الأفكار التي يمكن اختبارها عمليًا، مع الرجوع إلى الورقة الأصلية.",
+            },
+            {
+              id: "ai-research-3",
+              title: "مقارنة AI Frameworks",
+              url: "https://www.paperswithcode.com/",
+              note: "يقارن بين المكتبات والـ Frameworks المستخدمة في التدريب والاستدلال والتقييم، ويراجع النتائج المنشورة والأمثلة البرمجية قبل اعتماد التقنية.",
+            },
+            {
+              id: "ai-research-4",
+              title: "البحث عن حلول للأخطاء التقنية",
+              url: "https://www.perplexity.ai/",
+              note: "يستخدم البحث المدعوم بالذكاء الاصطناعي للوصول إلى حلول لمشكلات CUDA وPyTorch وTransformers وAPI Integration، ثم يتحقق من الحل بالرجوع إلى التوثيق الرسمي.",
+            },
+            {
+              id: "ai-research-5",
+              title: "تحليل متطلبات AI Project",
+              url: "https://chatgpt.com/",
+              note: "يحلل وصف المشروع ويستخرج المدخلات والمخرجات والقيود ومتطلبات البيانات والأداء والتكلفة، ويستخدم AI لمقارنة طرق التنفيذ المحتملة.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "AI-Assisted Analysis",
+          description:
+            "استخدام AI في تحليل البيانات والتجارب ومخرجات النماذج واكتشاف الأخطاء، مع الاعتماد على القياسات الفعلية بدلًا من قبول استنتاجات النموذج دون تحقق.",
+          days: [
+            {
+              id: "ai-analysis-1",
+              title: "تحليل Training Results",
+              url: "https://wandb.ai/",
+              note: "يستخدم Weights & Biases مع مساعدات AI لفهم منحنيات Loss وAccuracy ومقارنة التجارب واكتشاف احتمالات Overfitting أو Underfitting.",
+            },
+            {
+              id: "ai-analysis-2",
+              title: "تحليل Model Errors",
+              url: "https://scikit-learn.org/stable/modules/model_evaluation.html",
+              note: "يستعين بـ AI لتجميع أنماط الأخطاء وشرح الحالات التي فشل فيها النموذج، ثم يتحقق من ذلك باستخدام Confusion Matrix وPrecision وRecall وError Analysis.",
+            },
+            {
+              id: "ai-analysis-3",
+              title: "تحليل جودة LLM Responses",
+              url: "https://platform.openai.com/docs/guides/evals",
+              note: "يستخدم LLM-as-a-Judge ضمن Evaluation Pipeline لمقارنة الإجابات بمعايير محددة مثل Relevance وCorrectness وGroundedness، مع مراجعة بشرية للعينات والنتائج.",
+            },
+            {
+              id: "ai-analysis-4",
+              title: "تحليل RAG Retrieval Quality",
+              url: "https://docs.ragas.io/",
+              note: "يستخدم أدوات تقييم RAG لتحليل جودة استرجاع المستندات ومدى استناد الإجابات إلى السياق المسترجع، وتحديد مشكلات Chunking وRetrieval.",
+            },
+            {
+              id: "ai-analysis-5",
+              title: "تحليل AI Performance & Cost",
+              url: "https://www.langchain.com/langsmith",
+              note: "يراجع Traces الخاصة بتنفيذ سلاسل LLM ويحلل زمن الاستجابة واستهلاك Tokens وتكلفة الطلبات ومراحل الفشل لتحديد نقاط التحسين.",
+            },
+          ],
+        },
+
+        production: {
+          title: "AI-Assisted Production",
+          description:
+            "استخدام أدوات AI لتسريع كتابة الأكواد وبناء النماذج والتطبيقات وخدمات الذكاء الاصطناعي، مع اختبار الكود ومراجعة صحته قبل دمجه في المشروع.",
+          days: [
+            {
+              id: "ai-production-1",
+              title: "كتابة AI Engineering Code",
+              url: "https://github.com/features/copilot",
+              note: "يستخدم GitHub Copilot لاقتراح Python Code وكتابة Functions والتعامل مع PyTorch وPandas وTransformers، ثم يراجع الكود ويختبره قبل اعتماده.",
+            },
+            {
+              id: "ai-production-2",
+              title: "تطوير ML Pipelines",
+              url: "https://cursor.com/",
+              note: "يستخدم Cursor لفهم ملفات المشروع وتطوير Data Processing وFeature Engineering وTraining Pipelines، مع مراجعة التعديلات والتأكد من توافقها مع بنية المشروع.",
+            },
+            {
+              id: "ai-production-3",
+              title: "بناء LLM Applications",
+              url: "https://platform.openai.com/docs/",
+              note: "يستعين بـ AI في كتابة كود يتصل بنماذج LLM APIs، وينفذ Prompt Management وStructured Outputs وFunction Calling مع معالجة الأخطاء.",
+            },
+            {
+              id: "ai-production-4",
+              title: "تطوير RAG Systems",
+              url: "https://python.langchain.com/docs/",
+              note: "يستخدم مساعدات البرمجة لبناء Document Loaders وText Splitters وEmbeddings وVector Search وRetrieval Chains، ثم يختبر جودة الاسترجاع والإجابات.",
+            },
+            {
+              id: "ai-production-5",
+              title: "تطوير Model Training Code",
+              url: "https://pytorch.org/",
+              note: "يستخدم AI للمساعدة في كتابة وتعديل Training Loops وLoss Functions وData Loaders وإعدادات التدريب، مع التأكد من صحة التنفيذ والنتائج.",
+            },
+            {
+              id: "ai-production-6",
+              title: "تطوير AI Backend APIs",
+              url: "https://fastapi.tiangolo.com/",
+              note: "يستخدم مساعدات البرمجة لإنشاء FastAPI Endpoints تستقبل الطلبات وتتحقق من البيانات وتتصل بالنماذج وتعيد النتائج مع Error Handling مناسب.",
+            },
+            {
+              id: "ai-production-7",
+              title: "كتابة Model Tests",
+              url: "https://docs.pytest.org/",
+              note: "يستخدم AI لإنشاء Unit Tests وIntegration Tests لحالات استخدام النماذج والـ APIs، ثم يراجع تغطية الاختبارات ويضيف حالات Edge Cases.",
+            },
+            {
+              id: "ai-production-8",
+              title: "تطوير AI Deployment Configuration",
+              url: "https://docs.docker.com/",
+              note: "يستعين بالذكاء الاصطناعي في إعداد Dockerfiles وEnvironment Variables وDeployment Configurations لتشغيل خدمات النماذج في بيئات متشابهة.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "AI Workflow Automation",
+          description:
+            "ربط خدمات الذكاء الاصطناعي ومصادر البيانات وأدوات التطوير في Workflows تقلل الأعمال المتكررة وتسرّع دورة بناء وتشغيل النماذج.",
+          days: [
+            {
+              id: "ai-automation-1",
+              title: "أتمتة استقبال AI Project Requests",
+              url: "https://n8n.io/",
+              note: "يبني Workflow يستقبل طلبات تطوير AI من Forms أو Project Management Tools، ويستخدم LLM لاستخراج الهدف والمتطلبات والبيانات والقيود ثم يرسل ملخصًا للفريق.",
+            },
+            {
+              id: "ai-automation-2",
+              title: "أتمتة Data Preparation",
+              url: "https://airflow.apache.org/",
+              note: "ينظم Data Pipelines لجمع البيانات والتحقق منها وتنظيفها وتشغيل مهام التحضير بصورة مجدولة، مع استخدام AI للمساعدة في تفسير أخطاء التنفيذ وليس استبدال فحوصات جودة البيانات.",
+            },
+            {
+              id: "ai-automation-3",
+              title: "أتمتة Model Training Experiments",
+              url: "https://mlflow.org/",
+              note: "يربط عمليات التدريب بتسجيل Parameters وMetrics وArtifacts تلقائيًا، ويستخدم AI لتلخيص الفروق بين التجارب وإبراز النتائج التي تستحق المراجعة.",
+            },
+            {
+              id: "ai-automation-4",
+              title: "أتمتة Model Evaluation",
+              url: "https://docs.evidentlyai.com/",
+              note: "ينشئ Workflow يشغل اختبارات جودة البيانات وأداء النماذج بعد كل تحديث، ويرسل تقارير عند تجاوز حدود الأخطاء أو ظهور مؤشرات Data Drift.",
+            },
+            {
+              id: "ai-automation-5",
+              title: "أتمتة AI API Monitoring",
+              url: "https://prometheus.io/docs/introduction/overview/",
+              note: "يربط خدمات النماذج بمؤشرات Monitoring لمتابعة Requests وLatency وErrors واستهلاك الموارد، ويستخدم AI للمساعدة في تلخيص التنبيهات.",
+            },
+            {
+              id: "ai-automation-6",
+              title: "أتمتة Code Review Assistance",
+              url: "https://github.com/features/actions",
+              note: "يستخدم GitHub Actions لتشغيل Tests وLinting وCode Checks عند فتح Pull Requests، ويمكن إضافة AI Review كطبقة مساعدة لا تحل محل مراجعة المهندس.",
+            },
+            {
+              id: "ai-automation-7",
+              title: "أتمتة AI Incident Reports",
+              url: "https://n8n.io/",
+              note: "يربط Monitoring Alerts وLogs بأداة LLM لتجميع تفاصيل الأعطال وإعداد Incident Summary يحتوي على وقت المشكلة والخدمة المتأثرة والمؤشرات والأسباب المحتملة.",
+            },
+          ],
+        },
+
+        appBuilder: {
+          title: "AI App Building",
+          description:
+            "استخدام أدوات AI لبناء نماذج أولية وتطبيقات عملية حول Machine Learning وLLMs، وتجربة الواجهات والتكاملات قبل تطوير النسخة الإنتاجية.",
+          days: [
+            {
+              id: "ai-app-1",
+              title: "بناء AI Demo Applications",
+              url: "https://www.gradio.app/",
+              note: "يستخدم Gradio لبناء واجهة تفاعلية سريعة تعرض مدخلات النموذج ومخرجاته وتسمح للفريق بتجربة AI Models دون تطوير Frontend كامل.",
+            },
+            {
+              id: "ai-app-2",
+              title: "إنشاء Machine Learning Interfaces",
+              url: "https://streamlit.io/",
+              note: "يبني تطبيقات تفاعلية لعرض Predictions وModel Metrics وData Visualizations، ويستخدم AI للمساعدة في تطوير الواجهة وربطها بكود Python.",
+            },
+            {
+              id: "ai-app-3",
+              title: "بناء LLM Applications",
+              url: "https://www.langflow.org/",
+              note: "يستخدم Langflow لبناء وتجربة LLM Workflows بصريًا، وربط النماذج ومصادر البيانات وأدوات الاسترجاع في تطبيق قابل للاختبار.",
+            },
+            {
+              id: "ai-app-4",
+              title: "إنشاء RAG Prototype",
+              url: "https://www.dify.ai/",
+              note: "يبني Prototype لتطبيق يسأل المستندات باستخدام Knowledge Base وRetrieval، ويختبر جودة الإجابات ومصادر المعلومات قبل الانتقال إلى تنفيذ مخصص.",
+            },
+            {
+              id: "ai-app-5",
+              title: "بناء AI Application Backend",
+              url: "https://replit.com/",
+              note: "يستخدم بيئة التطوير المدعومة بالذكاء الاصطناعي لإنشاء وتجربة Prototype لتطبيق متصل بـ LLM API، مع مراجعة الكود والأمان وإدارة مفاتيح API.",
+            },
+            {
+              id: "ai-app-6",
+              title: "نشر AI Model Demo",
+              url: "https://huggingface.co/spaces",
+              note: "ينشر Demo للنموذج باستخدام Hugging Face Spaces لعرض طريقة الاستخدام وتجربة المدخلات والمخرجات ومشاركة النموذج مع الفريق.",
+            },
+          ],
+        },
+      },
+
+      aiAgent: {
+        singleAgent: {
+          title: "AI Engineering Single Agent",
+          description:
+            "وكيل ذكي يساعد AI Engineer في تنفيذ مهام هندسية مترابطة مثل البحث وكتابة الكود وتحليل التجارب ومراجعة النماذج، مع صلاحيات محددة ومراجعة بشرية قبل التغييرات المؤثرة.",
+          days: [
+            {
+              id: "ai-agent-single-1",
+              title: "AI Engineering Research Agent",
+              url: "https://platform.openai.com/docs/guides/tools-web-search",
+              note: "يستقبل وصف المشكلة ويبحث في التوثيق والأبحاث والمكتبات المناسبة، ثم يقدم مقارنة بين الحلول وروابط المصادر ومتطلبات التنفيذ.",
+            },
+            {
+              id: "ai-agent-single-2",
+              title: "AI Code Development Agent",
+              url: "https://docs.anthropic.com/en/docs/claude-code/overview",
+              note: "يفحص ملفات المشروع ويقترح تعديلات على Python وPyTorch وFastAPI وLLM Integrations، ويمكنه تنفيذ مهام تطوير محددة داخل بيئة العمل وفق الصلاحيات الممنوحة له.",
+            },
+            {
+              id: "ai-agent-single-3",
+              title: "Dataset Inspection Agent",
+              url: "https://platform.openai.com/docs/guides/tools-code-interpreter",
+              note: "يحلل Dataset باستخدام أدوات تنفيذ الكود، ويصدر تقريرًا عن أنواع البيانات والقيم المفقودة والتكرارات والتوزيعات ومشكلات الجودة المحتملة.",
+            },
+            {
+              id: "ai-agent-single-4",
+              title: "Model Evaluation Agent",
+              url: "https://docs.langchain.com/langsmith/evaluation",
+              note: "يشغل Evaluation Cases على النموذج ويجمع النتائج ويقارنها بالمعايير المحددة، ثم يوضح حالات الفشل والاختبارات التي تحتاج إلى مراجعة.",
+            },
+            {
+              id: "ai-agent-single-5",
+              title: "RAG Troubleshooting Agent",
+              url: "https://docs.ragas.io/",
+              note: "يفحص نتائج Retrieval وContext وGenerated Answers، ويحدد احتمالات مشكلات Chunking أو Embeddings أو Retrieval أو Prompting ويقترح تجارب للتحقق منها.",
+            },
+            {
+              id: "ai-agent-single-6",
+              title: "MLOps Monitoring Agent",
+              url: "https://mlflow.org/docs/latest/",
+              note: "يراجع تقارير التدريب والتقييم ومؤشرات التشغيل، ويلخص التغيرات غير المعتادة ويرفع تنبيهًا عند ظهور Drift أو تراجع الأداء.",
+            },
+            {
+              id: "ai-agent-single-7",
+              title: "AI Documentation Agent",
+              url: "https://docs.github.com/en/copilot",
+              note: "يقرأ الكود والـ Configuration المتاحين له ويجهز Documentation عن Architecture وModel Inputs وOutputs وAPI Usage وDeployment Steps، ثم يطلب مراجعة المهندس.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "AI Engineering Multi-Agent System",
+          description:
+            "مجموعة Agents متخصصة تتعاون في دورة تطوير حلول الذكاء الاصطناعي، من فهم المشكلة والبيانات إلى تطوير النموذج واختباره ونشره ومراقبته. يتولى AI Engineer تحديد الصلاحيات ومراجعة القرارات والنتائج.",
+          agents: {
+            researchAgent: {
+              title: "AI Research Agent",
+              description:
+                "مسؤول عن البحث التقني وجمع المعلومات ومقارنة النماذج والمكتبات والأبحاث قبل بدء التنفيذ.",
+              days: [
+                {
+                  id: "ai-agent-research-1",
+                  title: "البحث عن نماذج مناسبة",
+                  url: "https://huggingface.co/models",
+                  note: "يبحث عن Models مناسبة للمشكلة ويجمع معلومات الحجم والترخيص ومتطلبات التشغيل والـ Benchmarks المتاحة.",
+                },
+                {
+                  id: "ai-agent-research-2",
+                  title: "مقارنة الحلول الهندسية",
+                  url: "https://arxiv.org/",
+                  note: "يحلل الأوراق العلمية والمراجع التقنية ويقدم مقارنة بين الحلول الممكنة مع توضيح نقاط القوة والقيود.",
+                },
+              ],
+            },
+
+            dataAgent: {
+              title: "AI Data Agent",
+              description:
+                "مسؤول عن فحص البيانات وتحليل جودتها وتجهيز تقارير Data Preparation قبل تدريب النماذج.",
+              days: [
+                {
+                  id: "ai-agent-data-1",
+                  title: "فحص Dataset",
+                  url: "https://pandas.pydata.org/docs/",
+                  note: "يحلل Schema وأنواع الأعمدة والقيم المفقودة والتكرارات والتوزيعات ويصدر Data Quality Report.",
+                },
+                {
+                  id: "ai-agent-data-2",
+                  title: "اقتراح Data Preprocessing",
+                  url: "https://scikit-learn.org/stable/modules/preprocessing.html",
+                  note: "يقترح طرق معالجة القيم المفقودة وتوحيد المقاييس وترميز المتغيرات، ويعرض تأثير الاختيارات المحتملة قبل تطبيقها.",
+                },
+              ],
+            },
+
+            modelDevelopmentAgent: {
+              title: "Model Development Agent",
+              description:
+                "مسؤول عن المساعدة في تطوير نماذج Machine Learning وDeep Learning وتجهيز Training Experiments.",
+              days: [
+                {
+                  id: "ai-agent-model-1",
+                  title: "إنشاء Training Pipeline",
+                  url: "https://pytorch.org/tutorials/",
+                  note: "يجهز مسودة كود لتدريب النموذج تشمل Data Loaders وModel Architecture وLoss Function وOptimizer وTraining Loop.",
+                },
+                {
+                  id: "ai-agent-model-2",
+                  title: "اقتراح Hyperparameter Experiments",
+                  url: "https://optuna.org/",
+                  note: "يقترح تجارب لتغيير Hyperparameters وينظم نتائجها للمقارنة، مع الالتزام بحدود الموارد والوقت المحددة.",
+                },
+              ],
+            },
+
+            llmAgent: {
+              title: "LLM & RAG Agent",
+              description:
+                "مسؤول عن تطوير مكونات تطبيقات LLM مثل Prompting وEmbeddings وRetrieval وRAG Pipelines.",
+              days: [
+                {
+                  id: "ai-agent-llm-1",
+                  title: "تطوير RAG Pipeline",
+                  url: "https://python.langchain.com/docs/",
+                  note: "يقترح إعداد Document Loaders وChunking وEmbeddings وVector Retrieval ويربط المكونات في Pipeline قابل للاختبار.",
+                },
+                {
+                  id: "ai-agent-llm-2",
+                  title: "تحسين Prompt & Retrieval",
+                  url: "https://docs.ragas.io/",
+                  note: "يحلل نتائج الاختبارات ويقترح تعديلات على Prompts وإعدادات Retrieval، ثم يقارن الأداء قبل التعديل وبعده.",
+                },
+              ],
+            },
+
+            evaluationAgent: {
+              title: "AI Evaluation Agent",
+              description:
+                "مسؤول عن اختبار النماذج وقياس جودة المخرجات واكتشاف حالات الفشل قبل النشر.",
+              days: [
+                {
+                  id: "ai-agent-evaluation-1",
+                  title: "تشغيل Model Evaluation",
+                  url: "https://huggingface.co/docs/evaluate/index",
+                  note: "يشغل Metrics والاختبارات المحددة ويجمع النتائج في تقرير يوضح جودة النموذج ومواطن الضعف.",
+                },
+                {
+                  id: "ai-agent-evaluation-2",
+                  title: "اختبار LLM Safety",
+                  url: "https://platform.openai.com/docs/guides/safety-best-practices",
+                  note: "ينفذ Test Cases لاكتشاف المخرجات غير الملائمة ومحاولات Prompt Injection وتسريب البيانات، ويرفع الحالات التي تحتاج إلى مراجعة.",
+                },
+              ],
+            },
+
+            mlopsAgent: {
+              title: "MLOps & Deployment Agent",
+              description:
+                "مسؤول عن المساعدة في تجهيز النماذج للتشغيل ومتابعة عمليات التدريب والنشر ومؤشرات الأداء.",
+              days: [
+                {
+                  id: "ai-agent-mlops-1",
+                  title: "تجهيز Model Deployment",
+                  url: "https://docs.docker.com/",
+                  note: "يقترح Docker Configuration وبيئة التشغيل والاعتماديات اللازمة لتشغيل النموذج، ويجهز خطوات النشر للمراجعة.",
+                },
+                {
+                  id: "ai-agent-mlops-2",
+                  title: "متابعة Model Monitoring",
+                  url: "https://docs.evidentlyai.com/",
+                  note: "يراقب مؤشرات جودة البيانات وأداء النموذج ويجمع التنبيهات والتغيرات غير الطبيعية في تقرير دوري.",
+                },
+              ],
+            },
+
+            supervisorAgent: {
+              title: "AI Engineering Supervisor Agent",
+              description:
+                "ينسق العمل بين الوكلاء المتخصصين ويتابع المهام والاعتماديات ويجمع النتائج في تقرير موحد للمهندس المسؤول.",
+              days: [
+                {
+                  id: "ai-agent-supervisor-1",
+                  title: "توزيع AI Engineering Tasks",
+                  url: "https://platform.openai.com/docs/guides/agents",
+                  note: "يحلل متطلبات المشروع ويقسمها إلى مهام بحث وبيانات وتطوير وتقييم وتشغيل، ويوجه كل مهمة إلى Agent متخصص.",
+                },
+                {
+                  id: "ai-agent-supervisor-2",
+                  title: "مراجعة نتائج Agents",
+                  url: "https://docs.langchain.com/oss/python/langgraph/overview",
+                  note: "يجمع مخرجات الوكلاء ويتحقق من اكتمال المهام وتوافق النتائج، ويحدد التعارضات أو المعلومات الناقصة قبل عرضها على AI Engineer.",
+                },
+                {
+                  id: "ai-agent-supervisor-3",
+                  title: "إعداد AI Project Status Report",
+                  url: "https://www.langchain.com/langsmith",
+                  note: "ينشئ تقريرًا عن تقدم مراحل المشروع والتجارب الناجحة والفاشلة ومشكلات الجودة والتكلفة والمهام التي تحتاج إلى تدخل بشري.",
+                },
+              ],
+            },
+          },
+        },
+      },
     },
 
     /* -------------------------------------------------------

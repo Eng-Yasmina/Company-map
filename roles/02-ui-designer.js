@@ -249,158 +249,317 @@
      * الأدوات والمواقع المستخدمة في التخصص
      * ----------------------------------------------------- */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "Figma",
-        url: "https://www.figma.com/",
-        note: "الأداة الأساسية لتصميم واجهات المواقع والتطبيقات، إنشاء Components وAuto Layout وPrototypes والتعاون مع الفريق.",
-      },
-      {
-        id: "tool-2",
-        title: "FigJam",
-        url: "https://www.figma.com/figjam/",
-        note: "رسم الأفكار وUser Flows وWireframes الأولية والتعاون في ورش العمل.",
-      },
-      {
-        id: "tool-3",
-        title: "Adobe Photoshop",
-        url: "https://www.adobe.com/products/photoshop.html",
-        note: "تحرير الصور وتجهيز العناصر البصرية ومعالجة الصور المستخدمة داخل واجهات المستخدم.",
-      },
-      {
-        id: "tool-4",
-        title: "Adobe Illustrator",
-        url: "https://www.adobe.com/products/illustrator.html",
-        note: "إنشاء الأيقونات والرسومات المتجهة والعناصر البصرية التوضيحية.",
-      },
-      {
-        id: "tool-5",
-        title: "Adobe After Effects",
-        url: "https://www.adobe.com/products/aftereffects.html",
-        note: "تصميم الحركات والأنيميشن والعروض التفاعلية المستخدمة في واجهات المنتجات الرقمية.",
-      },
-      {
-        id: "tool-6",
-        title: "Sketch",
-        url: "https://www.sketch.com/",
-        note: "تصميم واجهات المستخدم وإنشاء Components وPrototypes وتنظيم ملفات التصميم.",
-      },
-      {
-        id: "tool-7",
-        title: "Framer",
-        url: "https://www.framer.com/",
-        note: "إنشاء نماذج تفاعلية ومواقع فعلية من التصميم، واختبار الأفكار والتجارب البصرية.",
-      },
-      {
-        id: "tool-8",
-        title: "Webflow",
-        url: "https://webflow.com/",
-        note: "تحويل التصميمات إلى مواقع ويب باستخدام Visual Development مع التحكم في Layouts وResponsive Design.",
-      },
-      {
-        id: "tool-9",
-        title: "Penpot",
-        url: "https://penpot.app/",
-        note: "أداة تصميم مفتوحة المصدر لإنشاء واجهات المستخدم والنماذج الأولية والتعاون بين المصممين والمطورين.",
-      },
-      {
-        id: "tool-10",
-        title: "Miro",
-        url: "https://miro.com/",
-        note: "تنظيم الأفكار ورسم User Flows وخرائط الرحلة والتعاون مع فرق UX وProduct.",
-      },
-      {
-        id: "tool-11",
-        title: "Storybook",
-        url: "https://storybook.js.org/",
-        note: "استعراض واختبار مكونات الواجهة بشكل مستقل ومراجعة تنفيذ Design System مع المطورين.",
-      },
-      {
-        id: "tool-12",
-        title: "Zeroheight",
-        url: "https://zeroheight.com/",
-        note: "توثيق Design Systems ومشاركة قواعد التصميم والمكونات مع فرق التصميم والتطوير.",
-      },
-      {
-        id: "tool-13",
-        title: "Google Fonts",
-        url: "https://fonts.google.com/",
-        note: "اكتشاف واختيار الخطوط المناسبة للواجهات الرقمية ودعم اللغات المختلفة.",
-      },
-      {
-        id: "tool-14",
-        title: "Color Hunt",
-        url: "https://colorhunt.co/",
-        note: "استكشاف Color Palettes واختيار مجموعات ألوان متناسقة للتصميم.",
-      },
-      {
-        id: "tool-15",
-        title: "Coolors",
-        url: "https://coolors.co/",
-        note: "إنشاء وتوليد وتعديل لوحات الألوان وتجربة التناسق بين الألوان.",
-      },
-      {
-        id: "tool-16",
-        title: "Mobbin",
-        url: "https://mobbin.com/",
-        note: "مكتبة مرجعية لواجهات تطبيقات ومواقع حقيقية تساعد في دراسة UI Patterns وتجارب التصميم.",
-      },
-      {
-        id: "tool-17",
-        title: "Dribbble",
-        url: "https://dribbble.com/",
-        note: "استكشاف أعمال UI Designers والحصول على إلهام بصري لتصميم المواقع والتطبيقات.",
-      },
-      {
-        id: "tool-18",
-        title: "Behance",
-        url: "https://www.behance.net/",
-        note: "عرض واستكشاف مشاريع التصميم الكاملة ودراسات الحالة وبناء Portfolio احترافي.",
-      },
-      {
-        id: "tool-19",
-        title: "Awwwards",
-        url: "https://www.awwwards.com/",
-        note: "اكتشاف مواقع متميزة في التصميم والتفاعل والحركة ومتابعة اتجاهات Web Design.",
-      },
-      {
-        id: "tool-20",
-        title: "Contrast Checker",
-        url: "https://webaim.org/resources/contrastchecker/",
-        note: "فحص التباين بين النصوص والخلفيات للتأكد من وضوح المحتوى وتحسين Accessibility.",
-      },
-      {
-        id: "tool-21",
-        title: "Stark",
-        url: "https://www.getstark.co/",
-        note: "فحص إمكانية الوصول داخل التصميمات واختبار تباين الألوان ومحاكاة بعض حالات الرؤية.",
-      },
-      {
-        id: "tool-22",
-        title: "Unsplash",
-        url: "https://unsplash.com/",
-        note: "الحصول على صور عالية الجودة لاستخدامها في تصميم واجهات المواقع والتطبيقات والنماذج الأولية.",
-      },
-      {
-        id: "tool-23",
-        title: "Iconify",
-        url: "https://iconify.design/",
-        note: "البحث عن الأيقونات واستخدام مكتبات متعددة من الأيقونات داخل التصميمات.",
-      },
-      {
-        id: "tool-24",
-        title: "LottieFiles",
-        url: "https://lottiefiles.com/",
-        note: "اكتشاف واستخدام ملفات Lottie Animation لإضافة حركات خفيفة إلى واجهات المنتجات.",
-      },
-      {
-        id: "tool-25",
-        title: "Zeplin",
-        url: "https://zeplin.io/",
-        note: "تسليم التصميمات للمطورين وتوفير المواصفات والأبعاد والألوان والأصول المستخدمة في الواجهة.",
-      },
-    ],
+    tools: {
+      beforeSoftware: [
+        {
+          id: "before-1",
+          title: "Hand-Drawn Interface Sketching",
+          year: "قبل برامج التصميم",
+          url: "",
+          note: "رسم الشاشات وتوزيع العناصر يدويًا على الورق، وتحديد أماكن الأزرار والقوائم والنصوص والصور قبل تنفيذ الواجهة باستخدام البرامج.",
+        },
+        {
+          id: "before-2",
+          title: "Paper Wireframes",
+          year: "1980s",
+          url: "",
+          note: "إنشاء نماذج أولية منخفضة التفاصيل باستخدام الورق لتجربة ترتيب العناصر والتنقل بين الشاشات ومناقشة الأفكار قبل البدء في التصميم التفصيلي.",
+        },
+        {
+          id: "before-3",
+          title: "Storyboarding",
+          year: "1980s",
+          url: "",
+          note: "رسم تسلسل الشاشات والخطوات التي يمر بها المستخدم، لتوضيح طريقة انتقاله بين أجزاء النظام وتحديد الحالات المختلفة للواجهة.",
+        },
+        {
+          id: "before-4",
+          title: "Cut-and-Paste Interface Mockups",
+          year: "1990s",
+          url: "",
+          note: "تجميع عناصر الواجهة يدويًا باستخدام القص واللصق والصور المطبوعة لعرض شكل الشاشة النهائي ومناقشة توزيع العناصر قبل تنفيذها رقميًا.",
+        },
+        {
+          id: "before-5",
+          title: "Manual Design Specifications",
+          year: "1990s",
+          url: "",
+          note: "إعداد مستندات يدوية توضح أبعاد العناصر والمسافات والألوان والخطوط وحالات الأزرار، حتى يستطيع المطور تنفيذ الواجهة وفق مواصفات المصمم.",
+        },
+      ],
+
+      beforeAI: [
+        {
+          id: "tool-1",
+          title: "Adobe Illustrator",
+          year: 1987,
+          url: "https://www.adobe.com/products/illustrator.html",
+          note: "إنشاء الأيقونات والرسومات المتجهة والعناصر البصرية التوضيحية التي تُستخدم داخل واجهات المواقع والتطبيقات.",
+        },
+        {
+          id: "tool-2",
+          title: "Adobe Photoshop",
+          year: 1990,
+          url: "https://www.adobe.com/products/photoshop.html",
+          note: "تحرير الصور وتجهيز العناصر البصرية ومعالجة الصور المستخدمة داخل واجهات المستخدم، وإنشاء بعض التصميمات والـMockups.",
+        },
+        {
+          id: "tool-3",
+          title: "Adobe After Effects",
+          year: 1993,
+          url: "https://www.adobe.com/products/aftereffects.html",
+          note: "تصميم الحركات والـMicro-interactions والأنيميشن والعروض التفاعلية المستخدمة في واجهات المنتجات الرقمية.",
+        },
+        {
+          id: "tool-4",
+          title: "WebAIM Contrast Checker",
+          year: 2001,
+          url: "https://webaim.org/resources/contrastchecker/",
+          note: "فحص التباين بين النصوص والخلفيات وفق معايير WCAG، للتأكد من وضوح المحتوى وتحسين Accessibility.",
+        },
+        {
+          id: "tool-5",
+          title: "Behance",
+          year: 2005,
+          url: "https://www.behance.net/",
+          note: "عرض واستكشاف مشاريع التصميم الكاملة ودراسات الحالة وبناء Portfolio احترافي يعرض مهارات UI Design.",
+        },
+        {
+          id: "tool-6",
+          title: "Awwwards",
+          year: 2009,
+          url: "https://www.awwwards.com/",
+          note: "اكتشاف مواقع متميزة في التصميم والتفاعل والحركة، ودراسة اتجاهات Web Design وأساليب تنفيذ الواجهات الحديثة.",
+        },
+        {
+          id: "tool-7",
+          title: "Dribbble",
+          year: 2009,
+          url: "https://dribbble.com/",
+          note: "استكشاف أعمال UI Designers والحصول على إلهام بصري لتصميم المواقع والتطبيقات، ومتابعة أساليب تصميم الشاشات والمكونات.",
+        },
+        {
+          id: "tool-8",
+          title: "Sketch",
+          year: 2010,
+          url: "https://www.sketch.com/",
+          note: "تصميم واجهات المستخدم وإنشاء Components وPrototypes وتنظيم ملفات التصميم وأنظمة المكونات.",
+        },
+        {
+          id: "tool-9",
+          title: "Google Fonts",
+          year: 2010,
+          url: "https://fonts.google.com/",
+          note: "اكتشاف واختيار الخطوط المناسبة للواجهات الرقمية، ومراجعة أوزان الخطوط ودعم اللغات المختلفة مثل العربية والإنجليزية.",
+        },
+        {
+          id: "tool-10",
+          title: "Miro",
+          year: 2011,
+          url: "https://miro.com/",
+          note: "تنظيم الأفكار ورسم User Flows وخرائط الرحلة وخرائط الموقع، والتعاون مع فرق UX وProduct أثناء تخطيط الواجهات.",
+        },
+        {
+          id: "tool-11",
+          title: "Coolors",
+          year: 2014,
+          url: "https://coolors.co/",
+          note: "إنشاء وتوليد وتعديل لوحات الألوان وتجربة التناسق بين الألوان المستخدمة في الواجهات وأنظمة التصميم.",
+        },
+        {
+          id: "tool-12",
+          title: "Framer",
+          year: 2013,
+          url: "https://www.framer.com/",
+          note: "إنشاء نماذج تفاعلية ومواقع فعلية من التصميم، واختبار الأفكار البصرية والحركات وتجارب التفاعل.",
+        },
+        {
+          id: "tool-13",
+          title: "Webflow",
+          year: 2013,
+          url: "https://webflow.com/",
+          note: "تحويل التصميمات إلى مواقع ويب باستخدام Visual Development، مع التحكم في Layouts وResponsive Design دون كتابة كل الكود يدويًا.",
+        },
+        {
+          id: "tool-14",
+          title: "Unsplash",
+          year: 2013,
+          url: "https://unsplash.com/",
+          note: "البحث عن صور عالية الجودة لاستخدامها في تصميم واجهات المواقع والتطبيقات والـMockups، مع مراعاة ترخيص الصور.",
+        },
+        {
+          id: "tool-15",
+          title: "Zeplin",
+          year: 2014,
+          url: "https://zeplin.io/",
+          note: "تسليم التصميمات للمطورين وتوفير المواصفات والأبعاد والألوان والأصول المستخدمة في الواجهة، وتسهيل Design Handoff.",
+        },
+        {
+          id: "tool-16",
+          title: "Color Hunt",
+          year: 2015,
+          url: "https://colorhunt.co/",
+          note: "استكشاف Color Palettes جاهزة واختيار مجموعات ألوان متناسقة يمكن الاستفادة منها في تصميم الواجهات.",
+        },
+        {
+          id: "tool-17",
+          title: "Figma",
+          year: 2016,
+          url: "https://www.figma.com/",
+          note: "الأداة الأساسية لتصميم واجهات المواقع والتطبيقات، وإنشاء Components وAuto Layout وVariables وPrototypes والتعاون مع الفريق في نفس الملف.",
+        },
+        {
+          id: "tool-18",
+          title: "Storybook",
+          year: 2016,
+          url: "https://storybook.js.org/",
+          note: "استعراض واختبار مكونات الواجهة بشكل مستقل ومراجعة تنفيذ Design System مع المطورين، ومقارنة حالات المكونات المختلفة.",
+        },
+        {
+          id: "tool-19",
+          title: "Iconify",
+          year: 2017,
+          url: "https://iconify.design/",
+          note: "البحث عن الأيقونات واستخدام مكتبات متعددة من الأيقونات داخل التصميمات، مع إمكانية توحيد أسلوب الأيقونات المستخدمة في الواجهة.",
+        },
+        {
+          id: "tool-20",
+          title: "LottieFiles",
+          year: 2017,
+          url: "https://lottiefiles.com/",
+          note: "اكتشاف وتجهيز ملفات Lottie Animation لإضافة حركات خفيفة إلى واجهات المنتجات، مثل Loading States وSuccess Animations.",
+        },
+        {
+          id: "tool-21",
+          title: "Stark",
+          year: 2017,
+          url: "https://www.getstark.co/",
+          note: "فحص إمكانية الوصول داخل التصميمات واختبار تباين الألوان ومحاكاة بعض حالات الرؤية، للمساعدة في اكتشاف مشكلات Accessibility.",
+        },
+        {
+          id: "tool-22",
+          title: "Zeroheight",
+          year: 2017,
+          url: "https://zeroheight.com/",
+          note: "توثيق Design Systems ومشاركة قواعد التصميم والمكونات والألوان والخطوط مع فرق التصميم والتطوير.",
+        },
+        {
+          id: "tool-23",
+          title: "Mobbin",
+          year: 2018,
+          url: "https://mobbin.com/",
+          note: "مكتبة مرجعية لواجهات تطبيقات ومواقع حقيقية تساعد في دراسة UI Patterns والشاشات وتدفقات الاستخدام قبل تصميم تجربة جديدة.",
+        },
+        {
+          id: "tool-24",
+          title: "Penpot",
+          year: 2021,
+          url: "https://penpot.app/",
+          note: "أداة تصميم مفتوحة المصدر لإنشاء واجهات المستخدم والنماذج الأولية والتعاون بين المصممين والمطورين، مع دعم Design Systems.",
+        },
+        {
+          id: "tool-25",
+          title: "FigJam",
+          year: 2021,
+          url: "https://www.figma.com/figjam/",
+          note: "رسم الأفكار وUser Flows وWireframes الأولية والتعاون في ورش العمل وتنظيم الأفكار قبل تصميم الشاشات النهائية.",
+        },
+      ],
+
+      ai: [
+        {
+          id: "ai-1",
+          title: "ChatGPT",
+          year: 2022,
+          url: "https://chatgpt.com/",
+          note: "المساعدة في بناء UI Design Briefs، واقتراح محتوى الواجهات وMicrocopy وحالات Empty States وError States، ومراجعة التصميمات واقتراح تحسينات على وضوح الاستخدام.",
+        },
+        {
+          id: "ai-2",
+          title: "Midjourney",
+          year: 2022,
+          url: "https://www.midjourney.com/",
+          note: "توليد صور ومفاهيم بصرية وMoodboards وخلفيات وعناصر فنية لاستخدامها كمرجع بصري أثناء تصميم الواجهات، مع مراجعة ملاءمة الصور للمنتج.",
+        },
+        {
+          id: "ai-3",
+          title: "Uizard",
+          year: 2023,
+          url: "https://uizard.io/",
+          note: "توليد واجهات أولية من وصف نصي أو تحويل Sketches وScreenshots إلى تصميمات قابلة للتعديل، لتسريع مرحلة Wireframing واستكشاف الأفكار.",
+        },
+        {
+          id: "ai-4",
+          title: "Relume",
+          year: 2023,
+          url: "https://www.relume.io/",
+          note: "توليد Sitemap وWireframes ومكونات أولية للمواقع باستخدام AI، ويساعد في الانتقال من وصف المشروع إلى هيكل صفحات يمكن تطويره داخل Figma أو Webflow.",
+        },
+        {
+          id: "ai-5",
+          title: "v0",
+          year: 2023,
+          url: "https://v0.app/",
+          note: "توليد واجهات ومكونات Frontend من وصف نصي أو مرجع بصري، ويساعد UI Designer على اختبار أفكار التصميم ومراجعة شكلها في تنفيذ قريب من الواجهة الحقيقية.",
+        },
+        {
+          id: "ai-6",
+          title: "Claude",
+          year: 2023,
+          url: "https://claude.ai/",
+          note: "تحليل متطلبات الواجهة ومراجعة Design Specifications واقتراح تحسينات على المحتوى والتسلسل البصري، والمساعدة في فهم HTML وCSS عند مراجعة التنفيذ مع المطورين.",
+        },
+        {
+          id: "ai-7",
+          title: "Gemini",
+          year: 2023,
+          url: "https://gemini.google.com/",
+          note: "تحليل المراجع والصور والأفكار البصرية، والمساعدة في اقتراح Layouts وDesign Variations وكتابة محتوى الواجهات ومراجعة متطلبات التصميم.",
+        },
+        {
+          id: "ai-8",
+          title: "Figma AI",
+          year: 2024,
+          url: "https://www.figma.com/ai/",
+          note: "استخدام ميزات الذكاء الاصطناعي داخل Figma لتسريع بعض مهام التصميم، مثل توليد المحتوى وإعادة تنظيم العناصر والبحث داخل الملفات وتعديل التصميمات.",
+        },
+        {
+          id: "ai-9",
+          title: "Bolt",
+          year: 2024,
+          url: "https://bolt.new/",
+          note: "توليد نماذج تطبيقات وواجهات ويب قابلة للتشغيل من وصف نصي، مما يساعد على اختبار الأفكار البصرية ومراجعة شكل التصميم أثناء تنفيذه.",
+        },
+        {
+          id: "ai-10",
+          title: "Lovable",
+          year: 2024,
+          url: "https://lovable.dev/",
+          note: "إنشاء نماذج تطبيقات وواجهات تفاعلية باستخدام وصف نصي، ويمكن استخدامه لتحويل تصور UI إلى Prototype يعمل لاختبار الفكرة قبل التطوير الكامل.",
+        },
+        {
+          id: "ai-11",
+          title: "Google Stitch",
+          year: 2025,
+          url: "https://stitch.withgoogle.com/",
+          note: "توليد تصميمات واجهات المستخدم من وصف نصي أو صور مرجعية، واستكشاف أكثر من اتجاه بصري وتحويل الأفكار إلى شاشات قابلة للتطوير.",
+        },
+        {
+          id: "ai-12",
+          title: "Figma Make",
+          year: 2025,
+          url: "https://www.figma.com/make/",
+          note: "تحويل وصف نصي أو تصميم موجود إلى تجارب تفاعلية ونماذج قابلة للتجربة، للمساعدة في اختبار سلوك الواجهة قبل تسليمها للتطوير.",
+        },
+        {
+          id: "ai-13",
+          title: "Claude Design",
+          year: 2026,
+          url: "https://claude.ai/",
+          note: "المساعدة في إنشاء واستكشاف تصميمات وواجهات من وصف نصي ومراجع، وتطوير نماذج أولية قابلة للمراجعة. يجب مراجعة التفاصيل البصرية وقابلية الاستخدام قبل اعتماد التصميم.",
+        },
+      ],
+    },
 
     /* -------------------------------------------------------
      * PRACTICE
@@ -728,71 +887,85 @@
         {
           id: "junior-day-1",
           title: "Review Design Brief",
+          url: "https://www.figma.com/resource-library/design-brief/",
           note: "يبدأ اليوم بمراجعة Design Brief وفهم المطلوب من المشروع والجمهور المستهدف وأهداف الشاشة أو الصفحة والقيود المحددة.",
         },
         {
           id: "junior-day-2",
           title: "Collect UI References",
+          url: "https://www.behance.net/",
           note: "يبحث عن مراجع بصرية من مواقع وتطبيقات مشابهة، ويدرس أنماط Layouts وTypography وColors وComponents المناسبة للمشروع.",
         },
         {
           id: "junior-day-3",
           title: "Analyze Existing Interfaces",
+          url: "https://www.nngroup.com/articles/heuristic-evaluation/",
           note: "يراجع الواجهات الحالية ويحدد مشكلاتها البصرية ومواطن عدم الاتساق، ويجمع الملاحظات التي تساعد في تحسين التصميم.",
         },
         {
           id: "junior-day-4",
           title: "Create Wireframes",
+          url: "https://www.figma.com/resource-library/what-is-wireframing/",
           note: "ينشئ Wireframes للشاشات المطلوبة، ويرتب المحتوى والعناصر والإجراءات الأساسية قبل الدخول في التفاصيل البصرية.",
         },
         {
           id: "junior-day-5",
           title: "Build UI Components",
+          url: "https://help.figma.com/hc/en-us/articles/360038663994-Create-and-use-variants",
           note: "يصمم عناصر متكررة مثل Buttons وInputs وCards وNavigation Bars، ويستخدم Components وVariants داخل Figma.",
         },
         {
           id: "junior-day-6",
           title: "Apply Visual Design",
+          url: "https://www.figma.com/resource-library/visual-design/",
           note: "يطبق الألوان والخطوط والمسافات والظلال والأيقونات على Wireframes لتحويلها إلى High-Fidelity UI.",
         },
         {
           id: "junior-day-7",
           title: "Responsive Screen Design",
+          url: "https://help.figma.com/hc/en-us/articles/360040451373-Explore-auto-layout-properties",
           note: "يجهز نسخًا من التصميم لأحجام الشاشات المختلفة، ويراجع كيفية إعادة توزيع العناصر وتغيير أحجامها.",
         },
         {
           id: "junior-day-8",
           title: "Design Forms and States",
+          url: "https://www.nngroup.com/articles/web-form-design/",
           note: "يصمم النماذج والحقول ورسائل الخطأ وحالات التحميل والنجاح والحالات الفارغة لضمان اكتمال الواجهة.",
         },
         {
           id: "junior-day-9",
           title: "Review Design Feedback",
+          url: "https://www.nngroup.com/articles/design-critiques/",
           note: "يعرض التصميم على Senior Designer أو UI Lead، ويناقش الملاحظات ويحدد التعديلات المطلوبة حسب الأولوية.",
         },
         {
           id: "junior-day-10",
           title: "Update Figma Files",
+          url: "https://help.figma.com/hc/en-us/categories/360002042553-Figma-Design",
           note: "ينظم صفحات Figma والـ Layers والمكونات والأصول، ويتأكد من تسمية العناصر وترتيب الملف بطريقة واضحة.",
         },
         {
           id: "junior-day-11",
           title: "Create Interactive Prototype",
+          url: "https://help.figma.com/hc/en-us/categories/360002051613-Prototyping",
           note: "يربط الشاشات والأزرار والتنقلات داخل Figma Prototype لتوضيح طريقة عمل الواجهة قبل التطوير.",
         },
         {
           id: "junior-day-12",
           title: "Developer Handoff Support",
+          url: "https://help.figma.com/hc/en-us/articles/360040528373-Guide-to-Dev-Mode",
           note: "يساعد في تجهيز ملفات التصميم للمطورين، ويوضح الأبعاد والألوان والخطوط وحالات العناصر وسلوك التفاعلات.",
         },
         {
           id: "junior-day-13",
           title: "Review Implemented UI",
+          url: "https://www.nngroup.com/articles/design-quality/",
           note: "يفحص النسخة التي نفذها المطور ويقارنها بالتصميم الأصلي، ويسجل الاختلافات في المسافات والألوان والأحجام والمحاذاة.",
         },
         {
           id: "junior-day-14",
           title: "Improve Design Skills",
+          url: "https://www.figma.com/resource-library/",
           note: "يخصص وقتًا لمراجعة أعماله السابقة ودراسة ملاحظات الفريق وتجربة تقنيات جديدة في Figma وتحسين جودة Portfolio.",
         },
       ],
@@ -801,94 +974,516 @@
         {
           id: "senior-day-1",
           title: "Review Design Requirements",
+          url: "https://www.atlassian.com/agile/product-management/requirements",
           note: "يراجع متطلبات المشروع مع Product Manager وUX Designer، ويتأكد من وضوح أهداف التصميم ونطاق العمل والقيود.",
         },
         {
           id: "senior-day-2",
           title: "Define Visual Direction",
+          url: "https://www.interaction-design.org/literature/topics/visual-design",
           note: "يحدد الاتجاه البصري للمشروع من خلال Moodboards وReferences وTypography وColor Direction بما يتناسب مع هوية المنتج.",
         },
         {
           id: "senior-day-3",
           title: "Lead Design Critique",
+          url: "https://www.nngroup.com/articles/design-critiques/",
           note: "يقود جلسة Design Critique لمراجعة أعمال الفريق، ويقدم ملاحظات مبنية على مبادئ التصميم وأهداف المنتج وليس التفضيلات الشخصية.",
         },
         {
           id: "senior-day-4",
           title: "Design System Management",
+          url: "https://m3.material.io/",
           note: "يراجع Design System ويطور Components وVariants وDesign Tokens، ويتأكد من أن النظام قابل للتوسع والاستخدام بين الفرق.",
         },
         {
           id: "senior-day-5",
           title: "Complex Interface Design",
+          url: "https://www.nngroup.com/articles/dashboard-design/",
           note: "يتولى تصميم واجهات معقدة مثل Enterprise Dashboards وAdmin Panels والأنظمة التي تحتوي على بيانات وجداول وحالات متعددة.",
         },
         {
           id: "senior-day-6",
           title: "Cross-platform Design",
+          url: "https://m3.material.io/foundations/adaptive-design/overview",
           note: "يراجع اتساق الواجهات بين Web وMobile وTablet، ويحدد الاختلافات المطلوبة حسب طبيعة كل منصة وسياق الاستخدام.",
         },
         {
           id: "senior-day-7",
           title: "Accessibility Review",
+          url: "https://www.w3.org/WAI/standards-guidelines/wcag/",
           note: "يراجع التصميمات من منظور Accessibility، ويفحص Contrast وFocus States وKeyboard Navigation ووضوح المكونات.",
         },
         {
           id: "senior-day-8",
           title: "Design and Product Alignment",
+          url: "https://www.nngroup.com/articles/design-thinking/",
           note: "يناقش الحلول البصرية مع Product Manager ويتأكد من أن التصميم يخدم أهداف المنتج واحتياجات المستخدمين.",
         },
         {
           id: "senior-day-9",
           title: "UX and UI Collaboration",
+          url: "https://www.nngroup.com/articles/ux-vs-ui/",
           note: "يتعاون مع UX Designer لتحويل نتائج الأبحاث وUser Flows إلى واجهات مرئية متكاملة وقابلة للتنفيذ.",
         },
         {
           id: "senior-day-10",
           title: "Design Prioritization",
+          url: "https://www.atlassian.com/agile/project-management/prioritization",
           note: "يرتب مهام التصميم حسب تأثيرها على المنتج وموعد التسليم والاعتماديات، ويوزع العمل بما يتناسب مع قدرة الفريق.",
         },
         {
           id: "senior-day-11",
           title: "Prototype and Interaction Review",
+          url: "https://help.figma.com/hc/en-us/categories/360002051613-Prototyping",
           note: "يراجع Prototypes والتفاعلات المعقدة ويتأكد من أن الحالات والانتقالات تعكس السلوك المتوقع للمنتج.",
         },
         {
           id: "senior-day-12",
           title: "Developer Collaboration",
+          url: "https://help.figma.com/hc/en-us/articles/360040528373-Guide-to-Dev-Mode",
           note: "يعقد جلسات مع Frontend Developers لمناقشة قابلية تنفيذ التصميم، ومراجعة Components وResponsive Behavior والتفاصيل التقنية.",
         },
         {
           id: "senior-day-13",
           title: "Design QA Leadership",
+          url: "https://www.nngroup.com/articles/design-quality/",
           note: "يقود مراجعة جودة التنفيذ عبر الشاشات والأجهزة، ويحدد الفروقات الحرجة ويعمل مع المطورين على معالجتها.",
         },
         {
           id: "senior-day-14",
           title: "Brand and Product Consistency",
+          url: "https://www.nngroup.com/articles/consistency-and-standards/",
           note: "يتأكد من أن جميع أجزاء المنتج تحافظ على الهوية البصرية ونظام التصميم، ويراجع أي تغييرات قد تؤثر على الاتساق.",
         },
         {
           id: "senior-day-15",
           title: "Stakeholder Design Presentation",
+          url: "https://www.nngroup.com/articles/presenting-design-work/",
           note: "يعرض قرارات التصميم على الإدارة وأصحاب المصلحة، ويوضح أسباب الاختيارات والبدائل وتأثيرها المتوقع على المنتج.",
         },
         {
           id: "senior-day-16",
           title: "Design Team Mentoring",
+          url: "https://www.nngroup.com/articles/mentoring-ux/",
           note: "يراجع أعمال المصممين الأقل خبرة، ويساعدهم في تطوير مهاراتهم في التكوين البصري وFigma وDesign Systems والتفكير التصميمي.",
         },
         {
           id: "senior-day-17",
           title: "Design Process Improvement",
+          url: "https://www.figma.com/resource-library/design-systems/",
           note: "يراجع طريقة عمل فريق التصميم ويحدد فرص تحسين Workflow وHandoff وDesign Reviews وإدارة مكتبات المكونات.",
         },
         {
           id: "senior-day-18",
           title: "Design Quality Strategy",
+          url: "https://www.w3.org/WAI/standards-guidelines/wcag/",
           note: "يضع معايير جودة التصميم للفريق، ويحدد آليات مراجعة الواجهات وضمان الاتساق وقابلية الوصول وقابلية التوسع على مستوى المنتج.",
         },
       ],
+      /* -----------------------------------------------------
+       * AI-ASSISTED UI DESIGNER
+       * --------------------------------------------------- */
+
+      aiAssisted: {
+        research: {
+          title: "AI-Assisted Design Research",
+          description:
+            "يستخدم UI Designer أدوات الذكاء الاصطناعي لجمع وتحليل المراجع البصرية ودراسة أنماط الواجهات والمنافسين، واستخراج اتجاهات تصميم مناسبة للمشروع بدل البدء من الصفر.",
+          days: [
+            {
+              id: "ai-research-1",
+              title: "AI-Powered UI Reference Research",
+              url: "https://www.perplexity.ai/",
+              note: "يستخدم Perplexity للبحث عن أنماط تصميم الواجهات الحديثة ومراجع Design Systems وممارسات UI في المنتجات المشابهة، ثم يتحقق من المصادر ويجمع المراجع المناسبة للمشروع.",
+            },
+            {
+              id: "ai-research-2",
+              title: "Competitor Interface Analysis",
+              url: "https://chatgpt.com/",
+              note: "يحلل لقطات شاشة من واجهات المنافسين باستخدام ChatGPT أو أدوات تحليل الصور، ويطلب مقارنة Layout وNavigation وTypography وVisual Hierarchy، مع مراجعة النتائج بنفسه بدل اعتبار استنتاجات AI حقائق مؤكدة.",
+            },
+            {
+              id: "ai-research-3",
+              title: "Visual Inspiration Discovery",
+              url: "https://www.midjourney.com/",
+              note: "يستخدم Midjourney لاستكشاف اتجاهات بصرية وMoodboard Concepts وأفكار للألوان والتكوينات، ثم يختار المراجع التي تناسب هوية المنتج ويعيد تطويرها داخل Figma.",
+            },
+            {
+              id: "ai-research-4",
+              title: "Design System Research",
+              url: "https://www.nngroup.com/",
+              note: "يستخدم Claude أو ChatGPT لتنظيم المعلومات حول Design Systems وAccessibility وResponsive Design، ويقارن المبادئ المقترحة بمراجع متخصصة مثل Nielsen Norman Group وMaterial Design.",
+            },
+            {
+              id: "ai-research-5",
+              title: "UI Pattern and Layout Exploration",
+              url: "https://uizard.io/",
+              note: "يستكشف Uizard لتوليد أفكار أولية للشاشات والـLayouts من وصف نصي أو Sketch، ثم يراجع مدى ملاءمة الأنماط الناتجة لاحتياجات المستخدم قبل اعتماد أي اتجاه.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "AI-Assisted UI Analysis",
+          description:
+            "يستخدم AI لفحص الواجهات وتقييم الاتساق البصري وإمكانية الوصول واكتشاف مشكلات التصميم، مع الاستعانة بالاختبارات الفعلية ومراجعة المصمم لتأكيد النتائج.",
+          days: [
+            {
+              id: "ai-analysis-1",
+              title: "AI-Powered Interface Review",
+              url: "https://claude.ai/",
+              note: "يرفع Screenshots للواجهة إلى Claude ويطلب مراجعة Visual Hierarchy وSpacing وTypography وAlignment وComponent Consistency، ثم يراجع الملاحظات ويحدد المشكلات الفعلية.",
+            },
+            {
+              id: "ai-analysis-2",
+              title: "Accessibility and Contrast Analysis",
+              url: "https://www.deque.com/axe/",
+              note: "يستخدم أدوات مثل axe DevTools لفحص Accessibility في الواجهة المنفذة، ويستعين بـAI لتفسير المشكلات واقتراح تحسينات، مع التحقق من Contrast وKeyboard Navigation وFocus States وفق WCAG.",
+            },
+            {
+              id: "ai-analysis-3",
+              title: "Design Consistency Analysis",
+              url: "https://www.figma.com/",
+              note: "يستعين بـClaude أو ChatGPT لمراجعة Screenshots ومقارنة أنماط Buttons وInputs وCards وTypography، ويبحث عن الاختلافات غير المقصودة بين الشاشات والمكونات.",
+            },
+            {
+              id: "ai-analysis-4",
+              title: "Responsive Layout Evaluation",
+              url: "https://www.browserstack.com/",
+              note: "يفحص الواجهة على أحجام شاشات ومتصفحات مختلفة باستخدام BrowserStack، ويستخدم AI للمساعدة في تصنيف مشكلات Overflow وSpacing وElement Positioning، ثم يعيد اختبار الإصلاحات.",
+            },
+            {
+              id: "ai-analysis-5",
+              title: "Visual Regression Investigation",
+              url: "https://applitools.com/",
+              note: "يستخدم Applitools Visual AI لمقارنة Screenshots بين إصدارات الواجهة واكتشاف التغييرات البصرية غير المتوقعة، ويميز بين التغييرات المقصودة والأخطاء التي تحتاج إلى إصلاح.",
+            },
+            {
+              id: "ai-analysis-6",
+              title: "UI Feedback Interpretation",
+              url: "https://chatgpt.com/",
+              note: "يجمع ملاحظات المستخدمين وفريق Product وQA، ثم يستخدم ChatGPT لتصنيفها إلى مشكلات Navigation وReadability وVisual Clarity وInteraction، ويربطها بالشاشات والمكونات المتأثرة.",
+            },
+          ],
+        },
+
+        production: {
+          title: "AI-Assisted UI Production",
+          description:
+            "يستخدم UI Designer أدوات AI لتسريع إنشاء Wireframes وHigh-Fidelity Concepts وComponents وPrototypes، ثم ينقح النتائج ويحافظ على Design System قابل للاستخدام والتطوير.",
+          days: [
+            {
+              id: "ai-production-1",
+              title: "Generate UI Wireframes from Text",
+              url: "https://uizard.io/",
+              note: "يستخدم Uizard لتحويل وصف المتطلبات إلى Wireframes وشاشات أولية، ثم يراجع ترتيب المحتوى والـLayout والـUser Actions ويعدل التصميم قبل الانتقال إلى High-Fidelity UI.",
+            },
+            {
+              id: "ai-production-2",
+              title: "Generate UI Concepts with Figma Make",
+              url: "https://www.figma.com/ai/",
+              note: "يستخدم Figma Make لتحويل وصف الواجهة إلى تجارب تفاعلية أولية، ويختبر Layouts وInteractions مختلفة ثم يطور الاتجاه المعتمد بما يتوافق مع Design System.",
+            },
+            {
+              id: "ai-production-3",
+              title: "Generate Visual Assets",
+              url: "https://www.adobe.com/products/firefly.html",
+              note: "يستخدم Adobe Firefly لتوليد أو تعديل الصور والعناصر البصرية المناسبة للواجهات، مثل Backgrounds وIllustrations، مع مراجعة جودة الصور وملاءمتها للهوية البصرية وحقوق الاستخدام.",
+            },
+            {
+              id: "ai-production-4",
+              title: "Create UI Layouts from Prompts",
+              url: "https://v0.app/",
+              note: "يستخدم v0 لتوليد واجهات Web من وصف نصي أو Screenshots، ويستكشف بدائل للـLayouts والـComponents، ثم يراجع الكود الناتج مع Frontend Developer قبل دمجه في المنتج.",
+            },
+            {
+              id: "ai-production-5",
+              title: "Generate Design System Components",
+              url: "https://www.figma.com/ai/",
+              note: "يستخدم AI للمساعدة في إنشاء Variations لمكونات مثل Buttons وCards وForms وNavigation، ثم يراجع States وVariants وSpacing ويضمن توافقها مع Design Tokens المعتمدة.",
+            },
+            {
+              id: "ai-production-6",
+              title: "Create Interactive UI Prototypes",
+              url: "https://www.framer.com/ai/",
+              note: "يستخدم Framer AI لإنشاء نماذج تفاعلية وصفحات Web من وصف نصي، ويختبر حركة العناصر والتنقلات والـResponsive Behavior، مع إدراك أن Framer أداة لبناء المواقع والنماذج التفاعلية وليس بديلًا عن ملف تصميم Figma كامل.",
+            },
+            {
+              id: "ai-production-7",
+              title: "Generate UI Copy and Microcopy",
+              url: "https://claude.ai/",
+              note: "يستخدم Claude لاقتراح نصوص Buttons وLabels وTooltips وEmpty States ورسائل الخطأ والنجاح، ثم يراجع وضوح النص وطوله ونبرته ومدى ملاءمته لسياق الواجهة.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "AI-Assisted UI Design Automation",
+          description:
+            "يستخدم AI والـAutomation لتقليل المهام المتكررة في تنظيم ملفات التصميم ومراجعة المكونات وتجهيز Handoff ومتابعة Design QA.",
+          days: [
+            {
+              id: "ai-automation-1",
+              title: "Automate Figma Design Workflows",
+              url: "https://www.figma.com/plugin-docs/",
+              note: "يستعين بـAI لكتابة أو تطوير Figma Plugins باستخدام Plugin API لأتمتة مهام مثل تسمية Layers وتنظيم العناصر وفحص خصائص Components، ثم يختبر الـPlugin على ملفات تجريبية قبل استخدامه.",
+            },
+            {
+              id: "ai-automation-2",
+              title: "Automate Design Feedback Collection",
+              url: "https://n8n.io/",
+              note: "يستخدم n8n لربط Forms وSlack وJira أو أدوات إدارة المهام، وتجميع Design Feedback وتحويل الملاحظات إلى Tasks منظمة، مع الاستعانة بـLLM لتصنيف التعليقات.",
+            },
+            {
+              id: "ai-automation-3",
+              title: "Generate Design Documentation",
+              url: "https://www.notion.com/product/ai",
+              note: "يستخدم Notion AI لتنظيم Design Decisions وComponent Guidelines وMeeting Notes وDesign Handoff Documentation، ثم يراجع المعلومات للتأكد من توافقها مع النسخة الفعلية من التصميم.",
+            },
+            {
+              id: "ai-automation-4",
+              title: "Automate Design QA Reports",
+              url: "https://applitools.com/",
+              note: "يربط Visual Testing Results بأدوات إدارة المهام، ويستخدم AI لتلخيص الفروقات البصرية وتصنيف المشكلات حسب تأثيرها، ثم يراجع المصمم النتائج قبل تحويلها إلى Bugs.",
+            },
+            {
+              id: "ai-automation-5",
+              title: "Automate Asset and Component Checks",
+              url: "https://www.figma.com/plugin-docs/",
+              note: "يطور Scripts أو Plugins لفحص أسماء العناصر وحالات Components ووجود الأصول المطلوبة، ويستخدم AI للمساعدة في كتابة قواعد الفحص وتحديثها وفق Design System.",
+            },
+            {
+              id: "ai-automation-6",
+              title: "Build Design Workflow Integrations",
+              url: "https://n8n.io/",
+              note: "ينشئ Workflow يربط Figma وJira وSlack وNotion، بحيث يتم إرسال إشعارات عند تحديث التصميم أو إضافة ملاحظات أو تغيير حالة Handoff، مع تحديد الخطوات التي تحتاج إلى موافقة بشرية.",
+            },
+          ],
+        },
+
+        appBuilder: {
+          title: "AI UI Design Builders",
+          description:
+            "يستخدم UI Designer منصات توليد وبناء الواجهات لإنشاء نماذج مرئية وتفاعلية واختبار الأفكار بسرعة، وليس بالضرورة لتسليم تطبيق Production كامل.",
+          days: [
+            {
+              id: "ai-builder-1",
+              title: "Build UI Prototypes with Figma Make",
+              url: "https://www.figma.com/ai/",
+              note: "يبني Prototype تفاعليًا من Prompt داخل Figma Make، ويختبر الشاشات والتنقلات وحالات الاستخدام قبل تحويل الاتجاه المعتمد إلى تصميم منظم داخل Design System.",
+            },
+            {
+              id: "ai-builder-2",
+              title: "Build Web Interfaces with v0",
+              url: "https://v0.app/",
+              note: "يستخدم v0 لإنشاء Web UI باستخدام Prompts وVisual References، ويولد Components وLayouts قابلة للتعديل، ثم يراجع التصميم والكود الناتج مع الفريق التقني.",
+            },
+            {
+              id: "ai-builder-3",
+              title: "Build Functional UI Prototypes with Lovable",
+              url: "https://lovable.dev/",
+              note: "يستخدم Lovable لبناء Prototype يعمل فعليًا من وصف الواجهة والـUser Flow، ويمكن ربطه بخدمات مثل Supabase عند الحاجة، بهدف اختبار الفكرة والتفاعلات وليس اعتماد الناتج تلقائيًا كمنتج نهائي.",
+            },
+            {
+              id: "ai-builder-4",
+              title: "Build Interactive Websites with Framer AI",
+              url: "https://www.framer.com/ai/",
+              note: "يستخدم Framer AI لبناء صفحات ومواقع تفاعلية من وصف نصي، ويضبط Responsive Layout وTypography وAnimations، خاصة في Landing Pages وMarketing Websites.",
+            },
+            {
+              id: "ai-builder-5",
+              title: "Build UI Prototypes with Replit Agent",
+              url: "https://replit.com/ai",
+              note: "يستخدم Replit Agent لإنشاء Prototype يعمل في المتصفح من وصف نصي، ويطلب تعديل الواجهات والتفاعلات ويختبر النتيجة مباشرة، مع مراجعة الكود وسلوك التطبيق قبل التسليم.",
+            },
+          ],
+        },
+      },
+
+      /* -----------------------------------------------------
+       * AI AGENT UI DESIGNER
+       * --------------------------------------------------- */
+
+      aiAgent: {
+        singleAgent: {
+          title: "AI UI Design Agent",
+          description:
+            "وكيل AI متصل بأدوات التصميم والملفات والـAPIs، يستطيع تنفيذ سلسلة مهام مترابطة مثل فحص Figma Files وتحليل Components وتوليد Design Documentation أو بناء Prototype، مع مراجعة المصمم للنتائج والقرارات النهائية.",
+          days: [
+            {
+              id: "single-agent-day-1",
+              title: "Inspect Figma Design Files",
+              url: "https://developers.figma.com/docs/",
+              note: "يستخدم Agent متصل بـFigma API لقراءة ملفات التصميم والصفحات والـComponents والـStyles، ويستخرج بنية الملف والمكونات المستخدمة ويجهز تقريرًا عن حالته.",
+            },
+            {
+              id: "single-agent-day-2",
+              title: "Analyze Design System Consistency",
+              url: "https://developers.figma.com/docs/rest-api/",
+              note: "يفحص Agent الـComponents وVariables وStyles ويقارن استخدامها بين الشاشات، ويحدد احتمالات وجود ألوان أو Typography أو Spacing غير متوافقة مع Design System.",
+            },
+            {
+              id: "single-agent-day-3",
+              title: "Generate Design Documentation",
+              url: "https://www.notion.com/product/ai",
+              note: "يقرأ Agent معلومات التصميم المعتمدة ويحولها إلى Component Documentation وUsage Guidelines وDesign Decisions داخل Notion، مع إظهار المصادر التي استند إليها.",
+            },
+            {
+              id: "single-agent-day-4",
+              title: "Generate UI Variations",
+              url: "https://www.figma.com/ai/",
+              note: "يستقبل Agent وصف التعديل المطلوب ويجهز بدائل للـLayouts أو Component Variants باستخدام أدوات التصميم المتاحة، ثم يعرضها على المصمم للاختيار بدل اعتماد أي تغيير تلقائيًا.",
+            },
+            {
+              id: "single-agent-day-5",
+              title: "Create UI Prototype from Requirements",
+              url: "https://v0.app/",
+              note: "يقرأ Agent متطلبات Feature أو User Flow ويستخدم v0 لتوليد Prototype أولي، ثم يراجع وجود الشاشات والحالات الأساسية ويجهز رابطًا للمراجعة.",
+            },
+            {
+              id: "single-agent-day-6",
+              title: "Perform Visual Design QA",
+              url: "https://applitools.com/",
+              note: "يشغل Agent Visual Comparison بين التصميم والتنفيذ باستخدام أدوات الاختبار المتاحة، ويجمع الفروقات المحتملة في Spacing وTypography وAlignment ويصنفها حسب الأولوية.",
+            },
+            {
+              id: "single-agent-day-7",
+              title: "Generate Accessibility Review",
+              url: "https://www.deque.com/axe/",
+              note: "يشغل Agent فحوصات Accessibility على الواجهة المتاحة له، ويجمع مشكلات Contrast وLabels وKeyboard Accessibility، ثم يجهز قائمة إصلاحات قابلة للمراجعة.",
+            },
+            {
+              id: "single-agent-day-8",
+              title: "Coordinate Design Handoff",
+              url: "https://n8n.io/",
+              note: "يتصل Agent بـFigma وJira وSlack عبر APIs أو Workflow Automation، ويجمع روابط التصميم والملاحظات والـAssets المطلوبة ويجهز Handoff Tasks للمطورين.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "Multi-Agent UI Design System",
+          description:
+            "نظام يوزع مهام تصميم الواجهات على Agents متخصصين؛ Research Agent يجمع المراجع، Analysis Agent يراجع التصميم، Execution Agent ينفذ النماذج والوثائق، وSupervisor Agent ينسق العمل ويتحقق من المخرجات. يمكن تنسيق هذا النظام باستخدام LangGraph مع ربطه بأدوات التصميم والاختبار.",
+          agents: {
+            researchAgent: {
+              title: "UI Design Research Agent",
+              description:
+                "متخصص في البحث عن المراجع والأنماط البصرية ودراسة المنافسين والـDesign Systems.",
+              days: [
+                {
+                  id: "research-agent-day-1",
+                  title: "Collect Visual Design References",
+                  url: "https://www.perplexity.ai/",
+                  note: "يبحث عن مراجع UI مرتبطة بنوع المنتج والمنصة والجمهور المستهدف، ويجمع الروابط والصور والمصادر في تقرير منظم.",
+                },
+                {
+                  id: "research-agent-day-2",
+                  title: "Research Competitor Interfaces",
+                  url: "https://chatgpt.com/",
+                  note: "يجمع معلومات عن واجهات المنافسين ويقارن Navigation وLayouts وComponents والأنماط البصرية، ويعرض نقاط التشابه والاختلاف دون افتراض أن كل اختلاف يمثل فرصة تصميمية.",
+                },
+                {
+                  id: "research-agent-day-3",
+                  title: "Explore Design System References",
+                  url: "https://m3.material.io/",
+                  note: "يبحث في Material Design وApple Human Interface Guidelines ومراجع Design Systems أخرى، ويستخرج الأنماط التي قد تكون مناسبة للمنتج.",
+                },
+              ],
+            },
+
+            analysisAgent: {
+              title: "UI Design Analysis Agent",
+              description:
+                "متخصص في تحليل جودة الواجهات واتساق المكونات وسهولة الوصول والاستجابة لمقاسات الشاشات المختلفة.",
+              days: [
+                {
+                  id: "analysis-agent-day-1",
+                  title: "Analyze UI Visual Hierarchy",
+                  url: "https://claude.ai/",
+                  note: "يفحص Screenshots ويحلل وضوح العناوين والأزرار وتسلسل المحتوى وContrast وSpacing، ويقدم ملاحظات مرتبطة بأجزاء محددة من الواجهة.",
+                },
+                {
+                  id: "analysis-agent-day-2",
+                  title: "Audit Design System Consistency",
+                  url: "https://developers.figma.com/docs/rest-api/",
+                  note: "يقارن Components وVariables وStyles بين الشاشات ويحدد حالات عدم الاتساق المحتملة، مع الإشارة إلى العناصر التي تحتاج مراجعة من UI Designer.",
+                },
+                {
+                  id: "analysis-agent-day-3",
+                  title: "Run Accessibility and Visual Tests",
+                  url: "https://applitools.com/",
+                  note: "ينسق فحوصات Visual Regression وAccessibility باستخدام Applitools وaxe، ويجمع النتائج في تقرير يفرق بين الأخطاء المؤكدة والملاحظات التي تحتاج فحصًا يدويًا.",
+                },
+              ],
+            },
+
+            executionAgent: {
+              title: "UI Design Execution Agent",
+              description:
+                "متخصص في تحويل المتطلبات المعتمدة إلى UI Concepts وPrototypes وDocumentation وتنظيم مهام التسليم.",
+              days: [
+                {
+                  id: "execution-agent-day-1",
+                  title: "Generate UI Wireframes",
+                  url: "https://uizard.io/",
+                  note: "يحول وصف الشاشات والـUser Flow إلى Wireframes أولية باستخدام Uizard، ثم يجهزها للمراجعة قبل اعتماد التصميم.",
+                },
+                {
+                  id: "execution-agent-day-2",
+                  title: "Build Functional UI Prototype",
+                  url: "https://v0.app/",
+                  note: "ينفذ Prototype باستخدام v0 بناءً على المتطلبات والاتجاه البصري المعتمد، ويجهز نسخة قابلة للتجربة لمناقشتها مع Product وFrontend.",
+                },
+                {
+                  id: "execution-agent-day-3",
+                  title: "Prepare Component Documentation",
+                  url: "https://www.notion.com/product/ai",
+                  note: "ينشئ Documentation للمكونات وحالاتها وطرق استخدامها، ويربطها بالتصميم المعتمد حتى يستطيع فريق التطوير الرجوع إليها.",
+                },
+                {
+                  id: "execution-agent-day-4",
+                  title: "Prepare Developer Handoff Tasks",
+                  url: "https://n8n.io/",
+                  note: "يجمع Design Links وAssets وAcceptance Notes ويحولها إلى Handoff Tasks في أداة إدارة العمل، مع ترك مراجعة واختيار ما يتم إرساله للمطور للمصمم.",
+                },
+              ],
+            },
+
+            supervisorAgent: {
+              title: "UI Design Supervisor Agent",
+              description:
+                "يدير دورة عمل الـAgents، ويتحقق من ارتباط المخرجات بالـBrief والـDesign System، ويمنع اعتماد أو نشر تغييرات تصميم دون موافقة المصمم المسؤول.",
+              days: [
+                {
+                  id: "supervisor-agent-day-1",
+                  title: "Coordinate UI Design Agents",
+                  url: "https://langchain-ai.github.io/langgraph/",
+                  note: "يستخدم LangGraph لتنسيق انتقال المهام بين Research وAnalysis وExecution Agents، ويتأكد من وصول متطلبات التصميم والمراجع والنتائج لكل Agent بالترتيب الصحيح.",
+                },
+                {
+                  id: "supervisor-agent-day-2",
+                  title: "Validate Design Outputs",
+                  url: "https://www.figma.com/",
+                  note: "يقارن المخرجات بالـBrief والـDesign System ومتطلبات Responsive Design، ويطلب إعادة العمل عند وجود اختلافات جوهرية أو معلومات ناقصة.",
+                },
+                {
+                  id: "supervisor-agent-day-3",
+                  title: "Review Design QA Results",
+                  url: "https://applitools.com/",
+                  note: "يجمع نتائج Visual Testing وAccessibility وComponent Checks، ويصنف المشكلات حسب شدتها وتأثيرها ويمنع اعتبار الاختبارات الآلية بديلًا عن المراجعة البشرية.",
+                },
+                {
+                  id: "supervisor-agent-day-4",
+                  title: "Manage Design Approval Workflow",
+                  url: "https://langchain-ai.github.io/langgraph/",
+                  note: "يدير مراحل المراجعة والاعتماد بين الـAgents والمصمم، ويوقف Workflow عند القرارات التي تتطلب موافقة بشرية مثل اعتماد الاتجاه البصري أو تغيير Design System أو تسليم النسخة النهائية.",
+                },
+              ],
+            },
+          },
+        },
+      },
     },
 
     /* -------------------------------------------------------

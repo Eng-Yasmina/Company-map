@@ -320,212 +320,310 @@
      * الأدوات والمنصات التقنية
      * ----------------------------------------------------- */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "ChatGPT",
-        url: "https://chatgpt.com/",
-        note: "البحث عن الأفكار وتحليل الجمهور وتطوير زوايا الكتابة وإنشاء المسودات وتحسين النصوص التسويقية.",
-      },
-      {
-        id: "tool-2",
-        title: "Grammarly",
-        url: "https://www.grammarly.com/",
-        note: "مراجعة القواعد والإملاء والوضوح والأسلوب في النصوص الإنجليزية.",
-      },
-      {
-        id: "tool-3",
-        title: "Hemingway Editor",
-        url: "https://hemingwayapp.com/",
-        note: "تحسين وضوح النصوص الإنجليزية وتقليل الجمل المعقدة والكلمات غير الضرورية.",
-      },
-      {
-        id: "tool-4",
-        title: "Copy.ai",
-        url: "https://www.copy.ai/",
-        note: "توليد أفكار ومسودات للنصوص التسويقية والإعلانات ورسائل البريد الإلكتروني.",
-      },
-      {
-        id: "tool-5",
-        title: "Jasper AI",
-        url: "https://www.jasper.ai/",
-        note: "إنشاء محتوى تسويقي متوافق مع أسلوب العلامة التجارية وحملاتها.",
-      },
-      {
-        id: "tool-6",
-        title: "Writesonic",
-        url: "https://writesonic.com/",
-        note: "المساعدة في كتابة الإعلانات والمقالات وصفحات الهبوط والمحتوى التسويقي.",
-      },
-      {
-        id: "tool-7",
-        title: "Google Trends",
-        url: "https://trends.google.com/",
-        note: "تحليل اهتمامات الجمهور والموضوعات الرائجة ومقارنة اتجاهات البحث.",
-      },
-      {
-        id: "tool-8",
-        title: "AnswerThePublic",
-        url: "https://answerthepublic.com/",
-        note: "اكتشاف الأسئلة والموضوعات التي يبحث عنها الجمهور لبناء أفكار المحتوى.",
-      },
-      {
-        id: "tool-9",
-        title: "AlsoAsked",
-        url: "https://alsoasked.com/",
-        note: "اكتشاف الأسئلة المرتبطة بموضوع معين وفهم احتياجات الباحثين.",
-      },
-      {
-        id: "tool-10",
-        title: "Ubersuggest",
-        url: "https://neilpatel.com/ubersuggest/",
-        note: "البحث عن الكلمات المفتاحية وتحليل المنافسين وأفكار المحتوى.",
-      },
-      {
-        id: "tool-11",
-        title: "Ahrefs",
-        url: "https://ahrefs.com/",
-        note: "تحليل الكلمات المفتاحية والمنافسين والموضوعات والفرص المتاحة للمحتوى.",
-      },
-      {
-        id: "tool-12",
-        title: "Semrush",
-        url: "https://www.semrush.com/",
-        note: "البحث عن الكلمات المفتاحية وتحليل المنافسين وتخطيط المحتوى وتحسينه.",
-      },
-      {
-        id: "tool-13",
-        title: "Google Keyword Planner",
-        url: "https://ads.google.com/home/tools/keyword-planner/",
-        note: "اكتشاف الكلمات المفتاحية وتقدير حجم البحث وتخطيط الحملات الإعلانية.",
-      },
-      {
-        id: "tool-14",
-        title: "CoSchedule Headline Studio",
-        url: "https://coschedule.com/headline-studio",
-        note: "تحليل العناوين وتطويرها لتكون أكثر جذبًا ووضوحًا.",
-      },
-      {
-        id: "tool-15",
-        title: "Portent Title Maker",
-        url: "https://www.portent.com/tools/title-maker",
-        note: "توليد أفكار متنوعة للعناوين الإبداعية.",
-      },
-      {
-        id: "tool-16",
-        title: "Canva",
-        url: "https://www.canva.com/",
-        note: "تصميم المحتوى الإعلاني والمنشورات والعروض التقديمية بالتعاون مع فريق التصميم.",
-      },
-      {
-        id: "tool-17",
-        title: "Notion",
-        url: "https://www.notion.com/",
-        note: "تنظيم الأفكار وخطط المحتوى ومكتبة النصوص والمشروعات.",
-      },
-      {
-        id: "tool-18",
-        title: "Trello",
-        url: "https://trello.com/",
-        note: "إدارة مهام الكتابة ومراحل مراجعة المحتوى وتسليم المشروعات.",
-      },
-      {
-        id: "tool-19",
-        title: "Google Docs",
-        url: "https://docs.google.com/",
-        note: "كتابة النصوص ومشاركتها والتعاون مع فرق التسويق والعملاء.",
-      },
-      {
-        id: "tool-20",
-        title: "Google Sheets",
-        url: "https://sheets.google.com/",
-        note: "تنظيم Content Calendars ومكتبات الإعلانات وتحليل نتائج اختبارات النصوص.",
-      },
-      {
-        id: "tool-21",
-        title: "Mailchimp",
-        url: "https://mailchimp.com/",
-        note: "إنشاء وإدارة حملات البريد الإلكتروني وكتابة الرسائل التسويقية.",
-      },
-      {
-        id: "tool-22",
-        title: "HubSpot",
-        url: "https://www.hubspot.com/",
-        note: "إدارة المحتوى ورسائل البريد الإلكتروني والعملاء المحتملين والعمليات التسويقية.",
-      },
-      {
-        id: "tool-23",
-        title: "Meta Ads Manager",
-        url: "https://adsmanager.facebook.com/",
-        note: "إعداد وإدارة الحملات الإعلانية على Facebook وInstagram وتحليل نتائج النصوص الإعلانية.",
-      },
-      {
-        id: "tool-24",
-        title: "Google Ads",
-        url: "https://ads.google.com/",
-        note: "إنشاء الإعلانات النصية وإدارة الحملات وتحليل أداء العناوين والأوصاف.",
-      },
-      {
-        id: "tool-25",
-        title: "Unbounce",
-        url: "https://unbounce.com/",
-        note: "إنشاء صفحات الهبوط واختبار عناصرها ونصوصها لتحسين معدلات التحويل.",
-      },
-      {
-        id: "tool-26",
-        title: "VWO",
-        url: "https://vwo.com/",
-        note: "تنفيذ اختبارات A/B وتحليل تأثير التغييرات في العناوين والرسائل التسويقية.",
-      },
-      {
-        id: "tool-27",
-        title: "Hotjar",
-        url: "https://www.hotjar.com/",
-        note: "فهم سلوك المستخدمين داخل الصفحات من خلال الخرائط الحرارية وتسجيلات الجلسات.",
-      },
-      {
-        id: "tool-28",
-        title: "Microsoft Clarity",
-        url: "https://clarity.microsoft.com/",
-        note: "تحليل تفاعل المستخدمين مع صفحات الموقع واكتشاف نقاط الضعف في تجربة المستخدم.",
-      },
-      {
-        id: "tool-29",
-        title: "WordCounter",
-        url: "https://wordcounter.net/",
-        note: "حساب عدد الكلمات والحروف ومراجعة طول النصوص التسويقية.",
-      },
-      {
-        id: "tool-30",
-        title: "DeepL Translator",
-        url: "https://www.deepl.com/translator",
-        note: "المساعدة في ترجمة النصوص بين اللغات مع ضرورة مراجعة المعنى والنبرة التسويقية.",
-      },
-      {
-        id: "tool-31",
-        title: "LanguageTool",
-        url: "https://languagetool.org/",
-        note: "مراجعة الأخطاء اللغوية والإملائية وتحسين جودة النصوص.",
-      },
-      {
-        id: "tool-32",
-        title: "QuillBot",
-        url: "https://quillbot.com/",
-        note: "إعادة صياغة الجمل وتحسين وضوح النصوص وتطوير بدائل مختلفة للصياغة.",
-      },
-      {
-        id: "tool-33",
-        title: "Perplexity",
-        url: "https://www.perplexity.ai/",
-        note: "البحث وجمع المعلومات والمصادر الأولية لدعم عملية كتابة المحتوى.",
-      },
-      {
-        id: "tool-34",
-        title: "Foreplay",
-        url: "https://www.foreplay.co/",
-        note: "جمع وتنظيم وتحليل الإعلانات الإبداعية وبناء مكتبة للإلهام الإعلاني.",
-      },
-    ],
+    tools: {
+      beforeSoftware: [
+        {
+          id: "before-1",
+          title: "Manual Advertising Copywriting",
+          year: "قبل انتشار الحوسبة",
+          url: "",
+          note: "كتابة نصوص الإعلانات والعناوين والشعارات يدويًا، وتجربة صيغ مختلفة للرسالة الإعلانية قبل اعتماد النسخة النهائية.",
+        },
+        {
+          id: "before-2",
+          title: "Customer Interviews and Market Research",
+          year: "القرن العشرين",
+          url: "",
+          note: "إجراء مقابلات مع العملاء ومندوبي المبيعات لفهم احتياجات الجمهور واعتراضاته ودوافع الشراء، واستخدام النتائج في صياغة الرسائل الإعلانية.",
+        },
+        {
+          id: "before-3",
+          title: "Print Advertising and Direct Mail",
+          year: "القرن العشرين",
+          url: "",
+          note: "كتابة إعلانات الصحف والمجلات والبروشورات والرسائل البريدية المباشرة، مع صياغة Headline وBody Copy وCall to Action يحفز القارئ على الاستجابة.",
+        },
+        {
+          id: "before-4",
+          title: "Manual A/B Copy Testing",
+          year: "القرن العشرين",
+          url: "",
+          note: "تجربة أكثر من عنوان أو رسالة إعلانية باستخدام نسخ مختلفة من الإعلانات أو الحملات البريدية، ومقارنة استجابة الجمهور لمعرفة الصياغة الأكثر تأثيرًا.",
+        },
+        {
+          id: "before-5",
+          title: "Physical Swipe Files",
+          year: "القرن العشرين",
+          url: "",
+          note: "جمع قصاصات الإعلانات والعناوين والرسائل التسويقية الناجحة في ملفات ورقية مصنفة حسب المجال ونوع الإعلان لاستخدامها كمراجع للإلهام والتحليل.",
+        },
+      ],
+
+      beforeAI: [
+        {
+          id: "tool-1",
+          title: "Google Ads",
+          year: 2000,
+          url: "https://ads.google.com/",
+          note: "إنشاء الإعلانات النصية وإدارة الحملات على محرك البحث، وكتابة Headlines وDescriptions ومتابعة أداء الإعلانات وتحسينها.",
+        },
+        {
+          id: "tool-2",
+          title: "Mailchimp",
+          year: 2001,
+          url: "https://mailchimp.com/",
+          note: "إنشاء وإدارة حملات البريد الإلكتروني وكتابة Subject Lines والرسائل التسويقية وتنظيم قوائم المشتركين ومتابعة معدلات الفتح والنقر.",
+        },
+        {
+          id: "tool-3",
+          title: "Microsoft Word",
+          year: 1983,
+          url: "https://www.microsoft.com/microsoft-365/word",
+          note: "كتابة وتنسيق النصوص الإعلانية والـ Sales Letters والمقترحات التسويقية، ومراجعة النسخ المختلفة قبل تسليمها.",
+        },
+        {
+          id: "tool-4",
+          title: "LanguageTool",
+          year: 2003,
+          url: "https://languagetool.org/",
+          note: "مراجعة الأخطاء اللغوية والإملائية وعلامات الترقيم وتحسين جودة النصوص بعدة لغات، ومنها العربية والإنجليزية بدرجات دعم مختلفة.",
+        },
+        {
+          id: "tool-5",
+          title: "Google Docs",
+          year: 2006,
+          url: "https://docs.google.com/",
+          note: "كتابة النصوص ومشاركتها والتعاون مع فرق التسويق والعملاء وإضافة التعليقات ومراجعة التعديلات على النسخ الإعلانية.",
+        },
+        {
+          id: "tool-6",
+          title: "Google Sheets",
+          year: 2006,
+          url: "https://sheets.google.com/",
+          note: "تنظيم مكتبات الإعلانات وContent Calendars ومتابعة نسخ الإعلانات ونتائج اختبارات A/B ومقارنة أداء الرسائل.",
+        },
+        {
+          id: "tool-7",
+          title: "HubSpot",
+          year: 2006,
+          url: "https://www.hubspot.com/",
+          note: "إدارة بيانات العملاء المحتملين وحملات التسويق ورسائل البريد الإلكتروني، وربط الرسائل التسويقية بمراحل Customer Journey.",
+        },
+        {
+          id: "tool-8",
+          title: "Portent Title Maker",
+          year: 2009,
+          url: "https://www.portent.com/tools/title-maker",
+          note: "توليد أفكار متنوعة للعناوين الإبداعية واستخدامها كنقطة بداية لتطوير Headlines جذابة للمحتوى والحملات.",
+        },
+        {
+          id: "tool-9",
+          title: "Grammarly",
+          year: 2009,
+          url: "https://www.grammarly.com/",
+          note: "مراجعة القواعد والإملاء والوضوح والأسلوب في النصوص الإنجليزية، وتحسين صياغة الإعلانات والرسائل التسويقية.",
+        },
+        {
+          id: "tool-10",
+          title: "Hemingway Editor",
+          year: 2013,
+          url: "https://hemingwayapp.com/",
+          note: "تحسين وضوح النصوص الإنجليزية وتقليل الجمل المعقدة والكلمات غير الضرورية، خصوصًا في الإعلانات والرسائل القصيرة.",
+        },
+        {
+          id: "tool-11",
+          title: "Ubersuggest",
+          year: 2013,
+          url: "https://neilpatel.com/ubersuggest/",
+          note: "البحث عن الكلمات المفتاحية وتحليل المنافسين واكتشاف أفكار المحتوى وعبارات البحث التي يمكن توظيفها في صفحات الهبوط والإعلانات.",
+        },
+        {
+          id: "tool-12",
+          title: "Google Trends",
+          year: 2006,
+          url: "https://trends.google.com/",
+          note: "تحليل اهتمامات الجمهور والموضوعات الرائجة ومقارنة اتجاهات البحث حسب المنطقة والفترة الزمنية لاكتشاف زوايا تسويقية مناسبة.",
+        },
+        {
+          id: "tool-13",
+          title: "Ahrefs",
+          year: 2010,
+          url: "https://ahrefs.com/",
+          note: "تحليل الكلمات المفتاحية والمنافسين والموضوعات والفرص المتاحة للمحتوى، واكتشاف احتياجات الجمهور من خلال بيانات البحث.",
+        },
+        {
+          id: "tool-14",
+          title: "VWO",
+          year: 2010,
+          url: "https://vwo.com/",
+          note: "تنفيذ اختبارات A/B على صفحات الهبوط والعناصر التسويقية، ومقارنة تأثير العناوين والرسائل وأزرار CTA على معدلات التحويل.",
+        },
+        {
+          id: "tool-15",
+          title: "Unbounce",
+          year: 2009,
+          url: "https://unbounce.com/",
+          note: "إنشاء صفحات الهبوط واختبار عناصرها ونصوصها وتحسين ترتيب الرسائل والعناوين وأزرار CTA لزيادة معدلات التحويل.",
+        },
+        {
+          id: "tool-16",
+          title: "WordCounter",
+          year: 2008,
+          url: "https://wordcounter.net/",
+          note: "حساب عدد الكلمات والحروف ومراجعة طول النصوص التسويقية، والتأكد من الالتزام بقيود الكتابة في الإعلانات والمنشورات.",
+        },
+        {
+          id: "tool-17",
+          title: "Trello",
+          year: 2011,
+          url: "https://trello.com/",
+          note: "إدارة مهام الكتابة ومراحل مراجعة المحتوى وتسليم المشروعات، وتنظيم النسخ الإعلانية حسب حالة كل مهمة.",
+        },
+        {
+          id: "tool-18",
+          title: "DeepL Translator",
+          year: 2017,
+          url: "https://www.deepl.com/translator",
+          note: "المساعدة في ترجمة النصوص بين اللغات مع مراجعة المعنى والنبرة التسويقية والتأكد من أن الرسالة مناسبة ثقافيًا للجمهور المستهدف.",
+        },
+        {
+          id: "tool-19",
+          title: "QuillBot",
+          year: 2017,
+          url: "https://quillbot.com/",
+          note: "إعادة صياغة الجمل وتحسين وضوح النصوص وتطوير بدائل مختلفة للصياغة، مع مراجعة المعنى والحفاظ على الرسالة الإعلانية الأصلية.",
+        },
+        {
+          id: "tool-20",
+          title: "Notion",
+          year: 2016,
+          url: "https://www.notion.com/",
+          note: "تنظيم الأفكار وخطط المحتوى ومكتبة النصوص الإعلانية والمشروعات، وتوثيق Brand Voice ونسخ الحملات المختلفة.",
+        },
+        {
+          id: "tool-21",
+          title: "Semrush",
+          year: 2008,
+          url: "https://www.semrush.com/",
+          note: "البحث عن الكلمات المفتاحية وتحليل المنافسين وتخطيط المحتوى وتحسينه، واكتشاف فرص استخدام عبارات بحث مناسبة في النصوص التسويقية.",
+        },
+        {
+          id: "tool-22",
+          title: "AnswerThePublic",
+          year: 2014,
+          url: "https://answerthepublic.com/",
+          note: "اكتشاف الأسئلة والموضوعات التي يبحث عنها الجمهور لبناء أفكار المحتوى وفهم احتياجات العملاء والاعتراضات المحتملة.",
+        },
+        {
+          id: "tool-23",
+          title: "AlsoAsked",
+          year: 2019,
+          url: "https://alsoasked.com/",
+          note: "اكتشاف الأسئلة المرتبطة بموضوع معين وفهم احتياجات الباحثين، واستخدامها في تطوير الرسائل التسويقية والإجابة عن اعتراضات العملاء.",
+        },
+        {
+          id: "tool-24",
+          title: "CoSchedule Headline Studio",
+          year: 2014,
+          url: "https://coschedule.com/headline-studio",
+          note: "تحليل العناوين وتطويرها لتكون أكثر جذبًا ووضوحًا، ومراجعة عناصر مثل اختيار الكلمات وطول العنوان وملاءمته للجمهور.",
+        },
+        {
+          id: "tool-25",
+          title: "Canva",
+          year: 2013,
+          url: "https://www.canva.com/",
+          note: "تصميم المحتوى الإعلاني والمنشورات والعروض التقديمية بالتعاون مع فريق التصميم، وتجهيز نماذج بصرية لتوضيح فكرة الحملة.",
+        },
+        {
+          id: "tool-26",
+          title: "Hotjar",
+          year: 2014,
+          url: "https://www.hotjar.com/",
+          note: "فهم سلوك المستخدمين داخل الصفحات من خلال الخرائط الحرارية وتسجيلات الجلسات، واكتشاف المواضع التي لا ينتبه إليها الزوار أو يتوقفون عندها.",
+        },
+        {
+          id: "tool-27",
+          title: "Meta Ads Manager",
+          year: 2012,
+          url: "https://adsmanager.facebook.com/",
+          note: "إعداد وإدارة الحملات الإعلانية على Facebook وInstagram ومقارنة أداء النصوص والعناوين والـ Creative Variations.",
+        },
+        {
+          id: "tool-28",
+          title: "Microsoft Clarity",
+          year: 2020,
+          url: "https://clarity.microsoft.com/",
+          note: "تحليل تفاعل المستخدمين مع صفحات الموقع باستخدام Heatmaps وSession Recordings، واكتشاف المشكلات التي تؤثر على فهم الرسالة التسويقية والتحويل.",
+        },
+        {
+          id: "tool-29",
+          title: "Foreplay",
+          year: 2021,
+          url: "https://www.foreplay.co/",
+          note: "جمع وتنظيم وتحليل الإعلانات الإبداعية من مكتبات الإعلانات وبناء Swipe File رقمي للرجوع إلى أمثلة الحملات والـ Hooks والـ Offers.",
+        },
+      ],
+
+      ai: [
+        {
+          id: "ai-1",
+          title: "Anyword",
+          year: 2013,
+          url: "https://www.anyword.com/",
+          note: "تطوير النصوص الإعلانية باستخدام التحليلات التنبؤية للأداء، ومقارنة بدائل العناوين والرسائل التسويقية واختيار الصيغ المرشحة لتحقيق نتائج أفضل.",
+        },
+        {
+          id: "ai-2",
+          title: "Copy.ai",
+          year: 2020,
+          url: "https://www.copy.ai/",
+          note: "توليد أفكار ومسودات للنصوص التسويقية والإعلانات ورسائل البريد الإلكتروني، وتطوير Variations متعددة للـ Headlines والـ CTAs.",
+        },
+        {
+          id: "ai-3",
+          title: "Jasper AI",
+          year: 2021,
+          url: "https://www.jasper.ai/",
+          note: "إنشاء محتوى تسويقي متوافق مع أسلوب العلامة التجارية وحملاتها، وتطوير إعلانات ورسائل وصفحات تسويقية مع الحفاظ على Brand Voice.",
+        },
+        {
+          id: "ai-4",
+          title: "Writesonic",
+          year: 2021,
+          url: "https://writesonic.com/",
+          note: "المساعدة في كتابة الإعلانات والمقالات وصفحات الهبوط والمحتوى التسويقي، وتطوير مسودات يمكن تعديلها لتناسب العرض والجمهور.",
+        },
+        {
+          id: "ai-5",
+          title: "ChatGPT",
+          year: 2022,
+          url: "https://chatgpt.com/",
+          note: "البحث عن الأفكار وتحليل الجمهور وتطوير زوايا الكتابة وإنشاء المسودات وتحسين النصوص التسويقية، وتجربة عدة Hooks وHeadlines وCTAs.",
+        },
+        {
+          id: "ai-6",
+          title: "Perplexity",
+          year: 2022,
+          url: "https://www.perplexity.ai/",
+          note: "البحث وجمع المعلومات والمصادر الأولية لدعم كتابة النصوص التسويقية، والتحقق من ادعاءات المنتج والسوق قبل استخدامها في الإعلان.",
+        },
+        {
+          id: "ai-7",
+          title: "Claude",
+          year: 2023,
+          url: "https://claude.ai/",
+          note: "تحليل Briefs والمستندات الطويلة وتطوير زوايا الرسائل الإعلانية وكتابة نسخ متعددة مع الحفاظ على سياق العلامة التجارية ونبرة التواصل.",
+        },
+        {
+          id: "ai-8",
+          title: "Google Gemini",
+          year: 2023,
+          url: "https://gemini.google.com/",
+          note: "البحث وتطوير الأفكار وتحليل المعلومات وتوليد مسودات للنصوص التسويقية، والمساعدة في فهم الجمهور ومقارنة الرسائل والبدائل الإعلانية.",
+        },
+      ],
+    },
     /* -------------------------------------------------------
      * PRACTICE
      * التطبيق العملي والمشاريع
@@ -959,6 +1057,500 @@
           note: "تدريب أعضاء فريق الكتابة وتقديم Feedback عملي وتطوير مهارات البحث والإقناع والتحرير.",
         },
       ],
+      /* =====================================================
+       * AI-ASSISTED COPYWRITING
+       * =================================================== */
+
+      aiAssisted: {
+        research: {
+          title: "AI-Assisted Copywriting Research",
+          description:
+            "استخدام AI لفهم دوافع الشراء واعتراضات العملاء وتحليل رسائل المنافسين واكتشاف الزوايا التسويقية قبل كتابة الـ Copy.",
+          days: [
+            {
+              id: "ai-research-1",
+              title: "يوم تحليل Customer Pain Points",
+              url: "https://chatgpt.com/",
+              note: "تحليل مقابلات العملاء والتقييمات والتعليقات ورسائل خدمة العملاء باستخدام AI لاستخراج المشكلات والاحتياجات التي يمكن أن تعالجها الرسائل التسويقية.",
+            },
+            {
+              id: "ai-research-2",
+              title: "يوم اكتشاف Buying Motivations",
+              url: "https://www.perplexity.ai/",
+              note: "البحث عن دوافع الشراء والنتائج التي يبحث عنها العملاء في المنتج أو الخدمة، وتصنيفها إلى دوافع وظيفية وعاطفية وعملية بناءً على بيانات ومصادر متاحة.",
+            },
+            {
+              id: "ai-research-3",
+              title: "يوم تحليل Customer Objections",
+              url: "https://chatgpt.com/",
+              note: "تحليل اعتراضات العملاء مثل السعر والثقة والجودة وصعوبة الاستخدام، وتجهيز قائمة بالأسئلة والمخاوف التي يجب أن يجيب عنها الـ Copy.",
+            },
+            {
+              id: "ai-research-4",
+              title: "يوم تحليل Competitor Messaging",
+              url: "https://www.semrush.com/",
+              note: "مراجعة إعلانات وصفحات المنافسين وتحليل الـ Headlines والـ Value Propositions والعروض والـ CTAs، واكتشاف فرص التميز في الرسائل.",
+            },
+            {
+              id: "ai-research-5",
+              title: "يوم تحليل Voice of Customer",
+              url: "https://www.chatgpt.com/",
+              note: "تجميع العبارات الفعلية التي يستخدمها العملاء في Reviews وSurveys والتعليقات، واستخراج الكلمات والتعبيرات التي تعكس احتياجاتهم لاستخدامها في صياغة الرسائل التسويقية.",
+            },
+            {
+              id: "ai-research-6",
+              title: "يوم اكتشاف Unique Selling Proposition",
+              url: "https://chatgpt.com/",
+              note: "تحليل مواصفات المنتج ومميزاته ومقارنته بالبدائل المتاحة لاستخراج نقاط التميز الحقيقية التي يمكن تحويلها إلى Value Proposition واضحة.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "AI-Assisted Copy Analysis",
+          description:
+            "استخدام AI لتحليل قوة الرسائل التسويقية ووضوح العرض ومدى ملاءمة النص للجمهور وقياس نتائج الـ Copy باستخدام البيانات الفعلية.",
+          days: [
+            {
+              id: "ai-analysis-1",
+              title: "يوم تقييم قوة الـ Headlines",
+              url: "https://chatgpt.com/",
+              note: "تحليل العناوين من حيث وضوح الرسالة وقوة الفائدة والارتباط بالجمهور والتميّز، وإعداد بدائل مختلفة لاختبارها.",
+            },
+            {
+              id: "ai-analysis-2",
+              title: "يوم تحليل Landing Page Copy",
+              url: "https://unbounce.com/",
+              note: "مراجعة محتوى صفحة الهبوط وتحليل وضوح الـ Value Proposition وترتيب الفوائد والاعتراضات والـ CTA، وتحديد الأجزاء التي قد تسبب ترددًا لدى العميل.",
+            },
+            {
+              id: "ai-analysis-3",
+              title: "يوم تحليل Ad Copy Performance",
+              url: "https://www.facebook.com/business/tools/ads-manager",
+              note: "تحليل بيانات الإعلانات مثل CTR وCPC وConversion Rate ومقارنة أداء الرسائل والزوايا المختلفة، واستخدام AI لاستخراج الأنماط من النتائج.",
+            },
+            {
+              id: "ai-analysis-4",
+              title: "يوم تحليل Conversion Barriers",
+              url: "https://chatgpt.com/",
+              note: "تحليل رحلة العميل والـ Landing Page والـ Checkout Reviews لاكتشاف الأسئلة والمخاوف ونقاط الاحتكاك التي قد تمنع إتمام عملية الشراء.",
+            },
+            {
+              id: "ai-analysis-5",
+              title: "يوم تحليل Email Copy",
+              url: "https://mailchimp.com/",
+              note: "تحليل أداء Subject Lines وOpen Rate وClick Rate وConversions حسب البيانات المتاحة، وتحديد الرسائل التي تحتاج إلى تحسين.",
+            },
+            {
+              id: "ai-analysis-6",
+              title: "يوم تحليل Brand Persuasion",
+              url: "https://chatgpt.com/",
+              note: "مراجعة الرسائل التسويقية للتأكد من اتساقها مع شخصية العلامة التجارية، وتقييم التوازن بين الإقناع والوضوح والمصداقية وتجنب الوعود المبالغ فيها.",
+            },
+          ],
+        },
+
+        production: {
+          title: "AI-Assisted Copywriting Production",
+          description:
+            "استخدام أدوات AI لإنتاج وتطوير نسخ إعلانية وتسويقية متعددة، مع التحكم في الرسالة والإقناع والـ Brand Voice.",
+          days: [
+            {
+              id: "ai-production-1",
+              title: "يوم إنتاج Ad Copy Variations",
+              url: "https://chatgpt.com/",
+              note: "إنشاء نسخ إعلانية متعددة لنفس المنتج باستخدام زوايا تسويقية مختلفة مثل Pain Point وBenefits وSocial Proof وProblem-Solution، ثم تجهيزها للاختبار.",
+            },
+            {
+              id: "ai-production-2",
+              title: "يوم كتابة High-Converting Headlines",
+              url: "https://www.copy.ai/",
+              note: "استخدام Copy.ai لتوليد اقتراحات Headlines وHooks وSubheadlines وفق الجمهور والعرض والهدف الإعلاني، ثم تحريرها واختيار الأنسب.",
+            },
+            {
+              id: "ai-production-3",
+              title: "يوم كتابة Landing Page Copy",
+              url: "https://chatgpt.com/",
+              note: "إنتاج مسودات Hero Section وValue Proposition وBenefits وTestimonials وFAQs وCTAs لصفحات الهبوط، مع ترتيب الرسائل وفق رحلة اتخاذ القرار.",
+            },
+            {
+              id: "ai-production-4",
+              title: "يوم كتابة Product Sales Copy",
+              url: "https://www.copy.ai/",
+              note: "تحويل مواصفات المنتج إلى رسائل بيعية تركز على النتائج والفوائد والاستخدامات والاعتراضات، مع الالتزام بالمعلومات المؤكدة عن المنتج.",
+            },
+            {
+              id: "ai-production-5",
+              title: "يوم كتابة Email Sales Sequences",
+              url: "https://chatgpt.com/",
+              note: "إنشاء سلسلة رسائل بريد إلكتروني تشمل Welcome وNurture وAbandoned Cart وPromotional Emails، مع تحديد هدف كل رسالة والـ CTA المناسب.",
+            },
+            {
+              id: "ai-production-6",
+              title: "يوم كتابة Direct Response Copy",
+              url: "https://www.copy.ai/",
+              note: "إنتاج نسخ إعلانية مباشرة تعتمد على عرض واضح ومشكلة محددة وفائدة قابلة للفهم ودعوة لاتخاذ إجراء، مع تجنب الادعاءات غير المثبتة.",
+            },
+            {
+              id: "ai-production-7",
+              title: "يوم تطوير Brand Voice Copy",
+              url: "https://chatgpt.com/",
+              note: "استخدام أمثلة الكتابة المعتمدة ودليل العلامة التجارية لإنتاج نسخ تحافظ على أسلوب التواصل والمصطلحات والشخصية عبر القنوات المختلفة.",
+            },
+            {
+              id: "ai-production-8",
+              title: "يوم إنتاج Video Ad Scripts",
+              url: "https://www.jasper.ai/",
+              note: "تجهيز Scripts للإعلانات المرئية تتضمن Hook والمشكلة والحل وإثبات القيمة والعرض والـ CTA، مع اقتراح أكثر من زاوية للفيديو.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "AI Copywriting Workflow Automation",
+          description:
+            "أتمتة عمليات البحث وتجهيز الـ Copy Variations والمراجعة وتنظيم الاختبارات والتقارير باستخدام AI وربط أدوات التسويق.",
+          days: [
+            {
+              id: "ai-automation-1",
+              title: "يوم أتمتة استقبال Copywriting Briefs",
+              url: "https://n8n.io/",
+              note: "إنشاء Workflow يستقبل طلبات كتابة الإعلانات وصفحات الهبوط من Forms، ويستخرج المنتج والجمهور والعرض والهدف والمنصة والموعد النهائي.",
+            },
+            {
+              id: "ai-automation-2",
+              title: "يوم أتمتة تحليل Customer Reviews",
+              url: "https://n8n.io/",
+              note: "جمع Reviews من المصادر المصرح بها وإرسالها إلى AI لتصنيفها حسب المميزات والاعتراضات والشكاوى ودوافع الشراء، ثم حفظ النتائج في قاعدة بيانات أو جدول.",
+            },
+            {
+              id: "ai-automation-3",
+              title: "يوم أتمتة إنتاج Ad Variations",
+              url: "https://www.make.com/",
+              note: "ربط الـ Creative Brief بنموذج AI لتوليد عدة نسخ إعلانية وفق زوايا محددة، ثم تنظيمها في Google Sheets أو نظام إدارة المهام لمراجعتها.",
+            },
+            {
+              id: "ai-automation-4",
+              title: "يوم أتمتة Copy Quality Review",
+              url: "https://n8n.io/",
+              note: "إنشاء Workflow يراجع النصوص تلقائيًا وفق معايير مثل وضوح العرض ووجود CTA والالتزام بالـ Brand Voice واكتشاف الادعاءات التي تحتاج إلى إثبات.",
+            },
+            {
+              id: "ai-automation-5",
+              title: "يوم أتمتة A/B Testing Reports",
+              url: "https://www.make.com/",
+              note: "جمع نتائج اختبارات الإعلانات والصفحات من المصادر المتاحة ومقارنتها، ثم استخدام AI لإعداد ملخص يوضح أداء كل نسخة والنتائج التي تدعمها البيانات.",
+            },
+            {
+              id: "ai-automation-6",
+              title: "يوم أتمتة Email Personalization",
+              url: "https://n8n.io/",
+              note: "ربط بيانات تقسيم العملاء بنظام البريد الإلكتروني لتجهيز مسودات رسائل مختلفة حسب شريحة العميل ومرحلة الشراء، مع مراجعة الرسائل قبل تفعيل الحملات.",
+            },
+          ],
+        },
+
+        appBuilder: {
+          title: "AI Copywriting Apps & Tools Building",
+          description:
+            "بناء تطبيقات متخصصة تساعد Copywriters في تحليل العملاء وإنتاج النسخ الإعلانية وإدارة الاختبارات وتحسين الرسائل التسويقية.",
+          days: [
+            {
+              id: "ai-app-1",
+              title: "يوم بناء AI Ad Copy Generator",
+              url: "https://lovable.dev/",
+              note: "إنشاء تطبيق يستقبل معلومات المنتج والجمهور والعرض والمنصة، ثم يولد نسخًا إعلانية متعددة وفق Marketing Angles مختلفة.",
+            },
+            {
+              id: "ai-app-2",
+              title: "يوم بناء Customer Voice Analyzer",
+              url: "https://bolt.new/",
+              note: "بناء تطبيق يستقبل Customer Reviews والتعليقات ويصنفها إلى Pain Points وBuying Motivations وObjections وBenefits لاستخدامها في تطوير الرسائل التسويقية.",
+            },
+            {
+              id: "ai-app-3",
+              title: "يوم بناء Landing Page Copy Assistant",
+              url: "https://replit.com/",
+              note: "تطوير أداة تساعد في كتابة مكونات صفحات الهبوط من Hero Headline إلى Benefits وFAQs وCTA، وفق نوع المنتج والجمهور والـ Value Proposition.",
+            },
+            {
+              id: "ai-app-4",
+              title: "يوم بناء Brand Voice Checker",
+              url: "https://lovable.dev/",
+              note: "إنشاء تطبيق يقارن النسخ الإعلانية مع Brand Guidelines وعينات الكتابة المعتمدة ويعرض الملاحظات المتعلقة بالنبرة والمصطلحات والأسلوب.",
+            },
+            {
+              id: "ai-app-5",
+              title: "يوم بناء Copy Testing Dashboard",
+              url: "https://www.streamlit.io/",
+              note: "إنشاء Dashboard لمقارنة نتائج نسخ الإعلانات والصفحات وعرض CTR وConversion Rate وCPA وغيرها من المؤشرات حسب البيانات المتاحة.",
+            },
+          ],
+        },
+      },
+
+      /* =====================================================
+       * AI AGENT COPYWRITING
+       * =================================================== */
+
+      aiAgent: {
+        singleAgent: {
+          title: "AI Copywriting Agent",
+          description:
+            "وكيل ذكاء اصطناعي متخصص في تنفيذ مهام Copywriting متعددة الخطوات، من تحليل المنتج والجمهور إلى كتابة النسخ الإعلانية ومراجعتها وتجهيزها للاختبار.",
+          days: [
+            {
+              id: "ai-agent-single-1",
+              title: "يوم تشغيل Customer Research Agent",
+              url: "https://developers.openai.com/learn/agents",
+              note: "يستقبل بيانات العملاء والمراجعات والتعليقات ويحللها لاستخراج دوافع الشراء والاعتراضات والمشكلات والعبارات الفعلية التي يستخدمها الجمهور.",
+            },
+            {
+              id: "ai-agent-single-2",
+              title: "يوم تشغيل Marketing Angle Agent",
+              url: "https://developers.openai.com/learn/agents",
+              note: "يحلل المنتج والجمهور والمنافسين ويقترح Marketing Angles مختلفة، مثل Problem-Solution وBenefits وSocial Proof وComparison، مع توضيح منطق كل زاوية.",
+            },
+            {
+              id: "ai-agent-single-3",
+              title: "يوم تشغيل Ad Copy Agent",
+              url: "https://developers.openai.com/learn/agents",
+              note: "ينتج نسخًا إعلانية متعددة وفق المنصة والهدف والجمهور والـ Creative Brief، ويجهز Headlines وPrimary Text وDescriptions وCTAs.",
+            },
+            {
+              id: "ai-agent-single-4",
+              title: "يوم تشغيل Landing Page Copy Agent",
+              url: "https://developers.openai.com/learn/agents",
+              note: "ينفذ بناء المسودة النصية لصفحة الهبوط بدايةً من Hero Section وحتى FAQs والـ CTA، مع مراعاة تسلسل الرسائل واعتراضات العميل.",
+            },
+            {
+              id: "ai-agent-single-5",
+              title: "يوم تشغيل Email Copy Agent",
+              url: "https://developers.openai.com/learn/agents",
+              note: "ينشئ رسائل البريد وسلاسل المتابعة حسب شريحة الجمهور ومرحلة رحلة العميل والهدف من الحملة، ويجهز نسخًا بديلة للعناوين والـ CTAs.",
+            },
+            {
+              id: "ai-agent-single-6",
+              title: "يوم تشغيل Conversion Copy Review Agent",
+              url: "https://developers.openai.com/learn/agents",
+              note: "يراجع النسخ التسويقية بحثًا عن غموض العرض وضعف الفائدة وعدم وضوح الـ CTA والاعتراضات التي لم تتم الإجابة عنها، ثم يقدم توصيات قابلة للمراجعة.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "Multi-Agent Copywriting System",
+          description:
+            "منظومة من وكلاء متخصصين تتعاون في إعداد الرسائل التسويقية؛ تبدأ بتحليل العميل والمنتج والمنافسين، ثم تطوير الزوايا والنسخ ومراجعتها وتحليل نتائجها، بينما يشرف Copywriter أو Creative Lead على القرارات النهائية.",
+          agents: {
+            researchAgent: {
+              title: "Customer Research Agent",
+              description:
+                "مسؤول عن جمع وتحليل بيانات العملاء ومشكلاتهم ودوافع الشراء والاعتراضات.",
+              days: [
+                {
+                  id: "ai-agent-research-1",
+                  title: "يوم تحليل Voice of Customer",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يجمع Agent آراء العملاء ومراجعاتهم والأسئلة المتكررة ويستخرج منها العبارات والمشكلات والدوافع التي يمكن استخدامها في الرسائل التسويقية.",
+                },
+                {
+                  id: "ai-agent-research-2",
+                  title: "يوم بناء Customer Objections Library",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يصنف Agent اعتراضات العملاء حسب السعر والثقة والجودة والاستخدام والمقارنة بالمنافسين، ويجهز مكتبة اعتراضات يمكن الرجوع إليها عند كتابة الـ Copy.",
+                },
+              ],
+            },
+
+            competitorAgent: {
+              title: "Competitor Messaging Agent",
+              description:
+                "مسؤول عن تحليل الرسائل التسويقية والـ Positioning والعروض التي يستخدمها المنافسون.",
+              days: [
+                {
+                  id: "ai-agent-competitor-1",
+                  title: "يوم تحليل Competitor Copy",
+                  url: "https://www.semrush.com/",
+                  note: "يجمع Agent أمثلة من صفحات المنافسين وإعلاناتهم المتاحة ويحلل الـ Headlines والـ Benefits والعروض والـ CTAs.",
+                },
+                {
+                  id: "ai-agent-competitor-2",
+                  title: "يوم اكتشاف Messaging Gaps",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يقارن Agent الرسائل بين المنافسين ويحدد المميزات والاعتراضات التي لا يتم توضيحها بشكل كافٍ، ويقترح فرصًا لصياغة رسالة أكثر تميزًا.",
+                },
+              ],
+            },
+
+            productAgent: {
+              title: "Product Value Proposition Agent",
+              description:
+                "مسؤول عن تحليل المنتج وتحويل مميزاته الحقيقية إلى Value Propositions واضحة.",
+              days: [
+                {
+                  id: "ai-agent-product-1",
+                  title: "يوم تحليل Product Benefits",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يحلل Agent مواصفات المنتج واستخداماته ومميزاته ويحولها إلى فوائد مرتبطة باحتياجات العملاء، مع الفصل بين المعلومات المؤكدة والادعاءات التي تحتاج إلى إثبات.",
+                },
+                {
+                  id: "ai-agent-product-2",
+                  title: "يوم تطوير Unique Selling Proposition",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يقترح Agent صيغًا مختلفة للـ USP بناءً على نقاط التميز الفعلية والبدائل المتاحة واحتياجات الجمهور.",
+                },
+              ],
+            },
+
+            strategyAgent: {
+              title: "Copywriting Strategy Agent",
+              description:
+                "مسؤول عن تحديد الرسالة التسويقية الأساسية والزوايا المناسبة لكل جمهور وقناة.",
+              days: [
+                {
+                  id: "ai-agent-strategy-1",
+                  title: "يوم تطوير Messaging Strategy",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يجمع Agent نتائج أبحاث العملاء والمنتج والمنافسين ويقترح Key Messages وMarketing Angles وأولويات التواصل لكل شريحة.",
+                },
+                {
+                  id: "ai-agent-strategy-2",
+                  title: "يوم تخطيط Customer Journey Messaging",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يرتب Agent الرسائل حسب مراحل الوعي والاهتمام والمقارنة والشراء والاحتفاظ بالعميل، ويحدد الهدف من كل رسالة والقناة المناسبة.",
+                },
+              ],
+            },
+
+            adCopyAgent: {
+              title: "Advertising Copy Agent",
+              description:
+                "مسؤول عن إنتاج النسخ الإعلانية للمنصات والحملات المختلفة.",
+              days: [
+                {
+                  id: "ai-agent-ad-1",
+                  title: "يوم إنتاج Paid Ad Variations",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "ينتج Agent نسخًا متعددة للإعلانات تتضمن Hooks وPrimary Text وHeadlines وCTAs وفق الجمهور والهدف والـ Marketing Angle.",
+                },
+                {
+                  id: "ai-agent-ad-2",
+                  title: "يوم إعداد Creative Copy Packages",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يجهز Agent حزمة نصوص لكل Creative تشمل الفكرة والـ Hook والرسالة الأساسية والنص الظاهر على التصميم والـ CTA لتسليمها لفريق التصميم والإنتاج.",
+                },
+              ],
+            },
+
+            landingPageAgent: {
+              title: "Landing Page Copy Agent",
+              description:
+                "مسؤول عن إعداد النصوص البيعية لصفحات الهبوط وصفحات المنتجات والخدمات.",
+              days: [
+                {
+                  id: "ai-agent-landing-1",
+                  title: "يوم بناء Landing Page Messaging",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يرتب Agent مكونات صفحة الهبوط بدايةً من Headline وValue Proposition إلى Benefits وSocial Proof وFAQs والـ CTA.",
+                },
+                {
+                  id: "ai-agent-landing-2",
+                  title: "يوم معالجة Conversion Objections",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يراجع Agent اعتراضات العملاء والأسئلة المتكررة ويقترح مواضع مناسبة للإجابة عنها داخل الصفحة لتقليل الغموض والتردد.",
+                },
+              ],
+            },
+
+            emailAgent: {
+              title: "Email Copy Agent",
+              description:
+                "مسؤول عن كتابة رسائل البريد الإلكتروني التسويقية وسلاسل التواصل مع العملاء.",
+              days: [
+                {
+                  id: "ai-agent-email-1",
+                  title: "يوم إعداد Email Campaign Copy",
+                  url: "https://mailchimp.com/",
+                  note: "ينشئ Agent Subject Lines وEmail Body وCTAs حسب هدف الحملة وشريحة الجمهور، ويجهز أكثر من صيغة للمراجعة.",
+                },
+                {
+                  id: "ai-agent-email-2",
+                  title: "يوم بناء Email Nurture Sequence",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يرتب Agent سلسلة رسائل متتابعة حسب مرحلة العميل، بحيث تقدم كل رسالة قيمة أو معلومة أو عرضًا مناسبًا للمرحلة التالية.",
+                },
+              ],
+            },
+
+            brandVoiceAgent: {
+              title: "Brand Voice Agent",
+              description:
+                "مسؤول عن مراجعة اتساق النسخ مع هوية العلامة التجارية ونبرة التواصل المعتمدة.",
+              days: [
+                {
+                  id: "ai-agent-brand-1",
+                  title: "يوم مراجعة Brand Voice Compliance",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يقارن Agent النصوص مع Brand Guidelines وعينات الكتابة المعتمدة ويحدد الاختلافات في النبرة والمصطلحات ومستوى الرسمية.",
+                },
+                {
+                  id: "ai-agent-brand-2",
+                  title: "يوم توحيد Messaging Across Channels",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يراجع Agent الرسائل المستخدمة في الإعلانات والموقع والبريد ووسائل التواصل للتأكد من اتساق الوعد الأساسي مع تكييف الصياغة حسب كل قناة.",
+                },
+              ],
+            },
+
+            testingAgent: {
+              title: "Copy Testing Agent",
+              description:
+                "مسؤول عن تنظيم اختبارات النسخ وتحليل النتائج الفعلية لاكتشاف الرسائل الأفضل أداءً.",
+              days: [
+                {
+                  id: "ai-agent-testing-1",
+                  title: "يوم تجهيز A/B Copy Experiments",
+                  url: "https://vwo.com/ab-testing/",
+                  note: "يقترح Agent فرضيات للاختبار ويجهز نسخًا مختلفة للـ Headlines أو CTAs أو Value Propositions، مع تحديد المتغير الذي سيتم اختباره ومؤشر النجاح.",
+                },
+                {
+                  id: "ai-agent-testing-2",
+                  title: "يوم تحليل Copy Test Results",
+                  url: "https://developers.openai.com/learn/agents",
+                  note: "يحلل Agent نتائج الاختبارات بعد جمع بيانات كافية، ويقارن المؤشرات ويعرض الفروق والقيود، دون إعلان فائز اعتمادًا على بيانات غير كافية.",
+                },
+              ],
+            },
+
+            supervisorAgent: {
+              title: "Copywriting Workflow Supervisor Agent",
+              description:
+                "مسؤول عن تنسيق الوكلاء ومتابعة مراحل إعداد الـ Copy وتجميع النتائج للمراجعة والاعتماد.",
+              days: [
+                {
+                  id: "ai-agent-supervisor-1",
+                  title: "يوم تنسيق Copywriting Workflow",
+                  url: "https://developers.openai.com/api/docs/guides/agents/orchestration",
+                  note: "يستقبل الـ Brief ويوزعه على Research وCompetitor وProduct وStrategy Agents، ثم يرسل النتائج إلى وكلاء إنتاج النسخ المناسبة.",
+                },
+                {
+                  id: "ai-agent-supervisor-2",
+                  title: "يوم مراجعة مخرجات الوكلاء",
+                  url: "https://developers.openai.com/api/docs/guides/agents/orchestration",
+                  note: "يجمع نسخ الإعلانات والصفحات والبريد ويقارنها بالـ Brief والـ Brand Guidelines، ويكشف التعارضات والادعاءات غير المدعومة قبل تسليمها للمراجع البشري.",
+                },
+                {
+                  id: "ai-agent-supervisor-3",
+                  title: "يوم إدارة الموافقات والاختبارات",
+                  url: "https://n8n.io/",
+                  note: "يتابع حالة كل نسخة من Draft إلى Review وApproved وTesting، ويرسل طلبات الموافقة وينظم نتائج الاختبارات دون نشر أو تغيير الحملات إلا بالصلاحيات المعتمدة.",
+                },
+              ],
+            },
+          },
+        },
+      },
     },
 
     /* -------------------------------------------------------

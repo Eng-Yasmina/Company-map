@@ -442,288 +442,317 @@
      * الأدوات والمنصات المستخدمة بواسطة n8n Developer
      * ----------------------------------------------------- */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "n8n",
-        url: "https://n8n.io/",
-        category: "Workflow Automation",
-        note: "المنصة الأساسية لبناء Workflows وربط التطبيقات والخدمات وقواعد البيانات وأتمتة العمليات.",
-      },
-      {
-        id: "tool-2",
-        title: "n8n Cloud",
-        url: "https://n8n.io/cloud/",
-        category: "Cloud Automation",
-        note: "تشغيل وإدارة Workflows على البنية السحابية دون الحاجة إلى إدارة خادم n8n بنفسك.",
-      },
-      {
-        id: "tool-3",
-        title: "n8n CLI",
-        url: "https://docs.n8n.io/hosting/cli-commands/",
-        category: "Development",
-        note: "إدارة وتشغيل بعض عمليات n8n من خلال Command Line Interface.",
-      },
-      {
-        id: "tool-4",
-        title: "Visual Studio Code",
-        url: "https://code.visualstudio.com/",
-        category: "Code Editor",
-        note: "كتابة JavaScript وتطوير Custom Nodes وإدارة ملفات المشروع وتصحيح الأخطاء.",
-      },
-      {
-        id: "tool-5",
-        title: "Postman",
-        url: "https://www.postman.com/",
-        category: "API Testing",
-        note: "اختبار REST APIs وإرسال HTTP Requests وفحص Responses قبل ربطها داخل Workflows.",
-      },
-      {
-        id: "tool-6",
-        title: "Insomnia",
-        url: "https://insomnia.rest/",
-        category: "API Client",
-        note: "اختبار APIs وإدارة Requests وتجربة Authentication والتكاملات الخارجية.",
-      },
-      {
-        id: "tool-7",
-        title: "Git",
-        url: "https://git-scm.com/",
-        category: "Version Control",
-        note: "إدارة الإصدارات وتتبع تغييرات ملفات المشروع وتنظيم العمل البرمجي.",
-      },
-      {
-        id: "tool-8",
-        title: "GitHub",
-        url: "https://github.com/",
-        category: "Code Repository",
-        note: "حفظ الأكواد ومشاركة المشاريع وإدارة Custom Nodes والتعاون بين المطورين.",
-      },
-      {
-        id: "tool-9",
-        title: "JavaScript",
-        url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
-        category: "Programming Language",
-        note: "لغة البرمجة المستخدمة لمعالجة البيانات وكتابة Expressions وCode Nodes.",
-      },
-      {
-        id: "tool-10",
-        title: "Node.js",
-        url: "https://nodejs.org/",
-        category: "Runtime Environment",
-        note: "بيئة تشغيل JavaScript المستخدمة في تطوير وتشغيل المكونات البرمجية والتكاملات.",
-      },
-      {
-        id: "tool-11",
-        title: "Docker",
-        url: "https://www.docker.com/",
-        category: "Containerization",
-        note: "تشغيل n8n والتطبيقات المرتبطة به داخل Containers وإدارة بيئات التشغيل.",
-      },
-      {
-        id: "tool-12",
-        title: "Docker Compose",
-        url: "https://docs.docker.com/compose/",
-        category: "Container Orchestration",
-        note: "تشغيل n8n وRedis وقواعد البيانات والخدمات المساعدة باستخدام ملف إعداد موحد.",
-      },
-      {
-        id: "tool-13",
-        title: "PostgreSQL",
-        url: "https://www.postgresql.org/",
-        category: "Database",
-        note: "تخزين البيانات وإدارة قواعد البيانات وتنفيذ SQL Queries وربطها بالـ Workflows.",
-      },
-      {
-        id: "tool-14",
-        title: "Redis",
-        url: "https://redis.io/",
-        category: "In-Memory Database",
-        note: "استخدام Redis في Queue Mode وإدارة المهام والبيانات المؤقتة.",
-      },
-      {
-        id: "tool-15",
-        title: "Supabase",
-        url: "https://supabase.com/",
-        category: "Backend & Database",
-        note: "إدارة قواعد البيانات وAuthentication وStorage وإنشاء تكاملات مع التطبيقات.",
-      },
-      {
-        id: "tool-16",
-        title: "Airtable",
-        url: "https://www.airtable.com/",
-        category: "Database & Workspace",
-        note: "تنظيم البيانات وربط قواعد المعلومات والعمليات الإدارية مع n8n.",
-      },
-      {
-        id: "tool-17",
-        title: "Google Sheets",
-        url: "https://workspace.google.com/products/sheets/",
-        category: "Data Management",
-        note: "تخزين البيانات وتحديث الجداول وتنفيذ عمليات التقارير والأتمتة.",
-      },
-      {
-        id: "tool-18",
-        title: "Google Drive",
-        url: "https://drive.google.com/",
-        category: "Cloud Storage",
-        note: "إدارة الملفات والمستندات وتنفيذ عمليات رفع وتحميل ومشاركة الملفات تلقائيًا.",
-      },
-      {
-        id: "tool-19",
-        title: "Slack",
-        url: "https://slack.com/",
-        category: "Communication",
-        note: "إرسال الإشعارات والرسائل الآلية وربط أنظمة الأعمال بقنوات التواصل.",
-      },
-      {
-        id: "tool-20",
-        title: "Telegram Bot API",
-        url: "https://core.telegram.org/bots/api",
-        category: "Messaging API",
-        note: "إنشاء Bots وربطها مع n8n لتنفيذ عمليات الإشعارات والردود الآلية.",
-      },
-      {
-        id: "tool-21",
-        title: "WhatsApp Business Platform",
-        url: "https://developers.facebook.com/docs/whatsapp/",
-        category: "Messaging API",
-        note: "ربط WhatsApp Business مع Workflows لإرسال واستقبال الرسائل وإدارة المحادثات.",
-      },
-      {
-        id: "tool-22",
-        title: "OpenAI API",
-        url: "https://platform.openai.com/",
-        category: "Artificial Intelligence",
-        note: "دمج نماذج الذكاء الاصطناعي لتوليد المحتوى وتحليل النصوص وتطوير AI Workflows.",
-      },
-      {
-        id: "tool-23",
-        title: "Anthropic Claude API",
-        url: "https://docs.anthropic.com/",
-        category: "Artificial Intelligence",
-        note: "دمج نماذج Claude في عمليات الأتمتة وتحليل البيانات وإنشاء تطبيقات LLM.",
-      },
-      {
-        id: "tool-24",
-        title: "Google Gemini API",
-        url: "https://ai.google.dev/",
-        category: "Artificial Intelligence",
-        note: "استخدام نماذج Gemini في معالجة النصوص والوسائط وتنفيذ مهام الذكاء الاصطناعي.",
-      },
-      {
-        id: "tool-25",
-        title: "LangChain",
-        url: "https://www.langchain.com/",
-        category: "AI Framework",
-        note: "تطوير تطبيقات LLM وربط النماذج بالأدوات ومصادر البيانات والأنظمة الخارجية.",
-      },
-      {
-        id: "tool-26",
-        title: "LlamaIndex",
-        url: "https://www.llamaindex.ai/",
-        category: "AI Framework",
-        note: "بناء تطبيقات RAG وربط النماذج اللغوية بالمستندات وقواعد المعرفة.",
-      },
-      {
-        id: "tool-27",
-        title: "Pinecone",
-        url: "https://www.pinecone.io/",
-        category: "Vector Database",
-        note: "تخزين Embeddings وتنفيذ عمليات Vector Search لتطبيقات البحث الدلالي وRAG.",
-      },
-      {
-        id: "tool-28",
-        title: "Qdrant",
-        url: "https://qdrant.tech/",
-        category: "Vector Database",
-        note: "إدارة Vector Collections وتنفيذ عمليات Similarity Search لتطبيقات AI.",
-      },
-      {
-        id: "tool-29",
-        title: "Weaviate",
-        url: "https://weaviate.io/",
-        category: "Vector Database",
-        note: "بناء أنظمة البحث الدلالي وإدارة المتجهات والبيانات المستخدمة في AI Applications.",
-      },
-      {
-        id: "tool-30",
-        title: "Ollama",
-        url: "https://ollama.com/",
-        category: "Local AI Models",
-        note: "تشغيل نماذج لغوية محليًا وربطها بتطبيقات الأتمتة والاختبار.",
-      },
-      {
-        id: "tool-31",
-        title: "Cloudflare Tunnel",
-        url: "https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/",
-        category: "Networking",
-        note: "إتاحة الوصول إلى خدمات محلية من خلال اتصال آمن عند الحاجة إلى اختبار Webhooks والتكاملات.",
-      },
-      {
-        id: "tool-32",
-        title: "ngrok",
-        url: "https://ngrok.com/",
-        category: "Networking",
-        note: "إنشاء Public Endpoints للاختبار وربط Webhooks بخدمات تعمل محليًا.",
-      },
-      {
-        id: "tool-33",
-        title: "Cloudflare",
-        url: "https://www.cloudflare.com/",
-        category: "Cloud & Security",
-        note: "إدارة DNS وNetwork Security وReverse Proxy وحماية الخدمات المستضافة.",
-      },
-      {
-        id: "tool-34",
-        title: "DigitalOcean",
-        url: "https://www.digitalocean.com/",
-        category: "Cloud Hosting",
-        note: "استضافة n8n على VPS وإدارة الخوادم وقواعد البيانات والخدمات السحابية.",
-      },
-      {
-        id: "tool-35",
-        title: "AWS",
-        url: "https://aws.amazon.com/",
-        category: "Cloud Infrastructure",
-        note: "استخدام خدمات AWS لاستضافة وتشغيل وتوسيع أنظمة الأتمتة والتكاملات.",
-      },
-      {
-        id: "tool-36",
-        title: "Google Cloud",
-        url: "https://cloud.google.com/",
-        category: "Cloud Infrastructure",
-        note: "تشغيل الخدمات السحابية وقواعد البيانات وتطبيقات الذكاء الاصطناعي.",
-      },
-      {
-        id: "tool-37",
-        title: "Grafana",
-        url: "https://grafana.com/",
-        category: "Monitoring",
-        note: "إنشاء Dashboards لمتابعة أداء الخدمات والموارد ومؤشرات التشغيل.",
-      },
-      {
-        id: "tool-38",
-        title: "Prometheus",
-        url: "https://prometheus.io/",
-        category: "Monitoring",
-        note: "جمع Metrics ومراقبة أداء الخدمات والبنية التحتية.",
-      },
-      {
-        id: "tool-39",
-        title: "Sentry",
-        url: "https://sentry.io/",
-        category: "Error Monitoring",
-        note: "تتبع الأخطاء والاستثناءات ومراقبة المشكلات داخل التطبيقات والخدمات المتكاملة.",
-      },
-      {
-        id: "tool-40",
-        title: "Uptime Kuma",
-        url: "https://github.com/louislam/uptime-kuma",
-        category: "Uptime Monitoring",
-        note: "مراقبة توافر خدمات n8n وواجهات APIs والخوادم والتنبيه عند توقف الخدمات.",
-      },
-    ],
+    tools: {
+      beforeSoftware: [
+        {
+          id: "before-1",
+          title: "Manual Process Mapping",
+          year: "قبل انتشار الحوسبة",
+          url: "",
+          note: "رسم خطوات العمليات التجارية يدويًا باستخدام الورق والمخططات لتحديد نقطة البداية والقرارات والمدخلات والمخرجات قبل تحويل العملية إلى Workflow آلي.",
+        },
+        {
+          id: "before-2",
+          title: "Paper-Based Data Entry",
+          year: "قبل انتشار الحوسبة",
+          url: "",
+          note: "تسجيل بيانات العملاء والطلبات والمخزون والمعاملات يدويًا في السجلات والنماذج الورقية، وهي العمليات التي يسعى Automation Developer إلى تقليل العمل اليدوي فيها.",
+        },
+        {
+          id: "before-3",
+          title: "Standard Operating Procedures (SOPs)",
+          year: "القرن العشرين",
+          url: "",
+          note: "توثيق خطوات العمل والسياسات والاستثناءات التي يتبعها الموظفون، حتى يستطيع المطور تحويل الإجراءات المتكررة إلى Workflows واضحة وقابلة للاختبار.",
+        },
+        {
+          id: "before-4",
+          title: "Flowcharts and Decision Trees",
+          year: "القرن العشرين",
+          url: "",
+          note: "استخدام المخططات الانسيابية وشجرات القرارات لتوضيح مسارات العمليات وشروط If/Else والحالات الاستثنائية قبل تنفيذها داخل أدوات الأتمتة.",
+        },
+      ],
+
+      beforeAI: [
+        {
+          id: "tool-1",
+          title: "JavaScript",
+          year: 1995,
+          url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+          note: "لغة البرمجة المستخدمة لكتابة Expressions ومعالجة البيانات داخل n8n، وإنشاء Code Nodes وتطوير Custom Nodes والتعامل مع JSON.",
+        },
+        {
+          id: "tool-2",
+          title: "PostgreSQL",
+          year: 1996,
+          url: "https://www.postgresql.org/",
+          note: "قاعدة بيانات علائقية لتخزين بيانات التطبيقات والعملاء والطلبات وتنفيذ SQL Queries وربط قواعد البيانات بالـ Workflows.",
+        },
+        {
+          id: "tool-3",
+          title: "Git",
+          year: 2005,
+          url: "https://git-scm.com/",
+          note: "إدارة إصدارات ملفات المشروع وتتبع التعديلات وإنشاء Branches والرجوع إلى نسخ سابقة من الكود والإعدادات.",
+        },
+        {
+          id: "tool-4",
+          title: "Google Sheets",
+          year: 2006,
+          url: "https://workspace.google.com/products/sheets/",
+          note: "تخزين البيانات وتنظيمها وتحديث الصفوف تلقائيًا وإنشاء تقارير وربط العمليات التجارية بالجداول من خلال n8n.",
+        },
+        {
+          id: "tool-5",
+          title: "AWS",
+          year: 2006,
+          url: "https://aws.amazon.com/",
+          note: "استخدام خدمات Amazon Web Services لاستضافة وتشغيل وتوسيع أنظمة الأتمتة والتكاملات وقواعد البيانات والخدمات السحابية.",
+        },
+        {
+          id: "tool-6",
+          title: "Google Cloud",
+          year: 2008,
+          url: "https://cloud.google.com/",
+          note: "استخدام البنية السحابية لتشغيل التطبيقات والخدمات وقواعد البيانات والتكامل مع خدمات Google المختلفة.",
+        },
+        {
+          id: "tool-7",
+          title: "GitHub",
+          year: 2008,
+          url: "https://github.com/",
+          note: "استضافة الأكواد وإدارة المستودعات وPull Requests والتعاون مع المطورين وحفظ ملفات Custom Nodes وإعدادات المشروع.",
+        },
+        {
+          id: "tool-8",
+          title: "Node.js",
+          year: 2009,
+          url: "https://nodejs.org/",
+          note: "بيئة تشغيل JavaScript خارج المتصفح، وتُستخدم في بيئة n8n وفي تطوير وتشغيل المكونات البرمجية وCustom Nodes.",
+        },
+        {
+          id: "tool-9",
+          title: "Redis",
+          year: 2009,
+          url: "https://redis.io/",
+          note: "تخزين البيانات المؤقتة وإدارة Queues، ويُستخدم مع n8n في Queue Mode لتوزيع تنفيذ المهام بين Main Instance وWorkers.",
+        },
+        {
+          id: "tool-10",
+          title: "Cloudflare",
+          year: 2010,
+          url: "https://www.cloudflare.com/",
+          note: "إدارة DNS وReverse Proxy وSSL وحماية الخدمات المستضافة، وتحسين الوصول إلى خدمات n8n المنشورة على الإنترنت.",
+        },
+        {
+          id: "tool-11",
+          title: "DigitalOcean",
+          year: 2011,
+          url: "https://www.digitalocean.com/",
+          note: "استضافة n8n على VPS وإدارة الخوادم والتطبيقات وقواعد البيانات، مع إمكانية إعداد بيئة Self-Hosted.",
+        },
+        {
+          id: "tool-12",
+          title: "Postman",
+          year: 2012,
+          url: "https://www.postman.com/",
+          note: "اختبار REST APIs وإرسال HTTP Requests وفحص Responses وHeaders وAuthentication قبل بناء التكامل داخل n8n.",
+        },
+        {
+          id: "tool-13",
+          title: "Airtable",
+          year: 2012,
+          url: "https://www.airtable.com/",
+          note: "تنظيم البيانات داخل جداول مترابطة واستخدامها كمساحة لإدارة العمليات والعملاء والمهام وربطها بالـ Workflows.",
+        },
+        {
+          id: "tool-14",
+          title: "Google Drive",
+          year: 2012,
+          url: "https://drive.google.com/",
+          note: "إدارة الملفات والمستندات ورفعها وتحميلها ومشاركتها تلقائيًا، وربط عمليات التخزين السحابي بباقي التطبيقات.",
+        },
+        {
+          id: "tool-15",
+          title: "Prometheus",
+          year: 2012,
+          url: "https://prometheus.io/",
+          note: "جمع Metrics من الخدمات والبنية التحتية لمراقبة استهلاك الموارد وأداء الأنظمة واكتشاف المشكلات التشغيلية.",
+        },
+        {
+          id: "tool-16",
+          title: "Sentry",
+          year: 2012,
+          url: "https://sentry.io/",
+          note: "تتبع Exceptions والأخطاء البرمجية ومراجعة تفاصيل حدوثها لمساعدة المطور على تشخيص مشكلات التكاملات والخدمات.",
+        },
+        {
+          id: "tool-17",
+          title: "Slack",
+          year: 2013,
+          url: "https://slack.com/",
+          note: "إرسال الإشعارات والرسائل الآلية إلى قنوات الفريق وربط أنظمة الأعمال والتنبيهات التشغيلية بمساحات التواصل.",
+        },
+        {
+          id: "tool-18",
+          title: "Docker",
+          year: 2013,
+          url: "https://www.docker.com/",
+          note: "تشغيل n8n والتطبيقات وقواعد البيانات داخل Containers، وتوحيد بيئة التشغيل وتسهيل نشر الخدمات ونقلها.",
+        },
+        {
+          id: "tool-19",
+          title: "ngrok",
+          year: 2013,
+          url: "https://ngrok.com/",
+          note: "إنشاء Public Endpoints للوصول إلى خدمات تعمل محليًا، واختبار Webhooks والتكاملات الخارجية قبل نشر المشروع على خادم فعلي.",
+        },
+        {
+          id: "tool-20",
+          title: "Grafana",
+          year: 2014,
+          url: "https://grafana.com/",
+          note: "إنشاء Dashboards لمتابعة Metrics واستهلاك الموارد وأداء الخدمات، وعرض بيانات المراقبة القادمة من Prometheus ومصادر أخرى.",
+        },
+        {
+          id: "tool-21",
+          title: "Insomnia",
+          year: 2014,
+          url: "https://insomnia.rest/",
+          note: "اختبار APIs وإدارة Requests وتجربة Authentication وHeaders وPayloads قبل ربط الخدمات الخارجية بالـ Workflows.",
+        },
+        {
+          id: "tool-22",
+          title: "Telegram Bot API",
+          year: 2015,
+          url: "https://core.telegram.org/bots/api",
+          note: "إنشاء Telegram Bots واستقبال الرسائل وإرسال الإشعارات وتنفيذ الأوامر وربط المحادثات بالعمليات الآلية.",
+        },
+        {
+          id: "tool-23",
+          title: "Docker Compose",
+          year: 2015,
+          url: "https://docs.docker.com/compose/",
+          note: "تشغيل n8n وPostgreSQL وRedis والخدمات المساعدة معًا باستخدام ملف Compose واحد لإدارة إعدادات وبيئات التشغيل.",
+        },
+        {
+          id: "tool-24",
+          title: "WhatsApp Business Platform",
+          year: 2018,
+          url: "https://developers.facebook.com/docs/whatsapp/",
+          note: "ربط WhatsApp Business بالأنظمة الخارجية لاستقبال وإرسال الرسائل وإدارة قوالب الرسائل والإشعارات والمحادثات الآلية.",
+        },
+        {
+          id: "tool-25",
+          title: "Cloudflare Tunnel",
+          year: 2018,
+          url: "https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/",
+          note: "إتاحة الوصول إلى خدمات n8n أو التطبيقات المحلية من خلال اتصال آمن دون الحاجة إلى فتح Port مباشر على الخادم.",
+        },
+        {
+          id: "tool-26",
+          title: "n8n",
+          year: 2019,
+          url: "https://n8n.io/",
+          note: "المنصة الأساسية لبناء Workflows وربط التطبيقات والخدمات وقواعد البيانات وواجهات APIs، باستخدام Visual Nodes وExpressions وCustom Code.",
+        },
+        {
+          id: "tool-27",
+          title: "n8n CLI",
+          year: 2019,
+          url: "https://docs.n8n.io/hosting/cli-commands/",
+          note: "تنفيذ أوامر إدارة n8n من خلال Command Line Interface، مثل إدارة المستخدمين والبيانات وبعض عمليات الاستيراد والتصدير حسب الأمر المدعوم.",
+        },
+        {
+          id: "tool-28",
+          title: "Supabase",
+          year: 2020,
+          url: "https://supabase.com/",
+          note: "استخدام PostgreSQL وAuthentication وStorage وAPIs الجاهزة لبناء Backend وربطه بالعمليات الآلية داخل n8n.",
+        },
+        {
+          id: "tool-29",
+          title: "n8n Cloud",
+          year: 2020,
+          url: "https://n8n.io/cloud/",
+          note: "تشغيل وإدارة Workflows على استضافة n8n السحابية دون الحاجة إلى إعداد VPS أو إدارة البنية التحتية بنفسك.",
+        },
+        {
+          id: "tool-30",
+          title: "Uptime Kuma",
+          year: 2021,
+          url: "https://github.com/louislam/uptime-kuma",
+          note: "مراقبة توافر خدمات n8n وواجهات APIs والخوادم وإرسال تنبيهات عند توقف الخدمات أو فشل الوصول إليها.",
+        },
+      ],
+
+      ai: [
+        {
+          id: "ai-1",
+          title: "Pinecone",
+          year: 2019,
+          url: "https://www.pinecone.io/",
+          note: "Vector Database لتخزين Embeddings وتنفيذ عمليات Semantic Search واسترجاع المعلومات، وتُستخدم في بناء أنظمة RAG وربط النماذج بمصادر المعرفة.",
+        },
+        {
+          id: "ai-2",
+          title: "Weaviate",
+          year: 2019,
+          url: "https://weaviate.io/",
+          note: "قاعدة بيانات متجهية لإدارة Embeddings والبيانات المرتبطة بها، وتنفيذ عمليات Vector Search وHybrid Search في تطبيقات AI.",
+        },
+        {
+          id: "ai-3",
+          title: "OpenAI API",
+          year: 2020,
+          url: "https://platform.openai.com/",
+          note: "دمج نماذج OpenAI في Workflows لتوليد المحتوى وتحليل النصوص والصور والصوت وتصنيف البيانات وتنفيذ المهام المعتمدة على النماذج.",
+        },
+        {
+          id: "ai-4",
+          title: "Qdrant",
+          year: 2021,
+          url: "https://qdrant.tech/",
+          note: "Vector Database لتخزين وإدارة Embeddings وتنفيذ Similarity Search مع Filtering، وتُستخدم في تطبيقات RAG والبحث الدلالي.",
+        },
+        {
+          id: "ai-5",
+          title: "LangChain",
+          year: 2022,
+          url: "https://www.langchain.com/",
+          note: "إطار عمل لبناء تطبيقات LLM وربط النماذج بالأدوات وواجهات APIs ومصادر البيانات، وتنظيم خطوات تنفيذ تطبيقات AI.",
+        },
+        {
+          id: "ai-6",
+          title: "LlamaIndex",
+          year: 2022,
+          url: "https://www.llamaindex.ai/",
+          note: "إطار عمل لبناء تطبيقات RAG وربط النماذج اللغوية بالمستندات وقواعد المعرفة ومصادر البيانات الخارجية.",
+        },
+        {
+          id: "ai-7",
+          title: "Anthropic Claude API",
+          year: 2023,
+          url: "https://docs.anthropic.com/",
+          note: "دمج نماذج Claude داخل Workflows لتحليل المستندات والنصوص وتلخيص المحتوى واستخدام Tool Calling في تطبيقات LLM.",
+        },
+        {
+          id: "ai-8",
+          title: "Google Gemini API",
+          year: 2023,
+          url: "https://ai.google.dev/",
+          note: "استخدام نماذج Gemini في معالجة النصوص والصور والوسائط وتنفيذ مهام الذكاء الاصطناعي وربطها بالتطبيقات من خلال API.",
+        },
+        {
+          id: "ai-9",
+          title: "Ollama",
+          year: 2023,
+          url: "https://ollama.com/",
+          note: "تشغيل نماذج لغوية محليًا على الأجهزة أو الخوادم وربطها بـ n8n لتجربة AI Workflows وتقليل الاعتماد على APIs الخارجية.",
+        },
+      ],
+    },
 
     /* -------------------------------------------------------
      * PRACTICE
@@ -1429,280 +1458,770 @@
       junior: [
         {
           id: "junior-day-1",
-          day: 1,
           title: "Understanding Existing Workflows",
-          tasks: [
-            "مراجعة Workflows الموجودة داخل المشروع.",
-            "فهم Nodes وConnections.",
-            "التعرف على Triggers المستخدمة.",
-            "مراجعة Input وOutput Data.",
-            "كتابة ملاحظات عن بنية النظام.",
-          ],
-          outcome: "فهم بنية الأتمتة الحالية.",
+          url: "https://docs.n8n.io/workflows/",
+          note: `Tasks:
+            - مراجعة Workflows الموجودة داخل المشروع.
+            - فهم Nodes وConnections.   
+            - التعرف على Triggers المستخدمة.
+            - مراجعة Input وOutput Data.
+            - كتابة ملاحظات عن بنية النظام.
+
+            Outcome:
+              فهم بنية الأتمتة الحالية.`,
         },
         {
           id: "junior-day-2",
-          day: 2,
           title: "Building Basic Workflows",
-          tasks: [
-            "إنشاء Workflow جديد.",
-            "إضافة Manual Trigger.",
-            "استخدام Set وIF Nodes.",
-            "ربط خطوات التنفيذ.",
-            "اختبار النتائج.",
-          ],
-          outcome: "إنشاء Workflows بسيطة.",
+          url: "https://docs.n8n.io/try-it-out/",
+          note: `Tasks:
+            - إنشاء Workflow جديد.
+            - إضافة Manual Trigger.
+            - استخدام Set وIF Nodes.
+            - ربط خطوات التنفيذ.
+            - اختبار النتائج.
+
+            Outcome:
+              إنشاء Workflows بسيطة.`,
         },
         {
           id: "junior-day-3",
-          day: 3,
           title: "Working with APIs",
-          tasks: [
-            "مراجعة API Documentation.",
-            "اختبار GET وPOST Requests.",
-            "إعداد HTTP Request Node.",
-            "التعامل مع JSON Responses.",
-            "تسجيل نتائج الاختبارات.",
-          ],
-          outcome: "القدرة على ربط الخدمات الخارجية.",
+          url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/",
+          note: `Tasks:
+            - مراجعة API Documentation.
+            - اختبار GET وPOST Requests.
+            - إعداد HTTP Request Node.
+            - التعامل مع JSON Responses.
+            - تسجيل نتائج الاختبارات.
+
+            Outcome:
+              القدرة على ربط الخدمات الخارجية.`,
         },
         {
           id: "junior-day-4",
-          day: 4,
           title: "Data Processing",
-          tasks: [
-            "فهم JSON Objects وArrays.",
-            "استخدام Expressions.",
-            "تجربة Edit Fields Node.",
-            "معالجة البيانات باستخدام Code Node.",
-            "اختبار الحالات المختلفة.",
-          ],
-          outcome: "معالجة البيانات داخل Workflows.",
+          url: "https://docs.n8n.io/data/data-structure/",
+          note: `Tasks:
+            - فهم JSON Objects وArrays.
+            - استخدام Expressions.
+            - تجربة Edit Fields Node.
+            - معالجة البيانات باستخدام Code Node.
+            - اختبار الحالات المختلفة.
+
+            Outcome:
+              معالجة البيانات داخل Workflows.`,
         },
         {
           id: "junior-day-5",
-          day: 5,
           title: "Webhook Development",
-          tasks: [
-            "إنشاء Webhook.",
-            "استقبال External Requests.",
-            "فحص Payload.",
-            "إضافة Validation.",
-            "اختبار Webhook Responses.",
-          ],
-          outcome: "بناء Webhook Integrations.",
+          url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/",
+          note: `Tasks:
+- إنشاء Webhook.
+- استقبال External Requests.
+- فحص Payload.
+- إضافة Validation.
+- اختبار Webhook Responses.
+
+Outcome:
+بناء Webhook Integrations.`,
         },
         {
           id: "junior-day-6",
-          day: 6,
           title: "Database Integration",
-          tasks: [
-            "التعرف على Database Nodes.",
-            "الاتصال بقاعدة بيانات تجريبية.",
-            "تنفيذ SELECT Queries.",
-            "إضافة وتحديث السجلات.",
-            "اختبار Database Responses.",
-          ],
-          outcome: "تنفيذ عمليات قواعد البيانات.",
+          url: "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.postgres/",
+          note: `Tasks:
+- التعرف على Database Nodes.
+- الاتصال بقاعدة بيانات تجريبية.
+- تنفيذ SELECT Queries.
+- إضافة وتحديث السجلات.
+- اختبار Database Responses.
+
+Outcome:
+تنفيذ عمليات قواعد البيانات.`,
         },
         {
           id: "junior-day-7",
-          day: 7,
           title: "Workflow Testing",
-          tasks: [
-            "تنفيذ Workflows باستخدام Test Data.",
-            "مراجعة Execution History.",
-            "تحديد الأخطاء.",
-            "إصلاح Expressions.",
-            "توثيق النتائج.",
-          ],
-          outcome: "اكتساب مهارات اختبار الأتمتة.",
+          url: "https://docs.n8n.io/workflows/executions/",
+          note: `Tasks:
+- تنفيذ Workflows باستخدام Test Data.
+- مراجعة Execution History.
+- تحديد الأخطاء.
+- إصلاح Expressions.
+- توثيق النتائج.
+
+Outcome:
+اكتساب مهارات اختبار الأتمتة.`,
         },
         {
           id: "junior-day-8",
-          day: 8,
           title: "Error Handling",
-          tasks: [
-            "دراسة Error Workflows.",
-            "التعرف على Error Trigger.",
-            "إضافة Error Notifications.",
-            "اختبار سيناريوهات الفشل.",
-            "مراجعة Execution Logs.",
-          ],
-          outcome: "إنشاء Workflows أكثر اعتمادية.",
+          url: "https://docs.n8n.io/flow-logic/error-handling/",
+          note: `Tasks:
+- دراسة Error Workflows.
+- التعرف على Error Trigger.
+- إضافة Error Notifications.
+- اختبار سيناريوهات الفشل.
+- مراجعة Execution Logs.
+
+Outcome:
+إنشاء Workflows أكثر اعتمادية.`,
         },
         {
           id: "junior-day-9",
-          day: 9,
           title: "Application Integrations",
-          tasks: [
-            "ربط Google Sheets.",
-            "ربط Gmail.",
-            "ربط Telegram.",
-            "تنفيذ عمليات نقل البيانات.",
-            "اختبار التكاملات.",
-          ],
-          outcome: "إنشاء تطبيقات Automation متعددة التكاملات.",
+          url: "https://docs.n8n.io/integrations/",
+          note: `Tasks:
+- ربط Google Sheets.
+- ربط Gmail.
+- ربط Telegram.
+- تنفيذ عمليات نقل البيانات.
+- اختبار التكاملات.
+
+Outcome:
+إنشاء تطبيقات Automation متعددة التكاملات.`,
         },
         {
           id: "junior-day-10",
-          day: 10,
           title: "Mini Automation Project",
-          tasks: [
-            "اختيار عملية أعمال بسيطة.",
-            "تحليل خطوات العملية.",
-            "تصميم Workflow.",
-            "تنفيذ التكاملات.",
-            "اختبار Workflow.",
-            "كتابة Documentation.",
-          ],
-          outcome: "إنجاز مشروع عملي متكامل للمبتدئين.",
+          url: "https://n8n.io/workflows/",
+          note: `Tasks:
+- اختيار عملية أعمال بسيطة.
+- تحليل خطوات العملية.
+- تصميم Workflow.
+- تنفيذ التكاملات.
+- اختبار Workflow.
+- كتابة Documentation.
+
+Outcome:
+إنجاز مشروع عملي متكامل للمبتدئين.`,
         },
       ],
 
       senior: [
         {
           id: "senior-day-1",
-          day: 1,
           title: "Automation Architecture Planning",
-          tasks: [
-            "مراجعة Business Requirements.",
-            "تحليل العمليات الحالية.",
-            "تحديد Automation Opportunities.",
-            "تصميم Workflow Architecture.",
-            "تحديد التكاملات والاعتماديات.",
-            "مراجعة خطة التنفيذ مع الفريق.",
-          ],
-          outcome: "خطة تقنية واضحة لمشروع الأتمتة.",
+          url: "https://docs.n8n.io/workflows/",
+          note: `Tasks:
+- مراجعة Business Requirements.
+- تحليل العمليات الحالية.
+- تحديد Automation Opportunities.
+- تصميم Workflow Architecture.
+- تحديد التكاملات والاعتماديات.
+- مراجعة خطة التنفيذ مع الفريق.
+
+Outcome:
+خطة تقنية واضحة لمشروع الأتمتة.`,
         },
         {
           id: "senior-day-2",
-          day: 2,
           title: "Enterprise API Integrations",
-          tasks: [
-            "مراجعة API Contracts.",
-            "تصميم Authentication Strategy.",
-            "تنفيذ Multi-API Workflows.",
-            "إدارة Rate Limits.",
-            "توحيد Data Schemas.",
-            "اختبار تكاملات الأنظمة.",
-          ],
-          outcome: "بناء تكاملات مستقرة وقابلة للصيانة.",
+          url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/",
+          note: `Tasks:
+- مراجعة API Contracts.
+- تصميم Authentication Strategy.
+- تنفيذ Multi-API Workflows.
+- إدارة Rate Limits.
+- توحيد Data Schemas.
+- اختبار تكاملات الأنظمة.
+
+Outcome:
+بناء تكاملات مستقرة وقابلة للصيانة.`,
         },
         {
           id: "senior-day-3",
-          day: 3,
           title: "Advanced Workflow Engineering",
-          tasks: [
-            "تصميم Modular Workflows.",
-            "إنشاء Reusable Sub-workflows.",
-            "تنفيذ Complex Conditional Logic.",
-            "تحسين Data Processing.",
-            "تطبيق Idempotency.",
-            "مراجعة Workflow Dependencies.",
-          ],
-          outcome: "بنية أتمتة قابلة لإعادة الاستخدام والتوسع.",
+          url: "https://docs.n8n.io/flow-logic/subworkflows/",
+          note: `Tasks:
+- تصميم Modular Workflows.
+- إنشاء Reusable Sub-workflows.
+- تنفيذ Complex Conditional Logic.
+- تحسين Data Processing.
+- تطبيق Idempotency.
+- مراجعة Workflow Dependencies.
+
+Outcome:
+بنية أتمتة قابلة لإعادة الاستخدام والتوسع.`,
         },
         {
           id: "senior-day-4",
-          day: 4,
           title: "AI Agents and LLM Integration",
-          tasks: [
-            "مراجعة AI Architecture.",
-            "تطوير AI Agent Workflows.",
-            "ربط LLM Providers.",
-            "تصميم Agent Tools.",
-            "إعداد Output Validation.",
-            "تقييم جودة المخرجات.",
-          ],
-          outcome: "أنظمة AI Automation موثوقة.",
+          url: "https://docs.n8n.io/advanced-ai/",
+          note: `Tasks:
+- مراجعة AI Architecture.
+- تطوير AI Agent Workflows.
+- ربط LLM Providers.
+- تصميم Agent Tools.
+- إعداد Output Validation.
+- تقييم جودة المخرجات.
+
+Outcome:
+أنظمة AI Automation موثوقة.`,
         },
         {
           id: "senior-day-5",
-          day: 5,
           title: "RAG and Knowledge Automation",
-          tasks: [
-            "مراجعة Document Processing Pipeline.",
-            "تحسين Chunking Strategy.",
-            "اختبار Embedding Models.",
-            "مراجعة Vector Database.",
-            "تحسين Retrieval Quality.",
-            "قياس دقة الإجابات.",
-          ],
-          outcome: "تحسين أنظمة RAG والبحث الذكي.",
+          url: "https://docs.n8n.io/advanced-ai/rag-in-n8n/",
+          note: `Tasks:
+- مراجعة Document Processing Pipeline.
+- تحسين Chunking Strategy.
+- اختبار Embedding Models.
+- مراجعة Vector Database.
+- تحسين Retrieval Quality.
+- قياس دقة الإجابات.
+
+Outcome:
+تحسين أنظمة RAG والبحث الذكي.`,
         },
         {
           id: "senior-day-6",
-          day: 6,
           title: "Infrastructure and Deployment",
-          tasks: [
-            "مراجعة Server Health.",
-            "فحص Docker Containers.",
-            "مراجعة PostgreSQL.",
-            "إدارة Environment Variables.",
-            "مراجعة HTTPS وReverse Proxy.",
-            "التحقق من Backup Strategy.",
-          ],
-          outcome: "بيئة تشغيل مستقرة وآمنة.",
+          url: "https://docs.n8n.io/hosting/installation/docker/",
+          note: `Tasks:
+- مراجعة Server Health.
+- فحص Docker Containers.
+- مراجعة PostgreSQL.
+- إدارة Environment Variables.
+- مراجعة HTTPS وReverse Proxy.
+- التحقق من Backup Strategy.
+
+Outcome:
+بيئة تشغيل مستقرة وآمنة.`,
         },
         {
           id: "senior-day-7",
-          day: 7,
           title: "Scaling and Performance",
-          tasks: [
-            "تحليل Workflow Execution Times.",
-            "مراجعة Resource Utilization.",
-            "تحسين Database Queries.",
-            "تقييم Queue Mode.",
-            "مراجعة Redis وWorkers.",
-            "اختبار أحمال التشغيل.",
-          ],
-          outcome: "تحسين قابلية التوسع والأداء.",
+          url: "https://docs.n8n.io/hosting/scaling/queue-mode/",
+          note: `Tasks:
+- تحليل Workflow Execution Times.
+- مراجعة Resource Utilization.
+- تحسين Database Queries.
+- تقييم Queue Mode.
+- مراجعة Redis وWorkers.
+- اختبار أحمال التشغيل.
+
+Outcome:
+تحسين قابلية التوسع والأداء.`,
         },
         {
           id: "senior-day-8",
-          day: 8,
           title: "Monitoring and Reliability",
-          tasks: [
-            "مراجعة Execution Failures.",
-            "تحليل Error Logs.",
-            "تطوير Alerting Workflows.",
-            "مراجعة Retry Strategies.",
-            "قياس Workflow Success Rate.",
-            "تحديث Incident Documentation.",
-          ],
-          outcome: "تحسين الاعتمادية وتقليل الأعطال.",
+          url: "https://docs.n8n.io/hosting/logging-monitoring/monitoring/",
+          note: `Tasks:
+- مراجعة Execution Failures.
+- تحليل Error Logs.
+- تطوير Alerting Workflows.
+- مراجعة Retry Strategies.
+- قياس Workflow Success Rate.
+- تحديث Incident Documentation.
+
+Outcome:
+تحسين الاعتمادية وتقليل الأعطال.`,
         },
         {
           id: "senior-day-9",
-          day: 9,
           title: "Security and Governance",
-          tasks: [
-            "مراجعة Credentials Management.",
-            "تقييم Access Control.",
-            "مراجعة Webhook Security.",
-            "فحص Data Retention Policies.",
-            "مراجعة Encryption Configuration.",
-            "تقييم مخاطر التكاملات الخارجية.",
-          ],
-          outcome: "تحسين أمان وحوكمة منصة الأتمتة.",
+          url: "https://docs.n8n.io/hosting/securing/security-audit/",
+          note: `Tasks:
+- مراجعة Credentials Management.
+- تقييم Access Control.
+- مراجعة Webhook Security.
+- فحص Data Retention Policies.
+- مراجعة Encryption Configuration.
+- تقييم مخاطر التكاملات الخارجية.
+
+Outcome:
+تحسين أمان وحوكمة منصة الأتمتة.`,
         },
         {
           id: "senior-day-10",
-          day: 10,
           title: "Technical Leadership and Delivery",
-          tasks: [
-            "مراجعة Architecture Decisions.",
-            "توزيع المهام على المطورين.",
-            "إجراء Code Reviews.",
-            "مراجعة Workflow Standards.",
-            "متابعة Project Milestones.",
-            "تقديم Technical Documentation.",
-            "عرض نتائج المشروع على أصحاب المصلحة.",
-          ],
-          outcome: "قيادة تسليم مشروعات Automation متكاملة.",
+          url: "https://docs.n8n.io/workflows/sharing/",
+          note: `Tasks:
+- مراجعة Architecture Decisions.
+- توزيع المهام على المطورين.
+- إجراء Code Reviews.
+- مراجعة Workflow Standards.
+- متابعة Project Milestones.
+- تقديم Technical Documentation.
+- عرض نتائج المشروع على أصحاب المصلحة.
+
+Outcome:
+قيادة تسليم مشروعات Automation متكاملة.`,
         },
       ],
+      aiAssisted: {
+        research: {
+          title: "AI-Assisted Research",
+          description:
+            "استخدام AI في البحث عن حلول الأتمتة والتكاملات وفهم APIs وتحليل متطلبات العمليات قبل بناء Workflows على n8n.",
+          days: [
+            {
+              id: "ai-research-1",
+              title: "Researching API Integrations",
+              url: "https://chatgpt.com/",
+              note: "يستخدم AI لفهم API Documentation واستخراج Authentication Methods وEndpoints وRequest Parameters وResponse Schemas، ثم يراجع المعلومات مع التوثيق الرسمي قبل بناء التكامل.",
+            },
+            {
+              id: "ai-research-2",
+              title: "Finding Automation Opportunities",
+              url: "https://www.perplexity.ai/",
+              note: "يحلل عمليات الأعمال ويبحث عن فرص الأتمتة، ويقارن بين طرق تنفيذ العملية باستخدام n8n أو APIs مباشرة أو Integrations جاهزة.",
+            },
+            {
+              id: "ai-research-3",
+              title: "Researching n8n Nodes",
+              url: "https://docs.n8n.io/integrations/",
+              note: "يستخدم AI للبحث عن Nodes المناسبة للمهمة وفهم إعداداتها وقيودها، ومقارنة استخدام Built-in Nodes مع HTTP Request وCode Node.",
+            },
+            {
+              id: "ai-research-4",
+              title: "Debugging Workflow Errors",
+              url: "https://docs.n8n.io/workflows/executions/",
+              note: "يعرض Execution Errors وبيانات التنفيذ على AI بعد إزالة البيانات الحساسة، للحصول على احتمالات أسباب المشكلة وخطوات إصلاحها، ثم يختبر الحل داخل n8n.",
+            },
+            {
+              id: "ai-research-5",
+              title: "Researching AI Automation Architecture",
+              url: "https://docs.n8n.io/advanced-ai/",
+              note: "يقارن بين استخدام LLM Chain وAI Agent وInformation Retrieval وStructured Output، ويحدد التصميم الأنسب لطبيعة العملية ودرجة التحكم المطلوبة.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "AI-Assisted Analysis",
+          description:
+            "استخدام AI لتحليل بيانات التنفيذ وسلوك Workflows وأخطاء التكاملات وتقييم جودة AI Automation قبل اعتمادها.",
+          days: [
+            {
+              id: "ai-analysis-1",
+              title: "Analyzing Workflow Execution Data",
+              url: "https://docs.n8n.io/workflows/executions/",
+              note: "يستخدم AI لتحليل Execution History وتلخيص أوقات التنفيذ ومعدلات الفشل والـ Nodes التي تتسبب في التأخير، مع التحقق من النتائج من بيانات n8n الفعلية.",
+            },
+            {
+              id: "ai-analysis-2",
+              title: "Analyzing API Responses",
+              url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/",
+              note: "يستخدم LLM لفهم JSON Responses ومقارنة الاستجابات الناجحة والفاشلة واكتشاف اختلافات Schema وحقول البيانات المفقودة.",
+            },
+            {
+              id: "ai-analysis-3",
+              title: "Evaluating AI Agent Outputs",
+              url: "https://docs.n8n.io/advanced-ai/evaluations/",
+              note: "يختبر مخرجات AI Agents باستخدام Test Cases ومعايير محددة مثل Accuracy وRelevance وTool Selection، ويحلل الحالات التي اختار فيها Agent أداة غير مناسبة.",
+            },
+            {
+              id: "ai-analysis-4",
+              title: "Analyzing RAG Retrieval Quality",
+              url: "https://docs.ragas.io/",
+              note: "يستخدم أدوات تقييم RAG لتحليل جودة المستندات المسترجعة ومدى ارتباط الإجابات بالسياق، ويحدد مشكلات Chunking وEmbeddings وRetrieval.",
+            },
+            {
+              id: "ai-analysis-5",
+              title: "Analyzing Automation Performance",
+              url: "https://docs.n8n.io/hosting/logging-monitoring/monitoring/",
+              note: "يحلل بيانات التشغيل واستهلاك الموارد وزمن تنفيذ Workflows باستخدام AI للمساعدة في اكتشاف الاختناقات واقتراح تحسينات على بنية الأتمتة.",
+            },
+            {
+              id: "ai-analysis-6",
+              title: "Analyzing Business Process Results",
+              url: "https://www.microsoft.com/en-us/power-platform/products/power-bi",
+              note: "يربط نتائج عمليات الأتمتة بتقارير Business Intelligence ويستخدم AI للمساعدة في تحليل عدد العمليات المكتملة والطلبات المتأخرة والأخطاء والوقت الذي تم توفيره.",
+            },
+          ],
+        },
+
+        production: {
+          title: "AI-Assisted Production",
+          description:
+            "استخدام AI لتسريع تصميم وكتابة واختبار وصيانة n8n Workflows، وتطوير JavaScript Expressions وAPI Integrations وAI Automation.",
+          days: [
+            {
+              id: "ai-production-1",
+              title: "Generating Workflow Logic",
+              url: "https://github.com/features/copilot",
+              note: "يستخدم GitHub Copilot للمساعدة في كتابة Workflow Logic وJavaScript Functions وData Transformations وExpressions، ثم يختبرها باستخدام بيانات فعلية أو Test Data.",
+            },
+            {
+              id: "ai-production-2",
+              title: "Building API Integration Code",
+              url: "https://cursor.com/",
+              note: "يستخدم Cursor لفهم API Documentation وإنشاء HTTP Requests وAuthentication Logic وResponse Handling، ومراجعة الكود المستخدم داخل Code Nodes.",
+            },
+            {
+              id: "ai-production-3",
+              title: "Generating JavaScript Code Nodes",
+              url: "https://docs.n8n.io/code/code-node/",
+              note: "يستخدم AI لكتابة JavaScript لمعالجة Arrays وObjects وتحويل JSON Data وتنفيذ Conditional Logic، مع اختبار الحالات الفارغة والقيم غير المتوقعة.",
+            },
+            {
+              id: "ai-production-4",
+              title: "Building AI Agent Workflows",
+              url: "https://docs.n8n.io/advanced-ai/intro-tutorial/",
+              note: "يستخدم AI للمساعدة في إعداد Agent Workflows وربط Chat Model وMemory وTools، وتحديد System Instructions والـ Inputs والـ Outputs.",
+            },
+            {
+              id: "ai-production-5",
+              title: "Generating Structured AI Outputs",
+              url: "https://docs.n8n.io/advanced-ai/examples/using-the-structured-output-parser/",
+              note: "يطور AI Workflows تنتج JSON منظمًا وفق Schema محدد، ويستخدم Structured Output Parser للتحقق من شكل البيانات قبل إرسالها إلى الأنظمة الأخرى.",
+            },
+            {
+              id: "ai-production-6",
+              title: "Developing RAG Automation",
+              url: "https://docs.n8n.io/advanced-ai/rag-in-n8n/",
+              note: "يستخدم AI للمساعدة في بناء Document Ingestion وText Splitting وEmbeddings وVector Store Retrieval وربطها بـ Question Answering Workflow.",
+            },
+            {
+              id: "ai-production-7",
+              title: "Generating Workflow Documentation",
+              url: "https://docs.n8n.io/workflows/",
+              note: "يستخدم AI لتحويل بنية Workflow واسماء Nodes وConnections إلى Documentation توضح الهدف والمدخلات والمخرجات وشروط التنفيذ وآليات معالجة الأخطاء.",
+            },
+            {
+              id: "ai-production-8",
+              title: "Creating Workflow Test Cases",
+              url: "https://docs.n8n.io/advanced-ai/evaluations/",
+              note: "يستخدم AI لإنشاء Test Cases لسيناريوهات النجاح والفشل والبيانات غير المكتملة، ويجهز Evaluation Datasets لاختبار سلوك AI Workflows بصورة متكررة.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "AI Workflow Automation",
+          description:
+            "إنشاء عمليات أتمتة تجمع بين n8n وLLM APIs وBusiness Applications لتنفيذ مهام متكررة، وتحويل البيانات إلى قرارات أو إجراءات قابلة للمراجعة.",
+          days: [
+            {
+              id: "ai-automation-1",
+              title: "Automating Business Request Classification",
+              url: "https://n8n.io/",
+              note: "يبني Workflow يستقبل طلبات العملاء من Forms أو Email، ويرسل النص إلى LLM لتصنيف نوع الطلب وأولويته واستخراج بياناته، ثم يوجهه إلى الفريق المناسب.",
+            },
+            {
+              id: "ai-automation-2",
+              title: "Automating Email Processing",
+              url: "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.gmail/",
+              note: "ينشئ Workflow يقرأ الرسائل الواردة ويستخدم AI لاستخراج الموضوع والمرسل والطلب والبيانات المهمة، ثم يصنف الرسائل ويجهز Draft Replies للمراجعة قبل الإرسال.",
+            },
+            {
+              id: "ai-automation-3",
+              title: "Automating Document Processing",
+              url: "https://docs.n8n.io/",
+              note: "يربط مصادر الملفات بخدمات OCR وLLM لاستخراج البيانات من الفواتير والعقود والمستندات، ثم يتحقق من الحقول المطلوبة ويحفظ النتائج في Database أو Google Sheets.",
+            },
+            {
+              id: "ai-automation-4",
+              title: "Automating CRM Updates",
+              url: "https://docs.n8n.io/integrations/",
+              note: "يستقبل بيانات العملاء والمحادثات ويستخدم AI لتلخيص التفاعلات واستخراج Lead Information وتحديث CRM بعد التحقق من البيانات.",
+            },
+            {
+              id: "ai-automation-5",
+              title: "Automating Customer Support Routing",
+              url: "https://docs.n8n.io/advanced-ai/",
+              note: "يبني Workflow يصنف رسائل الدعم ويحدد القسم المختص ويستخرج درجة الاستعجال، ثم يوجه التذكرة إلى الفريق المناسب مع الاحتفاظ بإمكانية التحويل إلى موظف.",
+            },
+            {
+              id: "ai-automation-6",
+              title: "Automating Content Production",
+              url: "https://n8n.io/workflows/",
+              note: "يربط Content Briefs بأدوات LLM لتوليد مسودات المحتوى وتحويلها إلى صيغ مختلفة وإرسالها إلى نظام إدارة المحتوى للمراجعة قبل النشر.",
+            },
+            {
+              id: "ai-automation-7",
+              title: "Automating Database Intelligence",
+              url: "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.postgres/",
+              note: "ينفذ Workflow يستقبل سؤالًا باللغة الطبيعية ويستخدم AI لتحويله إلى Query مقيد وآمن وفق Schema معتمد، ثم يعرض النتائج دون السماح بتنفيذ عمليات تعديل غير مصرح بها.",
+            },
+            {
+              id: "ai-automation-8",
+              title: "Automating Workflow Incident Reports",
+              url: "https://docs.n8n.io/flow-logic/error-handling/",
+              note: "يربط Error Trigger مع LLM لتحليل تفاصيل الأعطال وتلخيص اسم Workflow والـ Node المتأثرة وسبب الفشل المحتمل، ثم يرسل Incident Report إلى Slack أو Email.",
+            },
+          ],
+        },
+
+        appBuilder: {
+          title: "AI App Building",
+          description:
+            "استخدام منصات AI لبناء تطبيقات مرتبطة بـ n8n، وتحويل Workflows إلى خدمات داخلية وواجهات استخدام ومنتجات Automation قابلة للتجربة.",
+          days: [
+            {
+              id: "ai-app-1",
+              title: "Building AI Chat Interfaces",
+              url: "https://docs.n8n.io/advanced-ai/chatbot/",
+              note: "يستخدم n8n Chat Trigger أو Chat Interface لربط واجهة محادثة بـ AI Workflow، ويجهز تجربة تسمح للمستخدم بإرسال الأسئلة واستقبال الإجابات.",
+            },
+            {
+              id: "ai-app-2",
+              title: "Building Internal Automation Apps",
+              url: "https://lovable.dev/",
+              note: "يستخدم Lovable لبناء واجهة داخلية لإدارة طلبات الأتمتة ومتابعة حالتها، ويربط الواجهة بـ n8n Webhooks من خلال Backend آمن.",
+            },
+            {
+              id: "ai-app-3",
+              title: "Building AI Workflow Prototypes",
+              url: "https://www.dify.ai/",
+              note: "يستخدم Dify لبناء وتجربة تطبيقات LLM وRAG، ويقارن بين تنفيذ بعض المكونات داخل Dify وبين بناء Workflow مماثل باستخدام n8n.",
+            },
+            {
+              id: "ai-app-4",
+              title: "Building Automation Dashboards",
+              url: "https://retool.com/",
+              note: "يبني Dashboard لمتابعة تنفيذ Workflows وعرض الطلبات والأخطاء والنتائج، ويربط الواجهة بخدمات Backend وبيانات n8n من خلال صلاحيات آمنة.",
+            },
+            {
+              id: "ai-app-5",
+              title: "Building AI-Powered Business Tools",
+              url: "https://bolt.new/",
+              note: "يستخدم Bolt لإنشاء Prototype لتطبيق أعمال يستدعي n8n Webhooks لتنفيذ مهام مثل معالجة الطلبات أو تصنيف العملاء أو إنشاء التقارير.",
+            },
+            {
+              id: "ai-app-6",
+              title: "Building Automation Client Portals",
+              url: "https://www.framer.com/ai/",
+              note: "يستخدم Framer AI لبناء واجهة Portal أو Landing Page لعرض خدمة Automation، مع توصيل نماذج الطلبات إلى n8n Webhooks من خلال إعدادات مناسبة.",
+            },
+          ],
+        },
+      },
+
+      aiAgent: {
+        singleAgent: {
+          title: "n8n Developer Single Agent",
+          description:
+            "وكيل AI متخصص في مساعدة n8n Developer على فهم وبناء واختبار وصيانة Workflows، ويمكنه استخدام أدوات وواجهات API محددة لتنفيذ المهام المصرح بها.",
+          days: [
+            {
+              id: "ai-agent-single-1",
+              title: "Workflow Analysis Agent",
+              url: "https://docs.n8n.io/workflows/",
+              note: "يستقبل Workflow JSON أو بيانات Workflow المتاحة له، ويحلل Nodes وConnections وTriggers ويشرح مسار البيانات والاعتماديات ونقاط الضعف المحتملة.",
+            },
+            {
+              id: "ai-agent-single-2",
+              title: "Workflow Builder Agent",
+              url: "https://docs.n8n.io/api/",
+              note: "يحول وصف العملية إلى Workflow Design يحدد Nodes وConnections وExpressions والـ Credentials المطلوبة، ويمكنه إنشاء أو تحديث Workflows باستخدام n8n API ضمن صلاحيات محددة وبعد الموافقة.",
+            },
+            {
+              id: "ai-agent-single-3",
+              title: "API Integration Agent",
+              url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/",
+              note: "يقرأ API Documentation ويجهز إعدادات HTTP Request وAuthentication وHeaders وParameters وResponse Mapping، ثم ينفذ اختبارات على بيئة تجريبية.",
+            },
+            {
+              id: "ai-agent-single-4",
+              title: "JavaScript Code Agent",
+              url: "https://docs.n8n.io/code/code-node/",
+              note: "يكتب ويعدل JavaScript داخل Code Nodes لمعالجة البيانات وتنفيذ Business Logic، ويختبر النتائج باستخدام Test Inputs وEdge Cases.",
+            },
+            {
+              id: "ai-agent-single-5",
+              title: "Workflow Debugging Agent",
+              url: "https://docs.n8n.io/workflows/executions/",
+              note: "يفحص Execution Errors والـ Node Inputs وOutputs ويحدد الأسباب المحتملة ويقترح إصلاحات، ثم يتحقق من نجاحها في Test Execution.",
+            },
+            {
+              id: "ai-agent-single-6",
+              title: "AI Agent Workflow Builder",
+              url: "https://docs.n8n.io/advanced-ai/intro-tutorial/",
+              note: "يجهز Agent Workflow ويحدد Chat Model وTools وSystem Instructions وOutput Format، ويختبر قدرة Agent على اختيار الأدوات المناسبة.",
+            },
+            {
+              id: "ai-agent-single-7",
+              title: "Automation Documentation Agent",
+              url: "https://docs.n8n.io/",
+              note: "يفحص Workflow Configuration ويكتب Documentation تشمل الغرض من الأتمتة ومصادر البيانات والـ Triggers والاعتماديات وطرق التعامل مع الأخطاء.",
+            },
+            {
+              id: "ai-agent-single-8",
+              title: "Workflow Monitoring Agent",
+              url: "https://docs.n8n.io/hosting/logging-monitoring/monitoring/",
+              note: "يراقب Execution Metrics والتنبيهات المتاحة له ويصدر ملخصًا عن Workflows المتعثرة ومعدلات الفشل والتأخير، ويقترح أولويات الصيانة.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "n8n Developer Multi-Agent System",
+          description:
+            "نظام من Agents متخصصة تتعاون لبناء وإدارة Automation Projects؛ يبدأ بتحليل العملية ثم تصميم Workflow وتنفيذ التكاملات واختبارها ومراقبتها. يظل المطور مسؤولًا عن مراجعة الصلاحيات والتغييرات قبل تشغيلها على الأنظمة الفعلية.",
+          agents: {
+            businessAnalysisAgent: {
+              title: "Business Process Analysis Agent",
+              description:
+                "يحلل احتياجات الأعمال والعمليات اليدوية ويحولها إلى متطلبات Automation واضحة.",
+              days: [
+                {
+                  id: "ai-agent-business-1",
+                  title: "Analyzing Business Processes",
+                  url: "https://www.n8n.io/",
+                  note: "يستقبل وصف العملية ويحدد خطواتها الحالية والمدخلات والمخرجات والأطراف المشاركة ونقاط التأخير وفرص الأتمتة.",
+                },
+                {
+                  id: "ai-agent-business-2",
+                  title: "Defining Automation Requirements",
+                  url: "https://chatgpt.com/",
+                  note: "يحول متطلبات العميل إلى Functional Requirements وBusiness Rules وAcceptance Criteria وسيناريوهات النجاح والفشل.",
+                },
+              ],
+            },
+
+            architectureAgent: {
+              title: "Workflow Architecture Agent",
+              description:
+                "يصمم البنية العامة للـ Workflows ويحدد طريقة تقسيم العمليات والتكاملات والاعتماديات.",
+              days: [
+                {
+                  id: "ai-agent-architecture-1",
+                  title: "Designing Workflow Architecture",
+                  url: "https://docs.n8n.io/workflows/",
+                  note: "يحدد Triggers وCore Nodes وSub-workflows وData Flow ويقترح تقسيم النظام إلى وحدات مستقلة قابلة لإعادة الاستخدام.",
+                },
+                {
+                  id: "ai-agent-architecture-2",
+                  title: "Defining Reliability Strategy",
+                  url: "https://docs.n8n.io/flow-logic/error-handling/",
+                  note: "يقترح Retry Policies وError Workflows وIdempotency وTimeout Handling وطرق استعادة التنفيذ عند فشل الخدمات الخارجية.",
+                },
+              ],
+            },
+
+            integrationAgent: {
+              title: "API Integration Agent",
+              description:
+                "مسؤول عن تجهيز التكاملات بين n8n والتطبيقات الخارجية وقواعد البيانات وخدمات الويب.",
+              days: [
+                {
+                  id: "ai-agent-integration-1",
+                  title: "Building API Connections",
+                  url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/",
+                  note: "يحلل API Specifications ويجهز HTTP Requests وAuthentication وHeaders وPagination وResponse Handling.",
+                },
+                {
+                  id: "ai-agent-integration-2",
+                  title: "Validating Integration Responses",
+                  url: "https://docs.n8n.io/data/data-structure/",
+                  note: "يقارن JSON Responses بالـ Expected Schema ويكتشف الحقول الناقصة واختلاف أنواع البيانات ومشكلات Mapping.",
+                },
+              ],
+            },
+
+            workflowDevelopmentAgent: {
+              title: "Workflow Development Agent",
+              description:
+                "ينفذ منطق الأتمتة ويربط Nodes ويجهز Data Transformations وConditional Logic.",
+              days: [
+                {
+                  id: "ai-agent-development-1",
+                  title: "Generating Workflow Configurations",
+                  url: "https://docs.n8n.io/api/",
+                  note: "يحول التصميم المعتمد إلى Workflow Configuration ويجهز Nodes وConnections والإعدادات المطلوبة، مع اختبار التوافق قبل الاستيراد أو التحديث.",
+                },
+                {
+                  id: "ai-agent-development-2",
+                  title: "Writing Code Node Logic",
+                  url: "https://docs.n8n.io/code/code-node/",
+                  note: "ينشئ JavaScript Logic لمعالجة البيانات وتنفيذ التحويلات والعمليات الشرطية التي لا تغطيها Nodes الجاهزة.",
+                },
+              ],
+            },
+
+            aiAgentDevelopmentAgent: {
+              title: "AI Agent Development Agent",
+              description:
+                "متخصص في بناء AI Agents داخل n8n وتوصيلها بالنماذج والأدوات ومصادر المعرفة.",
+              days: [
+                {
+                  id: "ai-agent-ai-dev-1",
+                  title: "Configuring AI Agent Tools",
+                  url: "https://docs.n8n.io/advanced-ai/",
+                  note: "يحدد الأدوات التي يحتاجها Agent ويربطها بالـ Workflow المناسب، ويجهز أوصاف Tools وحدود استخدامها.",
+                },
+                {
+                  id: "ai-agent-ai-dev-2",
+                  title: "Building Knowledge-Based Agents",
+                  url: "https://docs.n8n.io/advanced-ai/rag-in-n8n/",
+                  note: "يربط Agent بمصادر المعرفة وVector Store وRetrieval Pipeline ليجيب عن الأسئلة اعتمادًا على المستندات المتاحة.",
+                },
+              ],
+            },
+
+            testingAgent: {
+              title: "Workflow Testing Agent",
+              description:
+                "يختبر صحة Workflows والتكاملات وسلوك AI Agents في حالات التشغيل المختلفة.",
+              days: [
+                {
+                  id: "ai-agent-testing-1",
+                  title: "Creating Workflow Test Scenarios",
+                  url: "https://docs.n8n.io/advanced-ai/evaluations/",
+                  note: "ينشئ Test Cases لمدخلات صحيحة وخاطئة وفارغة وحالات API Failures ويتحقق من النتائج المتوقعة لكل سيناريو.",
+                },
+                {
+                  id: "ai-agent-testing-2",
+                  title: "Evaluating AI Agent Decisions",
+                  url: "https://docs.n8n.io/advanced-ai/evaluations/",
+                  note: "يختبر اختيار Agent للأدوات وترتيب الخطوات وجودة المخرجات، ويجمع الحالات التي تحتاج إلى تحسين في Instructions أو Tool Configuration.",
+                },
+              ],
+            },
+
+            monitoringAgent: {
+              title: "Automation Monitoring Agent",
+              description:
+                "يتابع صحة Workflows ويحلل Execution Failures ومؤشرات الأداء والتشغيل.",
+              days: [
+                {
+                  id: "ai-agent-monitoring-1",
+                  title: "Monitoring Workflow Executions",
+                  url: "https://docs.n8n.io/hosting/logging-monitoring/monitoring/",
+                  note: "يراجع Execution Metrics وHealth Indicators ويحدد Workflows التي تتكرر فيها الأخطاء أو تتجاوز أوقات التنفيذ المتوقعة.",
+                },
+                {
+                  id: "ai-agent-monitoring-2",
+                  title: "Generating Incident Reports",
+                  url: "https://docs.n8n.io/flow-logic/error-handling/",
+                  note: "يجمع تفاصيل الأعطال ويصنفها حسب نوع المشكلة والخدمة المتأثرة والأولوية، ثم يجهز تقريرًا للفريق المسؤول.",
+                },
+              ],
+            },
+
+            supervisorAgent: {
+              title: "Automation Supervisor Agent",
+              description:
+                "ينسق بين الوكلاء المتخصصين ويتابع انتقال المشروع من تحليل المتطلبات إلى التصميم والتنفيذ والاختبار والتشغيل.",
+              days: [
+                {
+                  id: "ai-agent-supervisor-1",
+                  title: "Coordinating Automation Tasks",
+                  url: "https://docs.n8n.io/advanced-ai/",
+                  note: "يقسم المشروع إلى مهام تحليل وتصميم وتكامل وتطوير واختبار، ويوجه كل مهمة إلى Agent المتخصص ويتابع اعتماديات التنفيذ.",
+                },
+                {
+                  id: "ai-agent-supervisor-2",
+                  title: "Reviewing Agent Deliverables",
+                  url: "https://docs.n8n.io/workflows/",
+                  note: "يجمع تصميمات Workflows ونتائج الاختبارات وتقارير التكاملات، ويتحقق من اكتمال المتطلبات وعدم وجود تعارضات بين مخرجات الوكلاء.",
+                },
+                {
+                  id: "ai-agent-supervisor-3",
+                  title: "Preparing Automation Delivery Reports",
+                  url: "https://docs.n8n.io/workflows/executions/",
+                  note: "ينشئ تقرير تسليم يشمل Workflows المنفذة والتكاملات والاختبارات والأخطاء المعروفة ومتطلبات التشغيل والصيانة، ويحدد النقاط التي تحتاج موافقة المطور.",
+                },
+              ],
+            },
+          },
+        },
+      },
     },
 
     /* -------------------------------------------------------

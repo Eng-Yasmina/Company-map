@@ -510,358 +510,791 @@
      * الأدوات والمنصات التقنية
      * ----------------------------------------------------- */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "Flutter SDK",
-        url: "https://docs.flutter.dev/get-started/install",
-        note: "إطار العمل الأساسي لبناء تطبيقات Android وiOS والويب وسطح المكتب.",
-      },
+    // tools: [
+    //   {
+    //     id: "tool-1",
+    //     title: "Flutter SDK",
+    //     url: "https://docs.flutter.dev/get-started/install",
+    //     note: "إطار العمل الأساسي لبناء تطبيقات Android وiOS والويب وسطح المكتب.",
+    //   },
 
-      {
-        id: "tool-2",
-        title: "Dart SDK",
-        url: "https://dart.dev/get-dart",
-        note: "الأدوات الرسمية لتطوير وتشغيل واختبار تطبيقات Dart.",
-      },
+    //   {
+    //     id: "tool-2",
+    //     title: "Dart SDK",
+    //     url: "https://dart.dev/get-dart",
+    //     note: "الأدوات الرسمية لتطوير وتشغيل واختبار تطبيقات Dart.",
+    //   },
 
-      {
-        id: "tool-3",
-        title: "Android Studio",
-        url: "https://developer.android.com/studio",
-        note: "بيئة تطوير متكاملة لبرمجة تطبيقات Android وتشغيل محاكيات الأجهزة وإدارة SDK.",
-      },
+    //   {
+    //     id: "tool-3",
+    //     title: "Android Studio",
+    //     url: "https://developer.android.com/studio",
+    //     note: "بيئة تطوير متكاملة لبرمجة تطبيقات Android وتشغيل محاكيات الأجهزة وإدارة SDK.",
+    //   },
 
-      {
-        id: "tool-4",
-        title: "Visual Studio Code",
-        url: "https://code.visualstudio.com/",
-        note: "محرر أكواد خفيف يدعم Flutter وDart والإضافات البرمجية.",
-      },
+    //   {
+    //     id: "tool-4",
+    //     title: "Visual Studio Code",
+    //     url: "https://code.visualstudio.com/",
+    //     note: "محرر أكواد خفيف يدعم Flutter وDart والإضافات البرمجية.",
+    //   },
 
-      {
-        id: "tool-5",
-        title: "IntelliJ IDEA",
-        url: "https://www.jetbrains.com/idea/",
-        note: "بيئة تطوير تدعم Dart وFlutter وتوفر أدوات متقدمة لتحرير الكود وتصحيح الأخطاء.",
-      },
+    //   {
+    //     id: "tool-5",
+    //     title: "IntelliJ IDEA",
+    //     url: "https://www.jetbrains.com/idea/",
+    //     note: "بيئة تطوير تدعم Dart وFlutter وتوفر أدوات متقدمة لتحرير الكود وتصحيح الأخطاء.",
+    //   },
 
-      {
-        id: "tool-6",
-        title: "Flutter DevTools",
-        url: "https://docs.flutter.dev/tools/devtools",
-        note: "تحليل الأداء والذاكرة والشبكة وفحص Widgets وتصحيح الأخطاء.",
-      },
+    //   {
+    //     id: "tool-6",
+    //     title: "Flutter DevTools",
+    //     url: "https://docs.flutter.dev/tools/devtools",
+    //     note: "تحليل الأداء والذاكرة والشبكة وفحص Widgets وتصحيح الأخطاء.",
+    //   },
 
-      {
-        id: "tool-7",
-        title: "Dart DevTools",
-        url: "https://dart.dev/tools/dart-devtools",
-        note: "مجموعة أدوات لتحليل تطبيقات Dart ومراقبة الأداء والذاكرة.",
-      },
+    //   {
+    //     id: "tool-7",
+    //     title: "Dart DevTools",
+    //     url: "https://dart.dev/tools/dart-devtools",
+    //     note: "مجموعة أدوات لتحليل تطبيقات Dart ومراقبة الأداء والذاكرة.",
+    //   },
 
-      {
-        id: "tool-8",
-        title: "Flutter Inspector",
-        url: "https://docs.flutter.dev/tools/devtools/inspector",
-        note: "فحص شجرة Widgets وتحليل تخطيط الواجهات واكتشاف مشكلات التصميم.",
-      },
+    //   {
+    //     id: "tool-8",
+    //     title: "Flutter Inspector",
+    //     url: "https://docs.flutter.dev/tools/devtools/inspector",
+    //     note: "فحص شجرة Widgets وتحليل تخطيط الواجهات واكتشاف مشكلات التصميم.",
+    //   },
 
-      {
-        id: "tool-9",
-        title: "Android Emulator",
-        url: "https://developer.android.com/studio/run/emulator",
-        note: "تشغيل واختبار تطبيقات Flutter على أجهزة Android افتراضية.",
-      },
+    //   {
+    //     id: "tool-9",
+    //     title: "Android Emulator",
+    //     url: "https://developer.android.com/studio/run/emulator",
+    //     note: "تشغيل واختبار تطبيقات Flutter على أجهزة Android افتراضية.",
+    //   },
 
-      {
-        id: "tool-10",
-        title: "iOS Simulator",
-        url: "https://developer.apple.com/documentation/xcode/running-your-app-in-simulator-or-on-a-device",
-        note: "تشغيل واختبار تطبيقات Flutter على بيئات iOS الافتراضية باستخدام Xcode.",
-      },
+    //   {
+    //     id: "tool-10",
+    //     title: "iOS Simulator",
+    //     url: "https://developer.apple.com/documentation/xcode/running-your-app-in-simulator-or-on-a-device",
+    //     note: "تشغيل واختبار تطبيقات Flutter على بيئات iOS الافتراضية باستخدام Xcode.",
+    //   },
 
-      {
-        id: "tool-11",
-        title: "Firebase",
-        url: "https://firebase.google.com/",
-        note: "منصة تقدم خدمات Authentication وFirestore وStorage وAnalytics والإشعارات.",
-      },
+    //   {
+    //     id: "tool-11",
+    //     title: "Firebase",
+    //     url: "https://firebase.google.com/",
+    //     note: "منصة تقدم خدمات Authentication وFirestore وStorage وAnalytics والإشعارات.",
+    //   },
 
-      {
-        id: "tool-12",
-        title: "Firebase Console",
-        url: "https://console.firebase.google.com/",
-        note: "إدارة مشروعات Firebase وقواعد البيانات والمستخدمين والخدمات المرتبطة بالتطبيق.",
-      },
+    //   {
+    //     id: "tool-12",
+    //     title: "Firebase Console",
+    //     url: "https://console.firebase.google.com/",
+    //     note: "إدارة مشروعات Firebase وقواعد البيانات والمستخدمين والخدمات المرتبطة بالتطبيق.",
+    //   },
 
-      {
-        id: "tool-13",
-        title: "Postman",
-        url: "https://www.postman.com/",
-        note: "اختبار REST APIs وفحص الطلبات والاستجابات وإدارة Collections.",
-      },
+    //   {
+    //     id: "tool-13",
+    //     title: "Postman",
+    //     url: "https://www.postman.com/",
+    //     note: "اختبار REST APIs وفحص الطلبات والاستجابات وإدارة Collections.",
+    //   },
 
-      {
-        id: "tool-14",
-        title: "Dio",
-        url: "https://pub.dev/packages/dio",
-        note: "مكتبة Dart لإرسال HTTP Requests والتعامل مع APIs وInterceptors.",
-      },
+    //   {
+    //     id: "tool-14",
+    //     title: "Dio",
+    //     url: "https://pub.dev/packages/dio",
+    //     note: "مكتبة Dart لإرسال HTTP Requests والتعامل مع APIs وInterceptors.",
+    //   },
 
-      {
-        id: "tool-15",
-        title: "HTTP Package",
-        url: "https://pub.dev/packages/http",
-        note: "مكتبة رسمية للتعامل مع HTTP Requests داخل تطبيقات Dart وFlutter.",
-      },
+    //   {
+    //     id: "tool-15",
+    //     title: "HTTP Package",
+    //     url: "https://pub.dev/packages/http",
+    //     note: "مكتبة رسمية للتعامل مع HTTP Requests داخل تطبيقات Dart وFlutter.",
+    //   },
 
-      {
-        id: "tool-16",
-        title: "Riverpod",
-        url: "https://riverpod.dev/",
-        note: "إدارة الحالة والاعتماديات داخل تطبيقات Flutter.",
-      },
+    //   {
+    //     id: "tool-16",
+    //     title: "Riverpod",
+    //     url: "https://riverpod.dev/",
+    //     note: "إدارة الحالة والاعتماديات داخل تطبيقات Flutter.",
+    //   },
 
-      {
-        id: "tool-17",
-        title: "Bloc",
-        url: "https://bloclibrary.dev/",
-        note: "إدارة حالة التطبيق وفصل Business Logic عن واجهات المستخدم.",
-      },
+    //   {
+    //     id: "tool-17",
+    //     title: "Bloc",
+    //     url: "https://bloclibrary.dev/",
+    //     note: "إدارة حالة التطبيق وفصل Business Logic عن واجهات المستخدم.",
+    //   },
 
-      {
-        id: "tool-18",
-        title: "Provider",
-        url: "https://pub.dev/packages/provider",
-        note: "إدارة ومشاركة الحالة والبيانات بين Widgets.",
-      },
+    //   {
+    //     id: "tool-18",
+    //     title: "Provider",
+    //     url: "https://pub.dev/packages/provider",
+    //     note: "إدارة ومشاركة الحالة والبيانات بين Widgets.",
+    //   },
 
-      {
-        id: "tool-19",
-        title: "GetX",
-        url: "https://pub.dev/packages/get",
-        note: "إدارة الحالة والتنقل والاعتماديات داخل تطبيقات Flutter.",
-      },
+    //   {
+    //     id: "tool-19",
+    //     title: "GetX",
+    //     url: "https://pub.dev/packages/get",
+    //     note: "إدارة الحالة والتنقل والاعتماديات داخل تطبيقات Flutter.",
+    //   },
 
-      {
-        id: "tool-20",
-        title: "GoRouter",
-        url: "https://pub.dev/packages/go_router",
-        note: "إدارة التنقل والمسارات والروابط العميقة داخل التطبيقات.",
-      },
+    //   {
+    //     id: "tool-20",
+    //     title: "GoRouter",
+    //     url: "https://pub.dev/packages/go_router",
+    //     note: "إدارة التنقل والمسارات والروابط العميقة داخل التطبيقات.",
+    //   },
 
-      {
-        id: "tool-21",
-        title: "Freezed",
-        url: "https://pub.dev/packages/freezed",
-        note: "إنشاء Immutable Classes وUnion Types وتقليل الكود المتكرر.",
-      },
+    //   {
+    //     id: "tool-21",
+    //     title: "Freezed",
+    //     url: "https://pub.dev/packages/freezed",
+    //     note: "إنشاء Immutable Classes وUnion Types وتقليل الكود المتكرر.",
+    //   },
 
-      {
-        id: "tool-22",
-        title: "Dart Code Generation",
-        url: "https://pub.dev/packages/build_runner",
-        note: "تشغيل أدوات توليد الكود تلقائيًا لمكتبات Dart وFlutter.",
-      },
+    //   {
+    //     id: "tool-22",
+    //     title: "Dart Code Generation",
+    //     url: "https://pub.dev/packages/build_runner",
+    //     note: "تشغيل أدوات توليد الكود تلقائيًا لمكتبات Dart وFlutter.",
+    //   },
 
-      {
-        id: "tool-23",
-        title: "JSON Serializable",
-        url: "https://pub.dev/packages/json_serializable",
-        note: "توليد كود تحويل JSON إلى Dart Objects والعكس.",
-      },
+    //   {
+    //     id: "tool-23",
+    //     title: "JSON Serializable",
+    //     url: "https://pub.dev/packages/json_serializable",
+    //     note: "توليد كود تحويل JSON إلى Dart Objects والعكس.",
+    //   },
 
-      {
-        id: "tool-24",
-        title: "Drift",
-        url: "https://drift.simonbinder.eu/",
-        note: "إدارة قواعد بيانات SQLite محليًا باستخدام Dart.",
-      },
+    //   {
+    //     id: "tool-24",
+    //     title: "Drift",
+    //     url: "https://drift.simonbinder.eu/",
+    //     note: "إدارة قواعد بيانات SQLite محليًا باستخدام Dart.",
+    //   },
 
-      {
-        id: "tool-25",
-        title: "Hive",
-        url: "https://pub.dev/packages/hive",
-        note: "تخزين البيانات محليًا بطريقة سريعة داخل تطبيقات Flutter.",
-      },
+    //   {
+    //     id: "tool-25",
+    //     title: "Hive",
+    //     url: "https://pub.dev/packages/hive",
+    //     note: "تخزين البيانات محليًا بطريقة سريعة داخل تطبيقات Flutter.",
+    //   },
 
-      {
-        id: "tool-26",
-        title: "Shared Preferences",
-        url: "https://pub.dev/packages/shared_preferences",
-        note: "حفظ الإعدادات والقيم البسيطة محليًا داخل التطبيق.",
-      },
+    //   {
+    //     id: "tool-26",
+    //     title: "Shared Preferences",
+    //     url: "https://pub.dev/packages/shared_preferences",
+    //     note: "حفظ الإعدادات والقيم البسيطة محليًا داخل التطبيق.",
+    //   },
 
-      {
-        id: "tool-27",
-        title: "Flutter Secure Storage",
-        url: "https://pub.dev/packages/flutter_secure_storage",
-        note: "تخزين البيانات الحساسة باستخدام آليات التخزين الآمن المتاحة على المنصات.",
-      },
+    //   {
+    //     id: "tool-27",
+    //     title: "Flutter Secure Storage",
+    //     url: "https://pub.dev/packages/flutter_secure_storage",
+    //     note: "تخزين البيانات الحساسة باستخدام آليات التخزين الآمن المتاحة على المنصات.",
+    //   },
 
-      {
-        id: "tool-28",
-        title: "Figma",
-        url: "https://www.figma.com/",
-        note: "تصميم واجهات المستخدم والنماذج الأولية وتسليم التصميمات لفريق Flutter.",
-      },
+    //   {
+    //     id: "tool-28",
+    //     title: "Figma",
+    //     url: "https://www.figma.com/",
+    //     note: "تصميم واجهات المستخدم والنماذج الأولية وتسليم التصميمات لفريق Flutter.",
+    //   },
 
-      {
-        id: "tool-29",
-        title: "FlutterFlow",
-        url: "https://flutterflow.io/",
-        note: "منصة Low-Code لبناء تطبيقات Flutter بصريًا مع إمكانية تصدير الكود.",
-      },
+    //   {
+    //     id: "tool-29",
+    //     title: "FlutterFlow",
+    //     url: "https://flutterflow.io/",
+    //     note: "منصة Low-Code لبناء تطبيقات Flutter بصريًا مع إمكانية تصدير الكود.",
+    //   },
 
-      {
-        id: "tool-30",
-        title: "Git",
-        url: "https://git-scm.com/",
-        note: "إدارة إصدارات الكود ومتابعة التعديلات والتعاون بين المطورين.",
-      },
+    //   {
+    //     id: "tool-30",
+    //     title: "Git",
+    //     url: "https://git-scm.com/",
+    //     note: "إدارة إصدارات الكود ومتابعة التعديلات والتعاون بين المطورين.",
+    //   },
 
-      {
-        id: "tool-31",
-        title: "GitHub",
-        url: "https://github.com/",
-        note: "استضافة المشروعات وإدارة Pull Requests ومراجعة الكود والتعاون البرمجي.",
-      },
+    //   {
+    //     id: "tool-31",
+    //     title: "GitHub",
+    //     url: "https://github.com/",
+    //     note: "استضافة المشروعات وإدارة Pull Requests ومراجعة الكود والتعاون البرمجي.",
+    //   },
 
-      {
-        id: "tool-32",
-        title: "GitLab",
-        url: "https://about.gitlab.com/",
-        note: "إدارة المستودعات البرمجية وعمليات CI/CD ومشروعات التطوير.",
-      },
+    //   {
+    //     id: "tool-32",
+    //     title: "GitLab",
+    //     url: "https://about.gitlab.com/",
+    //     note: "إدارة المستودعات البرمجية وعمليات CI/CD ومشروعات التطوير.",
+    //   },
 
-      {
-        id: "tool-33",
-        title: "GitHub Actions",
-        url: "https://github.com/features/actions",
-        note: "أتمتة الاختبارات وعمليات Build وDeployment لتطبيقات Flutter.",
-      },
+    //   {
+    //     id: "tool-33",
+    //     title: "GitHub Actions",
+    //     url: "https://github.com/features/actions",
+    //     note: "أتمتة الاختبارات وعمليات Build وDeployment لتطبيقات Flutter.",
+    //   },
 
-      {
-        id: "tool-34",
-        title: "Codemagic",
-        url: "https://codemagic.io/",
-        note: "منصة CI/CD متخصصة في بناء واختبار ونشر تطبيقات Flutter.",
-      },
+    //   {
+    //     id: "tool-34",
+    //     title: "Codemagic",
+    //     url: "https://codemagic.io/",
+    //     note: "منصة CI/CD متخصصة في بناء واختبار ونشر تطبيقات Flutter.",
+    //   },
 
-      {
-        id: "tool-35",
-        title: "Fastlane",
-        url: "https://fastlane.tools/",
-        note: "أتمتة عمليات توقيع التطبيقات وتجهيز الإصدارات ورفعها إلى متاجر التطبيقات.",
-      },
+    //   {
+    //     id: "tool-35",
+    //     title: "Fastlane",
+    //     url: "https://fastlane.tools/",
+    //     note: "أتمتة عمليات توقيع التطبيقات وتجهيز الإصدارات ورفعها إلى متاجر التطبيقات.",
+    //   },
 
-      {
-        id: "tool-36",
-        title: "App Store Connect",
-        url: "https://appstoreconnect.apple.com/",
-        note: "إدارة تطبيقات iOS والإصدارات والاختبارات والنشر على App Store.",
-      },
+    //   {
+    //     id: "tool-36",
+    //     title: "App Store Connect",
+    //     url: "https://appstoreconnect.apple.com/",
+    //     note: "إدارة تطبيقات iOS والإصدارات والاختبارات والنشر على App Store.",
+    //   },
 
-      {
-        id: "tool-37",
-        title: "Google Play Console",
-        url: "https://play.google.com/console/",
-        note: "إدارة تطبيقات Android واختبارها ونشرها ومتابعة أدائها.",
-      },
+    //   {
+    //     id: "tool-37",
+    //     title: "Google Play Console",
+    //     url: "https://play.google.com/console/",
+    //     note: "إدارة تطبيقات Android واختبارها ونشرها ومتابعة أدائها.",
+    //   },
 
-      {
-        id: "tool-38",
-        title: "Sentry",
-        url: "https://sentry.io/",
-        note: "مراقبة أخطاء التطبيقات وتتبع الاستثناءات وتحليل الأعطال.",
-      },
+    //   {
+    //     id: "tool-38",
+    //     title: "Sentry",
+    //     url: "https://sentry.io/",
+    //     note: "مراقبة أخطاء التطبيقات وتتبع الاستثناءات وتحليل الأعطال.",
+    //   },
 
-      {
-        id: "tool-39",
-        title: "Firebase Crashlytics",
-        url: "https://firebase.google.com/products/crashlytics",
-        note: "اكتشاف أعطال التطبيقات وتحليل أسبابها ومتابعة استقرار الإصدارات.",
-      },
+    //   {
+    //     id: "tool-39",
+    //     title: "Firebase Crashlytics",
+    //     url: "https://firebase.google.com/products/crashlytics",
+    //     note: "اكتشاف أعطال التطبيقات وتحليل أسبابها ومتابعة استقرار الإصدارات.",
+    //   },
 
-      {
-        id: "tool-40",
-        title: "Firebase Analytics",
-        url: "https://firebase.google.com/products/analytics",
-        note: "تحليل استخدام التطبيق وسلوك المستخدمين والأحداث والتحويلات.",
-      },
+    //   {
+    //     id: "tool-40",
+    //     title: "Firebase Analytics",
+    //     url: "https://firebase.google.com/products/analytics",
+    //     note: "تحليل استخدام التطبيق وسلوك المستخدمين والأحداث والتحويلات.",
+    //   },
 
-      {
-        id: "tool-41",
-        title: "Charles Proxy",
-        url: "https://www.charlesproxy.com/",
-        note: "فحص وتحليل اتصالات الشبكة وطلبات HTTP وHTTPS أثناء تطوير التطبيقات.",
-      },
+    //   {
+    //     id: "tool-41",
+    //     title: "Charles Proxy",
+    //     url: "https://www.charlesproxy.com/",
+    //     note: "فحص وتحليل اتصالات الشبكة وطلبات HTTP وHTTPS أثناء تطوير التطبيقات.",
+    //   },
 
-      {
-        id: "tool-42",
-        title: "Wireshark",
-        url: "https://www.wireshark.org/",
-        note: "تحليل حركة الشبكة وتشخيص مشكلات الاتصال والبروتوكولات.",
-      },
+    //   {
+    //     id: "tool-42",
+    //     title: "Wireshark",
+    //     url: "https://www.wireshark.org/",
+    //     note: "تحليل حركة الشبكة وتشخيص مشكلات الاتصال والبروتوكولات.",
+    //   },
 
-      {
-        id: "tool-43",
-        title: "Maestro",
-        url: "https://maestro.mobile.dev/",
-        note: "أتمتة اختبارات واجهات وتدفقات تطبيقات الموبايل.",
-      },
+    //   {
+    //     id: "tool-43",
+    //     title: "Maestro",
+    //     url: "https://maestro.mobile.dev/",
+    //     note: "أتمتة اختبارات واجهات وتدفقات تطبيقات الموبايل.",
+    //   },
 
-      {
-        id: "tool-44",
-        title: "Patrol",
-        url: "https://patrol.leancode.co/",
-        note: "اختبار تطبيقات Flutter من خلال اختبارات التكامل والتفاعل مع عناصر الواجهة.",
-      },
+    //   {
+    //     id: "tool-44",
+    //     title: "Patrol",
+    //     url: "https://patrol.leancode.co/",
+    //     note: "اختبار تطبيقات Flutter من خلال اختبارات التكامل والتفاعل مع عناصر الواجهة.",
+    //   },
 
-      {
-        id: "tool-45",
-        title: "Mockito",
-        url: "https://pub.dev/packages/mockito",
-        note: "إنشاء Mock Objects لاختبار مكونات التطبيق بصورة مستقلة.",
-      },
+    //   {
+    //     id: "tool-45",
+    //     title: "Mockito",
+    //     url: "https://pub.dev/packages/mockito",
+    //     note: "إنشاء Mock Objects لاختبار مكونات التطبيق بصورة مستقلة.",
+    //   },
 
-      {
-        id: "tool-46",
-        title: "Flutter Lints",
-        url: "https://pub.dev/packages/flutter_lints",
-        note: "تطبيق قواعد تحليل الكود وتحسين جودته وتقليل الأخطاء البرمجية.",
-      },
+    //   {
+    //     id: "tool-46",
+    //     title: "Flutter Lints",
+    //     url: "https://pub.dev/packages/flutter_lints",
+    //     note: "تطبيق قواعد تحليل الكود وتحسين جودته وتقليل الأخطاء البرمجية.",
+    //   },
 
-      {
-        id: "tool-47",
-        title: "Dart Formatter",
-        url: "https://dart.dev/tools/dart-format",
-        note: "تنسيق كود Dart تلقائيًا للحفاظ على أسلوب كتابة موحد.",
-      },
+    //   {
+    //     id: "tool-47",
+    //     title: "Dart Formatter",
+    //     url: "https://dart.dev/tools/dart-format",
+    //     note: "تنسيق كود Dart تلقائيًا للحفاظ على أسلوب كتابة موحد.",
+    //   },
 
-      {
-        id: "tool-48",
-        title: "Pub.dev",
-        url: "https://pub.dev/",
-        note: "البحث عن مكتبات وحزم Dart وFlutter وتقييمها وإدارة الاعتماديات.",
-      },
+    //   {
+    //     id: "tool-48",
+    //     title: "Pub.dev",
+    //     url: "https://pub.dev/",
+    //     note: "البحث عن مكتبات وحزم Dart وFlutter وتقييمها وإدارة الاعتماديات.",
+    //   },
 
-      {
-        id: "tool-49",
-        title: "Shorebird",
-        url: "https://shorebird.dev/",
-        note: "إدارة تحديثات كود Flutter وإصلاحات التطبيقات من خلال آلية Code Push وفق سياسات المنصات.",
-      },
+    //   {
+    //     id: "tool-49",
+    //     title: "Shorebird",
+    //     url: "https://shorebird.dev/",
+    //     note: "إدارة تحديثات كود Flutter وإصلاحات التطبيقات من خلال آلية Code Push وفق سياسات المنصات.",
+    //   },
 
-      {
-        id: "tool-50",
-        title: "Android Studio Profiler",
-        url: "https://developer.android.com/studio/profile",
-        note: "تحليل أداء تطبيقات Android واستهلاك CPU والذاكرة والشبكة والطاقة.",
-      },
-    ],
+    //   {
+    //     id: "tool-50",
+    //     title: "Android Studio Profiler",
+    //     url: "https://developer.android.com/studio/profile",
+    //     note: "تحليل أداء تطبيقات Android واستهلاك CPU والذاكرة والشبكة والطاقة.",
+    //   },
+    // ],
+    tools: {
+      beforeSoftware: [
+        {
+          title: "Paper-Based Mobile App Wireframing",
+          period: "1980s–2000s",
+          year: 1980,
+          url: "https://www.nngroup.com/articles/paper-prototyping/",
+          note: "قبل انتشار أدوات التصميم الرقمية، كان يتم رسم شاشات التطبيقات وتدفقات الاستخدام يدويًا على الورق، وتجربة ترتيب العناصر والتنقل بين الشاشات مع المستخدمين قبل بدء البرمجة.",
+        },
+        {
+          title: "Native Platform-Specific Development",
+          period: "2000s–2010s",
+          year: 2000,
+          url: "https://developer.apple.com/documentation/",
+          note: "كان تطوير تطبيقات الموبايل يعتمد على بناء تطبيق منفصل لكل منصة باستخدام لغاتها وأدواتها الأصلية، مثل Objective-C وJava، مع إعادة تنفيذ الواجهات والمنطق والاختبارات لكل نظام.",
+        },
+        {
+          title: "Manual Device Testing",
+          period: "2000s–2010s",
+          year: 2005,
+          url: "https://developer.android.com/studio/test",
+          note: "كان المطور يثبت التطبيق ويختبره يدويًا على أجهزة فعلية مختلفة، ويتحقق من أحجام الشاشات والأداء والاتصال والأذونات وسلوك التطبيق في ظروف الاستخدام المختلفة.",
+        },
+        {
+          title: "Manual App Release and Distribution",
+          period: "2000s–2010s",
+          year: 2008,
+          url: "https://developer.apple.com/app-store-connect/",
+          note: "كانت تجهيزات الإصدارات تتطلب بناء ملفات التطبيق وتوقيعها وتجهيز الشهادات ورفعها إلى متاجر التطبيقات ومتابعة المراجعة والنشر يدويًا، مع توثيق نسخ الإصدارات وملاحظات التحديث.",
+        },
+      ],
 
+      beforeAI: [
+        {
+          title: "IntelliJ IDEA",
+          year: 2001,
+          url: "https://www.jetbrains.com/idea/",
+          note: "بيئة تطوير متكاملة تدعم Dart وFlutter من خلال الإضافات المناسبة، وتوفر أدوات متقدمة لتحرير الكود وتصحيح الأخطاء وإدارة المشروعات.",
+        },
+        {
+          title: "Android Studio",
+          year: 2013,
+          url: "https://developer.android.com/studio",
+          note: "بيئة تطوير متكاملة لبرمجة تطبيقات Android وتشغيل محاكيات الأجهزة وإدارة SDK وتصحيح الأخطاء وتحليل أداء التطبيقات.",
+        },
+        {
+          title: "Git",
+          year: 2005,
+          url: "https://git-scm.com/",
+          note: "إدارة إصدارات الكود ومتابعة التعديلات والتعاون بين المطورين والعمل على Branches ومراجعة التغييرات.",
+        },
+        {
+          title: "GitHub",
+          year: 2008,
+          url: "https://github.com/",
+          note: "استضافة المشروعات وإدارة Pull Requests ومراجعة الكود والتعاون البرمجي وتتبع المشكلات.",
+        },
+        {
+          title: "Firebase",
+          year: 2011,
+          url: "https://firebase.google.com/",
+          note: "منصة تقدم خدمات Authentication وFirestore وStorage وAnalytics والإشعارات، وتساعد في بناء الخدمات الخلفية المرتبطة بتطبيقات Flutter.",
+        },
+        {
+          title: "Dart SDK",
+          year: 2011,
+          url: "https://dart.dev/get-dart",
+          note: "الأدوات الرسمية لتطوير وتشغيل واختبار تطبيقات Dart، وتشمل Compiler وAnalyzer وFormatter وأدوات إدارة الحزم.",
+        },
+        {
+          title: "Postman",
+          year: 2012,
+          url: "https://www.postman.com/",
+          note: "اختبار REST APIs وفحص الطلبات والاستجابات وإدارة Collections والتحقق من التكامل بين التطبيق والخدمات الخلفية.",
+        },
+        {
+          title: "Android Emulator",
+          year: 2012,
+          url: "https://developer.android.com/studio/run/emulator",
+          note: "تشغيل واختبار تطبيقات Flutter على أجهزة Android افتراضية بأحجام وإصدارات مختلفة دون الحاجة إلى جهاز فعلي لكل حالة اختبار.",
+        },
+        {
+          title: "Firebase Console",
+          year: 2011,
+          url: "https://console.firebase.google.com/",
+          note: "إدارة مشروعات Firebase وقواعد البيانات والمستخدمين والخدمات المرتبطة بالتطبيق ومتابعة إعداداتها واستخدامها.",
+        },
+        {
+          title: "Dart DevTools",
+          year: 2018,
+          url: "https://dart.dev/tools/dart-devtools",
+          note: "مجموعة أدوات لتحليل تطبيقات Dart ومراقبة الأداء والذاكرة وفحص تنفيذ الكود أثناء التطوير.",
+        },
+        {
+          title: "Flutter SDK",
+          year: 2017,
+          url: "https://docs.flutter.dev/get-started/install",
+          note: "إطار العمل الأساسي لبناء تطبيقات Android وiOS والويب وسطح المكتب باستخدام قاعدة كود مشتركة.",
+        },
+        {
+          title: "Visual Studio Code",
+          year: 2015,
+          url: "https://code.visualstudio.com/",
+          note: "محرر أكواد خفيف يدعم Flutter وDart من خلال الإضافات البرمجية وأدوات Debugging وإدارة المشروعات.",
+        },
+        {
+          title: "iOS Simulator",
+          year: 2008,
+          url: "https://developer.apple.com/documentation/xcode/running-your-app-in-simulator-or-on-a-device",
+          note: "تشغيل واختبار تطبيقات Flutter على بيئات iOS الافتراضية باستخدام Xcode، مع تجربة أحجام الأجهزة وإصدارات النظام المختلفة.",
+        },
+        {
+          title: "Firebase Analytics",
+          year: 2014,
+          url: "https://firebase.google.com/products/analytics",
+          note: "تحليل استخدام التطبيق وسلوك المستخدمين والأحداث والتحويلات لفهم التفاعل مع الميزات وتحسين تجربة الاستخدام.",
+        },
+        {
+          title: "Figma",
+          year: 2016,
+          url: "https://www.figma.com/",
+          note: "تصميم واجهات المستخدم والنماذج الأولية وتحديد Design System وتسليم التصميمات والمكونات لفريق Flutter.",
+        },
+        {
+          title: "Dart Formatter",
+          year: 2017,
+          url: "https://dart.dev/tools/dart-format",
+          note: "تنسيق كود Dart تلقائيًا للحفاظ على أسلوب كتابة موحد وتحسين قابلية قراءة الكود ومراجعته.",
+        },
+        {
+          title: "Pub.dev",
+          year: 2017,
+          url: "https://pub.dev/",
+          note: "البحث عن مكتبات وحزم Dart وFlutter وتقييمها وإدارة الاعتماديات المستخدمة في التطبيق.",
+        },
+        {
+          title: "Dio",
+          year: 2017,
+          url: "https://pub.dev/packages/dio",
+          note: "مكتبة Dart لإرسال HTTP Requests والتعامل مع APIs وInterceptors وإدارة الأخطاء ورفع وتنزيل الملفات.",
+        },
+        {
+          title: "HTTP Package",
+          year: 2017,
+          url: "https://pub.dev/packages/http",
+          note: "مكتبة للتعامل مع HTTP Requests داخل تطبيقات Dart وFlutter وإرسال الطلبات واستقبال البيانات من الخدمات الخلفية.",
+        },
+        {
+          title: "Provider",
+          year: 2018,
+          url: "https://pub.dev/packages/provider",
+          note: "إدارة ومشاركة الحالة والبيانات بين Widgets وتنظيم تحديث واجهات المستخدم عند تغير البيانات.",
+        },
+        {
+          title: "Flutter DevTools",
+          year: 2018,
+          url: "https://docs.flutter.dev/tools/devtools",
+          note: "تحليل الأداء والذاكرة والشبكة وفحص Widgets وتصحيح الأخطاء ومراقبة سلوك التطبيق أثناء التشغيل.",
+        },
+        {
+          title: "Flutter Inspector",
+          year: 2018,
+          url: "https://docs.flutter.dev/tools/devtools/inspector",
+          note: "فحص شجرة Widgets وتحليل تخطيط الواجهات واكتشاف مشكلات التصميم والمسافات والأحجام وتركيب العناصر.",
+        },
+        {
+          title: "Shared Preferences",
+          year: 2018,
+          url: "https://pub.dev/packages/shared_preferences",
+          note: "حفظ الإعدادات والقيم البسيطة محليًا داخل التطبيق، مثل تفضيلات المستخدم وحالة بعض الإعدادات.",
+        },
+        {
+          title: "Bloc",
+          year: 2018,
+          url: "https://bloclibrary.dev/",
+          note: "إدارة حالة التطبيق وفصل Business Logic عن واجهات المستخدم من خلال Events وStates لتسهيل الاختبار والصيانة.",
+        },
+        {
+          title: "Firebase Crashlytics",
+          year: 2018,
+          url: "https://firebase.google.com/products/crashlytics",
+          note: "اكتشاف أعطال التطبيقات وتحليل أسبابها ومتابعة استقرار الإصدارات وتحديد المشكلات التي تؤثر على المستخدمين.",
+        },
+        {
+          title: "GitLab",
+          year: 2011,
+          url: "https://about.gitlab.com/",
+          note: "إدارة المستودعات البرمجية وعمليات CI/CD ومشروعات التطوير ومراجعة التغييرات.",
+        },
+        {
+          title: "GitHub Actions",
+          year: 2018,
+          url: "https://github.com/features/actions",
+          note: "أتمتة الاختبارات وعمليات Build وDeployment لتطبيقات Flutter وربطها بمستودعات GitHub.",
+        },
+        {
+          title: "Codemagic",
+          year: 2018,
+          url: "https://codemagic.io/",
+          note: "منصة CI/CD متخصصة في بناء واختبار ونشر تطبيقات Flutter وتجهيز إصدارات Android وiOS.",
+        },
+        {
+          title: "GetX",
+          year: 2019,
+          url: "https://pub.dev/packages/get",
+          note: "إدارة الحالة والتنقل والاعتماديات داخل تطبيقات Flutter من خلال مجموعة أدوات موحدة.",
+        },
+        {
+          title: "Riverpod",
+          year: 2019,
+          url: "https://riverpod.dev/",
+          note: "إدارة الحالة والاعتماديات داخل تطبيقات Flutter، مع دعم فصل منطق التطبيق عن واجهات المستخدم وتسهيل الاختبارات.",
+        },
+        {
+          title: "Fastlane",
+          year: 2015,
+          url: "https://fastlane.tools/",
+          note: "أتمتة عمليات توقيع التطبيقات وتجهيز الإصدارات ورفعها إلى متاجر التطبيقات وتنفيذ خطوات النشر المتكررة.",
+        },
+        {
+          title: "GoRouter",
+          year: 2021,
+          url: "https://pub.dev/packages/go_router",
+          note: "إدارة التنقل والمسارات والروابط العميقة داخل التطبيقات وتنظيم الانتقال بين الشاشات.",
+        },
+        {
+          title: "Freezed",
+          year: 2020,
+          url: "https://pub.dev/packages/freezed",
+          note: "إنشاء Immutable Classes وUnion Types وتقليل الكود المتكرر وتحسين تنظيم نماذج البيانات.",
+        },
+        {
+          title: "Dart Code Generation",
+          year: 2018,
+          url: "https://pub.dev/packages/build_runner",
+          note: "تشغيل أدوات توليد الكود تلقائيًا لمكتبات Dart وFlutter، مثل توليد ملفات النماذج والـSerialization.",
+        },
+        {
+          title: "JSON Serializable",
+          year: 2017,
+          url: "https://pub.dev/packages/json_serializable",
+          note: "توليد كود تحويل JSON إلى Dart Objects والعكس، لتسهيل التعامل مع البيانات القادمة من APIs.",
+        },
+        {
+          title: "Drift",
+          year: 2019,
+          url: "https://drift.simonbinder.eu/",
+          note: "إدارة قواعد بيانات SQLite محليًا باستخدام Dart، مع دعم الاستعلامات ومراقبة تغير البيانات.",
+        },
+        {
+          title: "Hive",
+          year: 2019,
+          url: "https://pub.dev/packages/hive",
+          note: "تخزين البيانات محليًا بطريقة سريعة داخل تطبيقات Flutter، مع إمكانية حفظ واسترجاع البيانات دون اتصال بالإنترنت.",
+        },
+        {
+          title: "Flutter Secure Storage",
+          year: 2019,
+          url: "https://pub.dev/packages/flutter_secure_storage",
+          note: "تخزين البيانات الحساسة باستخدام آليات التخزين الآمن المتاحة على المنصات، مثل مفاتيح الوصول والبيانات السرية.",
+        },
+        {
+          title: "FlutterFlow",
+          year: 2021,
+          url: "https://flutterflow.io/",
+          note: "منصة Low-Code لبناء تطبيقات Flutter بصريًا مع إمكانية تصدير الكود وربط الواجهات بالخدمات وقواعد البيانات.",
+        },
+        {
+          title: "Sentry",
+          year: 2015,
+          url: "https://sentry.io/",
+          note: "مراقبة أخطاء التطبيقات وتتبع الاستثناءات وتحليل الأعطال ومتابعة المشكلات التي تظهر في بيئة الإنتاج.",
+        },
+        {
+          title: "Charles Proxy",
+          year: 2002,
+          url: "https://www.charlesproxy.com/",
+          note: "فحص وتحليل اتصالات الشبكة وطلبات HTTP وHTTPS أثناء تطوير التطبيقات، وتشخيص مشكلات التكامل والاتصال.",
+        },
+        {
+          title: "Wireshark",
+          year: 1998,
+          url: "https://www.wireshark.org/",
+          note: "تحليل حركة الشبكة وتشخيص مشكلات الاتصال والبروتوكولات وفحص الاتصالات بين التطبيق والخدمات الخارجية.",
+        },
+        {
+          title: "Maestro",
+          year: 2022,
+          url: "https://maestro.mobile.dev/",
+          note: "أتمتة اختبارات واجهات وتدفقات تطبيقات الموبايل، مثل تسجيل الدخول والتنقل وإتمام العمليات الأساسية.",
+        },
+        {
+          title: "Patrol",
+          year: 2022,
+          url: "https://patrol.leancode.co/",
+          note: "اختبار تطبيقات Flutter من خلال اختبارات التكامل والتفاعل مع عناصر الواجهة والتحقق من سلوك التطبيق على الأجهزة.",
+        },
+        {
+          title: "Mockito",
+          year: 2017,
+          url: "https://pub.dev/packages/mockito",
+          note: "إنشاء Mock Objects لاختبار مكونات التطبيق بصورة مستقلة ومحاكاة الخدمات والاعتماديات الخارجية.",
+        },
+        {
+          title: "Flutter Lints",
+          year: 2021,
+          url: "https://pub.dev/packages/flutter_lints",
+          note: "تطبيق قواعد تحليل الكود وتحسين جودته وتقليل الأخطاء البرمجية والحفاظ على أسلوب كتابة موحد.",
+        },
+        {
+          title: "App Store Connect",
+          year: 2018,
+          url: "https://appstoreconnect.apple.com/",
+          note: "إدارة تطبيقات iOS والإصدارات والاختبارات والنشر على App Store ومتابعة مؤشرات التطبيق.",
+        },
+        {
+          title: "Google Play Console",
+          year: 2012,
+          url: "https://play.google.com/console/",
+          note: "إدارة تطبيقات Android واختبارها ونشرها ومتابعة أدائها ومراجعة تقارير الأعطال والتقييمات.",
+        },
+        {
+          title: "Android Studio Profiler",
+          year: 2017,
+          url: "https://developer.android.com/studio/profile",
+          note: "تحليل أداء تطبيقات Android واستهلاك CPU والذاكرة والشبكة والطاقة لتحديد الاختناقات وتحسين الأداء.",
+        },
+        {
+          title: "Shorebird",
+          year: 2023,
+          url: "https://shorebird.dev/",
+          note: "إدارة تحديثات كود Flutter وإصلاحات التطبيقات من خلال آلية Code Push وفق سياسات المنصات ومتطلبات متاجر التطبيقات.",
+        },
+      ],
+
+      ai: [
+        {
+          title: "GitHub Copilot",
+          year: 2021,
+          url: "https://github.com/features/copilot",
+          note: "مساعد برمجي داخل بيئات التطوير يساعد في كتابة Dart وFlutter، وإكمال الكود، وإنشاء الاختبارات، وشرح الملفات، ومراجعة التعديلات وتنفيذ مهام تطوير متعددة الخطوات.",
+        },
+        {
+          title: "ChatGPT",
+          year: 2022,
+          url: "https://chatgpt.com/",
+          note: "مساعد عام لمطور Flutter في تحويل متطلبات التطبيق إلى خطة تنفيذ، وتخطيط Architecture، وشرح Dart وWidgets، وكتابة أمثلة للكود، وتحليل الأخطاء واقتراح الاختبارات وتحسينات الأداء.",
+        },
+        {
+          title: "Cursor",
+          year: 2023,
+          url: "https://cursor.com/",
+          note: "محرر أكواد مدعوم بالذكاء الاصطناعي يساعد مطور Flutter على فهم المشروع بالكامل، وتعديل عدة ملفات مترابطة، وإعادة هيكلة الكود، وبناء Features وتحليل الأخطاء.",
+        },
+        {
+          title: "Gemini Code Assist",
+          year: 2024,
+          url: "https://codeassist.google/",
+          note: "مساعد برمجي من Google يعمل داخل بيئات التطوير، ويساعد في كتابة Dart وFlutter وشرح الأكواد وتحليل الأخطاء وتوليد الاختبارات.",
+        },
+        {
+          title: "Claude Code",
+          year: 2025,
+          url: "https://www.anthropic.com/claude-code",
+          note: "Coding Agent يعمل من Terminal وبيئة التطوير، ويمكنه تحليل مشروع Flutter وتعديل ملفات Dart وتشغيل الاختبارات وأوامر التحليل وإصلاح الأخطاء وتنفيذ مهام تطوير متعددة الخطوات.",
+        },
+        {
+          title: "OpenAI Codex",
+          year: 2025,
+          url: "https://openai.com/codex/",
+          note: "وكيل برمجي يساعد في تنفيذ مهام تطوير Flutter داخل بيئة عمل، مثل بناء Features وتعديل ملفات Dart وتشغيل الاختبارات وتحليل الأخطاء وتجهيز تغييرات قابلة للمراجعة.",
+        },
+        {
+          title: "Google Antigravity",
+          year: 2025,
+          url: "https://antigravity.google/",
+          note: "منصة Agentic Development من Google تساعد المطور على تفويض مهام تطوير Flutter إلى وكلاء AI، مثل بناء الشاشات وتعديل الكود وتشغيل الاختبارات والتحقق من النتائج.",
+        },
+        {
+          title: "FlutterGo",
+          year: 2026,
+          url: "https://fluttergo.ai/",
+          note: "منصة Prompt-to-Flutter App Builder تنشئ تطبيقات Android وiOS من وصف نصي. يصف المستخدم فكرة التطبيق والشاشات والوظائف المطلوبة، فيخطط AI للتطبيق وينشئ شاشاته وكود Flutter وDart الحقيقي، ثم يشغله في Preview ويفحص الكود ويصلح الأخطاء، مع إمكانية تعديل المشروع وتصديره ونشره.",
+        },
+        {
+          title: "Nowa",
+          year: 2026,
+          url: "https://nowa.dev/",
+          note: "منصة AI Flutter App Builder تحول فكرة التطبيق إلى شاشات ومنطق وبيانات فعلية باستخدام Flutter وDart. يمكن بناء التطبيق بالبرومبت، ثم تعديل الواجهات بصريًا أو بالمحادثة، وتشغيله على Android وiOS وتصدير كود Flutter كامل لمتابعة التطوير خارجيًا.",
+        },
+        {
+          title: "Sparkles Build",
+          year: 2026,
+          url: "https://sparkles.build/",
+          note: "منصة Prompt-to-App متخصصة في إنشاء تطبيقات موبايل Native باستخدام Flutter. تحول وصف الفكرة إلى مشروع Android وiOS، وتتيح معاينة التطبيق وتطويره بالمحادثة وتعديل الكود ثم تجهيزه للنشر على Google Play وApp Store.",
+        },
+        {
+          title: "FlutterFlow AI App Builder",
+          year: 2026,
+          url: "https://flutterflow.io/ai",
+          note: "منصة لبناء تطبيقات Flutter من وصف نصي باللغة الطبيعية. يصف المستخدم فكرة التطبيق والشاشات والوظائف والتصميم المطلوب، فينشئ AI نسخة أولية من التطبيق، ويمكن متابعة تعديلها بالمحادثة ومراجعة الشاشات والتغييرات قبل اعتمادها داخل المشروع.",
+        },
+        {
+          title: "FlutterFlow Designer",
+          year: 2026,
+          url: "https://www.flutterflow.io/studio/ai",
+          note: "أداة AI لتوليد تصميمات تطبيقات متعددة الشاشات من Prompt، مع تنظيم الصفحات والتنقل والـTheme. يمكن تعديل التصميمات بصريًا ثم نقلها إلى بيئة FlutterFlow لاستكمال تطوير التطبيق.",
+        },
+        {
+          title: "Dart and Flutter MCP Server",
+          year: 2026,
+          url: "https://docs.flutter.dev/ai",
+          note: "خادم MCP يربط مساعدات البرمجة بمشروع Flutter وDart، ويتيح لها استخدام أدوات التحليل وتشخيص الأخطاء وتشغيل الاختبارات وفحص حالة التطبيق والتعامل مع أدوات التطوير الرسمية.",
+        },
+        {
+          title: "Flutter Agent Skills",
+          year: 2026,
+          url: "https://docs.flutter.dev/ai",
+          note: "مهارات وإرشادات مخصصة لوكلاء AI تساعدهم على اتباع ممارسات Flutter وDart، مثل بناء Responsive Layouts وإدارة الحالة وكتابة Widget Tests وتحسين إمكانية الوصول.",
+        },
+        {
+          title: "Flutter Accessibility Agent",
+          year: 2026,
+          url: "https://docs.flutter.dev/ai",
+          note: "وكيل متخصص يساعد في مراجعة إمكانية الوصول داخل تطبيقات Flutter، واكتشاف مشكلات الواجهات واقتراح إصلاحات تتعلق بالتباين والتنقل وتجربة المستخدم.",
+        },
+        {
+          title: "Firebase AI Logic",
+          year: 2025,
+          url: "https://firebase.google.com/products/ai",
+          note: "مجموعة أدوات لدمج قدرات نماذج الذكاء الاصطناعي داخل تطبيقات Flutter من خلال Firebase، مثل المحادثة وتوليد المحتوى وتحليل الصور، مع إدارة الاتصال بالنماذج من داخل التطبيق.",
+        },
+      ],
+    },
     /* -------------------------------------------------------
      * PRACTICE
      * التطبيق العملي والمشاريع
@@ -1429,6 +1862,434 @@
           note: "تحديد أولويات التطوير والتحسينات التقنية وتقدير الجهد والموارد ومتابعة تنفيذ الخطة مع الفريق.",
         },
       ],
+      aiAssisted: {
+  research: {
+    title: "Research with AI",
+    description: "استخدام أدوات AI للبحث في Flutter وDart ومقارنة المكتبات والحلول المعمارية وفهم متطلبات تطوير تطبيقات الموبايل.",
+    days: [
+      {
+        id: "ai-research-1",
+        title: "Research Flutter Packages and Dependencies",
+        url: "https://pub.dev/",
+        note: "يستخدم Flutter Developer أدوات ChatGPT أو Claude لمقارنة Flutter Packages على pub.dev من حيث الوظائف والتوافق مع إصدارات Flutter وDart وعدد الاعتماديات، ثم يراجع Package Documentation وChangelog قبل اختيار المكتبة المناسبة.",
+      },
+      {
+        id: "ai-research-2",
+        title: "Research State Management Solutions",
+        url: "https://docs.flutter.dev/data-and-backend/state-mgmt",
+        note: "يستخدم ChatGPT أو Claude لمقارنة حلول State Management مثل Riverpod وBloc وProvider وGetX، وتحليل مدى ملاءمة كل حل لحجم التطبيق وطريقة تنظيم الكود، ثم يرجع إلى التوثيق الرسمي للمكتبات قبل اعتماد الاختيار.",
+      },
+      {
+        id: "ai-research-3",
+        title: "Research Flutter Architecture Patterns",
+        url: "https://docs.flutter.dev/app-architecture",
+        note: "يستخدم Claude أو ChatGPT لدراسة Clean Architecture وMVVM وRepository Pattern وFeature-Based Structure، ومقارنة طرق فصل UI وBusiness Logic وData Layer، ثم يراجع التوصيات وفق Flutter Architecture Recommendations.",
+      },
+      {
+        id: "ai-research-4",
+        title: "Research API Integration and Networking",
+        url: "https://pub.dev/packages/dio",
+        note: "يستخدم ChatGPT أو Claude لمقارنة طرق التعامل مع REST APIs باستخدام Dio وhttp، والبحث في Interceptors وAuthentication وError Handling وRequest Cancellation، ثم يتحقق من تفاصيل التنفيذ من التوثيق الرسمي للحزم.",
+      },
+      {
+        id: "ai-research-5",
+        title: "Research Firebase Integration",
+        url: "https://firebase.google.com/docs/flutter/setup",
+        note: "يستخدم Gemini أو ChatGPT لفهم خدمات Firebase المناسبة للتطبيق مثل Authentication وCloud Firestore وCloud Messaging وCrashlytics، ومقارنة طريقة دمجها مع Flutter، ثم يراجع إعدادات كل خدمة من Firebase Documentation.",
+      },
+    ],
+  },
+
+  analysis: {
+    title: "Analysis with AI",
+    description: "استخدام أدوات AI لتحليل كود Flutter وأداء التطبيق والأخطاء واستهلاك الموارد ومراجعة جودة التنفيذ.",
+    days: [
+      {
+        id: "ai-analysis-1",
+        title: "Analyze Flutter Project Structure",
+        url: "https://docs.flutter.dev/app-architecture",
+        note: "يستخدم GitHub Copilot Chat أو Claude Code لتحليل ملفات Flutter Project ومراجعة تنظيم Features وScreens وWidgets وServices وRepositories، واكتشاف تكرار الكود أو ضعف الفصل بين المسؤوليات، ثم يقارن النتائج بالـ Architecture المعتمدة في المشروع.",
+      },
+      {
+        id: "ai-analysis-2",
+        title: "Analyze Flutter Runtime Errors",
+        url: "https://docs.flutter.dev/testing/errors",
+        note: "يستخدم ChatGPT أو Claude لتحليل Flutter Exceptions وDart Stack Traces ورسائل Debug Console، وتحديد الأسباب المحتملة لمشكلات مثل Null Check Errors وWidget Lifecycle Issues، ثم يعيد إنتاج المشكلة ويتحقق من الحل داخل Flutter Debugger.",
+      },
+      {
+        id: "ai-analysis-3",
+        title: "Analyze App Performance",
+        url: "https://docs.flutter.dev/perf",
+        note: "يستخدم Flutter DevTools مع ChatGPT أو Claude لتحليل Performance Timeline وWidget Rebuilds وMemory Usage وFrame Rendering، وتفسير النتائج وتحديد أسباب Jank أو Excessive Rebuilds، ثم يتحقق من التحسين باستخدام Performance Profiling.",
+      },
+      {
+        id: "ai-analysis-4",
+        title: "Analyze State Management Issues",
+        url: "https://riverpod.dev/",
+        note: "يستخدم GitHub Copilot Chat أو Claude لتحليل Provider Dependencies وState Updates وAsync States في Riverpod أو Bloc، واكتشاف احتمالات Stale State أو Unnecessary Rebuilds أو مشاكل إدارة دورة حياة البيانات، ثم يختبر السلوك داخل التطبيق.",
+      },
+      {
+        id: "ai-analysis-5",
+        title: "Analyze Flutter Test Failures",
+        url: "https://docs.flutter.dev/testing",
+        note: "يستخدم GitHub Copilot Chat أو ChatGPT لتحليل Unit Test وWidget Test وIntegration Test Failures، وربط رسائل الخطأ بالكود المتأثر، ثم يشغل flutter test ويتحقق من نجاح الاختبارات بعد الإصلاح.",
+      },
+    ],
+  },
+
+  production: {
+    title: "Production with AI",
+    description: "استخدام أدوات AI للمساعدة في كتابة Dart Code وإنشاء Widgets ودمج APIs وإعداد الاختبارات وتحسين تطبيقات Flutter.",
+    days: [
+      {
+        id: "ai-production-1",
+        title: "Generate Flutter UI Widgets",
+        url: "https://docs.flutter.dev/ui",
+        note: "يستخدم Cursor أو GitHub Copilot لإنشاء Flutter Widgets وLayouts باستخدام Row وColumn وStack وListView وCustomScrollView، وتحويل متطلبات التصميم إلى Dart Code، ثم يراجع Responsive Behavior وإمكانية إعادة استخدام Components.",
+      },
+      {
+        id: "ai-production-2",
+        title: "Implement State Management",
+        url: "https://riverpod.dev/",
+        note: "يستخدم Claude Code أو Cursor لإنشاء Riverpod Providers أو Bloc/Cubit Classes وربطها بالـ UI وإدارة Loading وSuccess وError States، ثم يشغل الاختبارات ويتأكد من صحة State Transitions وعدم وجود Memory Leaks.",
+      },
+      {
+        id: "ai-production-3",
+        title: "Build REST API Integration",
+        url: "https://pub.dev/packages/dio",
+        note: "يستخدم GitHub Copilot أو Claude Code لإنشاء API Services وDio Clients وRequest Interceptors وData Models، وتحويل JSON Responses إلى Dart Classes، ثم يختبر Requests وAuthentication وError Handling باستخدام API Test Environment.",
+      },
+      {
+        id: "ai-production-4",
+        title: "Generate Flutter Unit and Widget Tests",
+        url: "https://docs.flutter.dev/testing",
+        note: "يستخدم GitHub Copilot أو Qodo لتوليد Unit Tests وWidget Tests للحالات الأساسية والـ Edge Cases، ثم يشغل flutter test ويراجع Test Coverage ويتأكد من أن الاختبارات تتحقق من السلوك المتوقع فعلًا.",
+      },
+      {
+        id: "ai-production-5",
+        title: "Implement Firebase Features",
+        url: "https://firebase.google.com/docs/flutter/setup",
+        note: "يستخدم Cursor أو Claude Code لإنشاء Firebase Integration Code لخدمات Authentication وCloud Firestore وFirebase Cloud Messaging، ثم يختبر عمليات تسجيل الدخول وقراءة البيانات وإرسال الإشعارات باستخدام Firebase Test Environment.",
+      },
+      {
+        id: "ai-production-6",
+        title: "Optimize Flutter Application Performance",
+        url: "https://docs.flutter.dev/perf",
+        note: "يستخدم Claude Code أو GitHub Copilot لإعادة تنظيم Widgets وتقليل Unnecessary Rebuilds وتحسين Image Loading وList Rendering، ثم يقارن الأداء قبل وبعد التعديلات باستخدام Flutter DevTools في Profile Mode.",
+      },
+      {
+        id: "ai-production-7",
+        title: "Prepare App Release Configuration",
+        url: "https://docs.flutter.dev/deployment",
+        note: "يستخدم GitHub Copilot أو Claude Code لمراجعة Android وiOS Release Configurations وتجهيز Build Scripts وEnvironment Variables وVersioning، ثم ينفذ flutter build appbundle أو flutter build ipa ويتحقق من إعدادات التوقيع والأمان قبل النشر.",
+      },
+    ],
+  },
+
+  automation: {
+    title: "Automation with AI",
+    description: "ربط أدوات AI بأنظمة تطوير Flutter لأتمتة مراجعة الكود وتحليل الأخطاء والاختبارات والتوثيق وإجراءات النشر.",
+    days: [
+      {
+        id: "ai-automation-1",
+        title: "Automate Pull Request Code Reviews",
+        url: "https://www.coderabbit.ai/",
+        note: "يربط GitHub مع CodeRabbit لمراجعة Pull Requests الخاصة بمشروعات Flutter وDart واكتشاف مشكلات الكود والـ Bugs المحتملة، ثم يراجع المطور التعليقات ويعتمد التعديلات المناسبة قبل Merge.",
+      },
+      {
+        id: "ai-automation-2",
+        title: "Automate Flutter Test Execution",
+        url: "https://docs.github.com/en/actions",
+        note: "يستخدم GitHub Actions لتشغيل flutter analyze وflutter test تلقائيًا عند Push أو Pull Request، ويمكن إضافة GitHub Copilot أو OpenAI API لتلخيص نتائج الفشل وإرسال تقرير إلى فريق التطوير.",
+      },
+      {
+        id: "ai-automation-3",
+        title: "Automate Crash Report Analysis",
+        url: "https://firebase.google.com/docs/crashlytics",
+        note: "يربط Firebase Crashlytics مع n8n وOpenAI API أو Claude API لجمع Crash Reports وتصنيف الأخطاء وتلخيص Stack Traces وتحديد الإصدارات المتأثرة، ثم يرسل تقريرًا للفريق مع رابط المشكلة الأصلية.",
+      },
+      {
+        id: "ai-automation-4",
+        title: "Automate Flutter Documentation",
+        url: "https://n8n.io/",
+        note: "يستخدم n8n مع GitHub API وClaude API أو OpenAI API لتحليل التغييرات في Dart Files وFlutter Features وإنشاء مسودات لتحديث README وAPI Documentation وRelease Notes، ثم يرسلها للمطور لمراجعتها قبل النشر.",
+      },
+      {
+        id: "ai-automation-5",
+        title: "Automate Flutter Build and Release Pipeline",
+        url: "https://shorebird.dev/",
+        note: "يستخدم GitHub Actions مع Fastlane لأتمتة Build وSigning وDistribution لتطبيقات Android وiOS، ويمكن استخدام Claude API لتلخيص نتائج الـ Pipeline وأخطاء البناء، مع اشتراط مراجعة المطور قبل إصدار النسخة النهائية.",
+      },
+    ],
+        },
+  appBuilder: {
+  title: "AI App Builder Workflow",
+  description: "استخدام منصات إنشاء التطبيقات بالذكاء الاصطناعي لتحويل فكرة التطبيق ووصف الوظائف والتصميم إلى تطبيق قابل للتشغيل، ثم تخصيصه وربطه بالخدمات واختباره وتجهيزه للنشر.",
+
+  days: [
+    {
+      id: "ai-app-builder-1",
+      title: "Generate Mobile App from a Product Idea",
+      url: "https://www.flutterflow.io/ai",
+      note: "يستخدم Flutter Developer منصة FlutterFlow AI Gen لتحويل وصف فكرة التطبيق إلى مسودة تطبيق تحتوي على Screens وNavigation وUI Components، مثل تطبيق متجر إلكتروني أو حجز مواعيد، ثم يراجع تدفق المستخدم والصفحات الناتجة ويعدلها لتتوافق مع متطلبات المشروع.",
+    },
+    {
+      id: "ai-app-builder-2",
+      title: "Generate Application UI and Screens",
+      url: "https://www.flutterflow.io/",
+      note: "يستخدم FlutterFlow لإنشاء واجهات التطبيق وصفحاته من خلال AI Page Generation وVisual Editor، مثل Login وSign Up وHome وProfile وProduct Details، ثم يخصص الألوان والخطوط وResponsive Layout وReusable Components.",
+    },
+    {
+      id: "ai-app-builder-3",
+      title: "Generate App Navigation and User Flows",
+      url: "https://www.flutterflow.io/",
+      note: "يستخدم FlutterFlow لإعداد Navigation بين الشاشات وإنشاء User Flows مثل التسجيل وتصفح المنتجات وإضافة العناصر إلى Cart وإتمام الطلب، ثم يختبر انتقال المستخدم بين الصفحات ويتأكد من عدم وجود مسارات مفقودة.",
+    },
+    {
+      id: "ai-app-builder-4",
+      title: "Generate Backend and Database Structure",
+      url: "https://firebase.google.com/docs/flutter/setup",
+      note: "يستخدم FlutterFlow مع Firebase لإنشاء وربط Collections وData Models وAuthentication وFirestore Database، ويستعين بأدوات AI لتصميم هيكل البيانات الأولي، ثم يراجع Relationships وSecurity Rules وصلاحيات الوصول قبل استخدام البيانات الحقيقية.",
+    },
+    {
+      id: "ai-app-builder-5",
+      title: "Generate API Integrations",
+      url: "https://docs.flutterflow.io/resources/backend-logic/api-calls/",
+      note: "يستخدم FlutterFlow API Calls لربط التطبيق بخدمات خارجية مثل Payment Gateways وMaps وThird-Party APIs، ويمكنه استخدام AI لمساعدته في إعداد Request وHeaders وJSON Response Mapping، ثم يختبر الاتصال ويتحقق من Authentication وError Handling.",
+    },
+    {
+      id: "ai-app-builder-6",
+      title: "Generate Authentication and User Management",
+      url: "https://docs.flutterflow.io/integrations/authentication/",
+      note: "يستخدم FlutterFlow مع Firebase Authentication لإنشاء Login وSign Up وPassword Reset وGoogle Sign-In، ثم يخصص User Roles وProtected Pages وAuthentication States ويتأكد من أن كل مستخدم يصل فقط إلى البيانات المسموح بها.",
+    },
+    {
+      id: "ai-app-builder-7",
+      title: "Generate Application Business Logic",
+      url: "https://docs.flutterflow.io/concepts/custom-code/",
+      note: "يستخدم FlutterFlow AI وVisual Actions لإنشاء منطق التطبيق مثل حساب الأسعار وتحديث Cart وإدارة الطلبات وحالات الحجز، وعندما تتجاوز الوظائف إمكانيات المنصة يكتب Custom Dart Functions أو Custom Actions ويختبرها داخل التطبيق.",
+    },
+    {
+      id: "ai-app-builder-8",
+      title: "Customize Generated Flutter Code",
+      url: "https://docs.flutterflow.io/exporting/overview/",
+      note: "يصدر المشروع من FlutterFlow إلى Flutter Code، ثم يستخدم Cursor أو Claude Code لتعديل Dart Files وإضافة Custom Widgets وتحسين Architecture وتنفيذ وظائف لا تدعمها المنصة مباشرة، مع الحفاظ على قابلية إعادة تشغيل المشروع وتحديثه.",
+    },
+    {
+      id: "ai-app-builder-9",
+      title: "Generate Admin Dashboard for the Mobile App",
+      url: "https://lovable.dev/",
+      note: "يستخدم Lovable لإنشاء Web Admin Dashboard لإدارة المستخدمين والمنتجات والطلبات والمحتوى المرتبط بتطبيق Flutter، ثم يربط لوحة التحكم بقاعدة البيانات أو Backend API المشتركة ويتحقق من صلاحيات الإدارة وتزامن البيانات.",
+    },
+    {
+      id: "ai-app-builder-10",
+      title: "Test Generated Application",
+      url: "https://docs.flutter.dev/testing",
+      note: "يختبر التطبيق الذي تم إنشاؤه باستخدام FlutterFlow أو Firebase Studio على سيناريوهات الاستخدام الفعلية، ويستعين بـ ChatGPT أو Claude لإنشاء Test Cases تغطي Login وNavigation وForms وAPI Calls وDatabase Operations، ثم ينفذ الاختبارات ويتحقق من النتائج على أجهزة ومحاكيات مختلفة.",
+    },
+    {
+      id: "ai-app-builder-11",
+      title: "Prepare Application for Store Deployment",
+      url: "https://docs.flutter.dev/deployment",
+      note: "يجهز التطبيق المنشأ باستخدام FlutterFlow أو Firebase Studio للإطلاق، ويراجع App Icon وSplash Screen وPackage Name وVersioning وAndroid Signing وiOS Configuration، ثم ينشئ Release Builds ويراجع متطلبات Google Play وApp Store قبل التسليم.",
+    },
+  ],
+},
+},
+
+aiAgent: {
+  singleAgent: {
+    title: "Single AI Agent Workflow",
+    description: "وكيل برمجي يمتلك صلاحية قراءة ملفات Flutter Project وتشغيل أوامر Dart وFlutter وتعديل الكود واختباره، لتنفيذ Feature أو إصلاح Bug من البداية للنهاية مع مراجعة المطور.",
+    days: [
+      {
+        id: "single-agent-1",
+        title: "Build Flutter Application Features",
+        url: "https://docs.anthropic.com/en/docs/claude-code/overview",
+        note: "يستخدم Claude Code كـ Coding Agent لقراءة Flutter Project وفهم Architecture والـ Existing Widgets، ثم ينشئ Feature جديدة تشمل Screens وWidgets وState Management وAPI Integration، ويشغل flutter analyze وflutter test للتحقق من التنفيذ.",
+      },
+      {
+        id: "single-agent-2",
+        title: "Investigate and Fix Flutter Bugs",
+        url: "https://docs.cursor.com/",
+        note: "يستخدم Cursor Agent لفحص Dart Files وStack Traces وإعادة تتبع المشكلة بين Widgets وProviders وRepositories، ثم يعدل الكود ويشغل الاختبارات المناسبة ويتحقق من عدم ظهور Regression في الأجزاء المرتبطة.",
+      },
+      {
+        id: "single-agent-3",
+        title: "Implement API and Firebase Integration",
+        url: "https://firebase.google.com/docs/flutter/setup",
+        note: "يستخدم Claude Code أو Cursor Agent لفحص API Requirements وFirebase Configuration، ثم ينشئ Services وModels وRepositories وAuthentication Flows ويربطها بالـ UI، ويختبر عمليات الاتصال والتعامل مع الأخطاء قبل تسليم المهمة.",
+      },
+      {
+        id: "single-agent-4",
+        title: "Refactor Flutter Application Architecture",
+        url: "https://docs.flutter.dev/app-architecture",
+        note: "يستخدم Claude Code لتحليل Flutter Project وتحديد الملفات التي تحتاج إلى Refactoring، ثم يعيد تنظيم Features وData Layer وBusiness Logic وUI Layer مع الحفاظ على Existing Behavior، ويشغل Tests بعد كل مجموعة تغييرات.",
+      },
+      {
+        id: "single-agent-5",
+        title: "Generate and Run Flutter Tests",
+        url: "https://docs.flutter.dev/testing",
+        note: "يستخدم GitHub Copilot Coding Agent أو Claude Code لفحص Feature Code وإنشاء Unit وWidget Tests، ثم يشغل flutter test ويحلل النتائج ويصلح الاختبارات الفاشلة، ويقدم تقريرًا يوضح الحالات التي تم اختبارها والحالات التي ما زالت تحتاج إلى مراجعة.",
+      },
+      {
+        id: "single-agent-6",
+        title: "Prepare Flutter App Release",
+        url: "https://docs.flutter.dev/deployment",
+        note: "يستخدم Claude Code أو Cursor Agent لمراجعة Release Configuration وإعداد Build Commands والتحقق من Dependencies وVersioning، ثم ينفذ Build تجريبيًا ويجمع نتائج الأخطاء، دون الوصول إلى مفاتيح التوقيع أو نشر التطبيق دون موافقة المطور.",
+      },
+    ],
+  },
+
+  multiAgent: {
+    title: "Multi-Agent Team Workflow",
+    description: "فريق من AI Agents متخصصين في تطوير Flutter: وكيل يبحث في المتطلبات والحلول، ووكيل يحلل المشروع، ووكيل ينفذ الكود والاختبارات، ووكيل يشرف على جودة التنفيذ وتكامل المخرجات.",
+
+    agents: {
+      researchAgent: {
+        title: "Research Agent",
+        description: "مسؤول عن دراسة متطلبات التطبيق والبحث في Flutter Packages والتوثيق الرسمي والحلول المناسبة قبل التنفيذ.",
+        days: [
+          {
+            id: "research-agent-1",
+            title: "Research Flutter Technical Requirements",
+            url: "https://docs.flutter.dev/",
+            note: "يستخدم Research Agent مبنيًا باستخدام LangGraph مع Flutter Documentation Retrieval وWeb Search Tools لجمع معلومات عن متطلبات Feature الجديدة وإصدارات Flutter وDart والقيود التقنية، ثم يقدم ملخصًا بالمصادر الرسمية والافتراضات التي تحتاج إلى تأكيد.",
+          },
+          {
+            id: "research-agent-2",
+            title: "Research Flutter Packages and Plugins",
+            url: "https://pub.dev/",
+            note: "يستخدم Research Agent أدوات Pub.dev API وPackage Documentation Retrieval للبحث عن Packages المناسبة للمهمة ومقارنة الإصدارات والاعتماديات والتوافق مع Flutter، ثم يقدم قائمة بالاختيارات ومخاطر كل Package.",
+          },
+          {
+            id: "research-agent-3",
+            title: "Research UI and Architecture Solutions",
+            url: "https://docs.flutter.dev/app-architecture",
+            note: "يستخدم Research Agent Claude API أو OpenAI API مع Flutter Architecture Documentation لتحليل متطلبات الـ UI والـ Business Logic، واقتراح Widget Structure وState Management Pattern مناسبين لطبيعة التطبيق.",
+          },
+          {
+            id: "research-agent-4",
+            title: "Research API and Firebase Documentation",
+            url: "https://firebase.google.com/docs/flutter/setup",
+            note: "يستخدم Research Agent أدوات Documentation Retrieval للبحث في API Specifications وFirebase Documentation وDart Package References، ثم يجمع تفاصيل Authentication وData Models وError Handling المطلوبة قبل بدء التطوير.",
+          },
+        ],
+      },
+
+      analysisAgent: {
+        title: "Analysis Agent",
+        description: "مسؤول عن فحص Flutter Project وتحليل Architecture والكود والأداء وتحديد التأثيرات والمخاطر قبل تنفيذ التعديلات.",
+        days: [
+          {
+            id: "analysis-agent-1",
+            title: "Analyze Flutter Codebase",
+            url: "https://docs.flutter.dev/app-architecture",
+            note: "يستخدم Analysis Agent نموذج Claude أو GPT مع Repository Search Tools لتحليل Dart Files وWidgets وProviders وRepositories، وتحديد العلاقات بين Features والاعتماديات ونقاط الضعف في تنظيم المشروع.",
+          },
+          {
+            id: "analysis-agent-2",
+            title: "Analyze Flutter Performance Problems",
+            url: "https://docs.flutter.dev/perf",
+            note: "يستخدم Analysis Agent بيانات Flutter DevTools وPerformance Timeline مع Claude API أو OpenAI API لتحليل Frame Rendering وWidget Rebuilds وMemory Usage، وتحديد الأسباب المحتملة لبطء الواجهات أو استهلاك الموارد.",
+          },
+          {
+            id: "analysis-agent-3",
+            title: "Analyze API Integration Issues",
+            url: "https://pub.dev/packages/dio",
+            note: "يستخدم Analysis Agent نتائج API Logs وNetwork Responses مع Claude أو GPT لتحليل HTTP Status Codes وRequest Failures وAuthentication Errors وJSON Parsing Issues، ثم يحدد الطبقات البرمجية التي تحتاج إلى تعديل.",
+          },
+          {
+            id: "analysis-agent-4",
+            title: "Analyze Flutter Security Risks",
+            url: "https://mas.owasp.org/",
+            note: "يستخدم Analysis Agent Claude API أو OpenAI API مع OWASP MASVS ونتائج Static Analysis لمراجعة مخاطر تخزين Tokens وSensitive Data وInsecure Network Communication وApp Permissions، ثم يصنف المخاطر حسب الأولوية.",
+          },
+          {
+            id: "analysis-agent-5",
+            title: "Analyze Test Coverage and Failures",
+            url: "https://docs.flutter.dev/testing",
+            note: "يستخدم Analysis Agent نتائج flutter test وCoverage Reports مع Claude API أو OpenAI API لتحديد الاختبارات الفاشلة والمكونات التي لا تغطيها الاختبارات، ثم يحدد الحالات الإضافية المطلوبة قبل اعتماد Feature.",
+          },
+        ],
+      },
+
+      executionAgent: {
+        title: "Execution Agent",
+        description: "مسؤول عن تنفيذ مهام تطوير Flutter وتحويل التصميم والمتطلبات إلى كود فعلي وتشغيل الاختبارات وتجهيز التعديلات للمراجعة.",
+        days: [
+          {
+            id: "execution-agent-1",
+            title: "Implement Flutter UI and Screens",
+            url: "https://docs.flutter.dev/ui",
+            note: "يستخدم Claude Code أو Cursor Agent لإنشاء Flutter Screens وReusable Widgets وNavigation Flows بناءً على UI Requirements، ثم يشغل التطبيق ويتحقق من Layout وResponsive Behavior وحالات الشاشة المختلفة.",
+          },
+          {
+            id: "execution-agent-2",
+            title: "Implement State Management and Business Logic",
+            url: "https://riverpod.dev/",
+            note: "يستخدم Claude Code أو Cursor Agent لإنشاء Riverpod Providers أو Bloc/Cubit وBusiness Logic وربطها بالـ UI، ثم ينفذ Unit Tests ويتحقق من انتقال الحالات والتعامل مع Async Operations.",
+          },
+          {
+            id: "execution-agent-3",
+            title: "Implement API and Database Integration",
+            url: "https://pub.dev/packages/dio",
+            note: "يستخدم Claude Code لإنشاء Dio Clients وData Models وRepositories وربط التطبيق بالـ Backend APIs أو Firebase Services، ثم يختبر عمليات Request وResponse وError Handling باستخدام بيانات اختبار.",
+          },
+          {
+            id: "execution-agent-4",
+            title: "Implement Flutter Automated Tests",
+            url: "https://docs.flutter.dev/testing",
+            note: "يستخدم GitHub Copilot أو Claude Code لإنشاء Unit Tests وWidget Tests وIntegration Tests للـ Features المنفذة، ثم يشغل flutter test ويعالج الأخطاء ويرفع نتائج الاختبارات إلى Supervisor Agent.",
+          },
+          {
+            id: "execution-agent-5",
+            title: "Prepare Flutter Build and Deployment",
+            url: "https://docs.flutter.dev/deployment",
+            note: "يستخدم Claude Code مع Flutter CLI وFastlane لتجهيز Build Configurations وRelease Scripts، وتشغيل Build تجريبي للمنصات المستهدفة، ثم يرفع ملفات الإعداد والنتائج للمراجعة دون تنفيذ النشر النهائي بنفسه.",
+          },
+        ],
+      },
+
+      supervisorAgent: {
+        title: "Supervisor Agent",
+        description: "مسؤول عن تنسيق العمل بين الوكلاء ومراجعة الكود والاختبارات والتحقق من مطابقة التطبيق للمتطلبات قبل تسليم المهمة للمطور.",
+        days: [
+          {
+            id: "supervisor-agent-1",
+            title: "Coordinate Flutter Development Workflow",
+            url: "https://docs.langchain.com/oss/javascript/langgraph/overview",
+            note: "يستخدم Supervisor Agent المبني باستخدام LangGraph لتقسيم Feature إلى Research وAnalysis وExecution Tasks، وتوزيع المهام على الوكلاء ومتابعة نتائج كل مرحلة والتأكد من اكتمال المتطلبات قبل الانتقال للمرحلة التالية.",
+          },
+          {
+            id: "supervisor-agent-2",
+            title: "Verify Flutter Technical Research",
+            url: "https://docs.flutter.dev/",
+            note: "يستخدم Supervisor Agent Claude API أو OpenAI API لمراجعة نتائج Research Agent والتحقق من أن Packages وAPIs والحلول المقترحة متوافقة مع إصدارات Flutter وDart المستخدمة في المشروع، ويعيد البحث عند وجود معلومات غير موثقة.",
+          },
+          {
+            id: "supervisor-agent-3",
+            title: "Review Flutter Code Changes",
+            url: "https://www.coderabbit.ai/",
+            note: "يستخدم Supervisor Agent GitHub API مع CodeRabbit أو GitHub Copilot Code Review لمراجعة Pull Requests واكتشاف Bugs وCode Duplication ومشكلات Maintainability، ثم يقارن التغييرات بمتطلبات Feature قبل إرسال الملاحظات إلى Execution Agent.",
+          },
+          {
+            id: "supervisor-agent-4",
+            title: "Validate Flutter Tests and Build",
+            url: "https://docs.github.com/en/actions",
+            note: "يستخدم Supervisor Agent GitHub Actions API لمتابعة نتائج flutter analyze وflutter test وBuild Workflows، ويستعين بـ Claude API أو OpenAI API لتلخيص حالات الفشل وإعادة المهام غير المكتملة إلى Execution Agent.",
+          },
+          {
+            id: "supervisor-agent-5",
+            title: "Verify App Release Readiness",
+            url: "https://docs.flutter.dev/deployment",
+            note: "يستخدم Supervisor Agent LangGraph مع GitHub Actions وRelease Checklist للتحقق من اكتمال الاختبارات ومراجعة إعدادات Android وiOS وVersioning وBuild Artifacts، ثم ينتظر موافقة Flutter Developer أو Release Manager قبل نشر التطبيق.",
+          },
+        ],
+      },
+    },
+  },
+},
     },
 
     /* -------------------------------------------------------

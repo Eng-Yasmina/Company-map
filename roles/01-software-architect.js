@@ -474,329 +474,527 @@
      * الأدوات والمنصات التقنية
      * ----------------------------------------------------- */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "Visual Studio Code",
-        url: "https://code.visualstudio.com/",
-        note: "محرر أكواد لتطوير التطبيقات ومراجعة الملفات البرمجية والعمل مع لغات وتقنيات متعددة.",
-      },
+    tools: {
+      beforeSoftware: [
+        {
+          id: "before-1",
+          title: "Hand-Drawn System Architecture Diagrams",
+          year: 1960,
+          url: "https://en.wikipedia.org/wiki/Systems_architecture",
+          note: "قبل أدوات الرسم الرقمي، كان المعماريون يرسمون مكونات الأنظمة والعلاقات بينها على الورق والسبورات، لتوضيح تدفق البيانات والاتصالات بين أجزاء النظام.",
+        },
+        {
+          id: "before-2",
+          title: "Paper-Based Data Flow Diagrams",
+          year: 1970,
+          url: "https://en.wikipedia.org/wiki/Data-flow_diagram",
+          note: "رسم حركة البيانات بين المستخدمين والعمليات وقواعد البيانات يدويًا، لتحديد مصادر البيانات ومخرجات كل عملية قبل تنفيذ النظام برمجيًا.",
+        },
+        {
+          id: "before-3",
+          title: "Manual Flowcharts and Process Mapping",
+          year: 1970,
+          url: "https://en.wikipedia.org/wiki/Flowchart",
+          note: "رسم خطوات العمليات والقرارات والمسارات البديلة باستخدام الأشكال والرموز الورقية، لفهم منطق النظام وتوثيق طريقة عمله.",
+        },
+        {
+          id: "before-4",
+          title: "Paper-Based UML Modeling",
+          year: 1980,
+          url: "https://www.uml.org/",
+          note: "استخدام الرسومات اليدوية لتوضيح Class Relationships وObject Interactions وSystem Behavior قبل انتشار أدوات نمذجة UML الرقمية.",
+        },
+        {
+          id: "before-5",
+          title: "Architecture Decision Records",
+          year: 2000,
+          url: "https://adr.github.io/",
+          note: "توثيق القرارات المعمارية في مستندات نصية، مع تسجيل المشكلة والاختيارات المتاحة والقرار النهائي وأسبابه وتأثيره على النظام.",
+        },
+      ],
 
-      {
-        id: "tool-2",
-        title: "IntelliJ IDEA",
-        url: "https://www.jetbrains.com/idea/",
-        note: "بيئة تطوير متكاملة لبناء تطبيقات Java وتحليل الكود وإدارة المشروعات البرمجية.",
-      },
+      beforeAI: [
+        {
+          id: "tool-1",
+          title: "Git",
+          year: 2005,
+          url: "https://git-scm.com/",
+          note: "إدارة إصدارات الكود ومتابعة التغييرات والتعاون بين فرق التطوير، ومراجعة تاريخ التعديلات المرتبطة بالقرارات المعمارية.",
+        },
+        {
+          id: "tool-2",
+          title: "Enterprise Architect",
+          year: 2000,
+          url: "https://sparxsystems.com/products/ea/",
+          note: "نمذجة الأنظمة وإعداد UML وBPMN وSysML Diagrams وتوثيق تصميم الأنظمة الكبيرة والعلاقات بين مكوناتها.",
+        },
+        {
+          id: "tool-3",
+          title: "PlantUML",
+          year: 2009,
+          url: "https://plantuml.com/",
+          note: "إنشاء UML Diagrams مثل Class وSequence وComponent Diagrams باستخدام نصوص قابلة للحفظ داخل Git وإعادة توليد الرسومات منها.",
+        },
+        {
+          id: "tool-4",
+          title: "Draw.io (diagrams.net)",
+          year: 2011,
+          url: "https://www.drawio.com/",
+          note: "تصميم Architecture Diagrams وSystem Context وData Flow وNetwork Diagrams بصورة مرئية، مع إمكانية التعاون وتصدير الرسومات.",
+        },
+        {
+          id: "tool-5",
+          title: "GitHub",
+          year: 2008,
+          url: "https://github.com/",
+          note: "استضافة المشروعات البرمجية ومراجعة Pull Requests وإدارة الأكواد والتعاون الهندسي ومتابعة التغييرات التي تؤثر على بنية النظام.",
+        },
+        {
+          id: "tool-6",
+          title: "Jira",
+          year: 2002,
+          url: "https://www.atlassian.com/software/jira",
+          note: "إدارة المهام والمشروعات التقنية ومتابعة متطلبات النظام والاعتماديات بين الفرق ومراحل تنفيذ القرارات المعمارية.",
+        },
+        {
+          id: "tool-7",
+          title: "PostgreSQL",
+          year: 1996,
+          url: "https://www.postgresql.org/",
+          note: "تصميم قواعد البيانات العلائقية وتحديد الجداول والعلاقات والقيود والاستعلامات، وتقييم ملاءمة قاعدة البيانات لمتطلبات النظام.",
+        },
+        {
+          id: "tool-8",
+          title: "MongoDB",
+          year: 2009,
+          url: "https://www.mongodb.com/",
+          note: "تصميم حلول تخزين البيانات الوثائقية وتحديد Document Structures وIndexes واستخدام قاعدة البيانات في الأنظمة التي تحتاج إلى مرونة في شكل البيانات.",
+        },
+        {
+          id: "tool-9",
+          title: "IntelliJ IDEA",
+          year: 2001,
+          url: "https://www.jetbrains.com/idea/",
+          note: "تحليل مشروعات Java وفهم العلاقات بين Classes وModules وDependencies، ومراجعة الكود قبل اتخاذ قرارات إعادة الهيكلة أو فصل الخدمات.",
+        },
+        {
+          id: "tool-10",
+          title: "Microsoft Visio",
+          year: 1992,
+          url: "https://www.microsoft.com/en-us/microsoft-365/visio/flowchart-software",
+          note: "إنشاء مخططات الأنظمة وNetwork Diagrams وProcess Diagrams وتوثيق العلاقات بين مكونات البنية التقنية بصورة مرئية.",
+        },
+        {
+          id: "tool-11",
+          title: "Visual Paradigm",
+          year: 2002,
+          url: "https://www.visual-paradigm.com/",
+          note: "تصميم UML وBPMN وEnterprise Architecture Diagrams وتحليل الأنظمة وتوثيق المتطلبات والعلاقات بين المكونات.",
+        },
+        {
+          id: "tool-12",
+          title: "GitLab",
+          year: 2011,
+          url: "https://about.gitlab.com/",
+          note: "إدارة مستودعات الكود وعمليات CI/CD ومراجعة التغييرات ومتابعة دورة تطوير الأنظمة من التخطيط حتى النشر.",
+        },
+        {
+          id: "tool-13",
+          title: "Apache Kafka",
+          year: 2011,
+          url: "https://kafka.apache.org/",
+          note: "تصميم الأنظمة المعتمدة على Event Streaming وتدفق البيانات بين الخدمات، وتقييم استخدام الأحداث لفصل المكونات وتقليل الترابط بينها.",
+        },
+        {
+          id: "tool-14",
+          title: "RabbitMQ",
+          year: 2007,
+          url: "https://www.rabbitmq.com/",
+          note: "تصميم وإدارة Message Queues للتواصل غير المتزامن بين الخدمات، وتحديد أنماط الرسائل والـ Exchanges والـ Routing.",
+        },
+        {
+          id: "tool-15",
+          title: "Redis",
+          year: 2009,
+          url: "https://redis.io/",
+          note: "استخدام In-Memory Data Storage وCaching لتحسين أداء التطبيقات، وتقييم استخدامه في Sessions وQueues وRate Limiting.",
+        },
+        {
+          id: "tool-16",
+          title: "Apache JMeter",
+          year: 1998,
+          url: "https://jmeter.apache.org/",
+          note: "اختبار أداء التطبيقات والخدمات وواجهات APIs تحت أحمال مختلفة، وقياس الاستجابة واكتشاف نقاط الاختناق قبل التوسع.",
+        },
+        {
+          id: "tool-17",
+          title: "Docker",
+          year: 2013,
+          url: "https://www.docker.com/",
+          note: "إنشاء وتشغيل التطبيقات داخل Containers، وتوحيد بيئات التطوير والاختبار والإنتاج، وتقييم طريقة توزيع مكونات النظام.",
+        },
+        {
+          id: "tool-18",
+          title: "Kubernetes",
+          year: 2014,
+          url: "https://kubernetes.io/",
+          note: "إدارة ونشر وتوسيع التطبيقات المبنية على الحاويات، وتصميم Deployment وService وScaling وResilience للأنظمة الموزعة.",
+        },
+        {
+          id: "tool-19",
+          title: "Terraform",
+          year: 2014,
+          url: "https://developer.hashicorp.com/terraform",
+          note: "إدارة البنية التحتية باستخدام Infrastructure as Code، وتعريف موارد Cloud مثل Networks وDatabases وCompute Services داخل ملفات قابلة للمراجعة والإصدار.",
+        },
+        {
+          id: "tool-20",
+          title: "AWS Architecture Center",
+          year: 2015,
+          url: "https://aws.amazon.com/architecture/",
+          note: "دراسة التصميمات المرجعية والأنماط المعمارية وأفضل الممارسات لبناء أنظمة قابلة للتوسع والتوافر والأمان على AWS.",
+        },
+        {
+          id: "tool-21",
+          title: "AWS Well-Architected Tool",
+          year: 2018,
+          url: "https://aws.amazon.com/well-architected-tool/",
+          note: "مراجعة الأحمال والتصميمات السحابية وفق مبادئ AWS Well-Architected Framework، وتحديد المخاطر وفرص التحسين في التشغيل والأمان والتكلفة والأداء.",
+        },
+        {
+          id: "tool-22",
+          title: "Microsoft Azure Architecture Center",
+          year: 2015,
+          url: "https://learn.microsoft.com/en-us/azure/architecture/",
+          note: "استكشاف الأنماط المعمارية والتصميمات المرجعية لحلول Azure، ومقارنة طرق بناء الأنظمة الموزعة والتطبيقات السحابية.",
+        },
+        {
+          id: "tool-23",
+          title: "Google Cloud Architecture Center",
+          year: 2015,
+          url: "https://cloud.google.com/architecture",
+          note: "دراسة أفضل الممارسات والتصميمات المرجعية لبناء حلول Google Cloud، وتقييم خدمات البيانات والشبكات والحوسبة والأمان.",
+        },
+        {
+          id: "tool-24",
+          title: "Swagger / OpenAPI",
+          year: 2011,
+          url: "https://swagger.io/",
+          note: "تصميم وتوثيق REST APIs باستخدام OpenAPI Specification، وتحديد Endpoints وSchemas وAuthentication وRequest/Response Contracts.",
+        },
+        {
+          id: "tool-25",
+          title: "Postman",
+          year: 2012,
+          url: "https://www.postman.com/",
+          note: "تصميم واختبار وتوثيق APIs والتحقق من التكامل بين الخدمات، ومراجعة Requests وResponses وAuthentication.",
+        },
+        {
+          id: "tool-26",
+          title: "Stoplight",
+          year: 2015,
+          url: "https://stoplight.io/",
+          note: "تصميم APIs وإدارة OpenAPI Specifications والتوثيق والتعاون بين فرق التطوير، وتوحيد عقود الاتصال بين الخدمات.",
+        },
+        {
+          id: "tool-27",
+          title: "Prometheus",
+          year: 2012,
+          url: "https://prometheus.io/",
+          note: "جمع ومراقبة Metrics الخاصة بالأنظمة والخدمات والبنية التحتية، واستخدام البيانات لفهم استقرار النظام واكتشاف المشكلات.",
+        },
+        {
+          id: "tool-28",
+          title: "Grafana",
+          year: 2014,
+          url: "https://grafana.com/",
+          note: "إنشاء Dashboards لمراقبة أداء الخدمات والبنية التحتية، وربط مصادر البيانات المختلفة لفهم سلوك النظام أثناء التشغيل.",
+        },
+        {
+          id: "tool-29",
+          title: "Jaeger",
+          year: 2017,
+          url: "https://www.jaegertracing.io/",
+          note: "تحليل Distributed Traces وتتبع الطلبات عبر الخدمات داخل الأنظمة الموزعة، وتحديد الأماكن التي تسبب التأخير أو الأخطاء.",
+        },
+        {
+          id: "tool-30",
+          title: "SonarQube",
+          year: 2007,
+          url: "https://www.sonarsource.com/products/sonarqube/",
+          note: "تحليل جودة الكود واكتشاف Bugs وCode Smells والمشكلات الأمنية، ومتابعة Technical Debt الذي قد يؤثر على قابلية صيانة النظام.",
+        },
+        {
+          id: "tool-31",
+          title: "OWASP ZAP",
+          year: 2010,
+          url: "https://www.zaproxy.org/",
+          note: "فحص أمان تطبيقات الويب واكتشاف بعض الثغرات الأمنية، واستخدام نتائج الاختبارات لمراجعة القرارات المعمارية المرتبطة بالأمان.",
+        },
+        {
+          id: "tool-32",
+          title: "Keycloak",
+          year: 2014,
+          url: "https://www.keycloak.org/",
+          note: "إدارة الهوية والمصادقة والصلاحيات، وتطبيق SSO وOAuth 2.0 وOpenID Connect في الأنظمة التي تحتاج إلى إدارة مركزية للمستخدمين.",
+        },
+        {
+          id: "tool-33",
+          title: "Notion",
+          year: 2016,
+          url: "https://www.notion.com/",
+          note: "تنظيم التوثيق التقني وملاحظات التصميم وArchitecture Decision Records والمعرفة الهندسية ومتابعة القرارات والمبادرات.",
+        },
+        {
+          id: "tool-34",
+          title: "Confluence",
+          year: 2004,
+          url: "https://www.atlassian.com/software/confluence",
+          note: "توثيق القرارات المعمارية والمتطلبات التقنية والمخططات والمواصفات، وإنشاء Knowledge Base مشتركة بين الفرق الهندسية.",
+        },
+        {
+          id: "tool-35",
+          title: "C4 Model",
+          year: 2011,
+          url: "https://c4model.com/",
+          note: "منهجية لتصوير Software Architecture على مستويات Context وContainer وComponent وCode، لتوضيح النظام تدريجيًا حسب الجمهور واحتياجاته.",
+        },
+        {
+          id: "tool-36",
+          title: "Mermaid",
+          year: 2014,
+          url: "https://mermaid.js.org/",
+          note: "إنشاء Flowcharts وSequence Diagrams وArchitecture Diagrams باستخدام نصوص قابلة للحفظ داخل ملفات المشروع والتوثيق.",
+        },
+        {
+          id: "tool-37",
+          title: "Structurizr",
+          year: 2016,
+          url: "https://structurizr.com/",
+          note: "إنشاء وتوثيق Software Architecture باستخدام C4 Model، وإدارة النماذج والرسومات كجزء من الكود بدل الاعتماد على صور منفصلة.",
+        },
+        {
+          id: "tool-38",
+          title: "Structurizr DSL",
+          year: 2016,
+          url: "https://docs.structurizr.com/dsl",
+          note: "لغة وصفية لتعريف C4 Architecture Models ومكوناتها وعلاقاتها، وتوليد Views متعددة من نموذج معماري واحد قابل لإدارة الإصدارات.",
+        },
+        {
+          id: "tool-39",
+          title: "OpenTelemetry",
+          year: 2019,
+          url: "https://opentelemetry.io/",
+          note: "جمع وتصدير بيانات Observability مثل Logs وMetrics وDistributed Traces، وربط الخدمات بمصادر مراقبة موحدة.",
+        },
+        {
+          id: "tool-40",
+          title: "DBeaver",
+          year: 2010,
+          url: "https://dbeaver.io/",
+          note: "الاتصال بقواعد البيانات وإدارة الجداول والاستعلامات ومراجعة البيانات، وفهم العلاقات بين مكونات Data Layer.",
+        },
+        {
+          id: "tool-41",
+          title: "Backstage",
+          year: 2020,
+          url: "https://backstage.io/",
+          note: "إنشاء Developer Portal مركزي لإدارة Software Catalog والخدمات والمكونات البرمجية والـ Documentation وOwnership داخل المؤسسة.",
+        },
+        {
+          id: "tool-42",
+          title: "Argo CD",
+          year: 2018,
+          url: "https://argo-cd.readthedocs.io/",
+          note: "إدارة Continuous Delivery للتطبيقات على Kubernetes باستخدام GitOps، ومزامنة الحالة الفعلية مع الإعدادات المعتمدة داخل Git.",
+        },
+        {
+          id: "tool-43",
+          title: "GitHub Actions",
+          year: 2019,
+          url: "https://github.com/features/actions",
+          note: "أتمتة عمليات الاختبار والبناء والنشر ضمن CI/CD Pipelines، وإضافة Architecture Checks إلى دورة مراجعة التغييرات.",
+        },
+        {
+          id: "tool-44",
+          title: "Jenkins",
+          year: 2011,
+          url: "https://www.jenkins.io/",
+          note: "أتمتة عمليات بناء واختبار ونشر التطبيقات، وربط مراحل التطوير والتحقق من جودة الكود داخل Pipelines.",
+        },
+        {
+          id: "tool-45",
+          title: "K6",
+          year: 2017,
+          url: "https://grafana.com/docs/k6/latest/",
+          note: "اختبار أداء الأنظمة وقياس قدرتها على التعامل مع أحمال المستخدمين، وتحديد حدود التوسع ومشكلات الأداء.",
+        },
+        {
+          id: "tool-46",
+          title: "JetBrains Rider",
+          year: 2016,
+          url: "https://www.jetbrains.com/rider/",
+          note: "بيئة تطوير متكاملة لمشروعات .NET وC#، تساعد في تحليل بنية الكود والاعتماديات ومراجعة المشروعات قبل إعادة الهيكلة.",
+        },
+      ],
 
-      {
-        id: "tool-3",
-        title: "JetBrains Rider",
-        url: "https://www.jetbrains.com/rider/",
-        note: "بيئة تطوير متكاملة لتطبيقات .NET وC# وتحليل بنية المشروعات.",
-      },
-
-      {
-        id: "tool-4",
-        title: "Git",
-        url: "https://git-scm.com/",
-        note: "إدارة إصدارات الكود ومتابعة التغييرات والتعاون بين فرق تطوير البرمجيات.",
-      },
-
-      {
-        id: "tool-5",
-        title: "GitHub",
-        url: "https://github.com/",
-        note: "استضافة المشروعات البرمجية وإدارة Pull Requests ومراجعة الأكواد والتعاون الهندسي.",
-      },
-
-      {
-        id: "tool-6",
-        title: "GitLab",
-        url: "https://about.gitlab.com/",
-        note: "إدارة مستودعات الكود وعمليات CI/CD والتعاون في تطوير الأنظمة.",
-      },
-
-      {
-        id: "tool-7",
-        title: "PlantUML",
-        url: "https://plantuml.com/",
-        note: "إنشاء مخططات UML لتوثيق تصميم الأنظمة والعلاقات بين المكونات.",
-      },
-
-      {
-        id: "tool-8",
-        title: "Draw.io",
-        url: "https://www.drawio.com/",
-        note: "تصميم Architecture Diagrams ومخططات تدفق البيانات والأنظمة.",
-      },
-
-      {
-        id: "tool-9",
-        title: "Structurizr",
-        url: "https://structurizr.com/",
-        note: "إنشاء وتوثيق Software Architecture باستخدام C4 Model.",
-      },
-
-      {
-        id: "tool-10",
-        title: "Mermaid",
-        url: "https://mermaid.js.org/",
-        note: "إنشاء مخططات Architecture وSequence وFlowcharts باستخدام النصوص والأكواد.",
-      },
-
-      {
-        id: "tool-11",
-        title: "Enterprise Architect",
-        url: "https://sparxsystems.com/products/ea/",
-        note: "نمذجة الأنظمة وإعداد UML Diagrams وتوثيق التصميم المعماري للمؤسسات.",
-      },
-
-      {
-        id: "tool-12",
-        title: "Visual Paradigm",
-        url: "https://www.visual-paradigm.com/",
-        note: "تصميم UML وBPMN ومخططات Architecture وتحليل الأنظمة.",
-      },
-
-      {
-        id: "tool-13",
-        title: "Postman",
-        url: "https://www.postman.com/",
-        note: "تصميم واختبار وتوثيق APIs والتحقق من التكامل بين الخدمات.",
-      },
-
-      {
-        id: "tool-14",
-        title: "Swagger / OpenAPI",
-        url: "https://swagger.io/",
-        note: "تصميم وتوثيق واختبار REST APIs باستخدام OpenAPI Specification.",
-      },
-
-      {
-        id: "tool-15",
-        title: "Stoplight",
-        url: "https://stoplight.io/",
-        note: "تصميم APIs وإدارة المواصفات والتوثيق والتعاون بين فرق التطوير.",
-      },
-
-      {
-        id: "tool-16",
-        title: "Docker",
-        url: "https://www.docker.com/",
-        note: "إنشاء وإدارة الحاويات لتشغيل التطبيقات وبيئات التطوير بصورة موحدة.",
-      },
-
-      {
-        id: "tool-17",
-        title: "Kubernetes",
-        url: "https://kubernetes.io/",
-        note: "إدارة ونشر وتوسيع التطبيقات المبنية على الحاويات.",
-      },
-
-      {
-        id: "tool-18",
-        title: "Terraform",
-        url: "https://developer.hashicorp.com/terraform",
-        note: "إدارة البنية التحتية باستخدام Infrastructure as Code.",
-      },
-
-      {
-        id: "tool-19",
-        title: "AWS Architecture Center",
-        url: "https://aws.amazon.com/architecture/",
-        note: "الوصول إلى التصميمات المرجعية وأفضل ممارسات بناء الأنظمة على AWS.",
-      },
-
-      {
-        id: "tool-20",
-        title: "AWS Well-Architected Tool",
-        url: "https://aws.amazon.com/well-architected-tool/",
-        note: "تقييم الأحمال والتصميمات السحابية وفق مبادئ AWS Well-Architected Framework.",
-      },
-
-      {
-        id: "tool-21",
-        title: "Microsoft Azure Architecture Center",
-        url: "https://learn.microsoft.com/en-us/azure/architecture/",
-        note: "استكشاف الأنماط المعمارية والتصميمات المرجعية لحلول Azure.",
-      },
-
-      {
-        id: "tool-22",
-        title: "Google Cloud Architecture Center",
-        url: "https://cloud.google.com/architecture",
-        note: "استكشاف أفضل الممارسات والتصميمات المرجعية لبناء الحلول باستخدام Google Cloud.",
-      },
-
-      {
-        id: "tool-23",
-        title: "Apache Kafka",
-        url: "https://kafka.apache.org/",
-        note: "منصة Event Streaming لبناء الأنظمة المعتمدة على تدفق الأحداث والبيانات.",
-      },
-
-      {
-        id: "tool-24",
-        title: "RabbitMQ",
-        url: "https://www.rabbitmq.com/",
-        note: "إدارة الرسائل والتواصل غير المتزامن بين الخدمات والتطبيقات.",
-      },
-
-      {
-        id: "tool-25",
-        title: "Redis",
-        url: "https://redis.io/",
-        note: "التخزين المؤقت وإدارة البيانات السريعة وتحسين أداء التطبيقات.",
-      },
-
-      {
-        id: "tool-26",
-        title: "PostgreSQL",
-        url: "https://www.postgresql.org/",
-        note: "إدارة قواعد البيانات العلائقية وتصميم الجداول والعلاقات والاستعلامات.",
-      },
-
-      {
-        id: "tool-27",
-        title: "MongoDB",
-        url: "https://www.mongodb.com/",
-        note: "إدارة قواعد البيانات الوثائقية وتصميم حلول تخزين البيانات غير العلائقية.",
-      },
-
-      {
-        id: "tool-28",
-        title: "DBeaver",
-        url: "https://dbeaver.io/",
-        note: "الاتصال بقواعد البيانات وإدارة الجداول والاستعلامات ومراجعة البيانات.",
-      },
-
-      {
-        id: "tool-29",
-        title: "Prometheus",
-        url: "https://prometheus.io/",
-        note: "جمع ومراقبة مؤشرات أداء الأنظمة والخدمات والبنية التحتية.",
-      },
-
-      {
-        id: "tool-30",
-        title: "Grafana",
-        url: "https://grafana.com/",
-        note: "إنشاء لوحات مراقبة لمؤشرات الأداء وصحة الأنظمة والخدمات.",
-      },
-
-      {
-        id: "tool-31",
-        title: "OpenTelemetry",
-        url: "https://opentelemetry.io/",
-        note: "جمع وتصدير بيانات Observability مثل Logs وMetrics وDistributed Traces.",
-      },
-
-      {
-        id: "tool-32",
-        title: "Jaeger",
-        url: "https://www.jaegertracing.io/",
-        note: "تحليل وتتبع الطلبات بين الخدمات داخل الأنظمة الموزعة.",
-      },
-
-      {
-        id: "tool-33",
-        title: "SonarQube",
-        url: "https://www.sonarsource.com/products/sonarqube/",
-        note: "تحليل جودة الكود واكتشاف المشكلات التقنية والبرمجية ومخاطر الصيانة.",
-      },
-
-      {
-        id: "tool-34",
-        title: "OWASP ZAP",
-        url: "https://www.zaproxy.org/",
-        note: "فحص أمان تطبيقات الويب واكتشاف بعض الثغرات والمشكلات الأمنية.",
-      },
-
-      {
-        id: "tool-35",
-        title: "Keycloak",
-        url: "https://www.keycloak.org/",
-        note: "إدارة الهوية والمصادقة والصلاحيات وتكامل أنظمة تسجيل الدخول.",
-      },
-
-      {
-        id: "tool-36",
-        title: "Jira",
-        url: "https://www.atlassian.com/software/jira",
-        note: "إدارة المهام والمشروعات التقنية ومتابعة متطلبات التصميم والتنفيذ.",
-      },
-
-      {
-        id: "tool-37",
-        title: "Confluence",
-        url: "https://www.atlassian.com/software/confluence",
-        note: "توثيق القرارات المعمارية والمتطلبات التقنية والمخططات والمواصفات.",
-      },
-
-      {
-        id: "tool-38",
-        title: "Notion",
-        url: "https://www.notion.com/",
-        note: "تنظيم التوثيق التقني وملاحظات التصميم والمعرفة الهندسية.",
-      },
-
-      {
-        id: "tool-39",
-        title: "Backstage",
-        url: "https://backstage.io/",
-        note: "إنشاء Developer Portal مركزي لإدارة الخدمات والمكونات البرمجية والتوثيق.",
-      },
-
-      {
-        id: "tool-40",
-        title: "Argo CD",
-        url: "https://argo-cd.readthedocs.io/",
-        note: "إدارة عمليات النشر المستمر للتطبيقات على Kubernetes باستخدام GitOps.",
-      },
-
-      {
-        id: "tool-41",
-        title: "GitHub Actions",
-        url: "https://github.com/features/actions",
-        note: "أتمتة عمليات الاختبار والبناء والنشر ضمن CI/CD Pipelines.",
-      },
-
-      {
-        id: "tool-42",
-        title: "Jenkins",
-        url: "https://www.jenkins.io/",
-        note: "أتمتة عمليات بناء واختبار ونشر التطبيقات البرمجية.",
-      },
-
-      {
-        id: "tool-43",
-        title: "C4 Model",
-        url: "https://c4model.com/",
-        note: "استخدام نموذج C4 لتصوير وتوثيق معمارية البرمجيات بمستويات مختلفة.",
-      },
-
-      {
-        id: "tool-44",
-        title: "Structurizr DSL",
-        url: "https://docs.structurizr.com/dsl",
-        note: "إنشاء نماذج ومخططات Software Architecture باستخدام لغة وصفية.",
-      },
-
-      {
-        id: "tool-45",
-        title: "K6",
-        url: "https://grafana.com/docs/k6/latest/",
-        note: "اختبار أداء الأنظمة وقياس قدرتها على التعامل مع أحمال المستخدمين.",
-      },
-
-      {
-        id: "tool-46",
-        title: "Apache JMeter",
-        url: "https://jmeter.apache.org/",
-        note: "اختبار أداء التطبيقات والخدمات وواجهات APIs تحت أحمال مختلفة.",
-      },
-    ],
+      ai: [
+        {
+          id: "ai-1",
+          title: "ChatGPT",
+          year: 2022,
+          url: "https://chatgpt.com/",
+          note: "تحليل متطلبات الأنظمة ومقارنة Architecture Patterns مثل Monolith وMicroservices، وإعداد Architecture Decision Records ومراجعة Trade-offs المتعلقة بالتكلفة والأداء والتوسع. المخرجات مقترحات تحتاج إلى مراجعة هندسية.",
+        },
+        {
+          id: "ai-2",
+          title: "GitHub Copilot",
+          year: 2021,
+          url: "https://github.com/features/copilot",
+          note: "تحليل الكود واقتراح Refactoring ومراجعة Pull Requests وكتابة Infrastructure as Code، ومساعدة المعماري في فهم تأثير التغييرات البرمجية على بنية النظام.",
+        },
+        {
+          id: "ai-3",
+          title: "Claude",
+          year: 2023,
+          url: "https://claude.ai/",
+          note: "تحليل وثائق الأنظمة وملفات Architecture وCodebase كبيرة، ومقارنة البدائل التقنية وكتابة ADRs وشرح الاعتماديات ومراجعة تصميم الخدمات.",
+        },
+        {
+          id: "ai-4",
+          title: "Gemini",
+          year: 2023,
+          url: "https://gemini.google.com/",
+          note: "تحليل المستندات التقنية والتصميمات المعمارية ومقارنة الخدمات السحابية، والمساعدة في كتابة Architecture Proposals وشرح الأنظمة المعقدة.",
+        },
+        {
+          id: "ai-5",
+          title: "Amazon Q Developer",
+          year: 2023,
+          url: "https://aws.amazon.com/q/developer/",
+          note: "مساعدة فرق التطوير في فهم الكود والعمل مع خدمات AWS وتحليل بعض مشكلات التطبيقات والبنية السحابية. يجب مراجعة حالة المنتج وخيارات الدعم الحالية قبل اعتماده في مشروع جديد.",
+        },
+        {
+          id: "ai-6",
+          title: "Eraser AI",
+          year: 2023,
+          url: "https://www.eraser.io/",
+          note: "إنشاء Architecture Diagrams من وصف نصي أو ملفات تقنية مثل Terraform وDatabase Schemas، مع إمكانية تعديل الرسومات وربطها بسياق المشروع.",
+        },
+        {
+          id: "ai-7",
+          title: "Lucidchart AI",
+          year: 2024,
+          url: "https://www.lucidchart.com/pages/ai",
+          note: "إنشاء وتعديل المخططات من وصف باللغة الطبيعية، والمساعدة في تحويل الأفكار إلى Diagrams قابلة للتحرير داخل بيئة Lucidchart.",
+        },
+        {
+          id: "ai-8",
+          title: "Mermaid Chart AI",
+          year: 2024,
+          url: "https://www.mermaidchart.com/",
+          note: "توليد وتعديل Mermaid Diagrams باستخدام المحادثة، وإنشاء Sequence وFlowcharts وArchitecture Diagrams يمكن الاحتفاظ بكودها ومراجعته.",
+        },
+        {
+          id: "ai-9",
+          title: "draw.io Generate",
+          year: 2025,
+          url: "https://www.drawio.com/",
+          note: "استخدام إمكانيات التوليد بالذكاء الاصطناعي للمساعدة في إنشاء أو تعديل الرسومات من وصف نصي، مع مراجعة وتحرير الأشكال والعلاقات داخل diagrams.net.",
+        },
+        {
+          id: "ai-10",
+          title: "Cursor",
+          year: 2023,
+          url: "https://cursor.com/",
+          note: "تحليل Codebase وفهم العلاقات بين الملفات والخدمات، واقتراح تعديلات على عدة أجزاء من المشروع، ومساعدة المعماري في اكتشاف الاعتماديات ومراجعة أثر التغييرات.",
+        },
+        {
+          id: "ai-11",
+          title: "Kiro",
+          year: 2025,
+          url: "https://kiro.dev/",
+          note: "بيئة تطوير Agentic تعتمد على Spec-Driven Development لتحويل المتطلبات إلى Specifications وDesign Documents وImplementation Tasks، ما يساعد على ربط قرارات التصميم بالتنفيذ والاختبارات.",
+        },
+        {
+          id: "ai-12",
+          title: "Claude Code",
+          year: 2025,
+          url: "https://code.claude.com/",
+          note: "Coding Agent يعمل على مستوى المشروع من Terminal، ويستطيع تحليل ملفات الكود والتوثيق والاعتماديات وتنفيذ تعديلات وتشغيل اختبارات، ما يساعد في مراجعة Architecture Drift وفهم الأنظمة القائمة.",
+        },
+        {
+          id: "ai-13",
+          title: "OpenAI Codex",
+          year: 2025,
+          url: "https://openai.com/codex/",
+          note: "Coding Agent لتنفيذ مهام داخل Repositories، مثل تحليل بنية المشروع وإعداد التعديلات وتشغيل الاختبارات ومراجعة التنفيذ، مع ضرورة مراجعة القرارات المعمارية الناتجة عنه.",
+        },
+        {
+          id: "ai-14",
+          title: "JetBrains Junie",
+          year: 2025,
+          url: "https://www.jetbrains.com/junie/",
+          note: "AI Coding Agent داخل بيئات JetBrains، يساعد في فهم المشروعات وتنفيذ مهام متعددة الملفات وكتابة الاختبارات وإعادة الهيكلة، مع الاستفادة من فهم IDE للكود والاعتماديات.",
+        },
+        {
+          id: "ai-15",
+          title: "GitLab Duo Agent Platform",
+          year: 2025,
+          url: "https://about.gitlab.com/gitlab-duo/",
+          note: "استخدام AI Agents ضمن دورة تطوير البرمجيات لمساعدة الفرق في تحليل المهام والكود ومراجعة التغييرات وأتمتة بعض خطوات SDLC والحوكمة.",
+        },
+        {
+          id: "ai-16",
+          title: "Amazon Bedrock",
+          year: 2023,
+          url: "https://aws.amazon.com/bedrock/",
+          note: "منصة لبناء تطبيقات وAI Agents باستخدام نماذج متعددة، ويمكن للفرق المعمارية تصميم حلول GenAI وRAG وتحديد متطلبات الأمان والتكلفة والتوسع والتكامل مع خدمات AWS.",
+        },
+        {
+          id: "ai-17",
+          title: "Amazon Bedrock AgentCore",
+          year: 2025,
+          url: "https://aws.amazon.com/bedrock/agentcore/",
+          note: "بنية لتشغيل وإدارة AI Agents على نطاق واسع، وتقييم مكونات مثل Agent Runtime وIdentity وMemory وTool Access وObservability ضمن تصميم الأنظمة المعتمدة على الوكلاء.",
+        },
+        {
+          id: "ai-18",
+          title: "Strands Agents SDK",
+          year: 2025,
+          url: "https://strandsagents.com/",
+          note: "SDK مفتوح المصدر لبناء AI Agents باستخدام نماذج وأدوات مختلفة، ويساعد المعماري في تصميم Agent Workflows وTool Calling والتنسيق بين الوكلاء.",
+        },
+        {
+          id: "ai-19",
+          title: "Eraser AI + MCP",
+          year: 2026,
+          url: "https://www.eraser.io/",
+          note: "ربط أدوات تصميم Architecture Diagrams بسياق المشروع وأدوات Coding Agents عبر التكاملات المدعومة، لتسهيل الانتقال من تحليل الكود إلى توثيق البنية ومراجعة الرسومات.",
+        },
+        {
+          id: "ai-20",
+          title: "Archyl",
+          year: 2026,
+          url: "https://www.archyl.com/",
+          note: "منصة AI لاكتشاف وتوثيق Software Architecture من Codebase، وتحديث نماذج C4 وADRs ومتابعة Architecture Changes وArchitecture Drift وربط التوثيق بمستودعات الكود.",
+        },
+        {
+          id: "ai-21",
+          title: "Catio",
+          year: 2026,
+          url: "https://www.catio.tech/",
+          note: "منصة Architecture Intelligence تساعد في تحليل البدائل المعمارية وتقييم القرارات التقنية وربط التصميم بالتنفيذ والتكلفة، بدل الاكتفاء بإنشاء رسومات توضيحية.",
+        },
+        {
+          id: "ai-22",
+          title: "AWS Agentic Architecture Workflows",
+          year: 2026,
+          url: "https://aws.amazon.com/blogs/machine-learning/from-code-to-diagrams-agentic-architecture-documentation-with-amazon-bedrock-agentcore/",
+          note: "تصميم Workflow يستخدم Agents لتحليل Codebase وتوليد Architecture Diagrams والتحقق منها وتحديث التوثيق، باستخدام Bedrock AgentCore وأدوات AWS المناسبة.",
+        },
+      ],
+    },
 
     /* -------------------------------------------------------
      * PRACTICE
@@ -1365,6 +1563,409 @@
           note: "متابعة مؤشرات Maintainability وReliability وPerformance وSecurity وقياس مدى تحقيق الأهداف المعمارية.",
         },
       ],
+
+      aiAssisted: {
+        research: {
+          title: "AI-Assisted Architecture Research",
+          description:
+            "استخدام أدوات الذكاء الاصطناعي للبحث عن الأنماط المعمارية والتقنيات المناسبة ومقارنة الحلول قبل اتخاذ القرارات الهندسية.",
+          days: [
+            {
+              id: "ai-research-1",
+              title: "Research Architecture Patterns",
+              url: "https://www.perplexity.ai/",
+              note: "يستخدم Perplexity للبحث عن Architecture Patterns مثل Modular Monolith وMicroservices وEvent-Driven Architecture وServerless، ويقارن استخداماتها والقيود والمشكلات التي تعالجها. يرجع إلى المصادر الرسمية والأبحاث الهندسية للتحقق من المعلومات قبل اعتماد أي Pattern.",
+            },
+            {
+              id: "ai-research-2",
+              title: "Compare Technology Stacks",
+              url: "https://chatgpt.com/",
+              note: "يستخدم ChatGPT لمقارنة Technology Stacks المختلفة بناءً على متطلبات المشروع، مثل اختيار Backend Framework وDatabase وMessage Broker وCloud Provider. يحدد معايير المقارنة مثل Performance وScalability وOperational Complexity وCost، ثم يتحقق من النتائج باستخدام الوثائق الرسمية وتجارب الفريق.",
+            },
+            {
+              id: "ai-research-3",
+              title: "Research Cloud Architecture Solutions",
+              url: "https://aws.amazon.com/architecture/",
+              note: "يستخدم AWS Architecture Center مع مساعدات AI مثل Amazon Q Developer لفهم Cloud Architecture Patterns والبحث عن حلول مناسبة للتوافر العالي والتوسع والتعافي من الكوارث. يقارن التصميم المقترح مع AWS Well-Architected Framework ومتطلبات المشروع الفعلية.",
+            },
+            {
+              id: "ai-research-4",
+              title: "Explore Architecture Documentation",
+              url: "https://c4model.com/",
+              note: "يستخدم Claude أو ChatGPT لتحليل متطلبات النظام وتحويلها إلى عناصر معمارية قابلة للتوثيق، مثل System Context وContainers وComponents وExternal Dependencies. يراجع المخططات الناتجة ويتأكد من أنها تمثل حدود النظام ومسؤوليات مكوناته بشكل صحيح.",
+            },
+            {
+              id: "ai-research-5",
+              title: "Research Security Architecture",
+              url: "https://owasp.org/www-project-application-security-verification-standard/",
+              note: "يستخدم ChatGPT وClaude لدراسة Security Patterns وThreat Modeling وZero Trust وAuthentication وAuthorization. يستعين بمراجع OWASP وNIST للتحقق من التوصيات وتحديد المخاطر التي يجب معالجتها في التصميم المعماري.",
+            },
+            {
+              id: "ai-research-6",
+              title: "Research System Integration Patterns",
+              url: "https://www.enterpriseintegrationpatterns.com/",
+              note: "يستخدم أدوات AI للبحث عن Integration Patterns المناسبة لربط الأنظمة، مثل API Gateway وMessage Queue وPublish-Subscribe وSaga Pattern وOutbox Pattern. يقيّم تأثير كل اختيار على Reliability وConsistency وFailure Handling.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "AI-Assisted Architecture Analysis",
+          description:
+            "استخدام AI لتحليل الأنظمة الحالية واكتشاف المشكلات المعمارية وتقييم الجودة والمخاطر والاعتماديات.",
+          days: [
+            {
+              id: "ai-analysis-1",
+              title: "Analyze Existing System Architecture",
+              url: "https://docs.anthropic.com/en/docs/claude-code/overview",
+              note: "يستخدم Claude Code لفحص ملفات المشروع والـ Modules والـ Services وملفات Configuration، وفهم طريقة اتصال المكونات ببعضها. يطلب منه إعداد ملخص للـ Architecture الحالية وتحديد نقاط الترابط الزائد والاعتماديات الحرجة، ثم يراجع النتائج مع الكود الفعلي.",
+            },
+            {
+              id: "ai-analysis-2",
+              title: "Analyze Architecture Dependencies",
+              url: "https://www.sonarsource.com/products/sonarqube/",
+              note: "يستخدم SonarQube لتحليل جودة الكود والتعقيد والـ Code Smells، مع AI Assistant مثل Cursor أو Claude Code لفهم العلاقات بين Modules وServices. يحدد Circular Dependencies وTight Coupling والمكونات التي يصعب تغييرها، ويتحقق من النتائج باستخدام Dependency Analysis.",
+            },
+            {
+              id: "ai-analysis-3",
+              title: "Evaluate Architecture Trade-offs",
+              url: "https://chatgpt.com/",
+              note: "يعرض على ChatGPT البدائل المعمارية المتاحة لمشكلة محددة، مثل Database-per-Service مقابل Shared Database أو Synchronous مقابل Asynchronous Communication. يطلب مقارنة واضحة للتكلفة والأداء والتعقيد والمخاطر، ثم يتخذ القرار بناءً على قيود المشروع وليس على توصية AI وحدها.",
+            },
+            {
+              id: "ai-analysis-4",
+              title: "Analyze System Performance Bottlenecks",
+              url: "https://grafana.com/docs/",
+              note: "يستخدم Grafana وOpenTelemetry لجمع Metrics وTraces وLogs، ويمكنه الاستعانة بـ Grafana Assistant لتحليل المؤشرات المدعومة في بيئته. يستخدم AI للمساعدة في تفسير ارتفاع Latency أو Resource Consumption، ثم يتحقق من السبب باستخدام Distributed Tracing واختبارات الأداء.",
+            },
+            {
+              id: "ai-analysis-5",
+              title: "Review Architecture Security Risks",
+              url: "https://www.threatmodelingmanifesto.org/",
+              note: "يستخدم AI لمراجعة System Components وTrust Boundaries وData Flows والمساعدة في إعداد Threat Model. يحدد احتمالات مثل Unauthorized Access وData Exposure وPrivilege Escalation، ثم يراجع التهديدات وفقًا لمراجع OWASP ونتائج Security Testing.",
+            },
+            {
+              id: "ai-analysis-6",
+              title: "Assess Technical Debt",
+              url: "https://martinfowler.com/bliki/TechnicalDebt.html",
+              note: "يستخدم Claude Code أو ChatGPT لتحليل أجزاء النظام التي تعاني من تكرار الكود أو ضعف فصل المسؤوليات أو صعوبة الاختبار والتوسع. يربط المشكلات بتأثيرها على سرعة التطوير ومخاطر التغيير وتكلفة الصيانة، ثم يحدد أولويات المعالجة.",
+            },
+          ],
+        },
+
+        production: {
+          title: "AI-Assisted Architecture Production",
+          description:
+            "استخدام AI لإنتاج وتطوير المخرجات المعمارية مثل Diagrams وArchitecture Decision Records وAPI Contracts وTechnical Specifications.",
+          days: [
+            {
+              id: "ai-production-1",
+              title: "Generate Architecture Diagrams",
+              url: "https://mermaid.js.org/",
+              note: "يستخدم ChatGPT أو Claude لتحويل وصف النظام إلى Mermaid Diagrams تشمل Flowcharts وSequence Diagrams وClass Diagrams وArchitecture Diagrams. يراجع العلاقات واتجاه تدفق البيانات وحدود الخدمات، ثم يضع الرسومات في التوثيق المعماري للمشروع.",
+            },
+            {
+              id: "ai-production-2",
+              title: "Create C4 Model Documentation",
+              url: "https://structurizr.com/",
+              note: "يستخدم Structurizr مع AI للمساعدة في إنشاء C4 Model يشمل System Context وContainer وComponent Diagrams. يحوّل وصف النظام إلى عناصر وعلاقات قابلة للمراجعة والتحديث، ويتأكد من اتساق الرسومات مع الكود والبنية الفعلية.",
+            },
+            {
+              id: "ai-production-3",
+              title: "Prepare Architecture Decision Records",
+              url: "https://adr.github.io/",
+              note: "يستخدم Claude أو ChatGPT لصياغة Architecture Decision Records تتضمن Context وDecision وAlternatives وConsequences. يوثق قرارات مثل اختيار Database أو Communication Protocol أو Deployment Architecture، ثم يراجعها مع أصحاب القرار قبل اعتمادها.",
+            },
+            {
+              id: "ai-production-4",
+              title: "Design API Contracts",
+              url: "https://swagger.io/specification/",
+              note: "يستخدم AI للمساعدة في تحويل متطلبات التكامل إلى OpenAPI Specifications، تشمل Endpoints وSchemas وAuthentication وError Responses. يراجع العقود باستخدام Swagger Editor ويتأكد من توافقها مع احتياجات الأنظمة المستهلكة للـ APIs.",
+            },
+            {
+              id: "ai-production-5",
+              title: "Generate Infrastructure Architecture Drafts",
+              url: "https://developer.hashicorp.com/terraform",
+              note: "يستخدم Amazon Q Developer أو Claude Code للمساعدة في إنشاء مسودات Terraform وInfrastructure as Code بناءً على التصميم المعماري. يراجع Modules وNetworking وIAM Policies وResource Dependencies ويختبر التغييرات باستخدام Terraform Plan قبل تطبيقها.",
+            },
+            {
+              id: "ai-production-6",
+              title: "Prepare Architecture Specifications",
+              url: "https://www.atlassian.com/software/confluence",
+              note: "يستخدم ChatGPT أو Claude لتحويل المتطلبات الوظيفية وغير الوظيفية إلى Architecture Specifications تشمل Components وInterfaces وData Flows وSecurity Requirements وScalability Constraints. ينظم المستندات في Confluence ويربطها بالقرارات والمهام الهندسية.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "AI-Assisted Architecture Automation",
+          description:
+            "ربط أدوات AI بمنصات التطوير والتوثيق والمراقبة لأتمتة مراجعات المعمارية وتحديث الوثائق ومتابعة التغييرات.",
+          days: [
+            {
+              id: "ai-automation-1",
+              title: "Automate Architecture Documentation Updates",
+              url: "https://n8n.io/",
+              note: "يستخدم n8n لربط GitHub مع أدوات AI والتوثيق، بحيث يؤدي فتح Pull Request أو تغيير ملفات Architecture إلى تشغيل Workflow يجمع التغييرات ويرسلها إلى نموذج AI لإعداد ملخص للتأثير المعماري. يراجع المهندس الملخص قبل تحديث الوثائق.",
+            },
+            {
+              id: "ai-automation-2",
+              title: "Automate Architecture Code Reviews",
+              url: "https://www.coderabbit.ai/",
+              note: "يستخدم CodeRabbit لمراجعة Pull Requests واكتشاف مشكلات الكود والاعتماديات والتغييرات التي قد تؤثر على جودة التصميم. يضيف قواعد مراجعة خاصة بالمشروع، ويتأكد من أن الملاحظات المعمارية المهمة تتم مراجعتها بواسطة Software Architect.",
+            },
+            {
+              id: "ai-automation-3",
+              title: "Automate Architecture Quality Checks",
+              url: "https://www.sonarsource.com/products/sonarqube/",
+              note: "يربط SonarQube مع CI/CD Pipeline لفحص Code Quality وMaintainability وSecurity Issues عند كل تغيير. يستخدم AI لتفسير النتائج واقتراح خطوات المعالجة، مع وضع Quality Gates تمنع تمرير التغييرات التي تخالف معايير المشروع.",
+            },
+            {
+              id: "ai-automation-4",
+              title: "Automate Infrastructure Review",
+              url: "https://www.checkov.io/",
+              note: "يستخدم Checkov داخل CI/CD لفحص Terraform وCloudFormation وKubernetes Configurations واكتشاف أخطاء الإعدادات الأمنية والممارسات غير الآمنة. يمكن استخدام AI لشرح نتائج الفحص واقتراح تعديلات، ثم يتم التحقق منها قبل دمج التغييرات.",
+            },
+            {
+              id: "ai-automation-5",
+              title: "Automate Architecture Monitoring",
+              url: "https://opentelemetry.io/docs/",
+              note: "يربط OpenTelemetry مع Grafana أو منصة Observability لجمع Metrics وTraces وLogs من الخدمات. يستخدم قدرات AI المتاحة في منصة المراقبة للمساعدة في اكتشاف Anomalies وتحليل الحوادث، ثم يربط النتائج بالمكونات والاعتماديات المعمارية.",
+            },
+            {
+              id: "ai-automation-6",
+              title: "Automate Architecture Knowledge Workflows",
+              url: "https://www.langchain.com/",
+              note: "يستخدم LangChain لبناء Workflow يسترجع Architecture Documentation وADRs وAPI Specifications من مصادر المشروع، ويتيح للفريق طرح أسئلة عليها. يطبق Retrieval-Augmented Generation مع إظهار المصادر المسترجعة حتى لا يعتمد الفريق على إجابات غير موثقة.",
+            },
+          ],
+        },
+
+        appBuilder: {
+          title: "AI Architecture & System Design Builders",
+          description:
+            "استخدام منصات وأدوات AI لبناء نماذج معمارية وأنظمة تجريبية وInfrastructure Definitions وArchitecture Documentation تساعد في اختبار التصميم قبل التنفيذ الفعلي.",
+          days: [
+            {
+              id: "ai-builder-1",
+              title: "Build C4 Architecture Models",
+              url: "https://structurizr.com/",
+              note: "يستخدم Structurizr DSL مع ChatGPT أو Claude لإنشاء نماذج C4 للنظام، وتحديد Software Systems وContainers وComponents والعلاقات بينها. يحول التصميم إلى نموذج قابل للتعديل وإعادة الاستخدام بدل الاعتماد على رسومات منفصلة يصعب تحديثها.",
+            },
+            {
+              id: "ai-builder-2",
+              title: "Build Architecture Diagrams with AI",
+              url: "https://www.eraser.io/",
+              note: "يستخدم Eraser AI لإنشاء Architecture Diagrams وCloud Architecture Diagrams وData Flow Diagrams انطلاقًا من وصف نصي. يراجع توزيع المكونات والاتصالات وحدود المسؤوليات ويعدل الرسم حتى يعكس التصميم المعتمد.",
+            },
+            {
+              id: "ai-builder-3",
+              title: "Build Cloud Architecture Prototypes",
+              url: "https://aws.amazon.com/q/developer/",
+              note: "يستخدم Amazon Q Developer للمساعدة في تصميم حلول AWS وإنشاء أو تعديل Infrastructure Code باستخدام أدوات AWS المدعومة. يبني Prototype للبنية السحابية ويحدد الخدمات المطلوبة وشبكات الاتصال والصلاحيات والتكلفة المتوقعة قبل اعتماد التصميم.",
+            },
+            {
+              id: "ai-builder-4",
+              title: "Build Infrastructure as Code Models",
+              url: "https://www.pulumi.com/",
+              note: "يستخدم Pulumi مع Claude Code أو Cursor لإنشاء Infrastructure as Code بلغات مثل TypeScript وPython وGo. يبني نماذج للشبكات والخدمات وقواعد البيانات والبيئات المختلفة، ثم يراجع الناتج باستخدام Preview وPolicy Checks قبل النشر.",
+            },
+            {
+              id: "ai-builder-5",
+              title: "Build Architecture Documentation Portals",
+              url: "https://backstage.io/",
+              note: "يستخدم Backstage لبناء Internal Developer Portal يجمع معلومات الخدمات والفرق والـ APIs والـ Dependencies والـ Documentation. يستعين بـ AI في إنشاء أو تحديث وصف الخدمات وملفات Catalog، مع ربط البيانات بمصادرها الفعلية داخل مستودعات الكود.",
+            },
+            {
+              id: "ai-builder-6",
+              title: "Build Database Architecture Models",
+              url: "https://dbdiagram.io/",
+              note: "يستخدم dbdiagram.io مع ChatGPT لإنشاء ER Diagrams من وصف المتطلبات أو SQL Schema. يحدد Entities وRelationships وPrimary Keys وForeign Keys، ثم يراجع Normalization وData Integrity ويتأكد من توافق التصميم مع طبيعة البيانات والاستعلامات المتوقعة.",
+            },
+            {
+              id: "ai-builder-7",
+              title: "Build Distributed System Prototypes",
+              url: "https://replit.com/ai",
+              note: "يستخدم Replit Agent أو Claude Code لبناء Prototype يوضح طريقة تفاعل مجموعة من الخدمات، مثل API Gateway وBackend Services وMessage Broker وDatabase. يستخدم النموذج لاختبار تدفق البيانات وسيناريوهات الفشل، ولا يعتبر Prototype بديلًا عن Production Architecture.",
+            },
+            {
+              id: "ai-builder-8",
+              title: "Build Architecture Governance Policies",
+              url: "https://www.openpolicyagent.org/",
+              note: "يستخدم Open Policy Agent مع AI للمساعدة في كتابة Rego Policies التي تفرض قواعد معمارية وأمنية على Infrastructure وKubernetes وDeployment Configurations. يختبر السياسات على أمثلة فعلية ويحدد الاستثناءات قبل تطبيقها على بيئات الإنتاج.",
+            },
+          ],
+        },
+      },
+
+      aiAgent: {
+        singleAgent: {
+          title: "AI Agent - Software Architecture Execution",
+          description:
+            "توكيل AI Coding Agent بمهام معمارية متعددة الخطوات، مع منحه صلاحيات محددة لفحص الكود والملفات والأدوات وإنتاج مخرجات قابلة للمراجعة.",
+          days: [
+            {
+              id: "ai-agent-single-1",
+              title: "Analyze Complete Software Architecture",
+              url: "https://docs.anthropic.com/en/docs/claude-code/overview",
+              note: "يشغّل Claude Code داخل Repository المشروع ويطلب منه فحص الملفات والـ Modules والـ Services وConfiguration وDependencies. ينتج Architecture Overview يوضح المكونات ومسؤولياتها وتدفق البيانات ونقاط الترابط، مع الإشارة إلى الملفات التي استند إليها في تحليله.",
+            },
+            {
+              id: "ai-agent-single-2",
+              title: "Generate Architecture Impact Analysis",
+              url: "https://www.cursor.com/",
+              note: "يستخدم Cursor Agent لفحص تغيير معماري مقترح، مثل إضافة Service جديدة أو استبدال Database أو تغيير API Contract. يبحث عن المكونات المتأثرة والـ Dependencies والاختبارات المطلوبة ويقدم Impact Analysis قبل بدء التنفيذ.",
+            },
+            {
+              id: "ai-agent-single-3",
+              title: "Refactor System Modules",
+              url: "https://docs.anthropic.com/en/docs/claude-code/overview",
+              note: "يكلف Claude Code بإعادة تنظيم Module يعاني من Tight Coupling أو ضعف Separation of Concerns. يحدد حدود التعديل ويطلب منه تنفيذ Refactoring تدريجي مع الحفاظ على السلوك الحالي وتشغيل Unit Tests وIntegration Tests بعد كل مرحلة.",
+            },
+            {
+              id: "ai-agent-single-4",
+              title: "Generate Architecture Documentation",
+              url: "https://docs.github.com/en/copilot",
+              note: "يستخدم GitHub Copilot أو Claude Code لفحص الكود وإنشاء أو تحديث Architecture Documentation وC4 Descriptions وADRs. يربط كل معلومة بملفات المشروع أو القرارات المعتمدة، ويتأكد من عدم توثيق تصميم غير موجود فعليًا.",
+            },
+            {
+              id: "ai-agent-single-5",
+              title: "Implement Architecture Constraints",
+              url: "https://www.archunit.org/",
+              note: "يكلف AI Agent بإنشاء Architecture Tests باستخدام ArchUnit أو أدوات مشابهة لفرض قواعد مثل منع اعتماد طبقة Presentation على Infrastructure مباشرة أو منع Circular Dependencies. يشغل الاختبارات على المشروع ويتأكد من اكتشاف أي مخالفة للقواعد المعمارية.",
+            },
+            {
+              id: "ai-agent-single-6",
+              title: "Review Architecture Changes Before Merge",
+              url: "https://docs.github.com/en/copilot",
+              note: "يستخدم Coding Agent لمراجعة Pull Request من منظور معماري، ويفحص التوافق مع Architecture Decision Records والـ API Contracts والـ Security Constraints. يخرج بقائمة مخاطر وملاحظات مرتبطة بالتغييرات، بينما يحتفظ الـ Software Architect بقرار الموافقة النهائي.",
+            },
+            {
+              id: "ai-agent-single-7",
+              title: "Prepare Architecture Migration Plan",
+              url: "https://martinfowler.com/articles/patterns-legacy-displacement/",
+              note: "يكلف AI Agent بتحليل Legacy Module وتجهيز خطة Migration تدريجية، تشمل المكونات الحالية والبديلة والاعتماديات ومراحل الانتقال والاختبارات وخطة Rollback. يراجع المهندس الخطة ويتأكد من إمكانية تنفيذها دون تعطيل الأنظمة الحالية.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "Multi-Agent Software Architecture Team",
+          description:
+            "فريق من AI Agents يتعاون على تحليل النظام وتصميم الحلول وتقييم المخاطر وتنفيذ المخرجات، مع وجود Supervisor Agent ينسق العمل ويجمع النتائج للمراجعة البشرية.",
+          agents: {
+            researchAgent: {
+              title: "Architecture Research Agent",
+              description:
+                "مسؤول عن جمع المعلومات والبحث عن الأنماط والتقنيات والحلول المعمارية المناسبة.",
+              days: [
+                {
+                  id: "multi-research-1",
+                  title: "Research Architecture Alternatives",
+                  url: "https://www.perplexity.ai/",
+                  note: "يستقبل متطلبات النظام من Supervisor Agent ويبحث عن Architecture Patterns المناسبة، ويقارن Modular Monolith وMicroservices وEvent-Driven Architecture وغيرها. يجمع المراجع الرسمية والتجارب الهندسية ويقدم تقريرًا بالبدائل والمزايا والقيود.",
+                },
+                {
+                  id: "multi-research-2",
+                  title: "Research Technology Compatibility",
+                  url: "https://chatgpt.com/",
+                  note: "يبحث عن توافق التقنيات المقترحة، مثل Backend Framework وDatabase وMessage Broker وCloud Services. يراجع الإصدارات المدعومة والـ Integration Capabilities والقيود التشغيلية، ثم يقدم نتائج البحث إلى Analysis Agent.",
+                },
+                {
+                  id: "multi-research-3",
+                  title: "Research Security and Compliance Requirements",
+                  url: "https://owasp.org/",
+                  note: "يجمع المتطلبات والممارسات الأمنية المتعلقة بالنظام، ويبحث في OWASP وNIST عن الضوابط المناسبة للـ Authentication وAuthorization وEncryption وData Protection. يقدم مصادر واضحة حتى يتمكن Analysis Agent من تقييم المخاطر.",
+                },
+              ],
+            },
+
+            analysisAgent: {
+              title: "Architecture Analysis Agent",
+              description:
+                "مسؤول عن تحليل متطلبات النظام والبدائل والاعتماديات والمخاطر واختيار التصميم الأنسب.",
+              days: [
+                {
+                  id: "multi-analysis-1",
+                  title: "Analyze System Requirements",
+                  url: "https://chatgpt.com/",
+                  note: "يستقبل Functional Requirements وNon-Functional Requirements ونتائج Research Agent، ويحولها إلى Architecture Constraints مثل Availability وLatency وScalability وSecurity وMaintainability. يحدد التعارضات بين المتطلبات ويطلب توضيح النقاط غير المحسومة.",
+                },
+                {
+                  id: "multi-analysis-2",
+                  title: "Evaluate Architecture Trade-offs",
+                  url: "https://www.cursor.com/",
+                  note: "يحلل البدائل المعمارية ويقارنها وفقًا لمعايير موحدة تشمل Performance وCost وComplexity وOperational Risk وTeam Capabilities. يخرج بتوصية مبررة ويحدد الافتراضات التي تعتمد عليها، دون اتخاذ القرار النهائي منفردًا.",
+                },
+                {
+                  id: "multi-analysis-3",
+                  title: "Identify Architecture Risks",
+                  url: "https://www.threatmodelingmanifesto.org/",
+                  note: "يفحص التصميم المقترح ويحدد Single Points of Failure وTight Coupling وData Consistency Risks وSecurity Threats وScalability Bottlenecks. يرتب المخاطر حسب Impact وLikelihood ويجهزها للمراجعة مع Supervisor Agent.",
+                },
+              ],
+            },
+
+            executionAgent: {
+              title: "Architecture Execution Agent",
+              description:
+                "مسؤول عن تحويل التصميم المعتمد إلى مخرجات هندسية قابلة للاستخدام، مثل Diagrams وADRs وInfrastructure Code وArchitecture Tests.",
+              days: [
+                {
+                  id: "multi-execution-1",
+                  title: "Generate Architecture Diagrams",
+                  url: "https://mermaid.js.org/",
+                  note: "يستقبل التصميم المعتمد من Analysis Agent وينشئ Mermaid Diagrams توضح System Context وService Interactions وData Flows وDeployment Structure. يتحقق من تطابق الرسومات مع المكونات والقرارات المعتمدة قبل تسليمها إلى Supervisor Agent.",
+                },
+                {
+                  id: "multi-execution-2",
+                  title: "Create Architecture Decision Records",
+                  url: "https://adr.github.io/",
+                  note: "يحول القرارات التي تم اعتمادها إلى ADRs منظمة تتضمن Context وDecision وAlternatives وConsequences. يضيف روابط للمراجع والرسومات المرتبطة بالقرار حتى يستطيع الفريق الرجوع إليها لاحقًا.",
+                },
+                {
+                  id: "multi-execution-3",
+                  title: "Generate Infrastructure and Architecture Tests",
+                  url: "https://developer.hashicorp.com/terraform",
+                  note: "ينشئ مسودات Terraform وArchitecture Tests بناءً على التصميم المعتمد، ويشغل الفحوصات المتاحة مثل Terraform Validate وPolicy Checks واختبارات Architecture Constraints. لا يطبق تغييرات Infrastructure على Production دون موافقة بشرية صريحة.",
+                },
+              ],
+            },
+
+            supervisorAgent: {
+              title: "Architecture Supervisor Agent",
+              description:
+                "ينسق بين Research وAnalysis وExecution Agents، ويراجع اكتمال المخرجات واتساقها مع متطلبات المشروع قبل عرضها على Software Architect.",
+              days: [
+                {
+                  id: "multi-supervisor-1",
+                  title: "Coordinate Architecture Agents",
+                  url: "https://www.langchain.com/langgraph",
+                  note: "يستخدم LangGraph لإدارة Workflow بين Research Agent وAnalysis Agent وExecution Agent. يحدد ترتيب المهام والبيانات التي تنتقل بين الوكلاء، ويتأكد من انتهاء كل مرحلة قبل السماح ببدء المرحلة التالية.",
+                },
+                {
+                  id: "multi-supervisor-2",
+                  title: "Validate Architecture Recommendations",
+                  url: "https://www.langchain.com/langgraph",
+                  note: "يجمع نتائج البحث والتحليل ويقارن التوصيات مع متطلبات النظام والقيود المعتمدة. يطلب إعادة التحليل إذا ظهرت تناقضات بين التصميم المقترح والمراجع أو إذا لم يتم التعامل مع مخاطر أساسية.",
+                },
+                {
+                  id: "multi-supervisor-3",
+                  title: "Review Architecture Deliverables",
+                  url: "https://c4model.com/",
+                  note: "يراجع Architecture Diagrams وADRs وInfrastructure Code وArchitecture Tests ويتأكد من اتساقها مع بعضها. ينتج تقريرًا يوضح المخرجات المكتملة والملاحظات والمخاطر والنقاط التي تحتاج قرارًا من Software Architect.",
+                },
+                {
+                  id: "multi-supervisor-4",
+                  title: "Prepare Final Architecture Proposal",
+                  url: "https://www.atlassian.com/software/confluence",
+                  note: "يجمع نتائج الوكلاء في Architecture Proposal يشمل Problem Statement وProposed Architecture وAlternatives وTrade-offs وSecurity Considerations وImplementation Roadmap. يعرض المقترح على Software Architect لمراجعته واعتماد القرار النهائي.",
+                },
+              ],
+            },
+          },
+        },
+      },
     },
 
     /* -------------------------------------------------------

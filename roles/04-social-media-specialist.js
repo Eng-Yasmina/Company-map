@@ -395,218 +395,351 @@
      * الأدوات والمنصات التقنية
      * ----------------------------------------------------- */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "Meta Business Suite",
-        url: "https://business.facebook.com/",
-        note: "إدارة صفحات Facebook وحسابات Instagram وجدولة المنشورات ومتابعة الرسائل وتحليل الأداء.",
-      },
-      {
-        id: "tool-2",
-        title: "Meta Ads Manager",
-        url: "https://www.facebook.com/adsmanager/",
-        note: "إنشاء وإدارة الحملات الإعلانية على Facebook وInstagram ومتابعة النتائج والميزانيات.",
-      },
-      {
-        id: "tool-3",
-        title: "Instagram Professional Dashboard",
-        url: "https://www.instagram.com/",
-        note: "متابعة Insights وتحليل أداء الحساب والمحتوى والجمهور.",
-      },
-      {
-        id: "tool-4",
-        title: "TikTok Business Center",
-        url: "https://business.tiktok.com/",
-        note: "إدارة الأصول والحسابات الإعلانية والموارد التسويقية الخاصة بـ TikTok.",
-      },
-      {
-        id: "tool-5",
-        title: "TikTok Ads Manager",
-        url: "https://ads.tiktok.com/",
-        note: "إنشاء الحملات الإعلانية وإدارة الجمهور والميزانيات وقياس النتائج على TikTok.",
-      },
-      {
-        id: "tool-6",
-        title: "LinkedIn Campaign Manager",
-        url: "https://www.linkedin.com/campaignmanager/",
-        note: "إدارة الحملات الإعلانية واستهداف الجمهور المهني والشركات على LinkedIn.",
-      },
-      {
-        id: "tool-7",
-        title: "YouTube Studio",
-        url: "https://studio.youtube.com/",
-        note: "إدارة قنوات YouTube ومتابعة المشاهدات والتفاعل وأداء الفيديوهات.",
-      },
-      {
-        id: "tool-8",
-        title: "Hootsuite",
-        url: "https://www.hootsuite.com/",
-        note: "إدارة حسابات التواصل الاجتماعي وجدولة المحتوى ومتابعة المحادثات والتقارير.",
-      },
-      {
-        id: "tool-9",
-        title: "Buffer",
-        url: "https://buffer.com/",
-        note: "جدولة المنشورات وإدارة المحتوى وتحليل أداء الحسابات الاجتماعية.",
-      },
-      {
-        id: "tool-10",
-        title: "Later",
-        url: "https://later.com/",
-        note: "تخطيط وجدولة المحتوى البصري وإدارة حملات Instagram وTikTok.",
-      },
-      {
-        id: "tool-11",
-        title: "Sprout Social",
-        url: "https://sproutsocial.com/",
-        note: "إدارة الحسابات والمحادثات وتحليل الأداء والاستماع الاجتماعي.",
-      },
-      {
-        id: "tool-12",
-        title: "SocialPilot",
-        url: "https://www.socialpilot.co/",
-        note: "جدولة المحتوى وإدارة حسابات متعددة وإعداد تقارير الأداء.",
-      },
-      {
-        id: "tool-13",
-        title: "Canva",
-        url: "https://www.canva.com/",
-        note: "تصميم المنشورات والقصص والعروض التقديمية والفيديوهات والمواد البصرية.",
-      },
-      {
-        id: "tool-14",
-        title: "Adobe Express",
-        url: "https://www.adobe.com/express/",
-        note: "إنشاء تصميمات وفيديوهات ومحتوى بصري سريع لمنصات التواصل.",
-      },
-      {
-        id: "tool-15",
-        title: "CapCut",
-        url: "https://www.capcut.com/",
-        note: "مونتاج الفيديوهات القصيرة وإضافة النصوص والمؤثرات والترجمات.",
-      },
-      {
-        id: "tool-16",
-        title: "Adobe Premiere Pro",
-        url: "https://www.adobe.com/products/premiere.html",
-        note: "تحرير الفيديوهات التسويقية وإنتاج محتوى احترافي للمنصات الاجتماعية.",
-      },
-      {
-        id: "tool-17",
-        title: "Adobe Photoshop",
-        url: "https://www.adobe.com/products/photoshop.html",
-        note: "تحرير الصور وتصميم المواد البصرية والإعلانات الرقمية.",
-      },
-      {
-        id: "tool-18",
-        title: "Google Analytics 4",
-        url: "https://analytics.google.com/",
-        note: "تحليل الزيارات القادمة من منصات التواصل وقياس التحويلات وسلوك المستخدمين.",
-      },
-      {
-        id: "tool-19",
-        title: "Google Looker Studio",
-        url: "https://lookerstudio.google.com/",
-        note: "إنشاء لوحات تقارير لمتابعة أداء الحسابات والحملات ومؤشرات التسويق.",
-      },
-      {
-        id: "tool-20",
-        title: "Google Trends",
-        url: "https://trends.google.com/",
-        note: "اكتشاف الموضوعات الرائجة ومتابعة الاهتمام بالموضوعات والكلمات في الأسواق المختلفة.",
-      },
-      {
-        id: "tool-21",
-        title: "AnswerThePublic",
-        url: "https://answerthepublic.com/",
-        note: "اكتشاف الأسئلة والموضوعات التي يبحث عنها الجمهور وتحويلها إلى أفكار محتوى.",
-      },
-      {
-        id: "tool-22",
-        title: "BuzzSumo",
-        url: "https://buzzsumo.com/",
-        note: "اكتشاف المحتوى الرائج وتحليل الموضوعات والمنافسين والمؤثرين.",
-      },
-      {
-        id: "tool-23",
-        title: "Socialinsider",
-        url: "https://www.socialinsider.io/",
-        note: "تحليل أداء الحسابات ومقارنة المنافسين وقياس معدلات التفاعل.",
-      },
-      {
-        id: "tool-24",
-        title: "Brandwatch",
-        url: "https://www.brandwatch.com/",
-        note: "تحليل المحادثات الرقمية ومراقبة سمعة العلامة التجارية واتجاهات الجمهور.",
-      },
-      {
-        id: "tool-25",
-        title: "Mention",
-        url: "https://mention.com/",
-        note: "متابعة الإشارات إلى العلامة التجارية ومراقبة المحادثات عبر الإنترنت.",
-      },
-      {
-        id: "tool-26",
-        title: "Notion",
-        url: "https://www.notion.com/",
-        note: "تنظيم خطط المحتوى وتقويم النشر وإدارة المهام والتعاون بين أعضاء الفريق.",
-      },
-      {
-        id: "tool-27",
-        title: "Trello",
-        url: "https://trello.com/",
-        note: "إدارة مهام السوشيال ميديا وتنظيم مراحل إنتاج المحتوى والمراجعة والنشر.",
-      },
-      {
-        id: "tool-28",
-        title: "Google Sheets",
-        url: "https://sheets.google.com/",
-        note: "إنشاء Content Calendars وتتبع المنشورات وتحليل البيانات وإعداد التقارير.",
-      },
-      {
-        id: "tool-29",
-        title: "ChatGPT",
-        url: "https://chatgpt.com/",
-        note: "المساعدة في توليد أفكار المحتوى وصياغة المنشورات وتطوير خطط النشر وتحليل البيانات.",
-      },
-      {
-        id: "tool-30",
-        title: "Grammarly",
-        url: "https://www.grammarly.com/",
-        note: "مراجعة النصوص الإنجليزية وتحسين القواعد والوضوح والنبرة.",
-      },
-      {
-        id: "tool-31",
-        title: "Bitly",
-        url: "https://bitly.com/",
-        note: "اختصار الروابط وتتبع النقرات وقياس أداء الروابط التسويقية.",
-      },
-      {
-        id: "tool-32",
-        title: "Linktree",
-        url: "https://linktr.ee/",
-        note: "إنشاء صفحة تجمع روابط الموقع والمتجر وقنوات التواصل والخدمات.",
-      },
-      {
-        id: "tool-33",
-        title: "Meta Ad Library",
-        url: "https://www.facebook.com/ads/library/",
-        note: "البحث عن الإعلانات النشطة ومراجعة الإبداع الإعلاني ورسائل المنافسين.",
-      },
-      {
-        id: "tool-34",
-        title: "TikTok Creative Center",
-        url: "https://ads.tiktok.com/business/creativecenter/",
-        note: "اكتشاف اتجاهات المحتوى والإعلانات والأصوات والمواد الإبداعية على TikTok.",
-      },
-      {
-        id: "tool-35",
-        title: "Google Drive",
-        url: "https://drive.google.com/",
-        note: "تخزين وتنظيم ملفات المحتوى والتصميمات والفيديوهات والتقارير ومشاركتها مع الفريق.",
-      },
-    ],
+    tools: {
+      beforeSoftware: [
+        {
+          id: "before-1",
+          title: "Technical SEO Audit",
+          year: null,
+          url: "",
+          note: "تنفيذ مراجعة تقنية شاملة للموقع لاكتشاف مشكلات الزحف والفهرسة والسرعة والروابط والبنية التقنية، ثم ترتيب المشكلات حسب تأثيرها وأولويتها.",
+        },
+        {
+          id: "before-2",
+          title: "Website Architecture & URL Structure",
+          year: null,
+          url: "",
+          note: "تصميم هيكل واضح للموقع يحدد الأقسام والتصنيفات والعلاقة بين الصفحات، وإنشاء URLs قصيرة ومنطقية وسهلة الفهم للزوار ومحركات البحث.",
+        },
+        {
+          id: "before-3",
+          title: "Crawl Budget Management",
+          year: null,
+          url: "",
+          note: "تحليل كفاءة زحف محركات البحث، وتقليل إهدار الزحف على الصفحات غير المهمة، ومراجعة الصفحات المكررة والفلاتر والروابط الداخلية.",
+        },
+        {
+          id: "before-4",
+          title: "Indexability Analysis",
+          year: null,
+          url: "",
+          note: "التأكد من أن الصفحات المهمة قابلة للفهرسة، ومراجعة Meta Robots وX-Robots-Tag وCanonical وHTTP Status Codes وأسباب استبعاد الصفحات.",
+        },
+        {
+          id: "before-5",
+          title: "Robots.txt Configuration",
+          year: null,
+          url: "",
+          note: "كتابة ومراجعة قواعد Robots.txt للتحكم في وصول برامج الزحف إلى أجزاء الموقع، مع تجنب منع ملفات أو صفحات ضرورية لظهور الموقع.",
+        },
+        {
+          id: "before-6",
+          title: "XML Sitemap Management",
+          year: null,
+          url: "",
+          note: "إنشاء ومراجعة XML Sitemaps للتأكد من احتوائها على URLs الأساسية والقابلة للفهرسة، وتحديثها عند إضافة الصفحات أو حذفها.",
+        },
+        {
+          id: "before-7",
+          title: "Canonicalization",
+          year: null,
+          url: "",
+          note: "تحديد النسخة الأساسية من الصفحات المتشابهة أو المكررة باستخدام Canonical Tags، ومعالجة اختلافات URLs الناتجة عن Parameters أو Pagination أو HTTP وHTTPS.",
+        },
+        {
+          id: "before-8",
+          title: "Redirect Management",
+          year: null,
+          url: "",
+          note: "إدارة تحويلات 301 و302، ومعالجة Redirect Chains وRedirect Loops، وتحديث الروابط الداخلية لتشير إلى الوجهة النهائية.",
+        },
+        {
+          id: "before-9",
+          title: "HTTP Status Code Analysis",
+          year: null,
+          url: "",
+          note: "فهم وتحليل أكواد HTTP مثل 200 و301 و302 و404 و410 و500 و503، وتحديد تأثير كل حالة على تجربة المستخدم والزحف والفهرسة.",
+        },
+        {
+          id: "before-10",
+          title: "Internal Linking Optimization",
+          year: null,
+          url: "",
+          note: "تحسين الروابط الداخلية لتسهيل اكتشاف الصفحات وتوزيع أهمية الروابط داخل الموقع، ومعالجة الصفحات اليتيمة والروابط المكسورة.",
+        },
+        {
+          id: "before-11",
+          title: "Structured Data & Schema Markup",
+          year: null,
+          url: "",
+          note: "اختيار أنواع Schema المناسبة مثل Organization وProduct وArticle وBreadcrumbList، وتنفيذها بصيغة JSON-LD والتحقق من صحتها وأهليتها للنتائج المحسنة.",
+        },
+        {
+          id: "before-12",
+          title: "International SEO & Hreflang",
+          year: null,
+          url: "",
+          note: "إعداد Hreflang للصفحات متعددة اللغات أو المناطق الجغرافية، ومراجعة قيم اللغة والمنطقة والروابط المتبادلة والنسخ الافتراضية.",
+        },
+        {
+          id: "before-13",
+          title: "Core Web Vitals Optimization",
+          year: null,
+          url: "",
+          note: "تحسين تجربة تحميل الصفحة والتفاعل والاستقرار البصري من خلال LCP وINP وCLS، والتعاون مع المطورين لمعالجة أسباب ضعف الأداء.",
+        },
+        {
+          id: "before-14",
+          title: "Page Speed Optimization",
+          year: null,
+          url: "",
+          note: "تحليل أسباب بطء الصفحات وتحسين الصور والخطوط وملفات CSS وJavaScript وCaching وCompression وتقليل الموارد التي تعطل العرض.",
+        },
+        {
+          id: "before-15",
+          title: "Mobile SEO & Responsive Testing",
+          year: null,
+          url: "",
+          note: "مراجعة تجربة الموقع على أحجام الشاشات المختلفة، والتأكد من وضوح المحتوى وسهولة التنقل وتطابق المحتوى الأساسي بين نسختي الموبايل والديسكتوب.",
+        },
+        {
+          id: "before-16",
+          title: "JavaScript SEO",
+          year: null,
+          url: "",
+          note: "فحص طريقة عرض المحتوى المعتمد على JavaScript، والتأكد من إمكانية اكتشاف الروابط والمحتوى بعد Rendering، ومراجعة المشكلات الناتجة عن Client-Side Rendering.",
+        },
+        {
+          id: "before-17",
+          title: "Log File Analysis",
+          year: null,
+          url: "",
+          note: "تحليل Server Logs لمعرفة الصفحات التي تزحف إليها محركات البحث، ومعدل تكرار الزيارات، وأكواد الاستجابة، والصفحات التي لا تحصل على اهتمام كافٍ من Googlebot.",
+        },
+        {
+          id: "before-18",
+          title: "HTTPS & Website Security",
+          year: null,
+          url: "",
+          note: "مراجعة شهادة SSL وإعداد HTTPS والتحويلات الآمنة، والتأكد من عدم وجود Mixed Content أو مشكلات تؤثر على أمان الموقع وإمكانية الوصول إليه.",
+        },
+        {
+          id: "before-19",
+          title: "Technical SEO Migration",
+          year: null,
+          url: "",
+          note: "تخطيط ومتابعة نقل الموقع أو تغيير الدومين أو إعادة هيكلة URLs، مع إعداد Redirect Mapping ومراجعة Canonicals وSitemaps والفهرسة بعد الإطلاق.",
+        },
+        {
+          id: "before-20",
+          title: "SEO Issue Prioritization",
+          year: null,
+          url: "",
+          note: "تصنيف المشكلات التقنية حسب تأثيرها على الزحف والفهرسة والأداء وعدد الصفحات المتأثرة، وتحديد الأولوية والجهد المطلوب بالتنسيق مع فريق التطوير.",
+        },
+        {
+          id: "before-21",
+          title: "Crawlability & Indexability Monitoring",
+          year: null,
+          url: "",
+          note: "متابعة عدد الصفحات القابلة للزحف والفهرسة، ومراجعة الصفحات المكتشفة والمزحوفة والمستبعدة، ومقارنة التغيرات بين الفترات.",
+        },
+        {
+          id: "before-22",
+          title: "Technical SEO Documentation",
+          year: null,
+          url: "",
+          note: "توثيق المشكلات التقنية وأسبابها والحلول المقترحة والملفات أو القوالب المتأثرة، وتسجيل التعديلات ونتائج إعادة الفحص بعد تنفيذها.",
+        },
+      ],
+
+      beforeAI: [
+        {
+          id: "tool-1",
+          title: "W3C Validator",
+          year: 1997,
+          url: "https://validator.w3.org/",
+          note: "فحص صحة بنية HTML واكتشاف أخطاء الترميز ومشكلات توافق المستند مع معايير HTML. لا يُعد اجتياز الفحص ضمانًا لتحسين الترتيب في نتائج البحث.",
+        },
+        {
+          id: "tool-2",
+          title: "Google Search Console",
+          year: 2015,
+          url: "https://search.google.com/search-console/",
+          note: "متابعة أداء الموقع في نتائج البحث، وحالة الفهرسة والزحف وتقارير الصفحات وSitemaps ومشكلات تجربة الصفحة وإشعارات Google.",
+        },
+        {
+          id: "tool-3",
+          title: "Google Analytics 4",
+          year: 2020,
+          url: "https://analytics.google.com/",
+          note: "تحليل سلوك المستخدمين والزيارات العضوية والتحويلات، وربط الأداء التقني بتفاعل الزوار ونتائج الموقع.",
+        },
+        {
+          id: "tool-4",
+          title: "Screaming Frog SEO Spider",
+          year: 2010,
+          url: "https://www.screamingfrog.co.uk/seo-spider/",
+          note: "فحص الروابط والصفحات والـ Metadata والـ Canonical والـ Redirects وأكواد HTTP، واكتشاف المشكلات التقنية على مستوى الموقع.",
+        },
+        {
+          id: "tool-5",
+          title: "Ahrefs",
+          year: 2010,
+          url: "https://ahrefs.com/",
+          note: "تحليل الروابط الخلفية والصفحات والكلمات والمنافسين، والاستفادة من Site Audit لاكتشاف عدد من مشكلات SEO التقنية.",
+        },
+        {
+          id: "tool-6",
+          title: "Semrush",
+          year: 2008,
+          url: "https://www.semrush.com/",
+          note: "فحص الموقع باستخدام Site Audit ومتابعة المشكلات التقنية ومراقبة الكلمات وتحليل المنافسين والروابط الخلفية.",
+        },
+        {
+          id: "tool-7",
+          title: "GTmetrix",
+          year: 2009,
+          url: "https://gtmetrix.com/",
+          note: "تحليل سرعة تحميل الصفحات وأسباب البطء، ومراجعة مؤشرات الأداء وتفاصيل الموارد التي تؤثر على زمن التحميل.",
+        },
+        {
+          id: "tool-8",
+          title: "WebPageTest",
+          year: 2008,
+          url: "https://www.webpagetest.org/",
+          note: "تحليل أداء الموقع من مواقع وأجهزة واتصالات مختلفة، ومراجعة Waterfall ووقت تحميل الموارد وسلوك الصفحة أثناء التحميل.",
+        },
+        {
+          id: "tool-9",
+          title: "Chrome DevTools",
+          year: 2008,
+          url: "https://developer.chrome.com/docs/devtools/",
+          note: "فحص أداء الصفحات وطلبات الشبكة وJavaScript وCSS وDOM، واكتشاف أخطاء Console ومشكلات Rendering.",
+        },
+        {
+          id: "tool-10",
+          title: "Chrome DevTools Network",
+          year: 2008,
+          url: "https://developer.chrome.com/docs/devtools/network/",
+          note: "استخدام تبويب Network لفحص طلبات الشبكة وأحجام الملفات وأوقات الاستجابة وStatus Codes والموارد التي تفشل في التحميل. وهو جزء من Chrome DevTools وليس برنامجًا مستقلًا.",
+        },
+        {
+          id: "tool-11",
+          title: "Cloudflare",
+          year: 2010,
+          url: "https://www.cloudflare.com/",
+          note: "إدارة CDN وDNS وCaching وتحسين توصيل الملفات وأداء الموقع وأمانه، مع أدوات لمراجعة إعدادات الشبكة والخادم.",
+        },
+        {
+          id: "tool-12",
+          title: "Screaming Frog Log File Analyser",
+          year: 2012,
+          url: "https://www.screamingfrog.co.uk/log-file-analyser/",
+          note: "تحليل ملفات سجلات الخادم ومراجعة نشاط برامج الزحف مثل Googlebot، ومعرفة الصفحات التي يتم زيارتها وأكواد الاستجابة وتكرار الزحف.",
+        },
+        {
+          id: "tool-13",
+          title: "Google Tag Manager",
+          year: 2012,
+          url: "https://tagmanager.google.com/",
+          note: "إدارة أكواد التتبع وأحداث القياس دون تعديل الكود في كل مرة، مع استخدامه بالتنسيق مع المطورين لتطبيق Tracking Tags بصورة صحيحة.",
+        },
+        {
+          id: "tool-14",
+          title: "Google BigQuery",
+          year: 2011,
+          url: "https://cloud.google.com/bigquery",
+          note: "تحليل مجموعات بيانات SEO الكبيرة باستخدام SQL، وربط بيانات Search Console وGA4 ومصادر البيانات الأخرى لإجراء تحليلات متقدمة.",
+        },
+        {
+          id: "tool-15",
+          title: "Google PageSpeed Insights",
+          year: 2013,
+          url: "https://pagespeed.web.dev/",
+          note: "تحليل سرعة الصفحات ومؤشرات Core Web Vitals، وعرض بيانات المستخدمين الفعلية عند توافرها بجانب نتائج الاختبارات المعملية وتوصيات التحسين.",
+        },
+        {
+          id: "tool-16",
+          title: "Google Looker Studio",
+          year: 2016,
+          url: "https://lookerstudio.google.com/",
+          note: "إنشاء تقارير ولوحات لمتابعة مؤشرات Technical SEO وربط بيانات Search Console وGA4 ومصادر أخرى.",
+        },
+        {
+          id: "tool-17",
+          title: "Google Lighthouse",
+          year: 2016,
+          url: "https://developer.chrome.com/docs/lighthouse/",
+          note: "تدقيق الأداء وإمكانية الوصول وأفضل ممارسات المواقع وSEO، مع تقارير تساعد على تحديد المشكلات التقنية التي تحتاج إلى تحسين.",
+        },
+        {
+          id: "tool-18",
+          title: "Sitebulb",
+          year: 2017,
+          url: "https://sitebulb.com/",
+          note: "تنفيذ Technical SEO Audits واكتشاف المشكلات التقنية وعرضها في تقارير مرئية تساعد على فهم بنية الموقع وتحديد الأولويات.",
+        },
+        {
+          id: "tool-19",
+          title: "Google Rich Results Test",
+          year: 2017,
+          url: "https://search.google.com/test/rich-results",
+          note: "التحقق من البيانات المنظمة واكتشاف الأخطاء التي قد تؤثر على أهلية الصفحة لبعض أنواع النتائج المحسنة في Google.",
+        },
+        {
+          id: "tool-20",
+          title: "Google URL Inspection",
+          year: 2018,
+          url: "https://search.google.com/search-console/",
+          note: "فحص عنوان URL داخل Search Console لمعرفة حالة الفهرسة وآخر عملية زحف ومعلومات النسخة التي تعرف عليها Google، وطلب إعادة الفهرسة عند الحاجة.",
+        },
+        {
+          id: "tool-21",
+          title: "Google Search Status Dashboard",
+          year: 2020,
+          url: "https://status.search.google.com/",
+          note: "متابعة حالة خدمات Google Search والتحديثات والأعطال المعلنة، للمساعدة في التمييز بين مشكلات الموقع والمشكلات العامة في خدمات البحث.",
+        },
+        {
+          id: "tool-22",
+          title: "Schema Markup Validator",
+          year: 2021,
+          url: "https://validator.schema.org/",
+          note: "التحقق من صحة Schema Markup واكتشاف أخطاء البيانات المنظمة المدعومة من Schema.org. يختلف عن Rich Results Test الذي يركز على أهلية بعض النتائج المحسنة في Google.",
+        },
+        {
+          id: "tool-23",
+          title: "Robots.txt Tester",
+          year: null,
+          url: "https://technicalseo.com/tools/robots-txt/",
+          note: "اختبار قواعد Robots.txt ومعرفة ما إذا كانت عناوين URL مسموحًا أو ممنوعًا زحفها وفق القواعد المكتوبة.",
+        },
+        {
+          id: "tool-24",
+          title: "Redirect Checker",
+          year: null,
+          url: "https://httpstatus.io/",
+          note: "فحص أكواد HTTP وسلاسل التحويلات والوجهة النهائية، واكتشاف Redirect Chains وLoops ومشكلات الاستجابة.",
+        },
+        {
+          id: "tool-25",
+          title: "XML Sitemap Validator",
+          year: null,
+          url: "https://www.xml-sitemaps.com/validate-xml-sitemap.html",
+          note: "فحص صحة ملفات XML Sitemap وبنيتها، واكتشاف مشكلات التنسيق والروابط التي قد تمنع قراءة الملف بصورة صحيحة.",
+        },
+        {
+          id: "tool-26",
+          title: "Mobile-Friendly Testing Alternatives",
+          year: null,
+          url: "https://search.google.com/test/mobile-friendly",
+          note: "رابط أداة Mobile-Friendly Test القديمة، والتي أوقفتها Google. لمراجعة تجربة الموبايل حاليًا يمكن استخدام Lighthouse وChrome DevTools وفحص Responsive Design. لا تعتمد على الرابط القديم كأداة اختبار نشطة.",
+        },
+      ],
+
+      ai: [],
+    },
 
     /* -------------------------------------------------------
      * PRACTICE
@@ -1103,6 +1236,508 @@
           note: "وضع خطة تطوير شهرية وربع سنوية تشمل الحملات والأهداف والمشروعات ومؤشرات الأداء والمسؤوليات.",
         },
       ],
+
+      aiAssisted: {
+        research: {
+          title: "AI-Assisted Research",
+          description:
+            "استخدام AI في جمع وتحليل المعلومات المتعلقة بالجمهور والمنافسين والمنصات والترندات، وتحويلها إلى فرص محتوى قابلة للتنفيذ.",
+          days: [
+            {
+              id: "sms-ai-research-1",
+              title: "Audience Research & Persona Development",
+              url: "https://chatgpt.com/",
+              note: "تحليل تعليقات الجمهور وأسئلته واهتماماته ومشكلاته المتكررة، واستخراج Audience Insights تساعد في تحديد الموضوعات والرسائل المناسبة.",
+            },
+            {
+              id: "sms-ai-research-2",
+              title: "Competitor Content Intelligence",
+              url: "https://www.socialinsider.io/",
+              note: "مقارنة محتوى المنافسين من حيث Formats وPosting Frequency وEngagement، واستخدام AI لتلخيص الأنماط والفرص التي لم يستغلوها.",
+            },
+            {
+              id: "sms-ai-research-3",
+              title: "Social Trends Discovery",
+              url: "https://trends.google.com/",
+              note: "اكتشاف الموضوعات الصاعدة وتحليل مدى ارتباطها بالجمهور والبراند، بدلًا من استخدام أي Trend لمجرد أنه منتشر.",
+            },
+            {
+              id: "sms-ai-research-4",
+              title: "Platform & Format Research",
+              url: "https://www.perplexity.ai/",
+              note: "البحث عن تحديثات المنصات وأنواع المحتوى المناسبة لكل منها، مثل Reels وCarousels وShort-form Video وLinkedIn Posts.",
+            },
+            {
+              id: "sms-ai-research-5",
+              title: "Social Listening & Sentiment Research",
+              url: "https://www.brandwatch.com/",
+              note: "تحليل المحادثات العامة حول البراند والمنتجات والمنافسين وتصنيف الانطباعات إلى إيجابية وسلبية ومحايدة، مع مراجعة السياق قبل اعتماد النتائج.",
+            },
+            {
+              id: "sms-ai-research-6",
+              title: "Influencer Discovery",
+              url: "https://www.modash.io/",
+              note: "البحث عن مؤثرين مناسبين للجمهور والقطاع، وتحليل ملاءمة المحتوى والجمهور ومؤشرات التفاعل لاختيار قائمة أولية للمراجعة.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "AI-Assisted Analysis",
+          description:
+            "استخدام AI لفهم أداء الحسابات والمحتوى والحملات، واكتشاف أسباب النتائج وتقديم توصيات عملية قابلة للاختبار.",
+          days: [
+            {
+              id: "sms-ai-analysis-1",
+              title: "Social Media Performance Analysis",
+              url: "https://www.facebook.com/business/tools/meta-business-suite",
+              note: "تحليل Reach وImpressions وEngagement وProfile Visits وFollower Growth، وتلخيص التغيرات وأهم المنشورات التي ساهمت في النتائج.",
+            },
+            {
+              id: "sms-ai-analysis-2",
+              title: "Content Format Performance",
+              url: "https://www.socialinsider.io/",
+              note: "مقارنة أداء Reels وStories وCarousels وStatic Posts لمعرفة أي Formats تحقق نتائج أفضل لكل منصة وهدف.",
+            },
+            {
+              id: "sms-ai-analysis-3",
+              title: "Audience Behavior Analysis",
+              url: "https://lookerstudio.google.com/",
+              note: "تحليل أوقات النشاط والتفاعل وسلوك الجمهور، وربط النتائج بنوع المحتوى وتوقيت النشر.",
+            },
+            {
+              id: "sms-ai-analysis-4",
+              title: "Campaign Performance Analysis",
+              url: "https://www.facebook.com/business/ads",
+              note: "تحليل نتائج الحملات الاجتماعية من حيث Reach وEngagement وClicks وConversions، مع الفصل بين الأداء العضوي والمدفوع.",
+            },
+            {
+              id: "sms-ai-analysis-5",
+              title: "Community Sentiment Analysis",
+              url: "https://www.brandwatch.com/",
+              note: "تصنيف تعليقات ورسائل الجمهور واكتشاف الشكاوى المتكررة والموضوعات التي تؤثر على صورة البراند.",
+            },
+            {
+              id: "sms-ai-analysis-6",
+              title: "Social Media Reporting Insights",
+              url: "https://lookerstudio.google.com/",
+              note: "تحويل بيانات المنصات إلى ملخص واضح يشرح ما الذي نجح وما الذي لم ينجح وما الإجراءات المقترحة للفترة التالية.",
+            },
+          ],
+        },
+
+        production: {
+          title: "AI-Assisted Content Production",
+          description:
+            "استخدام أدوات AI لتسريع إنتاج المحتوى الاجتماعي مع الحفاظ على Brand Voice ومراجعة جودة كل مادة قبل النشر.",
+          days: [
+            {
+              id: "sms-ai-production-1",
+              title: "Caption & Hook Generation",
+              url: "https://chatgpt.com/",
+              note: "إنشاء بدائل للـ Hooks وCaptions وCTAs حسب المنصة والجمهور وهدف المنشور، ثم اختيار وتحرير النسخة المناسبة.",
+            },
+            {
+              id: "sms-ai-production-2",
+              title: "Social Media Visual Creation",
+              url: "https://www.adobe.com/products/firefly.html",
+              note: "توليد أفكار وصور وعناصر بصرية مساعدة للمنشورات والحملات، مع مراجعة حقوق الاستخدام ودقة العناصر البصرية.",
+            },
+            {
+              id: "sms-ai-production-3",
+              title: "Short-form Video Production",
+              url: "https://runwayml.com/",
+              note: "تجربة توليد أو تعديل لقطات فيديو قصيرة واستخدامها كمواد مساعدة في إنتاج Reels وSocial Videos.",
+            },
+            {
+              id: "sms-ai-production-4",
+              title: "Video Editing & Repurposing",
+              url: "https://www.capcut.com/",
+              note: "تحرير الفيديوهات وإضافة Captions وSubtitles وإعادة تقطيع المحتوى الطويل إلى نسخ قصيرة مناسبة للمنصات.",
+            },
+            {
+              id: "sms-ai-production-5",
+              title: "Content Repurposing",
+              url: "https://chatgpt.com/",
+              note: "تحويل مقال أو فيديو أو Podcast إلى مجموعة منشورات وCaptions وCarousel Ideas مع تكييف كل نسخة حسب طبيعة المنصة.",
+            },
+            {
+              id: "sms-ai-production-6",
+              title: "Brand Voice & Content Review",
+              url: "https://www.grammarly.com/",
+              note: "مراجعة اللغة والوضوح والنبرة والأخطاء، ومقارنة المحتوى بإرشادات التواصل الخاصة بالبراند قبل اعتماده.",
+            },
+            {
+              id: "sms-ai-production-7",
+              title: "Social Campaign Presentation",
+              url: "https://gamma.app/",
+              note: "تجهيز عرض تقديمي للحملة يشمل الفكرة والرسائل الأساسية وأنواع المحتوى وجدول التنفيذ ومؤشرات القياس.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "AI-Assisted Social Media Automation",
+          description:
+            "بناء Workflows لتقليل الأعمال المتكررة وربط أدوات المحتوى والنشر والتقارير وخدمة العملاء.",
+          days: [
+            {
+              id: "sms-ai-automation-1",
+              title: "Content Idea Collection Workflow",
+              url: "https://n8n.io/",
+              note: "إنشاء Workflow يجمع أفكار المحتوى من مصادر محددة، ويصنفها حسب الموضوع والمنصة والأولوية، ثم يضيفها إلى Content Backlog.",
+            },
+            {
+              id: "sms-ai-automation-2",
+              title: "Content Calendar Automation",
+              url: "https://www.make.com/",
+              note: "ربط نماذج استقبال الأفكار بجدول المحتوى وإنشاء مهام تلقائية للمراجعة والتصميم والاعتماد.",
+            },
+            {
+              id: "sms-ai-automation-3",
+              title: "Content Approval Workflow",
+              url: "https://www.notion.so/",
+              note: "تنظيم انتقال المنشور بين مراحل Draft وReview وApproved وScheduled، وإرسال إشعارات للمسؤول عند الحاجة إلى مراجعة.",
+            },
+            {
+              id: "sms-ai-automation-4",
+              title: "Social Media Reporting Automation",
+              url: "https://www.n8n.io/",
+              note: "جمع البيانات من المصادر المتاحة وإعداد ملخصات دورية للأداء وإرسالها إلى فريق التسويق.",
+            },
+            {
+              id: "sms-ai-automation-5",
+              title: "Community Message Classification",
+              url: "https://www.make.com/",
+              note: "تصنيف الرسائل الواردة إلى استفسارات وشكاوى وطلبات شراء ومشكلات تحتاج إلى تصعيد، وتحويلها إلى الفريق المختص.",
+            },
+            {
+              id: "sms-ai-automation-6",
+              title: "Social Listening Alerts",
+              url: "https://www.brandwatch.com/",
+              note: "إعداد تنبيهات لمتابعة الإشارات المهمة للبراند والارتفاع غير المعتاد في الشكاوى أو المحادثات السلبية.",
+            },
+            {
+              id: "sms-ai-automation-7",
+              title: "Influencer Campaign Workflow",
+              url: "https://www.modash.io/",
+              note: "تنظيم بيانات المؤثرين وحالة التواصل والاتفاقيات والمحتوى المطلوب ومواعيد التسليم ونتائج الحملة.",
+            },
+          ],
+        },
+
+        appBuilder: {
+          title: "AI Social Media App Building",
+          description:
+            "استخدام AI App Builders لبناء أدوات داخلية صغيرة تساعد الأخصائي في تنظيم وتحليل ومتابعة عمليات السوشيال ميديا.",
+          days: [
+            {
+              id: "sms-ai-app-1",
+              title: "Social Media Content Planner",
+              url: "https://lovable.dev/",
+              note: "بناء أداة داخلية لتنظيم أفكار المنشورات حسب المنصة والتاريخ وContent Pillar وحالة التنفيذ.",
+            },
+            {
+              id: "sms-ai-app-2",
+              title: "Caption & Hook Generator",
+              url: "https://bolt.new/",
+              note: "إنشاء تطبيق يستقبل البراند والجمهور وهدف المنشور ونوع المنصة، ثم يقترح Captions وHooks قابلة للتعديل.",
+            },
+            {
+              id: "sms-ai-app-3",
+              title: "Social Media Performance Dashboard",
+              url: "https://replit.com/",
+              note: "إنشاء Dashboard لعرض مؤشرات الأداء ومقارنة المنصات والمنشورات والفترات الزمنية من خلال بيانات متصلة أو ملفات مستوردة.",
+            },
+            {
+              id: "sms-ai-app-4",
+              title: "Community Insights Analyzer",
+              url: "https://lovable.dev/",
+              note: "بناء أداة لتحليل مجموعة من التعليقات وتصنيف الموضوعات والأسئلة والشكاوى المتكررة، مع إمكانية مراجعة التصنيفات يدويًا.",
+            },
+            {
+              id: "sms-ai-app-5",
+              title: "Influencer Campaign Tracker",
+              url: "https://replit.com/",
+              note: "تطوير أداة لمتابعة المؤثرين والتكلفة والمحتوى المطلوب ومواعيد النشر والنتائج لكل تعاون.",
+            },
+            {
+              id: "sms-ai-app-6",
+              title: "Social Media Team Workflow",
+              url: "https://lovable.dev/",
+              note: "بناء لوحة داخلية لمتابعة مهام الكتابة والتصميم والمراجعة والاعتماد والجدولة بين أعضاء الفريق.",
+            },
+          ],
+        },
+      },
+
+      aiAgent: {
+        singleAgent: {
+          title: "AI Social Media Specialist Agent",
+          description:
+            "وكيل ذكي يساعد في تنفيذ مهام الأخصائي من البحث والتخطيط إلى تحليل الأداء وتجهيز التقارير، مع تدخل بشري في اعتماد المحتوى والنشر والتعامل مع الحالات الحساسة.",
+          days: [
+            {
+              id: "sms-agent-single-1",
+              title: "Audience Research Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "يحلل بيانات الجمهور والتعليقات المتاحة له، ويستخرج الاهتمامات والأسئلة والاعتراضات المتكررة ويجهز Audience Insights.",
+            },
+            {
+              id: "sms-agent-single-2",
+              title: "Competitor Research Agent",
+              url: "https://www.perplexity.ai/",
+              note: "يجمع معلومات المنافسين من المصادر المتاحة ويصنف أنواع المحتوى والرسائل والأنشطة، ثم يقدم ملخصًا للمراجعة.",
+            },
+            {
+              id: "sms-agent-single-3",
+              title: "Content Planning Agent",
+              url: "https://n8n.io/",
+              note: "يحوّل أهداف الحملة وموضوعاتها إلى اقتراحات منشورات موزعة على المنصات وContent Pillars، ويضيفها إلى جدول تخطيط المحتوى.",
+            },
+            {
+              id: "sms-agent-single-4",
+              title: "Social Content Creation Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "ينشئ مسودات Captions وHooks وCTAs ونسخ مختلفة للمنشور الواحد وفق Brand Voice وإرشادات المنصة.",
+            },
+            {
+              id: "sms-agent-single-5",
+              title: "Content Quality Agent",
+              url: "https://www.grammarly.com/",
+              note: "يراجع المسودات من حيث اللغة والوضوح والنبرة ووجود معلومات غير مؤكدة، ويقدم ملاحظات قبل الاعتماد.",
+            },
+            {
+              id: "sms-agent-single-6",
+              title: "Social Media Analytics Agent",
+              url: "https://lookerstudio.google.com/",
+              note: "يحلل بيانات الأداء المتاحة ويقارن النتائج بالأهداف ويحدد المنشورات ذات الأداء المرتفع والمنخفض.",
+            },
+            {
+              id: "sms-agent-single-7",
+              title: "Community Support Triage Agent",
+              url: "https://n8n.io/",
+              note: "يصنف الرسائل والتعليقات ويقترح ردودًا أولية للاستفسارات الشائعة، ويصعّد الشكاوى والمشكلات الحساسة إلى المسؤول البشري.",
+            },
+            {
+              id: "sms-agent-single-8",
+              title: "Social Media Reporting Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "يجمع نتائج التحليل في تقرير دوري يتضمن مؤشرات الأداء وأبرز الملاحظات والتوصيات المقترحة.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "Multi-Agent Social Media Operations Team",
+          description:
+            "فريق من الوكلاء المتخصصين يتعاون لتنفيذ دورة عمل السوشيال ميديا، من البحث والتخطيط إلى الإنتاج والتحليل. يحتاج النظام إلى تكاملات فعلية مع مصادر البيانات والأدوات، وإلى صلاحيات محددة لكل وكيل.",
+          agents: {
+            audienceResearch: {
+              title: "Audience Research Agent",
+              description:
+                "مسؤول عن فهم الجمهور واستخراج احتياجاته واهتماماته.",
+              days: [
+                {
+                  id: "sms-agent-multi-audience-1",
+                  title: "Audience Insights Collection",
+                  url: "https://platform.openai.com/docs/",
+                  note: "تحليل بيانات الجمهور والتعليقات والأسئلة المتاحة واستخراج الموضوعات والاحتياجات المتكررة.",
+                },
+                {
+                  id: "sms-agent-multi-audience-2",
+                  title: "Audience Persona Report",
+                  url: "https://chatgpt.com/",
+                  note: "إعداد ملخص لشخصيات الجمهور واهتماماته ومشكلاته ودوافع التفاعل والشراء.",
+                },
+              ],
+            },
+
+            competitorResearch: {
+              title: "Competitor & Trend Research Agent",
+              description: "مسؤول عن مراقبة المنافسين والترندات وفرص المحتوى.",
+              days: [
+                {
+                  id: "sms-agent-multi-competitor-1",
+                  title: "Competitor Content Monitoring",
+                  url: "https://www.socialinsider.io/",
+                  note: "جمع وتحليل أنشطة المنافسين وأنواع المنشورات ومعدلات النشر والتفاعل.",
+                },
+                {
+                  id: "sms-agent-multi-competitor-2",
+                  title: "Trend Opportunity Detection",
+                  url: "https://trends.google.com/",
+                  note: "اكتشاف الموضوعات الرائجة وتقييم مدى ملاءمتها للجمهور والبراند.",
+                },
+              ],
+            },
+
+            contentStrategy: {
+              title: "Social Content Strategy Agent",
+              description:
+                "مسؤول عن تحويل أهداف البراند إلى اتجاهات ورسائل وأفكار محتوى.",
+              days: [
+                {
+                  id: "sms-agent-multi-strategy-1",
+                  title: "Content Pillars Planning",
+                  url: "https://platform.openai.com/docs/",
+                  note: "اقتراح Content Pillars وتوزيع الموضوعات وفق أهداف التواصل والجمهور.",
+                },
+                {
+                  id: "sms-agent-multi-strategy-2",
+                  title: "Platform Content Mapping",
+                  url: "https://chatgpt.com/",
+                  note: "تحديد طريقة تكييف الفكرة الواحدة لتناسب Facebook وInstagram وTikTok وLinkedIn.",
+                },
+              ],
+            },
+
+            contentProduction: {
+              title: "Content Production Agent",
+              description: "مسؤول عن تجهيز المسودات والمواد الإبداعية الأولية.",
+              days: [
+                {
+                  id: "sms-agent-multi-production-1",
+                  title: "Caption & Copy Drafting",
+                  url: "https://platform.openai.com/docs/",
+                  note: "كتابة مسودات المنشورات والـ Hooks والـ CTAs وفق الـ Brief والـ Brand Voice.",
+                },
+                {
+                  id: "sms-agent-multi-production-2",
+                  title: "Creative Asset Preparation",
+                  url: "https://www.adobe.com/products/firefly.html",
+                  note: "اقتراح أو تجهيز عناصر بصرية أولية وأفكار للصور والفيديوهات لدعم فريق التصميم.",
+                },
+              ],
+            },
+
+            communityManagement: {
+              title: "Community Management Agent",
+              description:
+                "مسؤول عن تنظيم وتحليل تفاعلات الجمهور وتجهيز الردود المقترحة.",
+              days: [
+                {
+                  id: "sms-agent-multi-community-1",
+                  title: "Comment & Message Classification",
+                  url: "https://n8n.io/",
+                  note: "تصنيف التعليقات والرسائل حسب نوع الطلب والأولوية والجهة المسؤولة عن المتابعة.",
+                },
+                {
+                  id: "sms-agent-multi-community-2",
+                  title: "Reply Suggestion & Escalation",
+                  url: "https://platform.openai.com/docs/",
+                  note: "اقتراح ردود للأسئلة الشائعة وتحويل الشكاوى والمواقف الحساسة إلى موظف مختص دون إرسال رد تلقائي غير معتمد.",
+                },
+              ],
+            },
+
+            socialListening: {
+              title: "Social Listening & Crisis Monitoring Agent",
+              description:
+                "مسؤول عن مراقبة المحادثات والإشارات التي قد تؤثر على سمعة البراند.",
+              days: [
+                {
+                  id: "sms-agent-multi-listening-1",
+                  title: "Brand Mention Monitoring",
+                  url: "https://www.brandwatch.com/",
+                  note: "متابعة الإشارات والمحادثات المتعلقة بالبراند وتصنيف الاتجاه العام للنقاش.",
+                },
+                {
+                  id: "sms-agent-multi-listening-2",
+                  title: "Crisis Signal Detection",
+                  url: "https://platform.openai.com/docs/",
+                  note: "اكتشاف الارتفاع غير المعتاد في الشكاوى أو التعليقات السلبية وإرسال تنبيه للمسؤول البشري.",
+                },
+              ],
+            },
+
+            influencerMarketing: {
+              title: "Influencer Marketing Agent",
+              description:
+                "مسؤول عن البحث الأولي عن المؤثرين ومتابعة بيانات التعاون.",
+              days: [
+                {
+                  id: "sms-agent-multi-influencer-1",
+                  title: "Influencer Discovery & Evaluation",
+                  url: "https://www.modash.io/",
+                  note: "تجهيز قائمة مؤثرين محتملين وتحليل ملاءمة جمهورهم ومحتواهم للبراند.",
+                },
+                {
+                  id: "sms-agent-multi-influencer-2",
+                  title: "Influencer Campaign Tracking",
+                  url: "https://www.notion.so/",
+                  note: "متابعة حالة التواصل والاتفاق والمحتوى ومواعيد النشر والنتائج لكل مؤثر.",
+                },
+              ],
+            },
+
+            analytics: {
+              title: "Social Media Analytics Agent",
+              description: "مسؤول عن تحليل الأداء وإعداد التقارير والتوصيات.",
+              days: [
+                {
+                  id: "sms-agent-multi-analytics-1",
+                  title: "Cross-Platform Performance Analysis",
+                  url: "https://lookerstudio.google.com/",
+                  note: "مقارنة نتائج الحسابات والمنصات وتحليل مؤشرات الأداء حسب الهدف والفترة.",
+                },
+                {
+                  id: "sms-agent-multi-analytics-2",
+                  title: "Performance Recommendations",
+                  url: "https://platform.openai.com/docs/",
+                  note: "اقتراح تحسينات للمحتوى والتوقيت والتوزيع اعتمادًا على البيانات المتاحة، مع توضيح الأدلة وحدود التحليل.",
+                },
+              ],
+            },
+
+            operations: {
+              title: "Social Media Operations Agent",
+              description:
+                "مسؤول عن تنظيم سير العمل ومتابعة المهام والموافقات.",
+              days: [
+                {
+                  id: "sms-agent-multi-operations-1",
+                  title: "Content Workflow Coordination",
+                  url: "https://n8n.io/",
+                  note: "تنسيق انتقال المحتوى بين الكتابة والتصميم والمراجعة والاعتماد والجدولة.",
+                },
+                {
+                  id: "sms-agent-multi-operations-2",
+                  title: "Task & Deadline Monitoring",
+                  url: "https://trello.com/",
+                  note: "متابعة المهام المتأخرة والتنبيه إلى نقص المواد أو الموافقات المطلوبة قبل موعد النشر.",
+                },
+              ],
+            },
+
+            supervisor: {
+              title: "Social Media Supervisor Agent",
+              description:
+                "الوكيل المنسق الذي يجمع مخرجات الوكلاء ويجهز ملخصًا موحدًا للأخصائي.",
+              days: [
+                {
+                  id: "sms-agent-multi-supervisor-1",
+                  title: "Agent Task Coordination",
+                  url: "https://n8n.io/",
+                  note: "توزيع المهام على وكلاء البحث والاستراتيجية والإنتاج والتحليل ومتابعة اكتمال المخرجات.",
+                },
+                {
+                  id: "sms-agent-multi-supervisor-2",
+                  title: "Output Consistency Review",
+                  url: "https://platform.openai.com/docs/",
+                  note: "مراجعة توافق المخرجات مع الـ Brief والـ Brand Voice واكتشاف التعارضات قبل عرضها على الأخصائي.",
+                },
+                {
+                  id: "sms-agent-multi-supervisor-3",
+                  title: "Social Media Operations Summary",
+                  url: "https://www.notion.so/",
+                  note: "تجميع حالة المحتوى والمهام والتفاعلات ومؤشرات الأداء والتوصيات في تقرير واحد.",
+                },
+              ],
+            },
+          },
+        },
+      },
     },
 
     /* -------------------------------------------------------

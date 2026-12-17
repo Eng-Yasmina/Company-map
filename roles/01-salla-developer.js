@@ -2,7 +2,7 @@
   "use strict";
 
   /* =========================================================
-   * 1. QA Engineer DATA
+   * 1. Salla Developer DATA
    * ======================================================= */
 
   const data = {
@@ -141,61 +141,352 @@
      * الأدوات والمنصات التقنية
      * ----------------------------------------------------- */
 
-    tools: [
-      {
-        id: "tool-salla-1",
-        title: "Salla Partners Portal",
-        url: "https://portal.salla.partners",
-        note: "المنصة الأساسية لإدارة حساب المطور، إنشاء التطبيقات، الحصول على Client ID وSecret، وإدارة المتاجر التجريبية [citation:5].",
-      },
-      {
-        id: "tool-salla-2",
-        title: "Salla CLI",
-        note: "أداة سطر الأوامر لإنشاء وإدارة الثيمات (خصوصاً ثيمات Twilight القديمة) ومعاينتها محلياً عبر أمر salla theme preview [citation:6].",
-      },
-      {
-        id: "tool-salla-3",
-        title: "Salla Next SDK",
-        note: "حزمة التطوير الرسمية لبناء ثيمات Next.js؛ تُوفر Hooks ومكونات للتعامل مع بيانات المتجر والتوجيه (Routing) [citation:1].",
-      },
-      {
-        id: "tool-salla-4",
-        title: "React Developer Tools",
-        url: "https://react.dev/learn/react-developer-tools",
-        note: "أداة لا غنى عنها لفحص شجرة مكونات (Component Tree) ثيمات React المبنية على Next.js وتحليل الـ Props والـ State.",
-      },
-      {
-        id: "tool-salla-5",
-        title: "Twilight SDK (Legacy)",
-        note: "مكتبة JavaScript الخاصة بالثيمات التقليدية (Twig)؛ لا تزال مستخدمة في بعض الأكواد المخصصة للتعامل مع أحداث مثل page::view [citation:15].",
-      },
-      {
-        id: "tool-salla-6",
-        title: "Postman / Insomnia",
-        note: "أدوات أساسية لاختبار Salla REST APIs (مثل /products أو /orders) باستخدام رأس Authorization: Bearer [citation:3].",
-      },
-      {
-        id: "tool-salla-7",
-        title: "Salla Demo Store",
-        note: "متجر تجريبي (Test Store) يُنشأ من بوابة الشركاء لاختبار التطبيقات والثيمات دون التأثير على بيانات إنتاج حقيقية [citation:5].",
-      },
-      {
-        id: "tool-salla-8",
-        title: "Ngrok / LocalTunnel",
-        note: "أداة نفق (Tunneling) ضرورية لتوجيه Webhooks من خوادم سلة إلى بيئة التطوير المحلية (localhost) أثناء الاختبار [citation:5].",
-      },
-      {
-        id: "tool-salla-9",
-        title: "Next.js",
-        url: "https://nextjs.org/",
-        note: "إطار العمل المعتمد لثيمات سلة الجديدة؛ يُستخدم للاستفادة من Server-Side Rendering (SSR) لتحسين أداء المتجر وSEO [citation:1].",
-      },
-      {
-        id: "tool-salla-10",
-        title: "GitHub",
-        note: "المنصة التي تعتمد عليها سلة لمزامنة أكواد الثيمات (Themes) بين بوابة الشركاء وبيئة التطوير المحلية [citation:6].",
-      },
-    ],
+    tools: {
+      beforeSoftware: [
+        {
+          id: "before-1",
+          title: "Paper-Based Product Catalogs",
+          period: "Before E-commerce Platforms",
+          url: "https://www.si.edu/",
+          note: "قبل منصات التجارة الإلكترونية، كانت المتاجر تعتمد على كتالوجات ورقية لعرض المنتجات والأسعار والمواصفات، وكان العميل يختار المنتج من الكتالوج ثم يتواصل مع المتجر لإتمام الطلب.",
+        },
+        {
+          id: "before-2",
+          title: "Manual Order Registration",
+          period: "Before E-commerce Platforms",
+          url: "https://www.si.edu/",
+          note: "تسجيل طلبات العملاء يدويًا في دفاتر أو ملفات ورقية، مع كتابة بيانات العميل والمنتجات والكميات والأسعار وعنوان التوصيل ومتابعة حالة الطلب.",
+        },
+        {
+          id: "before-3",
+          title: "Manual Inventory Management",
+          period: "Before E-commerce Platforms",
+          url: "https://www.si.edu/",
+          note: "متابعة المخزون باستخدام دفاتر وجداول يدوية، وتسجيل الكميات الواردة والمباعة والمرتجعات ومراجعة الرصيد المتاح قبل تأكيد طلب العميل.",
+        },
+        {
+          id: "before-4",
+          title: "Manual Customer Communication",
+          period: "Before E-commerce Platforms",
+          url: "https://www.si.edu/",
+          note: "التواصل مع العملاء عبر الهاتف والرسائل لتأكيد الطلبات والإجابة عن استفسارات المنتجات ومتابعة الشحن والاستبدال والاسترجاع دون نظام موحد لإدارة المحادثات.",
+        },
+        {
+          id: "before-5",
+          title: "Manual Sales and Accounting Records",
+          period: "Before E-commerce Platforms",
+          url: "https://www.si.edu/",
+          note: "تسجيل المبيعات والمصروفات والمدفوعات والعمولات يدويًا، ثم إعداد تقارير الإيرادات والأرباح ومراجعة الحسابات في نهاية اليوم أو الشهر.",
+        },
+        {
+          id: "before-6",
+          title: "Traditional Storefront Design",
+          period: "Before Modern Store Builders",
+          url: "https://www.si.edu/",
+          note: "تصميم واجهات المتاجر واللافتات والملصقات والعروض الترويجية يدويًا، وتحديد طريقة عرض المنتجات والأسعار قبل ظهور أدوات تصميم المتاجر الإلكترونية.",
+        },
+      ],
+
+      beforeAI: [
+        {
+          id: "tool-salla-1",
+          title: "Salla Partners Portal",
+          year: 2017,
+          url: "https://salla.partners/",
+          note: "بوابة المطورين والشركاء لإدارة حساب المطور وإنشاء Salla Apps وإعداد Client ID وClient Secret وApp Scopes وWebhooks، وإنشاء Demo Stores واختبار التطبيقات وإدارة النشر في Salla App Store.",
+        },
+        {
+          id: "tool-salla-2",
+          title: "Salla Merchant APIs",
+          year: 2017,
+          url: "https://docs.salla.dev/",
+          note: "واجهات REST APIs للتعامل مع بيانات المتاجر والمنتجات والطلبات والعملاء والشحن والإعدادات، باستخدام OAuth 2.0 وصلاحيات App Scopes للوصول إلى بيانات المتجر بعد موافقة صاحبه.",
+        },
+        {
+          id: "tool-salla-3",
+          title: "Twilight Engine",
+          year: 2018,
+          url: "https://docs.salla.dev/twilight",
+          note: "محرك تطوير ثيمات متاجر سلة، ويشمل منظومة بناء وتخصيص واجهات المتاجر. يجب التمييز بين الثيمات التقليدية المعتمدة على Twig والثيمات الحديثة المعتمدة على React.",
+        },
+        {
+          id: "tool-salla-4",
+          title: "Twilight SDK (Legacy)",
+          year: 2018,
+          url: "https://docs.salla.dev/twilight",
+          note: "مكتبة JavaScript مرتبطة بالثيمات التقليدية، وتوفر وظائف للتعامل مع المتجر وأحداث الواجهة. تظل مهمة عند صيانة وتطوير ثيمات Twig القديمة، ولا ينبغي افتراض أنها نفس واجهات SDK المستخدمة في ثيمات React الحديثة.",
+        },
+        {
+          id: "tool-salla-5",
+          title: "Salla CLI",
+          year: 2019,
+          url: "https://docs.salla.dev/",
+          note: "أداة Command Line رسمية لإنشاء وإدارة واختبار ونشر تطبيقات وثيمات سلة. في مسار React الحديث تُستخدم أوامر مثل salla theme create وsalla theme dev وsalla theme preview وsalla theme publish.",
+        },
+        {
+          id: "tool-salla-6",
+          title: "Git",
+          year: 2005,
+          url: "https://git-scm.com/",
+          note: "إدارة إصدارات أكواد التطبيقات والثيمات وتتبع التعديلات وإنشاء Branches وMerges والرجوع إلى نسخ سابقة عند حدوث مشكلات.",
+        },
+        {
+          id: "tool-salla-7",
+          title: "GitHub",
+          year: 2008,
+          url: "https://github.com/",
+          note: "استضافة Source Code وإدارة Repositories وBranches وPull Requests والتعاون بين المطورين، ويمكن استخدامه ضمن Workflow مزامنة وتطوير الثيمات والتطبيقات.",
+        },
+        {
+          id: "tool-salla-8",
+          title: "Node.js",
+          year: 2009,
+          url: "https://nodejs.org/",
+          note: "بيئة التشغيل الأساسية لأدوات JavaScript المستخدمة في تطوير تطبيقات وثيمات سلة، وتشغيل Development Servers وBuild Scripts وإدارة حزم المشروع.",
+        },
+        {
+          id: "tool-salla-9",
+          title: "npm",
+          year: 2010,
+          url: "https://www.npmjs.com/",
+          note: "إدارة وتثبيت JavaScript Packages وتشغيل Scripts الخاصة بمشروعات التطبيقات والثيمات، ويُستخدم أيضًا لتثبيت Salla CLI.",
+        },
+        {
+          id: "tool-salla-10",
+          title: "Postman",
+          year: 2012,
+          url: "https://www.postman.com/",
+          note: "اختبار Salla REST APIs وإرسال HTTP Requests وفحص Responses وتجربة OAuth Authorization وAccess Tokens وإدارة API Collections وEnvironments.",
+        },
+        {
+          id: "tool-salla-11",
+          title: "Insomnia",
+          year: 2014,
+          url: "https://insomnia.rest/",
+          note: "بديل لاختبار REST وGraphQL APIs، يساعد في تنظيم Requests وإدارة Headers وAuthentication وEnvironment Variables أثناء تطوير تكاملات سلة.",
+        },
+        {
+          id: "tool-salla-12",
+          title: "Visual Studio Code",
+          year: 2015,
+          url: "https://code.visualstudio.com/",
+          note: "محرر الأكواد الأساسي لتطوير تطبيقات سلة وثيمات React وJavaScript وTypeScript، مع دعم Extensions وDebugging وTerminal وGit Integration.",
+        },
+        {
+          id: "tool-salla-13",
+          title: "Next.js",
+          year: 2016,
+          url: "https://nextjs.org/",
+          note: "إطار عمل React لتطوير تطبيقات الويب باستخدام Server Components وRouting وRendering Strategies. يمكن استخدامه في تطبيقات مخصصة وتكاملات سلة، لكنه ليس المتطلب الأساسي للثيمات الحديثة وفق مسار Twilight React الحالي.",
+        },
+        {
+          id: "tool-salla-14",
+          title: "React",
+          year: 2013,
+          url: "https://react.dev/",
+          note: "مكتبة JavaScript لبناء واجهات المستخدم باستخدام Components وHooks وState Management، وتُستخدم في تطوير ثيمات سلة الحديثة المعتمدة على React.",
+        },
+        {
+          id: "tool-salla-15",
+          title: "React Developer Tools",
+          year: 2015,
+          url: "https://react.dev/learn/react-developer-tools",
+          note: "أداة لفحص Component Tree في ثيمات React ومراجعة Props وState وتحليل إعادة Rendering والمساعدة في اكتشاف مشكلات أداء الواجهة.",
+        },
+        {
+          id: "tool-salla-16",
+          title: "Figma",
+          year: 2016,
+          url: "https://www.figma.com/",
+          note: "تصميم واجهات المتاجر وتجهيز UI Components وDesign Systems وResponsive Layouts قبل تحويل التصميمات إلى React Components داخل الثيم.",
+        },
+        {
+          id: "tool-salla-17",
+          title: "Vite",
+          year: 2020,
+          url: "https://vite.dev/",
+          note: "أداة Development Server وBuild Tool المستخدمة في مسار Twilight React الحديث، وتوفر Hot Module Replacement وتشغيل المشروع محليًا وتجهيز Production Builds.",
+        },
+        {
+          id: "tool-salla-18",
+          title: "pnpm",
+          year: 2017,
+          url: "https://pnpm.io/",
+          note: "Package Manager لإدارة Dependencies الخاصة بثيمات React الحديثة. توثيق Twilight الحالي يعتمد pnpm ويحدد إصدارًا متوافقًا معه لتجنب تكرار الحزم ومشكلات تشغيل الثيم.",
+        },
+        {
+          id: "tool-salla-19",
+          title: "Twilight React SDK",
+          year: 2025,
+          url: "https://docs.salla.dev/twilight/react/sdk",
+          note: "مجموعة واجهات SDK الخاصة بثيمات React الحديثة للتعامل مع وظائف المتجر من المتصفح، مثل السلة والمفضلة وتسجيل الدخول وبعض تفاعلات العميل. يتم تحميل SDK بواسطة محرك الثيم، لذلك يجب استخدامه وفق قواعد التشغيل في المتصفح وعدم افتراض توفر window.salla على الخادم.",
+        },
+        {
+          id: "tool-salla-20",
+          title: "Salla React Theme Development",
+          year: 2025,
+          url: "https://docs.salla.dev/twilight/react/start/quick-start",
+          note: "مسار تطوير الثيمات الحديثة باستخدام React وVite وSalla CLI. يبدأ بإنشاء Theme Project ثم تشغيله محليًا ومعاينته وربطه بمتجر ونشره بعد اكتمال التطوير.",
+        },
+        {
+          id: "tool-salla-21",
+          title: "Chrome DevTools",
+          year: 2009,
+          url: "https://developer.chrome.com/docs/devtools/",
+          note: "فحص واجهات المتجر وتصحيح JavaScript وCSS ومراجعة Network Requests وAPI Responses وتحليل الأداء والذاكرة ومشكلات المتصفح.",
+        },
+        {
+          id: "tool-salla-22",
+          title: "ngrok",
+          year: 2015,
+          url: "https://ngrok.com/",
+          note: "إنشاء Public URL مؤقت يوجّه إلى Localhost لاستقبال Webhooks من سلة أثناء التطوير المحلي، واختبار الأحداث دون الحاجة إلى نشر Backend على خادم إنتاج.",
+        },
+        {
+          id: "tool-salla-23",
+          title: "LocalTunnel",
+          year: 2015,
+          url: "https://localtunnel.github.io/www/",
+          note: "بديل بسيط لإنشاء Public URL مؤقت لبيئة التطوير المحلية واختبار Webhook Endpoints، مع مراعاة اختلاف الاستقرار والقيود عن خدمات Tunneling المدارة.",
+        },
+        {
+          id: "tool-salla-24",
+          title: "Salla Demo Store",
+          year: 2017,
+          url: "https://docs.salla.dev/create-app",
+          note: "متجر تجريبي يتم إنشاؤه أو ربطه من بيئة المطور لاختبار التطبيقات والتكاملات وتجربة المنتجات والطلبات والأحداث قبل التعامل مع متجر حقيقي. استخدمي بيانات تجريبية ولا تضعي بيانات عملاء حقيقيين في الاختبارات.",
+        },
+        {
+          id: "tool-salla-25",
+          title: "Webhook.site",
+          year: 2017,
+          url: "https://webhook.site/",
+          note: "أداة لمعاينة Webhook Requests وفحص Headers وPayloads والتأكد من أن أحداث سلة تصل إلى Endpoint المتوقع أثناء إعداد التكاملات وتصحيح الأخطاء.",
+        },
+      ],
+
+      ai: [
+        {
+          id: "ai-salla-1",
+          title: "ChatGPT",
+          year: 2022,
+          url: "https://chatgpt.com/",
+          note: "مساعد AI لفهم Salla APIs وOAuth 2.0 وWebhooks، وكتابة JavaScript وReact وBackend Integrations، وتحليل API Responses وDebugging أخطاء التطبيقات والثيمات. يجب مراجعة الكود والصلاحيات قبل استخدامه مع متجر حقيقي.",
+        },
+        {
+          id: "ai-salla-2",
+          title: "Claude",
+          year: 2023,
+          url: "https://claude.ai/",
+          note: "مساعد AI لتحليل ملفات مشاريع Salla الكبيرة ومراجعة Architecture وكتابة React Components وAPI Integrations وشرح أكواد Twilight القديمة والجديدة.",
+        },
+        {
+          id: "ai-salla-3",
+          title: "GitHub Copilot",
+          year: 2021,
+          url: "https://github.com/features/copilot",
+          note: "مساعد برمجي داخل IDE لاقتراح JavaScript وTypeScript وReact Code وإكمال الدوال وكتابة Tests وشرح الأكواد أثناء تطوير تطبيقات وثيمات سلة.",
+        },
+        {
+          id: "ai-salla-4",
+          title: "Gemini",
+          year: 2023,
+          url: "https://gemini.google.com/",
+          note: "مساعد AI لتحليل متطلبات تطبيقات سلة وشرح التوثيق البرمجي وتوليد أكواد React وAPI Requests والمساعدة في اكتشاف أخطاء التكاملات.",
+        },
+        {
+          id: "ai-salla-5",
+          title: "Cursor",
+          year: 2023,
+          url: "https://cursor.com/",
+          note: "AI Code Editor يستطيع تحليل ملفات المشروع وسياقها وتعديل عدة ملفات في وقت واحد، والمساعدة في بناء Salla App Features وReact Themes وتشغيل أوامر الاختبار ومراجعة الأخطاء.",
+        },
+        {
+          id: "ai-salla-6",
+          title: "Windsurf",
+          year: 2024,
+          url: "https://windsurf.com/",
+          note: "بيئة تطوير مدعومة بـAI Agents لفهم Codebase وتنفيذ مهام متعددة الخطوات وتعديل الملفات وتشغيل أوامر المشروع، ويمكن استخدامها في تطوير React Themes وSalla Integrations مع مراجعة التغييرات قبل اعتمادها.",
+        },
+        {
+          id: "ai-salla-7",
+          title: "v0 by Vercel",
+          year: 2023,
+          url: "https://v0.app/",
+          note: "توليد واجهات React من وصف نصي أو صور مرجعية، ويساعد في بناء صفحات المتجر وProduct Cards وNavigation وResponsive Sections، ثم يمكن نقل الكود وتكييفه مع بنية Twilight React.",
+        },
+        {
+          id: "ai-salla-8",
+          title: "Bolt.new",
+          year: 2024,
+          url: "https://bolt.new/",
+          note: "بيئة AI داخل المتصفح لإنشاء وتشغيل تطبيقات React وJavaScript من وصف نصي، وتجربة نماذج أولية لواجهات المتاجر ولوحات التحكم قبل دمج الكود في مشروع سلة الفعلي.",
+        },
+        {
+          id: "ai-salla-9",
+          title: "Lovable",
+          year: 2024,
+          url: "https://lovable.dev/",
+          note: "منصة AI لبناء تطبيقات ويب وواجهات React وربطها بقواعد البيانات والخدمات الخارجية، ويمكن استخدامها لتجهيز Prototype لتطبيق أو لوحة تحكم مرتبطة بتكاملات سلة.",
+        },
+        {
+          id: "ai-salla-10",
+          title: "Replit Agent",
+          year: 2024,
+          url: "https://replit.com/ai",
+          note: "AI Agent لإنشاء تطبيقات ويب من وصف طبيعي وكتابة الكود وتشغيله ومعاينة النتيجة، ويمكن الاستفادة منه في بناء نماذج أولية لتطبيقات وخدمات تتكامل مع Salla APIs.",
+        },
+        {
+          id: "ai-salla-11",
+          title: "Claude Code",
+          year: 2025,
+          url: "https://code.claude.com/",
+          note: "Coding Agent يعمل من Terminal وIDE لفهم Repository كامل وتنفيذ مهام متعددة الملفات، مثل بناء Salla API Integration وإضافة Webhook Handlers وكتابة Tests وتشغيل أوامر التطوير.",
+        },
+        {
+          id: "ai-salla-12",
+          title: "OpenAI Codex",
+          year: 2025,
+          url: "https://openai.com/codex/",
+          note: "Coding Agent لتنفيذ مهام برمجية داخل Codebase، مثل إنشاء Features لتطبيقات سلة وإصلاح Bugs وكتابة Tests ومراجعة التغييرات وتشغيل أوامر المشروع ضمن بيئة العمل المتاحة.",
+        },
+        {
+          id: "ai-salla-13",
+          title: "Gemini CLI",
+          year: 2025,
+          url: "https://github.com/google-gemini/gemini-cli",
+          note: "Terminal AI Agent يساعد في فهم ملفات المشروع وكتابة وتعديل الأكواد وتشغيل Scripts وتحليل Logs، ويمكن توجيهه لمهام React وNode.js وSalla API Development.",
+        },
+        {
+          id: "ai-salla-14",
+          title: "GitHub Copilot Coding Agent",
+          year: 2025,
+          url: "https://github.com/features/copilot",
+          note: "Agent يستقبل مهام من GitHub Issues ويحلل Repository ويقترح تغييرات على الملفات ويضيف Tests ويجهز Pull Requests لمراجعة المطور قبل الدمج.",
+        },
+        {
+          id: "ai-salla-15",
+          title: "Model Context Protocol (MCP)",
+          year: 2024,
+          url: "https://modelcontextprotocol.io/",
+          note: "بروتوكول لربط AI Agents بالأدوات والملفات والتوثيق والخدمات الخارجية من خلال MCP Servers. يمكن استخدامه لربط بيئة التطوير بمصادر توثيق سلة وأدوات البرمجة بدل الاعتماد على نسخ المعلومات يدويًا.",
+        },
+        {
+          id: "ai-salla-16",
+          title: "Salla Partners AI Agent Kit",
+          year: 2026,
+          url: "https://docs.salla.dev/2228615m0",
+          note: "مجموعة موارد وأدوات موجهة لمساعدة المطورين وAI Agents أثناء بناء تطبيقات سلة، وتدعم الاستفادة من سياق وتوثيق Salla Partners ضمن Workflow التطوير. راجعي متطلبات وإعدادات الربط الرسمية قبل توصيله ببيئة العمل.",
+        },
+        {
+          id: "ai-salla-17",
+          title: "Salla Documentation with AI Agents",
+          year: 2026,
+          url: "https://docs.salla.dev/",
+          note: "استخدام توثيق سلة الرسمي كمصدر سياق للـAI Agent عند بناء Apps وThemes، خصوصًا تفاصيل OAuth وApp Scopes وWebhooks وTwilight React SDK وSalla CLI. يجب التأكد من أن الإجابة تتبع أحدث إصدار من التوثيق.",
+        },
+      ],
+    },
 
     /* -------------------------------------------------------
      * PRACTICE
@@ -728,6 +1019,553 @@
           note: "تحديد أولويات تطوير Themes وApps والتكاملات الجديدة ومراجعة Technical Debt وتوزيع المهام ومتابعة أداء الفريق وخطط التطوير المستقبلية.",
         },
       ],
+
+      aiAssisted: {
+        research: {
+          title: "Salla Development Research",
+          description:
+            "استخدام AI للبحث في Salla Ecosystem وفهم Twilight Themes وMerchant APIs وOAuth وWebhooks واختيار الحلول المناسبة لمتطلبات المتجر أوالتطبيق.",
+          days: [
+            {
+              id: "ai-research-1",
+              title: "Research Salla Development Architecture",
+              url: "https://chatgpt.com/",
+              note: "يستخدم ChatGPT أوClaude لتحليل متطلبات المشروع وتحديد هل الحل يحتاج إلى Salla Theme Customization أوSalla App Development أوExternal API Integration، مع توضيح الأجزاء التي تحتاج إلى Frontend وBackend.",
+            },
+            {
+              id: "ai-research-2",
+              title: "Research Twilight React Themes",
+              url: "https://docs.salla.dev/twilight/react/start/quick-start",
+              note: "يستخدم AI لفهم Twilight React Themes وComponent Structure وTheme Settings وLocales وStore Data، والبحث عن الطريقة الصحيحة لتنفيذ التخصيصات وفقًا لإصدار Twilight المستخدم في المشروع.",
+            },
+            {
+              id: "ai-research-3",
+              title: "Research Salla Merchant APIs",
+              url: "https://docs.salla.dev/",
+              note: "يستخدم Perplexity أوChatGPT للبحث في Merchant APIs الخاصة بالمنتجات والطلبات والعملاء والشحن والمدفوعات، ومراجعة Endpoints وRequest Parameters وResponse Schemas وRequired Scopes.",
+            },
+            {
+              id: "ai-research-4",
+              title: "Research Salla OAuth & Permissions",
+              url: "https://docs.salla.dev/421118m0",
+              note: "يستخدم AI لفهم OAuth 2.0 Flow وAuthorization Code وAccess Tokens وRefresh Tokens وApp Scopes، وتحديد الصلاحيات المطلوبة لكل وظيفة داخل التطبيق.",
+            },
+            {
+              id: "ai-research-5",
+              title: "Research Salla Webhooks",
+              url: "https://docs.salla.dev/2316085m0",
+              note: "يستخدم AI للبحث عن Webhook Events الخاصة بالطلبات والمنتجات والعملاء والشحن، وفهم Event Payloads وSignature Verification وRetry Handling وIdempotency.",
+            },
+            {
+              id: "ai-research-6",
+              title: "Research Salla App Development",
+              url: "https://docs.salla.dev/create-app",
+              note: "يستخدم AI لتحليل خطوات إنشاء Salla Apps ومراجعة App Configuration وClient Credentials وScopes وRedirect URLs وApp Settings ومتطلبات النشر في Salla App Store.",
+            },
+            {
+              id: "ai-research-7",
+              title: "Research Salla Theme Development Tools",
+              url: "https://docs.salla.dev/twilight/react/local-development",
+              note: "يستخدم AI لمقارنة أدوات تطوير القوالب مثل Salla CLI وNode.js وpnpm وVite وGit، وفهم خطوات إنشاء Theme وتشغيله محليًا وربطه بمتجر تجريبي.",
+            },
+            {
+              id: "ai-research-8",
+              title: "Research E-commerce Integrations",
+              url: "https://www.perplexity.ai/",
+              note: "يستخدم AI للبحث عن طرق ربط Salla مع CRM وERP وShipping Providers وPayment Services وMarketing Platforms، ومقارنة REST APIs وWebhooks وIntegration Middleware حسب احتياجات المشروع.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "AI-Powered Salla Development Analysis",
+          description:
+            "استخدام AI لتحليل Salla Themes وApps وAPI Integrations واكتشاف مشكلات الواجهات والتكاملات والأمان والأداء.",
+          days: [
+            {
+              id: "ai-analysis-1",
+              title: "Analyze Salla Theme Codebase",
+              url: "https://www.cursor.com/",
+              note: "يستخدم Cursor لفحص ملفات Twilight Theme وتحليل Components وPages وHooks وTheme Settings وLocales وDependencies، وتحديد الملفات المرتبطة بالتعديلات المطلوبة.",
+            },
+            {
+              id: "ai-analysis-2",
+              title: "Analyze Twilight Components",
+              url: "https://docs.salla.dev/twilight/react",
+              note: "يستخدم AI لمراجعة Twilight Components وStore Data وTheme Configuration، وتحليل طريقة تمرير البيانات بين المكونات وتحديد مدى توافق التخصيصات مع Twilight APIs.",
+            },
+            {
+              id: "ai-analysis-3",
+              title: "Analyze Storefront UI & UX",
+              url: "https://chatgpt.com/",
+              note: "يستخدم AI لتحليل صور صفحات المتجر ومقارنتها بالتصميمات المطلوبة، واكتشاف مشكلات Product Cards وNavigation وCart وResponsive Layout وRTL وVisual Consistency.",
+            },
+            {
+              id: "ai-analysis-4",
+              title: "Analyze Salla API Responses",
+              url: "https://www.postman.com/",
+              note: "يستخدم AI لتحليل JSON Responses وAPI Requests ومراجعة Pagination وHTTP Status Codes وValidation Errors وData Mapping، وتحديد أسباب فشل التكامل بين التطبيق وSalla.",
+            },
+            {
+              id: "ai-analysis-5",
+              title: "Analyze OAuth & Token Handling",
+              url: "https://docs.salla.dev/421118m0",
+              note: "يستخدم AI لمراجعة OAuth Implementation وToken Refresh Logic وRequired Scopes وAuthorization Failures، واكتشاف احتمالات تسريب Credentials أوالتعامل غير الصحيح مع انتهاء صلاحية Access Tokens.",
+            },
+            {
+              id: "ai-analysis-6",
+              title: "Analyze Webhook Processing",
+              url: "https://docs.salla.dev/2316085m0",
+              note: "يستخدم AI لتحليل Webhook Payloads وServer Logs وEvent Processing، واكتشاف Duplicate Events وFailed Deliveries وMissing Signature Verification ومشكلات Idempotency.",
+            },
+            {
+              id: "ai-analysis-7",
+              title: "Analyze Salla Integration Errors",
+              url: "https://sentry.io/",
+              note: "يستخدم Sentry مع AI لتحليل Backend Exceptions وFailed API Requests وStack Traces ومشكلات تكامل التطبيقات، وتحديد الأخطاء الأكثر تكرارًا وتأثيرًا على التجار.",
+            },
+            {
+              id: "ai-analysis-8",
+              title: "Analyze Storefront Performance",
+              url: "https://pagespeed.web.dev/",
+              note: "يستخدم AI لتحليل Lighthouse Reports وCore Web Vitals وJavaScript Bundle وImage Loading وAPI Response Times، وتحديد أسباب بطء المتجر واقتراح تحسينات قابلة للقياس.",
+            },
+            {
+              id: "ai-analysis-9",
+              title: "Analyze Salla App Security",
+              url: "https://owasp.org/www-project-api-security/",
+              note: "يستخدم AI لمراجعة API Security وAuthorization وMerchant Data Access وSecrets Management وWebhook Validation، واكتشاف مخاطر Broken Access Control وSensitive Data Exposure.",
+            },
+          ],
+        },
+
+        production: {
+          title: "AI-Assisted Salla Development",
+          description:
+            "استخدام AI للمساعدة في تطوير Twilight Themes وSalla Apps وAPI Integrations وBackend Logic والاختبارات والتوثيق.",
+          days: [
+            {
+              id: "ai-production-1",
+              title: "Generate Twilight React Components",
+              url: "https://www.cursor.com/",
+              note: "يستخدم Cursor أوGitHub Copilot لإنشاء React Components داخل Twilight Theme باستخدام TypeScript وCSS، وتنفيذ Header وFooter وProduct Cards وCustom Sections وفقًا لبنية القالب وتوثيق Salla.",
+            },
+            {
+              id: "ai-production-2",
+              title: "Generate Salla Theme Customizations",
+              url: "https://docs.salla.dev/twilight/react",
+              note: "يستخدم AI لتطوير Theme Settings وCustom Components وHomepage Sections وProduct Page Layouts، مع مراعاة طريقة إعداد البيانات والخصائص التي يتيحها Twilight Engine.",
+            },
+            {
+              id: "ai-production-3",
+              title: "Generate Responsive RTL Storefront",
+              url: "https://developer.mozilla.org/en-US/docs/Web/CSS",
+              note: "يستخدم AI لإنشاء CSS وResponsive Layouts تدعم العربية والإنجليزية وRTL وLTR، وتخصيص Typography وSpacing وNavigation وMobile Product Cards مع اختبار المظهر على أحجام الشاشات المختلفة.",
+            },
+            {
+              id: "ai-production-4",
+              title: "Generate Salla Merchant API Integration",
+              url: "https://docs.salla.dev/",
+              note: "يستخدم Claude Code أوCursor لإنشاء Backend Services تتعامل مع Merchant APIs، وتنفيذ Requests وResponse Mapping وPagination وError Handling وفقًا للتوثيق والصلاحيات المطلوبة.",
+            },
+            {
+              id: "ai-production-5",
+              title: "Generate Salla OAuth Implementation",
+              url: "https://docs.salla.dev/421118m0",
+              note: "يستخدم AI للمساعدة في كتابة OAuth Authorization Flow وCallback Endpoints وToken Exchange وRefresh Logic، مع حفظ Client Secret وTokens في Backend آمن وعدم كشفها داخل Frontend Code.",
+            },
+            {
+              id: "ai-production-6",
+              title: "Generate Webhook Handlers",
+              url: "https://docs.salla.dev/2316085m0",
+              note: "يستخدم AI لإنشاء Backend Webhook Endpoints لمعالجة Order Events وProduct Events وStore Events، والتحقق من صحة الطلبات وتسجيل الأحداث وتنفيذ Idempotency وQueue Processing.",
+            },
+            {
+              id: "ai-production-7",
+              title: "Generate Salla App Backend",
+              url: "https://www.cursor.com/",
+              note: "يستخدم Cursor أوClaude Code لإنشاء Backend Modules لإدارة Merchant Connections وOAuth Tokens وAPI Requests وBusiness Logic وDatabase Models وBackground Jobs الخاصة بتطبيق Salla.",
+            },
+            {
+              id: "ai-production-8",
+              title: "Generate Salla Embedded App Interfaces",
+              url: "https://docs.salla.dev/",
+              note: "يستخدم AI لتطوير Dashboard Interfaces وMerchant Settings وReports وConfiguration Forms داخل Salla App، مع الالتزام بمتطلبات Embedded App Integration وطرق عرض التطبيق داخل لوحة التاجر.",
+            },
+            {
+              id: "ai-production-9",
+              title: "Generate Salla API Tests",
+              url: "https://www.postman.com/",
+              note: "يستخدم AI لإنشاء Postman Collections وAPI Test Cases لاختبار Authentication وProducts وOrders وWebhook Endpoints وError Responses، والتأكد من توافق Requests مع Salla API Contracts.",
+            },
+            {
+              id: "ai-production-10",
+              title: "Generate Theme & App Documentation",
+              url: "https://docs.salla.dev/",
+              note: "يستخدم AI لتجهيز Technical Documentation تشمل Theme Components وApp Configuration وAPI Integrations وOAuth Scopes وWebhook Events وInstallation Instructions، مع مراجعة التوثيق مقابل التنفيذ الفعلي.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "Salla Development Automation",
+          description:
+            "ربط AI مع Salla APIs وGitHub وCI/CD وMonitoring Tools لأتمتة الاختبارات ومراجعة الكود ومزامنة البيانات ومتابعة الأحداث.",
+          days: [
+            {
+              id: "ai-automation-1",
+              title: "Automate Salla Theme Code Reviews",
+              url: "https://www.coderabbit.ai/",
+              note: "يستخدم CodeRabbit لمراجعة Pull Requests الخاصة بـTwilight Themes وتحليل React Components وTypeScript وCSS وCode Quality، واكتشاف Bugs المحتملة قبل دمج التعديلات.",
+            },
+            {
+              id: "ai-automation-2",
+              title: "Automate Salla Theme Testing",
+              url: "https://playwright.dev/",
+              note: "يربط Playwright مع GitHub Actions لاختبار صفحات المتجر وسيناريوهات Navigation وProduct Details وCart وSearch وRTL، وتشغيل الاختبارات تلقائيًا عند تحديث القالب.",
+            },
+            {
+              id: "ai-automation-3",
+              title: "Automate Theme Build & Preview",
+              url: "https://docs.salla.dev/twilight/react/local-development",
+              note: "يستخدم Salla CLI مع GitHub Workflows لتنظيم عمليات Build وCode Checks وTheme Preview، وتجهيز التعديلات للاختبار قبل تنفيذ Publish من خلال Salla CLI.",
+            },
+            {
+              id: "ai-automation-4",
+              title: "Automate Salla API Testing",
+              url: "https://learning.postman.com/",
+              note: "يستخدم Postman وNewman لتشغيل API Collections تلقائيًا واختبار Authentication وProducts وOrders وError Handling، وإرسال نتائج الاختبارات إلى CI/CD Pipeline.",
+            },
+            {
+              id: "ai-automation-5",
+              title: "Automate Salla Webhook Workflows",
+              url: "https://n8n.io/",
+              note: "يربط Salla Webhooks مع n8n لاستقبال الأحداث وتشغيل Workflows مثل إرسال إشعارات الطلبات وتحديث CRM ومزامنة بيانات الشحن، مع استخدام Backend للتحقق من الأحداث وتنفيذ العمليات الحساسة.",
+            },
+            {
+              id: "ai-automation-6",
+              title: "Automate Order & Inventory Synchronization",
+              url: "https://docs.salla.dev/",
+              note: "يستخدم n8n أوBackend Workers مع Salla APIs وWebhooks لمزامنة Orders وProducts وInventory بين Salla وأنظمة ERP وCRM، مع تسجيل Sync Status ومعالجة التكرار وفشل المزامنة.",
+            },
+            {
+              id: "ai-automation-7",
+              title: "Automate Salla App Error Monitoring",
+              url: "https://sentry.io/",
+              note: "يربط Sentry مع Backend Application لمراقبة OAuth Failures وAPI Errors وWebhook Processing Failures وBackground Jobs، وإرسال Alerts عند حدوث أخطاء مؤثرة.",
+            },
+            {
+              id: "ai-automation-8",
+              title: "Automate Dependency Security Checks",
+              url: "https://github.com/features/security",
+              note: "يستخدم Dependabot وGitHub Code Security لمراجعة Dependencies الخاصة بـTheme وApp Backend، واكتشاف Vulnerabilities وتجهيز تحديثات أمنية لمراجعتها قبل الدمج.",
+            },
+            {
+              id: "ai-automation-9",
+              title: "Automate Merchant Notifications",
+              url: "https://n8n.io/",
+              note: "يستخدم n8n مع Salla Webhooks وEmail أوSlack أوWhatsApp Business Integrations لتشغيل إشعارات مخصصة عند حدوث أحداث معينة داخل المتجر، حسب الصلاحيات وسياسات الخدمات المتصلة.",
+            },
+            {
+              id: "ai-automation-10",
+              title: "Automate Release Documentation",
+              url: "https://github.com/features/actions",
+              note: "يربط GitHub Actions مع GitHub API وLLM APIs لتجميع Pull Requests والتغييرات وإعداد Release Notes وDeployment Reports، مع مراجعة المطور قبل اعتماد الإصدار.",
+            },
+          ],
+        },
+
+        appBuilder: {
+          title: "AI Salla Theme & App Builders",
+          description:
+            "استخدام AI Builders لإنشاء واجهات المتاجر والقوالب وتطبيقات التجار وواجهات الإدارة، ثم تخصيص الكود وتنفيذ تكاملات Salla الرسمية واختبارها.",
+          days: [
+            {
+              id: "ai-builder-1",
+              title: "Build Storefront UI with v0",
+              url: "https://v0.app/",
+              note: "يستخدم v0 لتوليد React وNext.js UI Designs مثل Home Pages وProduct Cards وCategory Pages وCart Interfaces وMerchant Dashboards، ثم ينقل الكود إلى Twilight Theme ويعيد تكييفه مع بنية Salla وبيانات المتجر.",
+            },
+            {
+              id: "ai-builder-2",
+              title: "Build React Interfaces with Lovable",
+              url: "https://lovable.dev/",
+              note: "يستخدم Lovable لبناء Prototypes وReact Interfaces لتطبيقات التجار، مثل Settings Pages وReports وAdmin Dashboards، ويمكن استخدام Supabase لخدمات Backend الخاصة بالتطبيق، مع تنفيذ Salla OAuth وMerchant API Integration بشكل مستقل.",
+            },
+            {
+              id: "ai-builder-3",
+              title: "Build Full Stack Prototypes with Bolt",
+              url: "https://bolt.new/",
+              note: "يستخدم Bolt.new لتوليد React Frontend وBackend Prototypes من وصف المشروع، وتجربة واجهات إدارة المنتجات والطلبات والتقارير، ثم يخصص المطور Backend Integration ليتعامل مع Salla APIs وOAuth بطريقة آمنة.",
+            },
+            {
+              id: "ai-builder-4",
+              title: "Build Merchant Applications with Replit Agent",
+              url: "https://replit.com/ai",
+              note: "يستخدم Replit Agent لبناء تطبيقات ويب أولية للتجار تشمل React Dashboard وBackend Services وDatabase Models، ثم يضيف المطور Salla App Credentials وOAuth Flow وWebhook Endpoints ويختبر التطبيق على Demo Store.",
+            },
+            {
+              id: "ai-builder-5",
+              title: "Generate Storefront Designs from Figma",
+              url: "https://www.builder.io/",
+              note: "يستخدم Builder.io Visual Copilot لتحويل Figma Designs إلى React Components، ثم يعيد تنظيم المكونات لتناسب Twilight Theme ويضبط Store Data وProduct Components وRTL وResponsive Behavior.",
+            },
+            {
+              id: "ai-builder-6",
+              title: "Generate Theme Components with AI",
+              url: "https://www.cursor.com/",
+              note: "يستخدم Cursor لإنشاء وتعديل Twilight React Components من خلال Prompts مرتبطة بملفات المشروع وتوثيق Salla، وتنفيذ Sections وProduct Cards وNavigation وTheme Settings مع تشغيل المشروع محليًا لمراجعة النتائج.",
+            },
+            {
+              id: "ai-builder-7",
+              title: "Build Salla App Admin Dashboards",
+              url: "https://v0.app/",
+              note: "يستخدم v0 أوLovable لتوليد Merchant Dashboard يتضمن Analytics وOrder Reports وIntegration Settings وConfiguration Forms، ثم يربط الواجهات بالـBackend الخاص بالتطبيق ويطبق صلاحيات الوصول.",
+            },
+            {
+              id: "ai-builder-8",
+              title: "Build Salla Integration Workflows",
+              url: "https://n8n.io/",
+              note: "يستخدم n8n لبناء Integration Workflows تربط Salla Webhooks وMerchant APIs مع CRM وERP وShipping Services وNotification Systems، مع وضع OAuth Token Management وSignature Verification والعمليات الحساسة داخل Backend آمن.",
+            },
+            {
+              id: "ai-builder-9",
+              title: "Generate Salla App Backend Modules",
+              url: "https://www.cursor.com/",
+              note: "يستخدم Cursor أوClaude Code لتوليد Backend Modules الخاصة بـOAuth وMerchant Connections وAPI Clients وWebhook Handlers وQueue Jobs وDatabase Operations، وفقًا لمتطلبات Salla الرسمية.",
+            },
+            {
+              id: "ai-builder-10",
+              title: "Test AI-Generated Salla Applications",
+              url: "https://playwright.dev/",
+              note: "يستخدم Playwright لاختبار Merchant Dashboard وStorefront UI وAuthentication Screens وApp Workflows، بالإضافة إلى Postman لاختبار API Requests وWebhook Processing قبل تسليم التطبيق.",
+            },
+            {
+              id: "ai-builder-11",
+              title: "Prepare Salla Theme for Publishing",
+              url: "https://docs.salla.dev/twilight/react/local-development/publish",
+              note: "يستخدم AI لمراجعة Theme Structure وComponents وLocales وTheme Settings وDocumentation، ثم يستخدم المطور Salla CLI لتنفيذ Publish وإرسال القالب لمراجعة Salla قبل إتاحته للتجار.",
+            },
+            {
+              id: "ai-builder-12",
+              title: "Prepare Salla App for Publishing",
+              url: "https://docs.salla.dev/create-app",
+              note: "يستخدم AI لمراجعة App Description وRequired Scopes وOAuth Flow وWebhook Configuration وTesting Documentation، ثم يتابع المطور خطوات App Testing وApp Publishing من خلال Salla Partners Portal.",
+            },
+          ],
+        },
+      },
+
+      aiAgent: {
+        singleAgent: {
+          title: "AI Salla Development Agent",
+          description:
+            "استخدام Coding Agent لديه صلاحية قراءة ملفات المشروع وتعديلها وتشغيل Terminal وTests لتنفيذ مهام تطوير Twilight Themes وSalla Apps متعددة الخطوات.",
+          days: [
+            {
+              id: "ai-agent-single-1",
+              title: "Delegate Twilight Theme Analysis",
+              url: "https://www.anthropic.com/claude-code",
+              note: "يفوض Claude Code أوCursor Agent بقراءة ملفات Twilight Theme وتحليل Components وPages وTheme Settings وDependencies، وتجهيز خريطة للملفات التي تحتاج إلى تعديل لتنفيذ متطلبات المتجر.",
+            },
+            {
+              id: "ai-agent-single-2",
+              title: "Delegate Complete Theme Customization",
+              url: "https://www.cursor.com/",
+              note: "يطلب من Cursor Agent تنفيذ Theme Customization تشمل React Components وResponsive CSS وRTL وHomepage Sections وProduct Layouts، مع الالتزام ببنية Twilight وتشغيل القالب محليًا للتحقق من النتائج.",
+            },
+            {
+              id: "ai-agent-single-3",
+              title: "Delegate Salla API Integration",
+              url: "https://www.anthropic.com/claude-code",
+              note: "يفوض Claude Code بإنشاء API Client وBackend Services للتعامل مع Merchant APIs، وتنفيذ Requests وPagination وResponse Mapping وError Handling، مع مراجعة Scopes المطلوبة.",
+            },
+            {
+              id: "ai-agent-single-4",
+              title: "Delegate OAuth Implementation",
+              url: "https://www.cursor.com/",
+              note: "يطلب من Coding Agent تنفيذ OAuth Authorization Flow وCallback Routes وToken Exchange وRefresh Logic وMerchant Connection Storage، مع التأكد من عدم وضع Client Secret أوAccess Tokens في Frontend.",
+            },
+            {
+              id: "ai-agent-single-5",
+              title: "Delegate Webhook Development",
+              url: "https://www.anthropic.com/claude-code",
+              note: "يفوض Agent بإنشاء Webhook Endpoints لمعالجة Salla Events وكتابة Event Handlers وQueue Jobs وLogging وIdempotency، ثم اختبار الحالات المختلفة باستخدام Payload Samples.",
+            },
+            {
+              id: "ai-agent-single-6",
+              title: "Delegate Salla App Development",
+              url: "https://www.cursor.com/",
+              note: "يطلب من Cursor Agent تطوير Feature متكاملة داخل Salla App تشمل Merchant Dashboard وBackend Logic وDatabase Operations وSalla API Integration، مع تشغيل الاختبارات ومراجعة الملفات المتأثرة.",
+            },
+            {
+              id: "ai-agent-single-7",
+              title: "Delegate Theme & App Debugging",
+              url: "https://www.anthropic.com/claude-code",
+              note: "يفوض Claude Code بتحليل Build Errors وBrowser Console وBackend Logs وFailed API Requests، وتحديد Root Cause وتنفيذ الإصلاحات وتشغيل Regression Tests للتحقق من عدم ظهور مشكلات جديدة.",
+            },
+            {
+              id: "ai-agent-single-8",
+              title: "Delegate Salla Integration Testing",
+              url: "https://playwright.dev/",
+              note: "يطلب من Coding Agent إعداد Playwright وPostman Tests لاختبار Storefront Workflows وMerchant Dashboard وOAuth وWebhook Processing وAPI Responses، وتحليل النتائج وتجهيز Test Report.",
+            },
+            {
+              id: "ai-agent-single-9",
+              title: "Delegate Release Preparation",
+              url: "https://docs.salla.dev/twilight/react/local-development",
+              note: "يفوض Agent بمراجعة Project Structure وDependencies وBuild Configuration وDocumentation وGit Changes، وتجهيز Release Checklist دون تنفيذ نشر أوتغيير Production Credentials إلا بعد موافقة المطور.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "Multi-Agent Salla Development Team",
+          description:
+            "تقسيم تطوير Salla Themes وApps بين Agents متخصصة في البحث والتحليل والتنفيذ والمراجعة، وتنسيق عملها باستخدام LangGraph أوOrchestration Framework مشابه.",
+          agents: {
+            researchAgent: {
+              title: "Salla Research Agent",
+              description:
+                "مسؤول عن فهم متطلبات المشروع والبحث في توثيق Salla وTwilight وMerchant APIs وOAuth وWebhooks قبل بدء التنفيذ.",
+              days: [
+                {
+                  id: "multi-research-1",
+                  title: "Research Salla Project Requirements",
+                  url: "https://www.perplexity.ai/",
+                  note: "يحلل متطلبات العميل ويحدد هل المشروع يحتاج إلى Theme أوApp أوExternal Integration، ويجمع المعلومات المتعلقة بخصائص المتجر والوظائف المطلوبة والقيود التقنية.",
+                },
+                {
+                  id: "multi-research-2",
+                  title: "Research Twilight Theme Capabilities",
+                  url: "https://docs.salla.dev/twilight/react",
+                  note: "يبحث في Twilight Documentation عن Components وTheme Settings وStore Data وCLI Commands، ويحدد الإمكانيات المتاحة لتنفيذ التخصيصات المطلوبة.",
+                },
+                {
+                  id: "multi-research-3",
+                  title: "Research Merchant APIs & Webhooks",
+                  url: "https://docs.salla.dev/",
+                  note: "يجمع API Endpoints وOAuth Scopes وWebhook Events وPayload Schemas المطلوبة، ويجهز References موثقة لفريق التنفيذ بدلًا من الاعتماد على تخمين أسماء Endpoints أوParameters.",
+                },
+              ],
+            },
+
+            analysisAgent: {
+              title: "Salla Analysis Agent",
+              description:
+                "مسؤول عن تحليل ملفات المشروع والمتطلبات والتصميمات وتحديد Architecture وDependencies ومخاطر التكامل.",
+              days: [
+                {
+                  id: "multi-analysis-1",
+                  title: "Analyze Salla Theme Structure",
+                  url: "https://www.cursor.com/",
+                  note: "يفحص Twilight Theme Files وReact Components وHooks وSettings وLocales، ويحدد الملفات والمكونات التي ستتأثر بالتعديلات المطلوبة.",
+                },
+                {
+                  id: "multi-analysis-2",
+                  title: "Analyze App Architecture",
+                  url: "https://chatgpt.com/",
+                  note: "يحلل Salla App Requirements ويحدد Backend Modules وDatabase Models وMerchant Connections وOAuth Flow وWebhook Processing وExternal Integrations.",
+                },
+                {
+                  id: "multi-analysis-3",
+                  title: "Analyze API Contracts & Permissions",
+                  url: "https://docs.salla.dev/",
+                  note: "يراجع API Schemas وRequired Scopes وAuthentication Requirements وRate Limits وError Responses، ويتأكد من أن التطبيق يطلب أقل صلاحيات لازمة لتنفيذ وظائفه.",
+                },
+                {
+                  id: "multi-analysis-4",
+                  title: "Analyze Security & Performance Risks",
+                  url: "https://owasp.org/www-project-api-security/",
+                  note: "يحلل مخاطر OAuth وToken Storage وWebhook Processing وMerchant Data Access، بالإضافة إلى Storefront Performance وAPI Latency، ويجهز قائمة بالمخاطر والأولويات.",
+                },
+              ],
+            },
+
+            executionAgent: {
+              title: "Salla Execution Agent",
+              description:
+                "مسؤول عن تنفيذ Twilight Theme Customization وSalla App Features وAPI Integrations وAutomated Tests بناءً على نتائج البحث والتحليل.",
+              days: [
+                {
+                  id: "multi-execution-1",
+                  title: "Build Twilight Theme Components",
+                  url: "https://www.cursor.com/",
+                  note: "ينفذ React Components وStorefront Sections وProduct Layouts وResponsive Styles وفقًا لتصميمات المشروع وبنية Twilight المعتمدة.",
+                },
+                {
+                  id: "multi-execution-2",
+                  title: "Implement Salla App Backend",
+                  url: "https://www.anthropic.com/claude-code",
+                  note: "ينفذ Backend Services وDatabase Models وBusiness Logic وMerchant Connection Management، ويربط الوظائف المطلوبة بـSalla Merchant APIs.",
+                },
+                {
+                  id: "multi-execution-3",
+                  title: "Implement OAuth & Webhooks",
+                  url: "https://docs.salla.dev/421118m0",
+                  note: "ينفذ OAuth Flow وToken Management وWebhook Endpoints وEvent Processing وIdempotency، مع حفظ Credentials بصورة آمنة واختبار جميع حالات التكامل.",
+                },
+                {
+                  id: "multi-execution-4",
+                  title: "Build External Service Integrations",
+                  url: "https://n8n.io/",
+                  note: "ينفذ التكامل مع CRM وERP وShipping Providers وNotification Services باستخدام Backend APIs أوn8n Workflows، ويجهز آليات Data Mapping وRetries وSync Monitoring.",
+                },
+                {
+                  id: "multi-execution-5",
+                  title: "Implement Automated Tests",
+                  url: "https://playwright.dev/",
+                  note: "ينشئ Playwright Tests للواجهات وPostman أوNewman Tests للتكاملات، ويختبر Theme Behavior وAPI Responses وOAuth وWebhook Events قبل تسليم التنفيذ.",
+                },
+              ],
+            },
+
+            supervisorAgent: {
+              title: "Salla Development Supervisor Agent",
+              description:
+                "مسؤول عن تنسيق Agents ومراجعة توافق التنفيذ مع Salla Documentation ومتطلبات المشروع ومعايير الأمان والجودة قبل اعتماد التعديلات.",
+              days: [
+                {
+                  id: "multi-supervisor-1",
+                  title: "Coordinate Salla Multi-Agent Workflow",
+                  url: "https://www.langchain.com/langgraph",
+                  note: "يستخدم LangGraph لتنسيق Research وAnalysis وExecution Agents، وتمرير المتطلبات والنتائج بين المراحل ومتابعة Dependencies وحالة كل مهمة.",
+                },
+                {
+                  id: "multi-supervisor-2",
+                  title: "Review Twilight Theme Implementation",
+                  url: "https://docs.salla.dev/twilight/react",
+                  note: "يراجع React Components وTheme Settings وStore Data وRTL وResponsive Behavior، ويتأكد من توافق التنفيذ مع Twilight Documentation وعدم الاعتماد على APIs أوProperties غير موثقة.",
+                },
+                {
+                  id: "multi-supervisor-3",
+                  title: "Review Salla API & OAuth Security",
+                  url: "https://owasp.org/www-project-api-security/",
+                  note: "يراجع OAuth Flow وScopes وToken Storage وAPI Permissions وWebhook Validation، ويتأكد من حماية Merchant Credentials وعدم إتاحة بيانات متجر لتطبيق أوتاجر غير مصرح له.",
+                },
+                {
+                  id: "multi-supervisor-4",
+                  title: "Validate Webhook Processing",
+                  url: "https://docs.salla.dev/2316085m0",
+                  note: "يراجع Webhook Event Handling وSignature Verification وIdempotency وRetry Logic وQueue Processing، ويتأكد من أن معالجة الأحداث لا تؤدي إلى تنفيذ عمليات مكررة أوفقد البيانات.",
+                },
+                {
+                  id: "multi-supervisor-5",
+                  title: "Review Integration & Test Results",
+                  url: "https://www.postman.com/",
+                  note: "يراجع Postman Collections وPlaywright Reports وBackend Logs وAPI Responses، ويتحقق من نجاح السيناريوهات الأساسية وتوثيق حالات الفشل والمشكلات المتبقية.",
+                },
+                {
+                  id: "multi-supervisor-6",
+                  title: "Approve Salla Release Readiness",
+                  url: "https://docs.salla.dev/create-app",
+                  note: "يجمع نتائج الاختبارات ومراجعات الأمان والأداء والتوثيق، ويجهز Release Checklist للقالب أوالتطبيق، ثم يرفع توصية للمطور المسؤول لاتخاذ قرار النشر النهائي.",
+                },
+              ],
+            },
+          },
+        },
+      },
     },
 
     /* -------------------------------------------------------

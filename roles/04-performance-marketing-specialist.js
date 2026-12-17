@@ -464,287 +464,373 @@
      * الأدوات والمنصات الاحترافية
      * ----------------------------------------------------- */
 
-    tools: [
-      {
-        id: "tool-1",
-        title: "Google Ads",
-        url: "https://ads.google.com/",
-        note: "إنشاء وإدارة حملات Search وDisplay وVideo وShopping وPerformance Max وتحليل نتائج الإعلانات.",
-      },
+    tools: {
+      beforeSoftware: [
+        {
+          id: "before-1",
+          title: "Traditional Media Planning",
+          year: null,
+          url: "",
+          note: "تخطيط الحملات الإعلانية باستخدام الصحف والمجلات والراديو والتلفزيون واللوحات الإعلانية، وتحديد الجمهور والميزانية ومواعيد النشر والتكلفة المتوقعة قبل ظهور منصات الإعلان الرقمية.",
+        },
+        {
+          id: "before-2",
+          title: "Manual Audience Research",
+          year: null,
+          url: "",
+          note: "دراسة الجمهور من خلال المقابلات واستبيانات العملاء وملاحظات فرق المبيعات وخدمة العملاء، لفهم الاحتياجات والاعتراضات ودوافع الشراء وبناء شرائح العملاء.",
+        },
+        {
+          id: "before-3",
+          title: "Manual Media Buying",
+          year: null,
+          url: "",
+          note: "التفاوض المباشر مع الصحف والقنوات الإذاعية والتلفزيونية وأصحاب المساحات الإعلانية لحجز المساحات وتحديد الأسعار ومواعيد عرض الإعلانات ومتابعة تنفيذ الاتفاقات.",
+        },
+        {
+          id: "before-4",
+          title: "Manual Campaign Tracking",
+          year: null,
+          url: "",
+          note: "قياس نتائج الحملات باستخدام أكواد الخصم وأرقام الهواتف المخصصة ونماذج الاستفسارات وسجلات المبيعات، وربط العملاء بمصدر الإعلان يدويًا.",
+        },
+        {
+          id: "before-5",
+          title: "Manual Budget Allocation",
+          year: null,
+          url: "",
+          note: "توزيع الميزانية بين القنوات والحملات باستخدام الجداول الورقية والحسابات اليدوية، ومقارنة التكلفة بالنتائج لتحديد القنوات التي تستحق زيادة الإنفاق.",
+        },
+        {
+          id: "before-6",
+          title: "Manual A/B Testing",
+          year: null,
+          url: "",
+          note: "اختبار نسختين من الإعلان أو العرض أو الرسالة التسويقية عن طريق تقسيم الجمهور ومقارنة النتائج يدويًا، قبل انتشار أدوات الاختبارات الرقمية.",
+        },
+        {
+          id: "before-7",
+          title: "Manual Sales & Revenue Reporting",
+          year: null,
+          url: "",
+          note: "تجميع أرقام المبيعات والإيرادات وتكاليف الحملات من الفواتير وسجلات المبيعات وتقارير الفرق المختلفة، ثم حساب مؤشرات الأداء والربحية يدويًا.",
+        },
+        {
+          id: "before-8",
+          title: "Direct Response Marketing",
+          year: null,
+          url: "",
+          note: "تصميم حملات هدفها دفع الجمهور إلى إجراء قابل للقياس، مثل الاتصال أو إرسال طلب أو استخدام كوبون أو الشراء، بدل الاكتفاء بقياس الانتشار والوعي بالعلامة التجارية.",
+        },
+      ],
 
-      {
-        id: "tool-2",
-        title: "Meta Ads Manager",
-        url: "https://www.facebook.com/adsmanager/",
-        note: "إدارة حملات Facebook وInstagram وإنشاء الإعلانات وتحديد الجمهور والميزانيات ومتابعة الأداء.",
-      },
+      beforeAI: [
+        {
+          id: "tool-1",
+          title: "Microsoft Excel",
+          year: 1985,
+          url: "https://www.microsoft.com/microsoft-365/excel",
+          note: "تحليل بيانات الإعلانات والميزانيات والإيرادات، وبناء Forecasts ونماذج CAC وROAS وROI، واستخدام Pivot Tables وPower Query لمقارنة أداء القنوات والحملات.",
+        },
+        {
+          id: "tool-2",
+          title: "Google Ads",
+          year: 2000,
+          url: "https://ads.google.com/",
+          note: "إنشاء وإدارة حملات Search وDisplay وVideo وShopping وPerformance Max، ومتابعة الإنفاق والتحويلات وتكلفة النتائج وتحسين أداء الإعلانات.",
+        },
+        {
+          id: "tool-3",
+          title: "Mailchimp",
+          year: 2001,
+          url: "https://mailchimp.com/",
+          note: "إنشاء وإدارة حملات البريد الإلكتروني وتقسيم الجمهور ومتابعة معدلات الفتح والنقر والتحويل، وربط البريد الإلكتروني باستراتيجية اكتساب العملاء والاحتفاظ بهم.",
+        },
+        {
+          id: "tool-4",
+          title: "Google Analytics",
+          year: 2005,
+          url: "https://analytics.google.com/",
+          note: "تحليل الزيارات ومصادر الاكتساب وسلوك المستخدم والأحداث والتحويلات والإيرادات. الإصدار المستخدم حاليًا هو Google Analytics 4.",
+        },
+        {
+          id: "tool-5",
+          title: "Google Search Ads 360",
+          year: 2006,
+          url: "https://marketingplatform.google.com/about/search-ads-360/",
+          note: "إدارة وتحسين حملات البحث المدفوعة على نطاق واسع، ومتابعة الأداء والمزايدات والميزانيات عبر محركات البحث والحسابات الإعلانية.",
+        },
+        {
+          id: "tool-6",
+          title: "Google Sheets",
+          year: 2006,
+          url: "https://sheets.google.com/",
+          note: "إدارة ميزانيات الحملات وبيانات الأداء، واستخدام المعادلات والرسوم البيانية والجداول المحورية لإعداد تقارير ومقارنة نتائج القنوات.",
+        },
+        {
+          id: "tool-7",
+          title: "HubSpot Marketing Hub",
+          year: 2006,
+          url: "https://www.hubspot.com/products/marketing",
+          note: "إدارة العملاء المحتملين وMarketing Automation وحملات البريد الإلكتروني وصفحات الهبوط، وربط الأنشطة التسويقية بمراحل المبيعات وقياس نتائجها.",
+        },
+        {
+          id: "tool-8",
+          title: "Microsoft Advertising",
+          year: 2006,
+          url: "https://ads.microsoft.com/",
+          note: "إنشاء وإدارة حملات البحث المدفوعة على شبكة Microsoft، واستهداف الجمهور ومتابعة النقرات والتحويلات وتكلفة اكتساب العملاء.",
+        },
+        {
+          id: "tool-9",
+          title: "Meta Ads Manager",
+          year: 2007,
+          url: "https://www.facebook.com/adsmanager/",
+          note: "إدارة حملات Facebook وInstagram وإنشاء الإعلانات وتحديد الجمهور والميزانيات ومتابعة الأداء والتحويلات وتحسين الإنفاق الإعلاني.",
+        },
+        {
+          id: "tool-10",
+          title: "LinkedIn Campaign Manager",
+          year: 2008,
+          url: "https://www.linkedin.com/campaignmanager/",
+          note: "إدارة حملات B2B واستهداف الشركات والمهنيين وصناع القرار حسب الوظيفة والقطاع وحجم الشركة، وجمع العملاء المحتملين ومتابعة نتائج الحملات.",
+        },
+        {
+          id: "tool-11",
+          title: "Semrush",
+          year: 2008,
+          url: "https://www.semrush.com/",
+          note: "تحليل المنافسين والكلمات المفتاحية والإعلانات ونتائج البحث، واكتشاف فرص التسويق الرقمي ومصادر الزيارات التي يمكن أن تدعم استراتيجية اكتساب العملاء.",
+        },
+        {
+          id: "tool-12",
+          title: "Unbounce",
+          year: 2009,
+          url: "https://unbounce.com/",
+          note: "إنشاء وتحسين Landing Pages للحملات الإعلانية، وتجربة نسخ مختلفة من الصفحات والعروض بهدف رفع معدلات التحويل.",
+        },
+        {
+          id: "tool-13",
+          title: "VWO",
+          year: 2009,
+          url: "https://vwo.com/",
+          note: "تنفيذ تجارب A/B Testing وتحليل سلوك المستخدم واختبار عناصر صفحات الهبوط، وقياس تأثير التغييرات على Conversion Rate.",
+        },
+        {
+          id: "tool-14",
+          title: "Optimizely",
+          year: 2010,
+          url: "https://www.optimizely.com/",
+          note: "إدارة تجارب A/B Testing والتجارب الرقمية، ومقارنة نسخ الصفحات والعناصر التسويقية لتحسين تجربة المستخدم ومعدلات التحويل.",
+        },
+        {
+          id: "tool-15",
+          title: "Google Merchant Center",
+          year: 2010,
+          url: "https://merchants.google.com/",
+          note: "إدارة بيانات المنتجات وProduct Feeds ومراجعة الأسعار والتوفر والصور، وتجهيز المنتجات للظهور في إعلانات Shopping والقنوات التجارية التابعة لـ Google.",
+        },
+        {
+          id: "tool-16",
+          title: "Google BigQuery",
+          year: 2011,
+          url: "https://cloud.google.com/bigquery",
+          note: "تخزين وتحليل مجموعات كبيرة من بيانات التسويق والإعلانات باستخدام SQL، ودمج بيانات الحملات والمبيعات والعملاء لإعداد تحليلات وتقارير متقدمة.",
+        },
+        {
+          id: "tool-17",
+          title: "AppsFlyer",
+          year: 2011,
+          url: "https://www.appsflyer.com/",
+          note: "قياس أداء حملات التطبيقات وتحليل اكتساب المستخدمين وعمليات التثبيت والأحداث والإيرادات، ومقارنة مصادر الاكتساب وقياس Mobile Attribution.",
+        },
+        {
+          id: "tool-18",
+          title: "Klaviyo",
+          year: 2012,
+          url: "https://www.klaviyo.com/",
+          note: "إدارة حملات Email Marketing وSMS Marketing وأتمتة التواصل مع عملاء المتاجر الإلكترونية، وتقسيم الجمهور حسب سلوك الشراء ومتابعة الإيرادات الناتجة عن الحملات.",
+        },
+        {
+          id: "tool-19",
+          title: "Google Tag Manager",
+          year: 2012,
+          url: "https://tagmanager.google.com/",
+          note: "إدارة Tags وTriggers وVariables وتنفيذ أنظمة التتبع وقياس التحويلات، وربط أدوات التحليل والإعلانات بأحداث الموقع والتطبيق دون تعديل الكود في كل مرة.",
+        },
+        {
+          id: "tool-20",
+          title: "Google Keyword Planner",
+          year: 2013,
+          url: "https://ads.google.com/home/tools/keyword-planner/",
+          note: "البحث عن الكلمات المفتاحية وتحليل حجم البحث وتقديرات تكلفة النقر والمنافسة، واستخدام النتائج في تخطيط حملات Search وتقدير الميزانيات.",
+        },
+        {
+          id: "tool-21",
+          title: "Supermetrics",
+          year: 2013,
+          url: "https://supermetrics.com/",
+          note: "استخراج بيانات الحملات من المنصات الإعلانية والتحليلات المختلفة وربطها بأدوات التقارير. يمكن استخدام Supermetrics for Google Sheets لسحب البيانات مباشرة إلى Google Sheets.",
+        },
+        {
+          id: "tool-22",
+          title: "Snapchat Ads Manager",
+          year: 2014,
+          url: "https://forbusiness.snapchat.com/",
+          note: "إنشاء وإدارة حملات Snapchat الإعلانية واستهداف الجمهور وقياس النتائج، ومتابعة أداء إعلانات الفيديو والـ Stories والتحويلات.",
+        },
+        {
+          id: "tool-23",
+          title: "Pinterest Ads",
+          year: 2014,
+          url: "https://ads.pinterest.com/",
+          note: "إنشاء حملات Pinterest للترويج للمنتجات والمحتوى، والوصول إلى جمهور يبحث عن أفكار ومنتجات وزيادة الزيارات والتحويلات.",
+        },
+        {
+          id: "tool-24",
+          title: "Hotjar",
+          year: 2014,
+          url: "https://www.hotjar.com/",
+          note: "تحليل سلوك المستخدمين من خلال Heatmaps وSession Recordings وFeedback، واكتشاف نقاط الاحتكاك في صفحات الهبوط التي قد تؤثر على التحويل.",
+        },
+        {
+          id: "tool-25",
+          title: "Funnel.io",
+          year: 2014,
+          url: "https://funnel.io/",
+          note: "تجميع وتنظيم بيانات التسويق والإعلانات من مصادر متعددة، وتوحيد البيانات وتجهيزها للتحليل وإعداد تقارير الأداء.",
+        },
+        {
+          id: "tool-26",
+          title: "Branch",
+          year: 2014,
+          url: "https://www.branch.io/",
+          note: "قياس وتحليل حملات تطبيقات الموبايل وتحسين تجربة الانتقال من الإعلان إلى التطبيق، باستخدام Deep Linking وAttribution لفهم مصادر اكتساب المستخدمين.",
+        },
+        {
+          id: "tool-27",
+          title: "Google Skillshop",
+          year: 2017,
+          url: "https://skillshop.withgoogle.com/",
+          note: "التعلم والحصول على شهادات Google Ads وGoogle Analytics والمنتجات التسويقية، والتدرب على مفاهيم إعداد الحملات وقياس الأداء وتحسين النتائج.",
+        },
+        {
+          id: "tool-28",
+          title: "TikTok Ads Manager",
+          year: 2017,
+          url: "https://ads.tiktok.com/",
+          note: "إنشاء وإدارة حملات TikTok وتحليل النتائج وتحسين الاستهداف والإعلانات، ومتابعة الإنفاق والتحويلات وأداء الفيديوهات الإعلانية.",
+        },
+        {
+          id: "tool-29",
+          title: "Ahrefs",
+          year: 2010,
+          url: "https://ahrefs.com/",
+          note: "تحليل المنافسين والكلمات المفتاحية والبحث العضوي والروابط الخلفية، واستخدام البيانات لفهم فرص النمو في القنوات التسويقية.",
+        },
+        {
+          id: "tool-30",
+          title: "Looker Studio",
+          year: 2016,
+          url: "https://lookerstudio.google.com/",
+          note: "إنشاء Dashboards وتقارير تفاعلية لمتابعة الإنفاق والإيرادات والتحويلات ومؤشرات الأداء، وربط مصادر البيانات المتاحة في لوحة موحدة.",
+        },
+        {
+          id: "tool-31",
+          title: "Figma",
+          year: 2016,
+          url: "https://www.figma.com/",
+          note: "التعاون مع فرق التصميم وتجهيز نماذج صفحات الهبوط والإعلانات والواجهات، ومراجعة الـ Creatives وإضافة الملاحظات قبل إطلاق الحملات.",
+        },
+        {
+          id: "tool-32",
+          title: "Adobe Express",
+          year: 2021,
+          url: "https://www.adobe.com/express/",
+          note: "إنتاج التصميمات والمواد الإعلانية ومحتوى منصات التواصل الاجتماعي، وتجهيز نسخ بصرية متعددة للحملات بمقاسات تناسب قنوات الإعلان.",
+        },
+        {
+          id: "tool-33",
+          title: "Triple Whale",
+          year: 2021,
+          url: "https://www.triplewhale.com/",
+          note: "تحليل أداء متاجر التجارة الإلكترونية والإعلانات والإيرادات ومؤشرات الربحية، وتجميع بيانات المتجر والقنوات التسويقية لمتابعة أداء النشاط التجاري.",
+        },
+        {
+          id: "tool-34",
+          title: "Northbeam",
+          year: 2019,
+          url: "https://www.northbeam.io/",
+          note: "تحليل أداء قنوات التسويق وMarketing Attribution وقياس تأثير الإنفاق الإعلاني، ومساعدة العلامات التجارية على فهم مساهمة القنوات في الإيرادات.",
+        },
+        {
+          id: "tool-35",
+          title: "Microsoft Clarity",
+          year: 2020,
+          url: "https://clarity.microsoft.com/",
+          note: "تحليل تفاعل المستخدمين مع صفحات الهبوط والمواقع باستخدام Heatmaps وتسجيلات الجلسات، واكتشاف مشكلات الاستخدام ونقاط التسرب في رحلة التحويل.",
+        },
+        {
+          id: "tool-36",
+          title: "Zapier",
+          year: 2011,
+          url: "https://zapier.com/",
+          note: "أتمتة المهام وربط منصات الإعلانات والتحليلات وأدوات إدارة العملاء، مثل نقل بيانات Leads إلى CRM وإرسال إشعارات وتقارير تلقائية.",
+        },
+        {
+          id: "tool-37",
+          title: "Make",
+          year: 2012,
+          url: "https://www.make.com/",
+          note: "إنشاء Workflows لأتمتة نقل البيانات والمهام التسويقية وربط الأدوات المختلفة، مثل مزامنة بيانات الحملات والعملاء وإعداد تقارير دورية.",
+        },
+      ],
 
-      {
-        id: "tool-3",
-        title: "Google Analytics 4",
-        url: "https://analytics.google.com/",
-        note: "تحليل الزيارات والأحداث والتحويلات وسلوك المستخدمين وأداء القنوات التسويقية.",
-      },
-
-      {
-        id: "tool-4",
-        title: "Google Tag Manager",
-        url: "https://tagmanager.google.com/",
-        note: "إدارة Tags وTriggers وVariables وتنفيذ أنظمة التتبع وقياس التحويلات.",
-      },
-
-      {
-        id: "tool-5",
-        title: "Google Looker Studio",
-        url: "https://lookerstudio.google.com/",
-        note: "إنشاء Dashboards وتقارير تفاعلية لمتابعة أداء الحملات ومؤشرات التسويق.",
-      },
-
-      {
-        id: "tool-6",
-        title: "Google Keyword Planner",
-        url: "https://ads.google.com/home/tools/keyword-planner/",
-        note: "البحث عن الكلمات المفتاحية وتحليل حجم البحث وتقديرات تكلفة النقر والمنافسة.",
-      },
-
-      {
-        id: "tool-7",
-        title: "Google Merchant Center",
-        url: "https://merchants.google.com/",
-        note: "إدارة بيانات المنتجات وProduct Feeds وتجهيز المنتجات لحملات Shopping.",
-      },
-
-      {
-        id: "tool-8",
-        title: "Google Search Ads 360",
-        url: "https://marketingplatform.google.com/about/search-ads-360/",
-        note: "إدارة وتحسين حملات البحث المدفوعة على نطاق واسع.",
-      },
-
-      {
-        id: "tool-9",
-        title: "Google Skillshop",
-        url: "https://skillshop.withgoogle.com/",
-        note: "التعلم والحصول على شهادات Google Ads وGoogle Analytics والمنتجات التسويقية.",
-      },
-
-      {
-        id: "tool-10",
-        title: "TikTok Ads Manager",
-        url: "https://ads.tiktok.com/",
-        note: "إنشاء وإدارة حملات TikTok وتحليل النتائج وتحسين الاستهداف والإعلانات.",
-      },
-
-      {
-        id: "tool-11",
-        title: "LinkedIn Campaign Manager",
-        url: "https://www.linkedin.com/campaignmanager/",
-        note: "إدارة حملات B2B واستهداف الشركات والمهنيين وجمع العملاء المحتملين.",
-      },
-
-      {
-        id: "tool-12",
-        title: "Microsoft Advertising",
-        url: "https://ads.microsoft.com/",
-        note: "إنشاء وإدارة حملات البحث المدفوعة وتحليل الأداء على شبكة Microsoft.",
-      },
-
-      {
-        id: "tool-13",
-        title: "Snapchat Ads Manager",
-        url: "https://forbusiness.snapchat.com/",
-        note: "إدارة حملات Snapchat الإعلانية واستهداف الجمهور وقياس النتائج.",
-      },
-
-      {
-        id: "tool-14",
-        title: "Pinterest Ads",
-        url: "https://ads.pinterest.com/",
-        note: "إنشاء حملات Pinterest للترويج للمنتجات والمحتوى وزيادة الزيارات والتحويلات.",
-      },
-
-      {
-        id: "tool-15",
-        title: "HubSpot Marketing Hub",
-        url: "https://www.hubspot.com/products/marketing",
-        note: "إدارة العملاء المحتملين وMarketing Automation والحملات والتسويق عبر البريد الإلكتروني.",
-      },
-
-      {
-        id: "tool-16",
-        title: "Klaviyo",
-        url: "https://www.klaviyo.com/",
-        note: "إدارة حملات Email Marketing وSMS Marketing وأتمتة التواصل مع عملاء المتاجر الإلكترونية.",
-      },
-
-      {
-        id: "tool-17",
-        title: "Mailchimp",
-        url: "https://mailchimp.com/",
-        note: "إنشاء وإدارة حملات البريد الإلكتروني وتقسيم الجمهور ومتابعة نتائج الحملات.",
-      },
-
-      {
-        id: "tool-18",
-        title: "Hotjar",
-        url: "https://www.hotjar.com/",
-        note: "تحليل سلوك المستخدمين من خلال Heatmaps وSession Recordings وFeedback.",
-      },
-
-      {
-        id: "tool-19",
-        title: "Microsoft Clarity",
-        url: "https://clarity.microsoft.com/",
-        note: "تحليل تفاعل المستخدمين مع صفحات الهبوط والمواقع باستخدام Heatmaps وتسجيلات الجلسات.",
-      },
-
-      {
-        id: "tool-20",
-        title: "VWO",
-        url: "https://vwo.com/",
-        note: "تنفيذ تجارب A/B Testing وتحسين معدلات التحويل وتجربة المستخدم.",
-      },
-
-      {
-        id: "tool-21",
-        title: "Optimizely",
-        url: "https://www.optimizely.com/",
-        note: "إدارة تجارب التسويق وتحسين تجربة المستخدم واختبار العناصر المختلفة.",
-      },
-
-      {
-        id: "tool-22",
-        title: "Unbounce",
-        url: "https://unbounce.com/",
-        note: "إنشاء وتحسين Landing Pages للحملات الإعلانية ورفع معدلات التحويل.",
-      },
-
-      {
-        id: "tool-23",
-        title: "Canva",
-        url: "https://www.canva.com/",
-        note: "تصميم المواد الإعلانية والـ Creatives والعروض البصرية للحملات التسويقية.",
-      },
-
-      {
-        id: "tool-24",
-        title: "Adobe Express",
-        url: "https://www.adobe.com/express/",
-        note: "إنتاج التصميمات والمواد الإعلانية ومحتوى منصات التواصل الاجتماعي.",
-      },
-
-      {
-        id: "tool-25",
-        title: "Figma",
-        url: "https://www.figma.com/",
-        note: "التعاون مع فرق التصميم وتجهيز نماذج صفحات الهبوط والإعلانات والواجهات.",
-      },
-
-      {
-        id: "tool-26",
-        title: "Google Sheets",
-        url: "https://sheets.google.com/",
-        note: "إدارة الميزانيات وتحليل البيانات وإعداد تقارير الحملات وتتبع مؤشرات الأداء.",
-      },
-
-      {
-        id: "tool-27",
-        title: "Microsoft Excel",
-        url: "https://www.microsoft.com/microsoft-365/excel",
-        note: "تحليل بيانات الإعلانات وإنشاء التقارير والجداول المحورية وحساب مؤشرات الأداء.",
-      },
-
-      {
-        id: "tool-28",
-        title: "Supermetrics",
-        url: "https://supermetrics.com/",
-        note: "استخراج بيانات الحملات من المنصات الإعلانية وربطها بأدوات التقارير والتحليل.",
-      },
-
-      {
-        id: "tool-29",
-        title: "Funnel.io",
-        url: "https://funnel.io/",
-        note: "تجميع وتنظيم بيانات التسويق والإعلانات من مصادر متعددة وتحليل الأداء.",
-      },
-
-      {
-        id: "tool-30",
-        title: "Triple Whale",
-        url: "https://www.triplewhale.com/",
-        note: "تحليل أداء متاجر التجارة الإلكترونية والإعلانات والإيرادات ومؤشرات الربحية.",
-      },
-
-      {
-        id: "tool-31",
-        title: "Northbeam",
-        url: "https://www.northbeam.io/",
-        note: "تحليل أداء قنوات التسويق وMarketing Attribution وقياس تأثير الإنفاق الإعلاني.",
-      },
-
-      {
-        id: "tool-32",
-        title: "AppsFlyer",
-        url: "https://www.appsflyer.com/",
-        note: "قياس أداء حملات التطبيقات وتحليل اكتساب المستخدمين وMobile Attribution.",
-      },
-
-      {
-        id: "tool-33",
-        title: "Adjust",
-        url: "https://www.adjust.com/",
-        note: "قياس حملات التطبيقات وتحليل مصادر التثبيت والأحداث والتحويلات.",
-      },
-
-      {
-        id: "tool-34",
-        title: "Branch",
-        url: "https://www.branch.io/",
-        note: "قياس وتحليل حملات تطبيقات الموبايل وتحسين تجربة الانتقال من الإعلان إلى التطبيق.",
-      },
-
-      {
-        id: "tool-35",
-        title: "Ahrefs",
-        url: "https://ahrefs.com/",
-        note: "تحليل المنافسين والكلمات المفتاحية والبحث العضوي لدعم التخطيط التسويقي.",
-      },
-
-      {
-        id: "tool-36",
-        title: "Semrush",
-        url: "https://www.semrush.com/",
-        note: "تحليل المنافسين والكلمات المفتاحية والفرص التسويقية وأداء المواقع.",
-      },
-
-      {
-        id: "tool-37",
-        title: "Zapier",
-        url: "https://zapier.com/",
-        note: "أتمتة المهام وربط منصات الإعلانات والتحليلات وأدوات إدارة العملاء.",
-      },
-
-      {
-        id: "tool-38",
-        title: "Make",
-        url: "https://www.make.com/",
-        note: "إنشاء Workflows لأتمتة نقل البيانات والمهام التسويقية وربط الأدوات المختلفة.",
-      },
-
-      {
-        id: "tool-39",
-        title: "Supermetrics for Google Sheets",
-        url: "https://supermetrics.com/",
-        note: "سحب بيانات الحملات الإعلانية إلى Google Sheets لإعداد تقارير الأداء.",
-      },
-
-      {
-        id: "tool-40",
-        title: "Google BigQuery",
-        url: "https://cloud.google.com/bigquery",
-        note: "تخزين وتحليل مجموعات بيانات التسويق الكبيرة وربط بيانات الحملات والمبيعات.",
-      },
-    ],
+      ai: [
+        {
+          id: "ai-1",
+          title: "Google Performance Max",
+          year: 2021,
+          url: "https://support.google.com/google-ads/answer/10724817",
+          note: "نوع حملات يعتمد على Google AI للوصول إلى العملاء عبر قنوات Google المختلفة، مثل Search وYouTube وDisplay وDiscover وGmail وMaps، باستخدام أهداف التحويل والميزانية والمواد الإعلانية التي يوفرها المعلن.",
+        },
+        {
+          id: "ai-2",
+          title: "ChatGPT",
+          year: 2022,
+          url: "https://chatgpt.com/",
+          note: "تحليل بيانات الحملات والجمهور والمنافسين، وتوليد أفكار الـ Creatives والرسائل الإعلانية، ومراجعة تقارير الأداء وبناء Forecasts والمساعدة في إعداد خطط الاختبار وتوزيع الميزانيات.",
+        },
+        {
+          id: "ai-3",
+          title: "Meta Advantage+",
+          year: 2022,
+          url: "https://www.facebook.com/business/ads/advantage-plus",
+          note: "مجموعة حلول Meta المعتمدة على الذكاء الاصطناعي والأتمتة لتحسين جوانب من استهداف الجمهور وتوزيع الميزانية وتوصيل الإعلانات والـ Creatives، حسب نوع الحملة والميزات المتاحة.",
+        },
+        {
+          id: "ai-4",
+          title: "Google Gemini",
+          year: 2023,
+          url: "https://gemini.google.com/",
+          note: "تحليل تقارير التسويق وملفات البيانات، وتلخيص أبحاث السوق والمنافسين، وتوليد أفكار الحملات والـ Creatives، والمساعدة في إعداد تقارير وتوصيات لتحسين الأداء.",
+        },
+        {
+          id: "ai-5",
+          title: "Claude",
+          year: 2023,
+          url: "https://claude.ai/",
+          note: "تحليل ملفات الأداء والبيانات الطويلة، ومراجعة استراتيجيات التسويق، وإعداد خطط الاختبار والـ Forecasts، والمساعدة في كتابة Scripts لتحليل البيانات وأتمتة المهام.",
+        },
+        {
+          id: "ai-6",
+          title: "TikTok Smart+",
+          year: 2024,
+          url: "https://ads.tiktok.com/",
+          note: "حل إعلاني يعتمد على الأتمتة والذكاء الاصطناعي للمساعدة في إدارة جوانب من الاستهداف والـ Creatives وتوزيع الإعلانات وتحسين الأداء، مع متابعة النتائج وفق هدف الحملة.",
+        },
+      ],
+    },
 
     /* -------------------------------------------------------
      * PRACTICE
@@ -1301,6 +1387,508 @@
           note: "وضع خطة تطوير طويلة الأجل تتضمن أهداف النمو والميزانيات والقنوات والتجارب ومشروعات تحسين الأداء.",
         },
       ],
+      aiAssisted: {
+        research: {
+          title: "AI-Assisted Performance Research",
+          description:
+            "استخدام أدوات الذكاء الاصطناعي للبحث عن الجمهور والمنافسين والكلمات المفتاحية والفرص الإعلانية، وتجهيز معلومات تساعد في تحسين الحملات.",
+          days: [
+            {
+              id: "ai-research-1",
+              title: "تحليل إعلانات المنافسين",
+              url: "https://www.facebook.com/ads/library/",
+              note: "يجمع إعلانات المنافسين من Meta Ad Library ويستخدم AI لتصنيف الرسائل التسويقية والعروض والـ Creative Angles واستخراج أفكار قابلة للاختبار.",
+            },
+            {
+              id: "ai-research-2",
+              title: "اكتشاف فرص الكلمات المفتاحية",
+              url: "https://ads.google.com/home/tools/keyword-planner/",
+              note: "يستخدم Keyword Planner مع AI لتجميع الكلمات المفتاحية حسب نية البحث والموضوع والفرصة الإعلانية، مع مراجعة حجم البحث والمنافسة يدويًا.",
+            },
+            {
+              id: "ai-research-3",
+              title: "تحليل الجمهور واحتياجات العملاء",
+              url: "https://chatgpt.com/",
+              note: "يحلل تعليقات العملاء ومراجعات المنتجات وبيانات الجمهور لاستخراج المشكلات والاعتراضات ودوافع الشراء، ثم يحولها إلى فرضيات لاستهداف الحملات.",
+            },
+            {
+              id: "ai-research-4",
+              title: "البحث عن Creative Angles جديدة",
+              url: "https://www.perplexity.ai/",
+              note: "يبحث عن اتجاهات السوق وسلوك العملاء وأفكار الرسائل الإعلانية، ويستخدم النتائج لاقتراح زوايا إعلانية جديدة بدل تكرار نفس الكرياتيف.",
+            },
+            {
+              id: "ai-research-5",
+              title: "تحليل عروض المنافسين",
+              url: "https://www.thinkwithgoogle.com/",
+              note: "يستخدم AI في تنظيم معلومات العروض والأسعار والرسائل التسويقية التي يجمعها من السوق، ومقارنتها بعرض المنتج الحالي لاكتشاف فرص التحسين.",
+            },
+          ],
+        },
+
+        analysis: {
+          title: "AI-Assisted Performance Analysis",
+          description:
+            "استخدام AI في تحليل بيانات الحملات ومؤشرات الأداء واكتشاف المشكلات والفرص، مع الاعتماد على البيانات الفعلية قبل اتخاذ قرارات التحسين.",
+          days: [
+            {
+              id: "ai-analysis-1",
+              title: "تحليل أداء الحملات الإعلانية",
+              url: "https://lookerstudio.google.com/",
+              note: "يحلل تقارير Meta وGoogle Ads باستخدام AI لاكتشاف التغيرات في CTR وCPC وCPA وROAS ومقارنة النتائج بالأهداف المحددة.",
+            },
+            {
+              id: "ai-analysis-2",
+              title: "اكتشاف أسباب ارتفاع CPA",
+              url: "https://chatgpt.com/",
+              note: "يقدم بيانات الإنفاق والتحويلات والجمهور والكرياتيف إلى AI للمساعدة في تحديد احتمالات ارتفاع تكلفة الاكتساب، ثم يختبر الأسباب على الحسابات الفعلية.",
+            },
+            {
+              id: "ai-analysis-3",
+              title: "تحليل أداء الكرياتيف",
+              url: "https://www.facebook.com/business/ads",
+              note: "يقارن نتائج الصور والفيديوهات والرسائل الإعلانية ويستخدم AI لتجميع الأنماط المشتركة بين الإعلانات الأفضل أداءً، مع مراعاة اختلاف الجمهور والميزانية.",
+            },
+            {
+              id: "ai-analysis-4",
+              title: "تحليل Conversion Funnel",
+              url: "https://analytics.google.com/",
+              note: "يستخدم AI لمراجعة بيانات رحلة العميل من الزيارة إلى التحويل، وتحديد المراحل التي يحدث فيها أكبر تسرب للمستخدمين.",
+            },
+            {
+              id: "ai-analysis-5",
+              title: "تحليل جودة العملاء المحتملين",
+              url: "https://www.hubspot.com/",
+              note: "يربط نتائج الحملات ببيانات CRM لتحليل جودة الـ Leads ومعدلات التأهيل والإغلاق، بدل الاعتماد على عدد العملاء المحتملين فقط.",
+            },
+            {
+              id: "ai-analysis-6",
+              title: "إعداد تقارير الأداء وتفسير النتائج",
+              url: "https://lookerstudio.google.com/",
+              note: "يستخدم AI لتلخيص تقارير الحملات وتفسير التغيرات المهمة وإعداد ملاحظات واضحة عن الأداء، مع مراجعة الأرقام والمصادر قبل مشاركة التقرير.",
+            },
+          ],
+        },
+
+        production: {
+          title: "AI-Assisted Campaign Production",
+          description:
+            "استخدام أدوات AI لتسريع تجهيز الإعلانات والكرياتيف والـ Copy والـ Reports، مع مراجعة المحتوى قبل نشره.",
+          days: [
+            {
+              id: "ai-production-1",
+              title: "كتابة Ad Copy Variations",
+              url: "https://chatgpt.com/",
+              note: "يجهز عدة نسخ من النصوص والعناوين الإعلانية بناءً على الجمهور والعرض والـ Marketing Angle، ثم يختار النسخ المناسبة للاختبار.",
+            },
+            {
+              id: "ai-production-2",
+              title: "إنشاء Creative Concepts",
+              url: "https://www.adobe.com/products/firefly.html",
+              note: "يستخدم Firefly لتوليد أفكار وصور إعلانية أولية تساعد في تجهيز اتجاهات بصرية مختلفة قبل تنفيذ التصميم النهائي.",
+            },
+            {
+              id: "ai-production-3",
+              title: "إنتاج فيديوهات إعلانية قصيرة",
+              url: "https://runwayml.com/",
+              note: "يستخدم أدوات AI لتجهيز لقطات ومشاهد فيديو أولية وتجربة أفكار إعلانية قصيرة، ثم يراجع ملاءمتها للمنتج والمنصة.",
+            },
+            {
+              id: "ai-production-4",
+              title: "تجهيز نسخ إعلانية متعددة",
+              url: "https://www.canva.com/",
+              note: "يستخدم Canva وأدوات AI لتجهيز مقاسات ونسخ مختلفة من التصميم الإعلاني بما يناسب Placements مثل Stories وFeed وReels.",
+            },
+            {
+              id: "ai-production-5",
+              title: "إعداد Campaign Brief",
+              url: "https://chatgpt.com/",
+              note: "يحول تفاصيل الحملة والجمهور والهدف والعرض إلى Brief واضح لفريق التصميم والمحتوى، يتضمن الرسائل المطلوبة والـ Creative Variations.",
+            },
+            {
+              id: "ai-production-6",
+              title: "إعداد تقارير وعروض الأداء",
+              url: "https://www.gamma.app/",
+              note: "يستخدم AI لتحويل نتائج الحملات والتحليلات إلى عرض تقديمي منظم يوضح النتائج والملاحظات والتوصيات.",
+            },
+          ],
+        },
+
+        automation: {
+          title: "AI-Assisted Marketing Automation",
+          description:
+            "استخدام AI مع أدوات الأتمتة لربط منصات الإعلانات والتحليلات وCRM والتقارير وتقليل الأعمال اليدوية المتكررة.",
+          days: [
+            {
+              id: "ai-automation-1",
+              title: "أتمتة تجميع بيانات الحملات",
+              url: "https://n8n.io/",
+              note: "يبني Workflow لجمع بيانات الحملات من مصادرها المتاحة وربطها في مكان واحد لتسهيل مراجعة الإنفاق والنتائج.",
+            },
+            {
+              id: "ai-automation-2",
+              title: "إعداد تقارير أداء تلقائية",
+              url: "https://www.make.com/",
+              note: "يربط مصادر البيانات وجداول التقارير لإرسال ملخص دوري عن الإنفاق والتحويلات ومؤشرات الأداء إلى الفريق.",
+            },
+            {
+              id: "ai-automation-3",
+              title: "مراقبة تغيرات أداء الحملات",
+              url: "https://n8n.io/",
+              note: "ينشئ Workflow لمراجعة مؤشرات محددة وإرسال تنبيهات عند حدوث تغير غير معتاد في الإنفاق أو التحويلات أو تكلفة النتائج.",
+            },
+            {
+              id: "ai-automation-4",
+              title: "تصنيف العملاء المحتملين",
+              url: "https://www.hubspot.com/",
+              note: "يربط نماذج استقبال العملاء المحتملين مع CRM ويستخدم AI لتصنيف الطلبات حسب البيانات المتاحة وإرسالها إلى الفريق المناسب.",
+            },
+            {
+              id: "ai-automation-5",
+              title: "متابعة Creative Testing",
+              url: "https://www.notion.so/",
+              note: "ينظم نتائج اختبارات الإعلانات والكرياتيف في قاعدة بيانات، ويستخدم AI لتلخيص النتائج وتسجيل الأفكار التي تحتاج إلى اختبار جديد.",
+            },
+            {
+              id: "ai-automation-6",
+              title: "إنشاء ملخصات أسبوعية للحملات",
+              url: "https://n8n.io/",
+              note: "يجمع نتائج الأسبوع ويحولها إلى ملخص تلقائي يتضمن أهم التغيرات والحملات التي تحتاج إلى مراجعة، دون تنفيذ تعديلات على الميزانيات تلقائيًا.",
+            },
+          ],
+        },
+
+        appBuilder: {
+          title: "AI-Powered Performance Tools",
+          description:
+            "استخدام منصات بناء التطبيقات بمساعدة AI لإنشاء أدوات داخلية تساعد في متابعة الحملات وتحليل البيانات وتنظيم اختبارات الأداء.",
+          days: [
+            {
+              id: "ai-app-1",
+              title: "بناء Performance Dashboard",
+              url: "https://lovable.dev/",
+              note: "ينشئ Dashboard لعرض الإنفاق والتحويلات وCPA وROAS ومقارنة نتائج المنصات المختلفة باستخدام مصادر بيانات متصلة فعليًا.",
+            },
+            {
+              id: "ai-app-2",
+              title: "بناء Campaign Budget Calculator",
+              url: "https://bolt.new/",
+              note: "يبني أداة لحساب توزيع الميزانية وتقدير النتائج المتوقعة بناءً على افتراضات مثل CPA وCPC ومعدل التحويل، مع توضيح أنها تقديرات وليست ضمانًا للنتائج.",
+            },
+            {
+              id: "ai-app-3",
+              title: "إنشاء Creative Testing Tracker",
+              url: "https://replit.com/",
+              note: "ينشئ تطبيقًا لتسجيل نسخ الإعلانات والكرياتيف والجمهور ومدة الاختبار والنتائج، ومقارنة التجارب السابقة.",
+            },
+            {
+              id: "ai-app-4",
+              title: "بناء Campaign Performance Analyzer",
+              url: "https://replit.com/",
+              note: "يبني أداة تستقبل بيانات الحملات وتعرض مقارنة بين النتائج وتساعد في اكتشاف الحملات التي تحتاج إلى مراجعة.",
+            },
+            {
+              id: "ai-app-5",
+              title: "إنشاء Lead Quality Dashboard",
+              url: "https://lovable.dev/",
+              note: "يبني لوحة تربط بيانات العملاء المحتملين بمصادر الحملات ومراحل البيع، لمقارنة جودة العملاء الناتجين عن كل قناة.",
+            },
+          ],
+        },
+      },
+
+      aiAgent: {
+        singleAgent: {
+          title: "AI Performance Marketing Agent",
+          description:
+            "وكيل AI ينفذ مهام مترابطة في البحث وتحليل الحملات وتجهيز التقارير ومتابعة الأداء من خلال مصادر البيانات والأدوات المصرح له باستخدامها.",
+          days: [
+            {
+              id: "ai-agent-single-1",
+              title: "Competitor Research Agent",
+              url: "https://n8n.io/",
+              note: "يجمع معلومات إعلانات المنافسين والعروض والرسائل التسويقية من المصادر المتاحة، ويصنفها ويجهز تقريرًا بالفرص والأفكار الجديدة.",
+            },
+            {
+              id: "ai-agent-single-2",
+              title: "Campaign Performance Agent",
+              url: "https://platform.openai.com/docs/",
+              note: "يقرأ بيانات الحملات المتصلة به ويحلل الإنفاق والتحويلات ومؤشرات الأداء، ثم يحدد الحملات التي تحتاج إلى مراجعة ويشرح أسباب التنبيه.",
+            },
+            {
+              id: "ai-agent-single-3",
+              title: "Budget Monitoring Agent",
+              url: "https://n8n.io/",
+              note: "يراقب معدلات الإنفاق مقارنة بالميزانية المحددة وفترة الحملة، ويرسل تنبيهات عند وجود تجاوز أو احتمال عدم استغلال الميزانية.",
+            },
+            {
+              id: "ai-agent-single-4",
+              title: "Creative Testing Agent",
+              url: "https://www.langchain.com/",
+              note: "يتابع نتائج اختبارات الكرياتيف ويقارن الإعلانات وفق مؤشرات محددة، ويجهز تقريرًا عن النسخ التي تستحق اختبارًا إضافيًا.",
+            },
+            {
+              id: "ai-agent-single-5",
+              title: "Conversion Tracking Agent",
+              url: "https://developers.google.com/tag-platform/tag-manager",
+              note: "يراجع سجلات وأحداث التتبع المتاحة ويبحث عن مؤشرات مثل غياب الأحداث أو اختلاف البيانات بين المصادر، ثم يرفع المشكلات للفريق التقني.",
+            },
+            {
+              id: "ai-agent-single-6",
+              title: "Lead Quality Agent",
+              url: "https://www.hubspot.com/",
+              note: "يربط بيانات الحملات بمعلومات CRM ويحلل مراحل العملاء المحتملين وجودتهم، ثم يحدد مصادر الحملات التي تحقق Leads أكثر قابلية للتحول إلى عملاء.",
+            },
+            {
+              id: "ai-agent-single-7",
+              title: "Performance Reporting Agent",
+              url: "https://n8n.io/",
+              note: "يجمع تقارير المنصات ويجهز ملخصًا يوميًا أو أسبوعيًا يوضح الإنفاق والنتائج والتغيرات المهمة والمشكلات التي تحتاج إلى تدخل.",
+            },
+          ],
+        },
+
+        multiAgent: {
+          title: "Multi-Agent Performance Marketing System",
+          description:
+            "نظام يضم عدة Agents متخصصة تتعاون في تنفيذ دورة عمل Performance Marketing، من البحث وتحليل البيانات إلى متابعة الحملات وتجهيز التقارير. يحتاج النظام إلى تكاملات وصلاحيات مناسبة، مع اعتماد الإنسان لأي تغييرات مؤثرة على الحملات والميزانيات.",
+          agents: {
+            researchAgent: {
+              title: "Market & Competitor Research Agent",
+              description:
+                "مسؤول عن جمع وتحليل معلومات السوق والمنافسين والجمهور والفرص الإعلانية.",
+              days: [
+                {
+                  id: "ai-agent-research-1",
+                  title: "جمع إعلانات المنافسين",
+                  url: "https://www.facebook.com/ads/library/",
+                  note: "يجمع الإعلانات المتاحة للمنافسين ويصنفها حسب نوع العرض والرسالة والكرياتيف والمنصة.",
+                },
+                {
+                  id: "ai-agent-research-2",
+                  title: "تحليل الجمهور واحتياجاته",
+                  url: "https://chatgpt.com/",
+                  note: "يحلل بيانات الجمهور وتعليقات العملاء والمراجعات لاستخراج دوافع الشراء والاعتراضات والاحتياجات المتكررة.",
+                },
+                {
+                  id: "ai-agent-research-3",
+                  title: "اكتشاف فرص السوق",
+                  url: "https://www.perplexity.ai/",
+                  note: "يجمع معلومات عن اتجاهات السوق والعروض والمنافسة ويقدم ملخصًا بالفرص المحتملة للحملات.",
+                },
+              ],
+            },
+
+            campaignStrategyAgent: {
+              title: "Campaign Strategy Agent",
+              description:
+                "مسؤول عن تحويل أهداف النشاط التجاري ونتائج البحث إلى مقترحات للحملات والقنوات والرسائل الإعلانية.",
+              days: [
+                {
+                  id: "ai-agent-strategy-1",
+                  title: "اقتراح Campaign Structure",
+                  url: "https://chatgpt.com/",
+                  note: "يقترح تقسيم الحملات والمجموعات الإعلانية وفق الهدف والجمهور والميزانية، مع مراعاة اختلاف إعدادات كل منصة.",
+                },
+                {
+                  id: "ai-agent-strategy-2",
+                  title: "تجهيز Media Plan",
+                  url: "https://www.notion.so/",
+                  note: "ينظم القنوات والميزانيات والأهداف وفترات التشغيل ومؤشرات القياس في خطة إعلانية قابلة للمراجعة.",
+                },
+                {
+                  id: "ai-agent-strategy-3",
+                  title: "اقتراح Creative Testing Plan",
+                  url: "https://chatgpt.com/",
+                  note: "يقترح فرضيات للاختبار تشمل الرسائل والعروض والصور والفيديوهات والجمهور، ويحدد مؤشرات تقييم كل تجربة.",
+                },
+              ],
+            },
+
+            performanceAnalysisAgent: {
+              title: "Performance Analysis Agent",
+              description:
+                "مسؤول عن قراءة بيانات الحملات ومقارنة النتائج واكتشاف التغيرات والمشكلات في الأداء.",
+              days: [
+                {
+                  id: "ai-agent-performance-1",
+                  title: "تحليل نتائج المنصات",
+                  url: "https://lookerstudio.google.com/",
+                  note: "يجمع مؤشرات Meta وGoogle Ads والمنصات المتصلة ويقارن الإنفاق والتحويلات وتكلفة النتائج.",
+                },
+                {
+                  id: "ai-agent-performance-2",
+                  title: "اكتشاف Performance Anomalies",
+                  url: "https://n8n.io/",
+                  note: "يراقب تغيرات مؤشرات الأداء ويحدد الحالات غير المعتادة التي تحتاج إلى مراجعة، مثل ارتفاع CPA أو انخفاض التحويلات.",
+                },
+                {
+                  id: "ai-agent-performance-3",
+                  title: "تحليل Funnel Performance",
+                  url: "https://analytics.google.com/",
+                  note: "يحلل مراحل رحلة المستخدم ويحدد أماكن التسرب بين النقر على الإعلان وزيارة الصفحة وإتمام التحويل.",
+                },
+              ],
+            },
+
+            budgetAgent: {
+              title: "Budget Monitoring Agent",
+              description:
+                "مسؤول عن مراقبة الإنفاق الإعلاني ومقارنة الميزانيات بالخطة والنتائج.",
+              days: [
+                {
+                  id: "ai-agent-budget-1",
+                  title: "مراقبة Budget Pacing",
+                  url: "https://n8n.io/",
+                  note: "يقارن الإنفاق الفعلي بالميزانية والمدة المتبقية للحملة ويرسل تنبيهات عند وجود انحراف عن الخطة.",
+                },
+                {
+                  id: "ai-agent-budget-2",
+                  title: "تحليل كفاءة الإنفاق",
+                  url: "https://lookerstudio.google.com/",
+                  note: "يقارن تكلفة النتائج والعائد بين الحملات والقنوات، ويجهز اقتراحات لمراجعة توزيع الإنفاق.",
+                },
+                {
+                  id: "ai-agent-budget-3",
+                  title: "إعداد Budget Scenarios",
+                  url: "https://chatgpt.com/",
+                  note: "يجهز سيناريوهات تقديرية لزيادة أو خفض الميزانية وفق بيانات الأداء والافتراضات المتاحة، دون اعتبارها توقعات مؤكدة.",
+                },
+              ],
+            },
+
+            creativeAgent: {
+              title: "Creative Performance Agent",
+              description:
+                "مسؤول عن تحليل الكرياتيف الإعلاني واقتراح أفكار ونسخ جديدة بناءً على نتائج الاختبارات.",
+              days: [
+                {
+                  id: "ai-agent-creative-1",
+                  title: "تحليل Creative Performance",
+                  url: "https://www.facebook.com/business/ads",
+                  note: "يقارن نتائج الإعلانات ويحدد الأنماط المرتبطة بالأداء الأفضل وفق البيانات المتاحة.",
+                },
+                {
+                  id: "ai-agent-creative-2",
+                  title: "توليد Ad Copy Variations",
+                  url: "https://chatgpt.com/",
+                  note: "ينشئ نسخًا إعلانية متعددة بناءً على الجمهور والمنتج والـ Creative Angles المقترحة.",
+                },
+                {
+                  id: "ai-agent-creative-3",
+                  title: "اقتراح Creative Concepts",
+                  url: "https://www.adobe.com/products/firefly.html",
+                  note: "يقترح اتجاهات بصرية وأفكارًا أولية للإعلانات يمكن لفريق التصميم تطويرها واختبارها.",
+                },
+              ],
+            },
+
+            trackingAgent: {
+              title: "Tracking & Attribution Agent",
+              description:
+                "مسؤول عن متابعة جودة بيانات التتبع والتحويلات ومقارنة مصادر القياس المتاحة.",
+              days: [
+                {
+                  id: "ai-agent-tracking-1",
+                  title: "مراجعة Conversion Events",
+                  url: "https://analytics.google.com/",
+                  note: "يراجع الأحداث والتحويلات المسجلة في GA4 ويبحث عن الأحداث المفقودة أو التغيرات غير المعتادة.",
+                },
+                {
+                  id: "ai-agent-tracking-2",
+                  title: "مراجعة Tag Configuration",
+                  url: "https://tagmanager.google.com/",
+                  note: "يفحص إعدادات Tags وTriggers والبيانات المتاحة من خلال صلاحيات القراءة، ويرفع أي مشكلة محتملة للفريق التقني.",
+                },
+                {
+                  id: "ai-agent-tracking-3",
+                  title: "مقارنة Attribution Data",
+                  url: "https://support.google.com/analytics/",
+                  note: "يقارن بيانات الإسناد بين GA4 والمنصات الإعلانية ويوضح أسباب اختلاف الأرقام المحتملة، مع مراعاة اختلاف نماذج الإسناد.",
+                },
+              ],
+            },
+
+            leadQualityAgent: {
+              title: "Lead Quality Agent",
+              description:
+                "مسؤول عن ربط نتائج الحملات بجودة العملاء المحتملين ومراحل انتقالهم داخل عملية البيع.",
+              days: [
+                {
+                  id: "ai-agent-leads-1",
+                  title: "تصنيف العملاء المحتملين",
+                  url: "https://www.hubspot.com/",
+                  note: "يحلل بيانات العملاء المحتملين المتاحة في CRM ويصنفهم وفق معايير التأهيل التي يحددها فريق التسويق والمبيعات.",
+                },
+                {
+                  id: "ai-agent-leads-2",
+                  title: "تحليل Lead-to-Customer Rate",
+                  url: "https://www.hubspot.com/",
+                  note: "يربط مصادر الحملات بمراحل البيع ويقارن معدلات تحول العملاء المحتملين إلى عملاء فعليين.",
+                },
+                {
+                  id: "ai-agent-leads-3",
+                  title: "إعداد Feedback للحملات",
+                  url: "https://n8n.io/",
+                  note: "يرسل ملخصًا لفريق التسويق عن جودة Leads القادمة من كل حملة، لدعم تحسين الاستهداف والرسائل الإعلانية.",
+                },
+              ],
+            },
+
+            reportingAgent: {
+              title: "Performance Reporting Agent",
+              description:
+                "مسؤول عن تجميع نتائج الوكلاء والبيانات وتحويلها إلى تقارير واضحة للفريق والإدارة.",
+              days: [
+                {
+                  id: "ai-agent-reporting-1",
+                  title: "تجميع تقارير الحملات",
+                  url: "https://lookerstudio.google.com/",
+                  note: "يجمع بيانات الأداء من المصادر المتصلة ويجهز تقريرًا موحدًا للإنفاق والنتائج ومؤشرات كل قناة.",
+                },
+                {
+                  id: "ai-agent-reporting-2",
+                  title: "تلخيص التغيرات والتوصيات",
+                  url: "https://chatgpt.com/",
+                  note: "يستقبل نتائج تحليل الأداء والميزانيات والكرياتيف ويحولها إلى ملخص يوضح ما حدث وما يحتاج إلى مراجعة.",
+                },
+                {
+                  id: "ai-agent-reporting-3",
+                  title: "إعداد Weekly Performance Report",
+                  url: "https://n8n.io/",
+                  note: "ينظم عملية إعداد التقرير الأسبوعي وإرساله إلى الأشخاص المعنيين بعد مراجعة البيانات واعتمادها.",
+                },
+              ],
+            },
+
+            supervisorAgent: {
+              title: "Performance Marketing Supervisor Agent",
+              description:
+                "ينسق العمل بين الوكلاء المتخصصين ويتابع اكتمال التحليلات والتقارير ويجمع النتائج في صورة واحدة تساعد الـ Specialist على اتخاذ القرار.",
+              days: [
+                {
+                  id: "ai-agent-supervisor-1",
+                  title: "تنسيق مهام Performance Agents",
+                  url: "https://www.langchain.com/",
+                  note: "يوزع المهام بين وكلاء البحث وتحليل الأداء والميزانيات والكرياتيف والتتبع، ويتابع تسليم النتائج المطلوبة.",
+                },
+                {
+                  id: "ai-agent-supervisor-2",
+                  title: "مراجعة تناسق نتائج التحليل",
+                  url: "https://platform.openai.com/docs/",
+                  note: "يقارن نتائج الوكلاء ويكشف التعارضات المحتملة، مثل اختلاف بيانات التحويلات أو توصيات الميزانية عن نتائج الأداء الفعلية.",
+                },
+                {
+                  id: "ai-agent-supervisor-3",
+                  title: "إعداد Performance Action Plan",
+                  url: "https://n8n.io/",
+                  note: "يجمع الملاحظات والتوصيات في قائمة مهام مرتبة حسب الأولوية، ويعرض القرارات المقترحة على الـ Specialist لاعتمادها.",
+                },
+              ],
+            },
+          },
+        },
+      },
     },
 
     /* -------------------------------------------------------
